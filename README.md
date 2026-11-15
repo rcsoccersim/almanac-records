@@ -41,7 +41,6 @@ manual transcripts┘                                     ├─► render ─�
 .
 ├── README.md
 ├── AGENTS.md                   notes for coding agents working on the code
-├── CLAUDE.md                   symbolic link to AGENTS.md
 ├── scripts/
 │   ├── crawl_listings.py       saves the archive's file listings
 │   └── build_pages.py          parse, countries, render, check

@@ -57,7 +57,7 @@ python3 scripts/build_pages.py check      # self-check; exit code = number of mi
 ## Documentation
 
 - `README.md` is the description for people. Its *Repository layout* tree, *Usage* table, *Sources* table and *Known issues* list restate facts from the code and data, so update them in the same change that alters a command, a top-level folder, a source or a limitation. It quotes two counts, about 5,500 matches and about 240 teams without a country; refresh them when they move noticeably.
-- `CLAUDE.md` is a symbolic link to this file. Edit `AGENTS.md`; do not replace the link with a regular file.
+- `CLAUDE.md` is a local symbolic link to this file, ignored through `.git/info/exclude` and not versioned. All agent guidance goes in `AGENTS.md`; never commit `CLAUDE.md` or any other agent-specific instruction file. A fresh clone has no link: create it with `ln -s AGENTS.md CLAUDE.md` and add `CLAUDE.md` to `.git/info/exclude`.
 
 ## Gotchas
 
