@@ -1,0 +1,2106 @@
+{
+  "sha": "8d56168cb45382a38a6be0326a6403fb266798df",
+  "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/8d56168cb45382a38a6be0326a6403fb266798df",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22a9f81c926c29b59b476c038e4993427e5e1028",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/22a9f81c926c29b59b476c038e4993427e5e1028"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3c269e7a63ebd2f50e41e2783cc0e60152065a44",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/3c269e7a63ebd2f50e41e2783cc0e60152065a44"
+    },
+    {
+      "path": ".github/workflows/main.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "171bf4a18b14a88d0a1ef561c800f46b31744894",
+      "size": 1289,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/171bf4a18b14a88d0a1ef561c800f46b31744894"
+    },
+    {
+      "path": ".github/workflows/test-deploy.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65d8d93b369aa150012f82203e0f0f656098cbdc",
+      "size": 631,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/65d8d93b369aa150012f82203e0f0f656098cbdc"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2d6de30624f651a6c584d4faefafceac6302be1",
+      "size": 233,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b2d6de30624f651a6c584d4faefafceac6302be1"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecded43ae2e3eaec0373069f2ab23e75ba154cb6",
+      "size": 2851,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/ecded43ae2e3eaec0373069f2ab23e75ba154cb6"
+    },
+    {
+      "path": "babel.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e00595dae7d69190e2a9d07202616c2ea932e487",
+      "size": 89,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e00595dae7d69190e2a9d07202616c2ea932e487"
+    },
+    {
+      "path": "blog",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f4150cd8faa26789615048b997edf735d5b9c2fa",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/f4150cd8faa26789615048b997edf735d5b9c2fa"
+    },
+    {
+      "path": "blog/2024",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5893e1cfd30928f37c19089bc3e8b7571b89b331",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/5893e1cfd30928f37c19089bc3e8b7571b89b331"
+    },
+    {
+      "path": "blog/2024/CFP-RC25.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "579dfd399f719ef9d710dd300ae99759ed353e79",
+      "size": 4458,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/579dfd399f719ef9d710dd300ae99759ed353e79"
+    },
+    {
+      "path": "blog/2024/HowToParticipate.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38003b471b07ed2482c32c1233530153fdb1280a",
+      "size": 1921,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/38003b471b07ed2482c32c1233530153fdb1280a"
+    },
+    {
+      "path": "blog/2024/SS2D.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67c482043cedd107c05046ea2041f2202c7771af",
+      "size": 1785,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/67c482043cedd107c05046ea2041f2202c7771af"
+    },
+    {
+      "path": "blog/2025",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "694cde749bd51f2335e5e7736e30be72becbefd4",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/694cde749bd51f2335e5e7736e30be72becbefd4"
+    },
+    {
+      "path": "blog/2025/CFP-RC26.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bcd9921f1255a8ea41a6c25627c665781796656",
+      "size": 4693,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9bcd9921f1255a8ea41a6c25627c665781796656"
+    },
+    {
+      "path": "blog/2025/RoboCup2025.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94e1835f56926be51fef4822c218b588f4333a0a",
+      "size": 826,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/94e1835f56926be51fef4822c218b588f4333a0a"
+    },
+    {
+      "path": "blog/2026",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6eadd5941d506a1764000ffd15492e4b2dfa9b79",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/6eadd5941d506a1764000ffd15492e4b2dfa9b79"
+    },
+    {
+      "path": "blog/2026/RoboCup2026.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d581f0818e68b5b3451d2406148ba800b367bd96",
+      "size": 1621,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d581f0818e68b5b3451d2406148ba800b367bd96"
+    },
+    {
+      "path": "blog/authors.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d26cf65288d4dec0fd33d28d0e65e72d78fe4725",
+      "size": 430,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d26cf65288d4dec0fd33d28d0e65e72d78fe4725"
+    },
+    {
+      "path": "blog/tags.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e08a6811266a049a69a8909651a497548353b712",
+      "size": 134,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e08a6811266a049a69a8909651a497548353b712"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4a88cdcb3abf070250cc72fbafead38f6d4f3065",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/4a88cdcb3abf070250cc72fbafead38f6d4f3065"
+    },
+    {
+      "path": "docs/competitions",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0389a107da96ddf883ac3c361dbf459911031527",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/0389a107da96ddf883ac3c361dbf459911031527"
+    },
+    {
+      "path": "docs/competitions/RoboCup",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "631d810afc32ebe51ceeec4ddd40413a8acb7c32",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/631d810afc32ebe51ceeec4ddd40413a8acb7c32"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2019",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "13459ad08867552bb4dd0c4fda195830cb785119",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/13459ad08867552bb4dd0c4fda195830cb785119"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2019/Committe Members.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34cf7506b98434801b06dadc525fdd8966d20e59",
+      "size": 210,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/34cf7506b98434801b06dadc525fdd8966d20e59"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2019/Final Ranking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8adacc25d0c36d8ab8d5b6578df66bcc566e126a",
+      "size": 422,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/8adacc25d0c36d8ab8d5b6578df66bcc566e126a"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2019/Information Board.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f00e461ef42a0f1b3a28025e5f03d14111d911b",
+      "size": 127,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/5f00e461ef42a0f1b3a28025e5f03d14111d911b"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2019/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b339daa23704fc2904255c350e40a50bdf6c4e57",
+      "size": 684,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b339daa23704fc2904255c350e40a50bdf6c4e57"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2021",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1eb6ae4d2426d52aadbd432a5cb00cc9fbc2689",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/b1eb6ae4d2426d52aadbd432a5cb00cc9fbc2689"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2021/Committe Members.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae5adf25c18a7a41adfad01dd1159410c966eef1",
+      "size": 203,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/ae5adf25c18a7a41adfad01dd1159410c966eef1"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2021/Final Ranking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c9cadb336f5a214a345c0f8a64544c354456faf",
+      "size": 442,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3c9cadb336f5a214a345c0f8a64544c354456faf"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2021/Information Board.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e8697c8023fbc7a6dd6d0faa2a25f7a11d3d1f8",
+      "size": 127,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/1e8697c8023fbc7a6dd6d0faa2a25f7a11d3d1f8"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2021/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c744718619fa9c05e258c6d2f06c94f2fec2b21",
+      "size": 648,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3c744718619fa9c05e258c6d2f06c94f2fec2b21"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2022",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "82592369eb616a6c8cd96765349dd5c8b266c734",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/82592369eb616a6c8cd96765349dd5c8b266c734"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2022/Committe Members.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "093383cadc311a098abdc3666628dfba3d991e35",
+      "size": 204,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/093383cadc311a098abdc3666628dfba3d991e35"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2022/Final Ranking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36f27e45cf263197c991b74e5eee3e995df3b160",
+      "size": 357,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/36f27e45cf263197c991b74e5eee3e995df3b160"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2022/Information Board.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af36c957dcd6157fb93e999873ac4716bfbf7e4d",
+      "size": 127,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/af36c957dcd6157fb93e999873ac4716bfbf7e4d"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2022/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "517ff080e75f48283ad7c03f33d145b42ac07676",
+      "size": 670,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/517ff080e75f48283ad7c03f33d145b42ac07676"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2023",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4e4dfd3ea5cfc066b1b1bb7111bf7aec038aae24",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/4e4dfd3ea5cfc066b1b1bb7111bf7aec038aae24"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2023/Committe Members.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63aa0fab3482e33c363ef91133e885ae642c112c",
+      "size": 202,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/63aa0fab3482e33c363ef91133e885ae642c112c"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2023/Final Ranking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f4f492585aeb3b606a02f5642febebb04c58e37",
+      "size": 422,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/0f4f492585aeb3b606a02f5642febebb04c58e37"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2023/Information Board.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44def53842fbc0e73ad49c99a640b1d9c8ec83fe",
+      "size": 127,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/44def53842fbc0e73ad49c99a640b1d9c8ec83fe"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2023/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f2cf861e00ce99a6bdd5ebc7b5913b59ca972aa",
+      "size": 667,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/1f2cf861e00ce99a6bdd5ebc7b5913b59ca972aa"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2024",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a07555cf46a9a69257ec9c8154c7fb7b1003d218",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/a07555cf46a9a69257ec9c8154c7fb7b1003d218"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2024/Committe Members.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30011c8cf7f5550045e2271b1ef81ab6fe9ca9ca",
+      "size": 200,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/30011c8cf7f5550045e2271b1ef81ab6fe9ca9ca"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2024/Final Ranking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8087f9fcd37dc71ab9e841fdbb3e13e176dfba6",
+      "size": 393,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d8087f9fcd37dc71ab9e841fdbb3e13e176dfba6"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2024/Index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e15db512607a24014cbebd1588a9e3871309eec",
+      "size": 613,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/6e15db512607a24014cbebd1588a9e3871309eec"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup 2024/Information Board.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6527fcb263fe2ecf706846634033b908cc573fd",
+      "size": 127,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b6527fcb263fe2ecf706846634033b908cc573fd"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2025",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "276e10b20e432c23c67df008b423857d242bef34",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/276e10b20e432c23c67df008b423857d242bef34"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2025/CommitteeMembers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c114646a78e11280a51ce38667a6432da5b94fc",
+      "size": 221,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/2c114646a78e11280a51ce38667a6432da5b94fc"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2025/FinalRanking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "380c78cdb05d880068fb2afac39a0aebd8a5c818",
+      "size": 363,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/380c78cdb05d880068fb2afac39a0aebd8a5c818"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2025/InformationBoard.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2447fded4fbb90ee1d4d84d63bde2267200786e8",
+      "size": 128,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/2447fded4fbb90ee1d4d84d63bde2267200786e8"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2025/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbef793ef18582fdb65b4e992cfa8c14a9334660",
+      "size": 596,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/dbef793ef18582fdb65b4e992cfa8c14a9334660"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2026",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5de671d3ba920e0bf47ab09c691c50f1e9d559e9",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/5de671d3ba920e0bf47ab09c691c50f1e9d559e9"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2026/CommitteeMembers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29009ddac6cda5ccee4a48a8ebf2e8171321ddab",
+      "size": 208,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/29009ddac6cda5ccee4a48a8ebf2e8171321ddab"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2026/FinalRanking.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a33f7f5310cbd789df62aff7ec8466becc8b5b8",
+      "size": 429,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9a33f7f5310cbd789df62aff7ec8466becc8b5b8"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2026/InformationBoard.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1780cf5e6b5cb2adee6bc114e1c065fe08c5f234",
+      "size": 128,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/1780cf5e6b5cb2adee6bc114e1c065fe08c5f234"
+    },
+    {
+      "path": "docs/competitions/RoboCup/RoboCup2026/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc0c007adc51a23ca59bc27e5cf1d1b0c737ab87",
+      "size": 598,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/dc0c007adc51a23ca59bc27e5cf1d1b0c737ab87"
+    },
+    {
+      "path": "docs/competitions/RoboCup/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc895ed570dfb09b808091392e63afa2248bd585",
+      "size": 232,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/cc895ed570dfb09b808091392e63afa2248bd585"
+    },
+    {
+      "path": "docs/competitions/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d8bd7ed5e38fd1731ddc05aae0d1111e2961247",
+      "size": 282,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9d8bd7ed5e38fd1731ddc05aae0d1111e2961247"
+    },
+    {
+      "path": "docs/open-source-projects",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed14edaf1971db17fae28cfbe4faa9a9c4683edb",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/ed14edaf1971db17fae28cfbe4faa9a9c4683edb"
+    },
+    {
+      "path": "docs/open-source-projects/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "docs/papers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "005cedb5763ddad5e40cac6334eed496d0f1fade",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/005cedb5763ddad5e40cac6334eed496d0f1fade"
+    },
+    {
+      "path": "docs/papers/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc6f8cb2b49a9f952d4ea5842b4deb0f64415358",
+      "size": 260,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/fc6f8cb2b49a9f952d4ea5842b4deb0f64415358"
+    },
+    {
+      "path": "docs/papers/robocup2021",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "873c854d4226036e40f7ab1e5dc3d6dd2123a7a8",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/873c854d4226036e40f7ab1e5dc3d6dd2123a7a8"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_ARAS.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90924d627ae17985f513f2a77b4086280e6726af",
+      "size": 449327,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/90924d627ae17985f513f2a77b4086280e6726af"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_Alice2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46d3aec3c22b98408b4ffc9c538420f9e63d3770",
+      "size": 250693,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/46d3aec3c22b98408b4ffc9c538420f9e63d3770"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_Austras2D.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01d7cead11949daa3ea5515fa9d800d82ee49a4e",
+      "size": 626366,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/01d7cead11949daa3ea5515fa9d800d82ee49a4e"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_CYRUS.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "027c018981527d7e4af512246cb1c613166b3d1b",
+      "size": 777538,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/027c018981527d7e4af512246cb1c613166b3d1b"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_FRA-UNIted2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c476dafde001cdeffae2b97021dc36627274235",
+      "size": 284428,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9c476dafde001cdeffae2b97021dc36627274235"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_HELIOS2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98d174651857284cbfce4c7e3d2820a7e7505d29",
+      "size": 1007278,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/98d174651857284cbfce4c7e3d2820a7e7505d29"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_Hades.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bf51d5ae291c896137f1a8477c0ee4be27bdead",
+      "size": 406209,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/5bf51d5ae291c896137f1a8477c0ee4be27bdead"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_HfutEngine2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9bc7599c63dc9b5e2beaea7843f3b184d233461",
+      "size": 374399,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/f9bc7599c63dc9b5e2beaea7843f3b184d233461"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_ITAndroids.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c0e935fd5b002ffe9f0ab463df8a4ec6386cd1d",
+      "size": 361226,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/5c0e935fd5b002ffe9f0ab463df8a4ec6386cd1d"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_Jyo_sen2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccc6b2fbf23665c6e6a1cea11deaa73a630adc37",
+      "size": 336209,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/ccc6b2fbf23665c6e6a1cea11deaa73a630adc37"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_MT2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14eea4d37478276fc87a3993122657ceaf3c7cd5",
+      "size": 560714,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/14eea4d37478276fc87a3993122657ceaf3c7cd5"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_Oxsy2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d58155fc5acf181389fd595659d8c28b1b9e15da",
+      "size": 168808,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d58155fc5acf181389fd595659d8c28b1b9e15da"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_Persepolis.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40422463513fd4294bec96fe14ac950d2962471f",
+      "size": 148861,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/40422463513fd4294bec96fe14ac950d2962471f"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_RoboCIn.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8481bac1823a011fd5c3299f01bd0e452b69e014",
+      "size": 1301233,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/8481bac1823a011fd5c3299f01bd0e452b69e014"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_ThunderLeague.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b84ef1f2e77ee2c25059d65777460bff64361606",
+      "size": 122139,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b84ef1f2e77ee2c25059d65777460bff64361606"
+    },
+    {
+      "path": "docs/papers/robocup2021/TDP_YuShan2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d0134f3b7ef0b072329875b926008c8763bc8e8",
+      "size": 1063737,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/7d0134f3b7ef0b072329875b926008c8763bc8e8"
+    },
+    {
+      "path": "docs/papers/robocup2021/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fe6284c7a3fc3ddf8fecd280677d8eb41242372",
+      "size": 12530,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/4fe6284c7a3fc3ddf8fecd280677d8eb41242372"
+    },
+    {
+      "path": "docs/papers/robocup2022",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f1a1a8ecd98a32b43d17f1ff473bded45fa4891",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/3f1a1a8ecd98a32b43d17f1ff473bded45fa4891"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_Alice2022.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93d1f395b211ad010607c3010a08cbdd4e803b9b",
+      "size": 373887,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/93d1f395b211ad010607c3010a08cbdd4e803b9b"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_Apollo2D.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "203aefba172d0389bcbe59c6a28846a4db51b28b",
+      "size": 453479,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/203aefba172d0389bcbe59c6a28846a4db51b28b"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_CYRUS.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f443f82fc86d7d12dee356320885195a95d3950e",
+      "size": 489257,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/f443f82fc86d7d12dee356320885195a95d3950e"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_FRA-UNIted.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d68de990a6e98a25b3b98582b3b7eb76f53182ae",
+      "size": 273795,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d68de990a6e98a25b3b98582b3b7eb76f53182ae"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_HELIOS2022.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9973081329a744834f662e7dce8bc5d441632dd0",
+      "size": 496277,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9973081329a744834f662e7dce8bc5d441632dd0"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_Hades2D.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2a8805a7faa35f894d10ee3b13b10dc7aed48f3",
+      "size": 241967,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c2a8805a7faa35f894d10ee3b13b10dc7aed48f3"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_HfutEngine2022.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e717607a91589a225175f45bc54ee864b2fe50d",
+      "size": 270541,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/1e717607a91589a225175f45bc54ee864b2fe50d"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_ITAndroids.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4e6ae69a6c13eb1c106bdf23167daaf738bf248",
+      "size": 343276,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a4e6ae69a6c13eb1c106bdf23167daaf738bf248"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_Iranad.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18af22525b0eceb5e6ed31cca5d231900d590437",
+      "size": 225724,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/18af22525b0eceb5e6ed31cca5d231900d590437"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_MT2022.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46d2cc924add296637347a5a480344939dee89d4",
+      "size": 347853,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/46d2cc924add296637347a5a480344939dee89d4"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_Oxsy.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5651568b6e89b08e35606f9f068b6605f804e918",
+      "size": 306961,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/5651568b6e89b08e35606f9f068b6605f804e918"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_Persepolis.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e139dde1ee51ced30f8fc63634128d24b2959a1a",
+      "size": 133470,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e139dde1ee51ced30f8fc63634128d24b2959a1a"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_RoboCIn.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "461aad4ef05681c143cd48a82086f5cd3dd73704",
+      "size": 269635,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/461aad4ef05681c143cd48a82086f5cd3dd73704"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_Tehran2D.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e84901f9191a9a1cb33f2ded6dbcbc3044f1c1b",
+      "size": 143768,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/0e84901f9191a9a1cb33f2ded6dbcbc3044f1c1b"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_ThunderLeague.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64e063f09897bd479932b5d26847c08c6a87fc95",
+      "size": 245744,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/64e063f09897bd479932b5d26847c08c6a87fc95"
+    },
+    {
+      "path": "docs/papers/robocup2022/TDP_YuShan2022.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59ae2aece90eafa989e6e04bc15ff12d32736493",
+      "size": 641220,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/59ae2aece90eafa989e6e04bc15ff12d32736493"
+    },
+    {
+      "path": "docs/papers/robocup2022/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08b259d0e85e004e9d664ae6bd1be0c08fb28560",
+      "size": 12419,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/08b259d0e85e004e9d664ae6bd1be0c08fb28560"
+    },
+    {
+      "path": "docs/papers/robocup2023",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "59f9271e9578415677551894bddae73c2060636b",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/59f9271e9578415677551894bddae73c2060636b"
+    },
+    {
+      "path": "docs/papers/robocup2023/CYRUS_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39a593e68c64d7ecb9151849d31ec626bbfa19b9",
+      "size": 221660,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/39a593e68c64d7ecb9151849d31ec626bbfa19b9"
+    },
+    {
+      "path": "docs/papers/robocup2023/Damavand_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a27a1dfb7ceb7a22731874d7b72a71eacef22e7c",
+      "size": 102010,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a27a1dfb7ceb7a22731874d7b72a71eacef22e7c"
+    },
+    {
+      "path": "docs/papers/robocup2023/EMPEROR_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b11cb1fb87dd868394618449ecef230d4d19713",
+      "size": 514141,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/1b11cb1fb87dd868394618449ecef230d4d19713"
+    },
+    {
+      "path": "docs/papers/robocup2023/FRA-UNIted_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e53911f07cf582cac35880c89402d1f6b458fd82",
+      "size": 485718,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e53911f07cf582cac35880c89402d1f6b458fd82"
+    },
+    {
+      "path": "docs/papers/robocup2023/HELIOS_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c42bab833ed064c5709a19fb5fd5763f97186f77",
+      "size": 347693,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c42bab833ed064c5709a19fb5fd5763f97186f77"
+    },
+    {
+      "path": "docs/papers/robocup2023/Hades_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdf0190d2dcb55e445ea7d7c7abd2f468918663e",
+      "size": 333048,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/fdf0190d2dcb55e445ea7d7c7abd2f468918663e"
+    },
+    {
+      "path": "docs/papers/robocup2023/Hermes_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d3d566f0c4f706a3202324a68e445536cb6212a",
+      "size": 241234,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/2d3d566f0c4f706a3202324a68e445536cb6212a"
+    },
+    {
+      "path": "docs/papers/robocup2023/ITAndroids_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36f9175779b3cd5f49a1bc47483876890f283127",
+      "size": 509049,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/36f9175779b3cd5f49a1bc47483876890f283127"
+    },
+    {
+      "path": "docs/papers/robocup2023/Oxsy_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66fa24cb2003281819ac1cee26af3cf7f3f11a2c",
+      "size": 340835,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/66fa24cb2003281819ac1cee26af3cf7f3f11a2c"
+    },
+    {
+      "path": "docs/papers/robocup2023/R3CESBU_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "feb2d8017bcd87c5e3626dd6df3cb4d05e8e30a6",
+      "size": 183036,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/feb2d8017bcd87c5e3626dd6df3cb4d05e8e30a6"
+    },
+    {
+      "path": "docs/papers/robocup2023/RoboCIn_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca4f389071b304dbe536b5134d3fd769a49d8c7c",
+      "size": 162224,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/ca4f389071b304dbe536b5134d3fd769a49d8c7c"
+    },
+    {
+      "path": "docs/papers/robocup2023/Robo_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dca1838f865e215c94ed65bbf2bff36125e14594",
+      "size": 205607,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/dca1838f865e215c94ed65bbf2bff36125e14594"
+    },
+    {
+      "path": "docs/papers/robocup2023/The8_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7910d491f231e6ce07049c8fc35e273bea1e966f",
+      "size": 133559,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/7910d491f231e6ce07049c8fc35e273bea1e966f"
+    },
+    {
+      "path": "docs/papers/robocup2023/YuShan_SS2D_RC2023_TDP.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eef63575e42c5b188d52d3598c42167b31fd3534",
+      "size": 520797,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/eef63575e42c5b188d52d3598c42167b31fd3534"
+    },
+    {
+      "path": "docs/papers/robocup2023/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da94511c140fbb6fbc2996ef1c6f2f3d40eb4d3a",
+      "size": 11409,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/da94511c140fbb6fbc2996ef1c6f2f3d40eb4d3a"
+    },
+    {
+      "path": "docs/papers/robocup2024",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "885cbb328d6981d230b7f2d851c71e31c118da12",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/885cbb328d6981d230b7f2d851c71e31c118da12"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_AEteam.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "486dea42bc10991e52162b9a20c1e499dc64a3b3",
+      "size": 284739,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/486dea42bc10991e52162b9a20c1e499dc64a3b3"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_CYRUS2024.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ad785a584e4e61b376487ac0cab1640941ba5a3",
+      "size": 497349,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/7ad785a584e4e61b376487ac0cab1640941ba5a3"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_FRA-UNIted2024.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "148137d33c46013901bc9b8fd9fc755012e83cd2",
+      "size": 382975,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/148137d33c46013901bc9b8fd9fc755012e83cd2"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_HELIOS2024.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57f4bcb75482e3e2797b1e5339fdefc64ff29dc8",
+      "size": 538061,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/57f4bcb75482e3e2797b1e5339fdefc64ff29dc8"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_ITAndroids.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c123cd75572723ea372651667ef3138cae5ed4d4",
+      "size": 1035357,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c123cd75572723ea372651667ef3138cae5ed4d4"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_Mars.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07b2cb3cf4b4c002489897e6695163fa995dac43",
+      "size": 280651,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/07b2cb3cf4b4c002489897e6695163fa995dac43"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_Oxsy.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5f985cf175da41f546b5a3930a7b7ef79b94b8a",
+      "size": 308430,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b5f985cf175da41f546b5a3930a7b7ef79b94b8a"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_R2D2.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a6e86c01a762e79f2c8af50489ae66e5ece9bcc",
+      "size": 303080,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/5a6e86c01a762e79f2c8af50489ae66e5ece9bcc"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_RobôCIn.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "561238c0a7368b9cc65aa5293d071d12315dc88c",
+      "size": 473011,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/561238c0a7368b9cc65aa5293d071d12315dc88c"
+    },
+    {
+      "path": "docs/papers/robocup2024/TDP_YuShan2024.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52dc2eb88dc7b6d9cc6a69c406af4b4994c7696b",
+      "size": 656562,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/52dc2eb88dc7b6d9cc6a69c406af4b4994c7696b"
+    },
+    {
+      "path": "docs/papers/robocup2024/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e8e4e3f3936ac14f58678e9e441f8630a2738f1",
+      "size": 9106,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3e8e4e3f3936ac14f58678e9e441f8630a2738f1"
+    },
+    {
+      "path": "docs/papers/robocup2025",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5096f723e7f07ad0a21968e5c77083efd436dac0",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/5096f723e7f07ad0a21968e5c77083efd436dac0"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_FRA-UNIted2025.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13511aa8f0c7bcd68641ba88fe7456b80973a0cc",
+      "size": 651054,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/13511aa8f0c7bcd68641ba88fe7456b80973a0cc"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_HELIOS2025.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "997dbdf19d295b889d50a4806612ab710d4d0be7",
+      "size": 476517,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/997dbdf19d295b889d50a4806612ab710d4d0be7"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_ITAndroids.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3221eeedddbed8afdcb9f133214fd386bfff031a",
+      "size": 493490,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3221eeedddbed8afdcb9f133214fd386bfff031a"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_Oxsy.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93cc936b8fdbf46ef4e7e359fabe7e595ff27c27",
+      "size": 5104318,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/93cc936b8fdbf46ef4e7e359fabe7e595ff27c27"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_RoboCIn.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9f5bdfa5b5b0a938f25a78a1e44d772febd6384",
+      "size": 425704,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d9f5bdfa5b5b0a938f25a78a1e44d772febd6384"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_RoboTech.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df35ecfce290b96d56afb14001e004c9cf157f16",
+      "size": 364620,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/df35ecfce290b96d56afb14001e004c9cf157f16"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_SRBIAU2D.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "631895f573a10b4fb7244001abc9f6749f947cdd",
+      "size": 350375,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/631895f573a10b4fb7244001abc9f6749f947cdd"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_SirLab.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df19e5f53eb3856a2ef32cf469a64332e404a69e",
+      "size": 596397,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/df19e5f53eb3856a2ef32cf469a64332e404a69e"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_TitãsDaRobótica.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2de0699b94678c6484d0cdc4e3171e2269ed558",
+      "size": 206192,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a2de0699b94678c6484d0cdc4e3171e2269ed558"
+    },
+    {
+      "path": "docs/papers/robocup2025/TDP_YuShan2025.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d68370b000dcb49d29eb8298b8cd6d7dcd466f7",
+      "size": 3205204,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/6d68370b000dcb49d29eb8298b8cd6d7dcd466f7"
+    },
+    {
+      "path": "docs/papers/robocup2025/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2fe7681adb5e6f584f923de9eca084268ebf7ec",
+      "size": 501,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a2fe7681adb5e6f584f923de9eca084268ebf7ec"
+    },
+    {
+      "path": "docs/papers/robocup2026",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "46c0743c9d9492bd4e7b6bfc544ea78be7cbaf91",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/46c0743c9d9492bd4e7b6bfc544ea78be7cbaf91"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_Easter.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "254086a4407a05afc2560e0093aee6a4a0759706",
+      "size": 2805314,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/254086a4407a05afc2560e0093aee6a4a0759706"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_FC-AIT.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac77bbabcc516ef2f28c5bbf9e04e238b6cbc9d3",
+      "size": 859608,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/ac77bbabcc516ef2f28c5bbf9e04e238b6cbc9d3"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_FRA-UNIted2026.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d63f5130d1c92ce532356114b38d69253036d3b",
+      "size": 976611,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/0d63f5130d1c92ce532356114b38d69253036d3b"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_HELIOS2026.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fa5e5a95e9b22de35b23fea9301292a60d23c6f",
+      "size": 775252,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/1fa5e5a95e9b22de35b23fea9301292a60d23c6f"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_ITAndroids.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abe2a46b00e2b1c35a6c5138d446dee46f1dba04",
+      "size": 251400,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/abe2a46b00e2b1c35a6c5138d446dee46f1dba04"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_KETE.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e811a5bd01bf9cf66418ef00296795b0c7bf7f8",
+      "size": 962503,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/6e811a5bd01bf9cf66418ef00296795b0c7bf7f8"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_NexusPrime.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3cb2af62b0b4c63bf722e6440011c06c26028af",
+      "size": 622977,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d3cb2af62b0b4c63bf722e6440011c06c26028af"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_Oxsy.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9405d118a123c41419abcf8251d81fd9e005e0ee",
+      "size": 7976255,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9405d118a123c41419abcf8251d81fd9e005e0ee"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_Rinobot.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af4332d911ae12fc0b17888a4079496c1c95a7f0",
+      "size": 313601,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/af4332d911ae12fc0b17888a4079496c1c95a7f0"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_RoboCIn.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bdba08f23d69a39588a98605770296014ed666c2",
+      "size": 220591,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/bdba08f23d69a39588a98605770296014ed666c2"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_RoboTech.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a42cf547c343f8116af47a2a300cb4f41e98b3ae",
+      "size": 531123,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a42cf547c343f8116af47a2a300cb4f41e98b3ae"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_TitasDaRobotica.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3e98339b317ed095c084d8c07f4d074ddaef338",
+      "size": 241285,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a3e98339b317ed095c084d8c07f4d074ddaef338"
+    },
+    {
+      "path": "docs/papers/robocup2026/TDP_YuShan2026.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4890300d139e6496ae92db46b6decc7427d36f47",
+      "size": 4022495,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/4890300d139e6496ae92db46b6decc7427d36f47"
+    },
+    {
+      "path": "docs/papers/robocup2026/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b752b0c53f978f6467d71ec387118b70115df46",
+      "size": 588,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3b752b0c53f978f6467d71ec387118b70115df46"
+    },
+    {
+      "path": "docusaurus.config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6a90467166216aadd8cd46e7f818dd2adb2b027",
+      "size": 6745,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c6a90467166216aadd8cd46e7f818dd2adb2b027"
+    },
+    {
+      "path": "old-data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4e5b98a8ffec7c90a73e00ba7a9dc5dfcca7c4cc",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/4e5b98a8ffec7c90a73e00ba7a9dc5dfcca7c4cc"
+    },
+    {
+      "path": "old-data/robocup2017",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "738c24f0965fec57cf0bedbbcbc17dfbd8e3d8ca",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/738c24f0965fec57cf0bedbbcbc17dfbd8e3d8ca"
+    },
+    {
+      "path": "old-data/robocup2017/countries",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "df3f95c78a0c936f36d0fbf59381235012fe7c7c",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/df3f95c78a0c936f36d0fbf59381235012fe7c7c"
+    },
+    {
+      "path": "old-data/robocup2017/countries/.htaccess",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "605d2f4ca2f5bad08c15a8bf1f61ea66633a90c9",
+      "size": 15,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/605d2f4ca2f5bad08c15a8bf1f61ea66633a90c9"
+    },
+    {
+      "path": "old-data/robocup2017/countries/australia.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6bf9952c3f8ed528febe0da433802b4819e8f08",
+      "size": 1144,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b6bf9952c3f8ed528febe0da433802b4819e8f08"
+    },
+    {
+      "path": "old-data/robocup2017/countries/austria.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "710d56a9ceef2c2d1e6bf74104513ea1043f0035",
+      "size": 204,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/710d56a9ceef2c2d1e6bf74104513ea1043f0035"
+    },
+    {
+      "path": "old-data/robocup2017/countries/brazil.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01bc356306c731edcfb56e309b0c541780778f4f",
+      "size": 1158,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/01bc356306c731edcfb56e309b0c541780778f4f"
+    },
+    {
+      "path": "old-data/robocup2017/countries/china.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be1f5de398c431cd9af5c520eb5d619338fc067f",
+      "size": 491,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/be1f5de398c431cd9af5c520eb5d619338fc067f"
+    },
+    {
+      "path": "old-data/robocup2017/countries/czech.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e057afd071dd69ee29864bd143cf57d033ccd7d1",
+      "size": 594,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e057afd071dd69ee29864bd143cf57d033ccd7d1"
+    },
+    {
+      "path": "old-data/robocup2017/countries/egypt.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "913952033baf63a5b0878b8b3cb0a44914c6f639",
+      "size": 517,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/913952033baf63a5b0878b8b3cb0a44914c6f639"
+    },
+    {
+      "path": "old-data/robocup2017/countries/germany.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb8c85bff6416d1c80f5d701a201111964c52584",
+      "size": 191,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/bb8c85bff6416d1c80f5d701a201111964c52584"
+    },
+    {
+      "path": "old-data/robocup2017/countries/india.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2605064db9f12641335f43dd8441fbde0409c83",
+      "size": 567,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c2605064db9f12641335f43dd8441fbde0409c83"
+    },
+    {
+      "path": "old-data/robocup2017/countries/indonesia.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c00000393452037fe0b854293e9a8787ea94574",
+      "size": 457,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/8c00000393452037fe0b854293e9a8787ea94574"
+    },
+    {
+      "path": "old-data/robocup2017/countries/iran.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a35edc3a2f9fea0188b723b90e68d8d2e0397e7f",
+      "size": 674,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a35edc3a2f9fea0188b723b90e68d8d2e0397e7f"
+    },
+    {
+      "path": "old-data/robocup2017/countries/japan.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ccdb21e47e12175dd2d01e24d5a72b6b6de0a5a",
+      "size": 563,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/0ccdb21e47e12175dd2d01e24d5a72b6b6de0a5a"
+    },
+    {
+      "path": "old-data/robocup2017/countries/mexico.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36411fbb99d9debd643dea4beb00927896bf7d4",
+      "size": 736,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a36411fbb99d9debd643dea4beb00927896bf7d4"
+    },
+    {
+      "path": "old-data/robocup2017/countries/portugal.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5327a4f59882e9431e01b06ef9af91af5c0cf390",
+      "size": 621,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/5327a4f59882e9431e01b06ef9af91af5c0cf390"
+    },
+    {
+      "path": "old-data/robocup2017/countries/romania.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34ddaa6f560731d987aafd45a1a3052c3e93db32",
+      "size": 200,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/34ddaa6f560731d987aafd45a1a3052c3e93db32"
+    },
+    {
+      "path": "old-data/robocup2017/countries/unitedkingdom.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c087a68e5f63b7e2020bbd7acc2e62cae06150a",
+      "size": 1312,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/7c087a68e5f63b7e2020bbd7acc2e62cae06150a"
+    },
+    {
+      "path": "old-data/robocup2017/countries/unitedstates.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6171171a1cc8f9a95dad0c484c49f9aeaede809d",
+      "size": 832,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/6171171a1cc8f9a95dad0c484c49f9aeaede809d"
+    },
+    {
+      "path": "old-data/robocup2017/evaluation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "87ac725c92f594eabffcdaa373b55276d829b6f2",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/87ac725c92f594eabffcdaa373b55276d829b6f2"
+    },
+    {
+      "path": "old-data/robocup2017/evaluation/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c05dabb424335ad9e0ce5657b55defe0b3c32d28",
+      "size": 15908,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c05dabb424335ad9e0ce5657b55defe0b3c32d28"
+    },
+    {
+      "path": "old-data/robocup2017/finals",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "02e02f7c4aa5d4aea19529f56aa39a4a8eb95b64",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/02e02f7c4aa5d4aea19529f56aa39a4a8eb95b64"
+    },
+    {
+      "path": "old-data/robocup2017/finals/countries",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "a9524114551fb7fd3132f94ac2341ac4b12dc829",
+      "size": 12,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a9524114551fb7fd3132f94ac2341ac4b12dc829"
+    },
+    {
+      "path": "old-data/robocup2017/finals/eighth",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "98be31e43067e8beee8c7c22f3a07f3eace15610",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/98be31e43067e8beee8c7c22f3a07f3eace15610"
+    },
+    {
+      "path": "old-data/robocup2017/finals/eighth/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2cfdcf6ce4445f8d44df46d7e00eff719c346c6",
+      "size": 2770,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b2cfdcf6ce4445f8d44df46d7e00eff719c346c6"
+    },
+    {
+      "path": "old-data/robocup2017/finals/fifth",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b64bb2fd8cf307a174f9bf1fb1ab836f5995b155",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/b64bb2fd8cf307a174f9bf1fb1ab836f5995b155"
+    },
+    {
+      "path": "old-data/robocup2017/finals/fifth/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c544fd49e00671614f555aedb61f6274922c503c",
+      "size": 2800,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c544fd49e00671614f555aedb61f6274922c503c"
+    },
+    {
+      "path": "old-data/robocup2017/finals/final",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4fb9574e1e36d6e13e36d51dc714502bcd08e31e",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/4fb9574e1e36d6e13e36d51dc714502bcd08e31e"
+    },
+    {
+      "path": "old-data/robocup2017/finals/final/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6287b2945774d99593052edd0ba31d1fa306788f",
+      "size": 2796,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/6287b2945774d99593052edd0ba31d1fa306788f"
+    },
+    {
+      "path": "old-data/robocup2017/finals/fourth",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4c0dd839668ceb23510c383a910b67caf562e6e0",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/4c0dd839668ceb23510c383a910b67caf562e6e0"
+    },
+    {
+      "path": "old-data/robocup2017/finals/fourth/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abc97567866790a7a3d40437196d4d673d445680",
+      "size": 2752,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/abc97567866790a7a3d40437196d4d673d445680"
+    },
+    {
+      "path": "old-data/robocup2017/finals/results.xsl",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "a1b429d901e8f8d7a07e28a7a33762ebb0997de8",
+      "size": 14,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a1b429d901e8f8d7a07e28a7a33762ebb0997de8"
+    },
+    {
+      "path": "old-data/robocup2017/finals/seventh",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6b802e375c470f796629b8489d892bdf7a9a716d",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/6b802e375c470f796629b8489d892bdf7a9a716d"
+    },
+    {
+      "path": "old-data/robocup2017/finals/seventh/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3de8962388be07846757a5d1be4b920c959b06cb",
+      "size": 2752,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3de8962388be07846757a5d1be4b920c959b06cb"
+    },
+    {
+      "path": "old-data/robocup2017/finals/sixth",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6ae3db9387e01efd5551e10ba76e02a21c4620cf",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/6ae3db9387e01efd5551e10ba76e02a21c4620cf"
+    },
+    {
+      "path": "old-data/robocup2017/finals/sixth/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "536b0ac5d4ddd7c5d69ffd99e2ac6feb75ade6a3",
+      "size": 2750,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/536b0ac5d4ddd7c5d69ffd99e2ac6feb75ade6a3"
+    },
+    {
+      "path": "old-data/robocup2017/finals/third",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc27da07c92a476944f3d048025c1d467d493346",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/bc27da07c92a476944f3d048025c1d467d493346"
+    },
+    {
+      "path": "old-data/robocup2017/finals/third/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b133e276fc5840b0a3dfbcc8f091e70a82eafff7",
+      "size": 2776,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b133e276fc5840b0a3dfbcc8f091e70a82eafff7"
+    },
+    {
+      "path": "old-data/robocup2017/finals/tournament.css",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "240df22c27b9ac7783c59c198aa38f9d6ab95fbe",
+      "size": 17,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/240df22c27b9ac7783c59c198aa38f9d6ab95fbe"
+    },
+    {
+      "path": "old-data/robocup2017/groups",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a749103148eb2effa16065bf1248e2ed50f27314",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/a749103148eb2effa16065bf1248e2ed50f27314"
+    },
+    {
+      "path": "old-data/robocup2017/groups/countries",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "a9524114551fb7fd3132f94ac2341ac4b12dc829",
+      "size": 12,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a9524114551fb7fd3132f94ac2341ac4b12dc829"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_A",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "22fff34e5ac478badf02ad8ea66ab873857323e6",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/22fff34e5ac478badf02ad8ea66ab873857323e6"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_A/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd193e9b431110098acb6b7ef6d8cd579fb71ded",
+      "size": 10710,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/dd193e9b431110098acb6b7ef6d8cd579fb71ded"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_B",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ccacdff816f3cd035eee2a8d05f6fa99f24d0409",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/ccacdff816f3cd035eee2a8d05f6fa99f24d0409"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_B/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f92db1d8bf0f2973578722007300f657e79eca37",
+      "size": 10746,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/f92db1d8bf0f2973578722007300f657e79eca37"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_C",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0ed2079a33503b3184f30dc1ccde9c69f19e50cc",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/0ed2079a33503b3184f30dc1ccde9c69f19e50cc"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_C/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "135a6a5eb89a336c189c324badef92085b003498",
+      "size": 10834,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/135a6a5eb89a336c189c324badef92085b003498"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_D",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5fadb8415afbfdaa600f7c0622c490d63cb7cf2d",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/5fadb8415afbfdaa600f7c0622c490d63cb7cf2d"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_D/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f738c9e322456af24fda48ca700c2609c2c3e130",
+      "size": 10679,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/f738c9e322456af24fda48ca700c2609c2c3e130"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_E",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e4cb896af471ec937b00f4570d3f5531a4ba10cc",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/e4cb896af471ec937b00f4570d3f5531a4ba10cc"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_E/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4082cae668e772d915d389d406ee54afcf8d937",
+      "size": 10698,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b4082cae668e772d915d389d406ee54afcf8d937"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_F",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa174015f13464edf81fc5c72432e36591bfb2b3",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/aa174015f13464edf81fc5c72432e36591bfb2b3"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_F/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c89c24c512a1fd2af5bc1c3512345d20d3badec",
+      "size": 10741,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/2c89c24c512a1fd2af5bc1c3512345d20d3badec"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_G",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7fb95aa1ba5a96b6f0e50e59df2dd3425839bd7c",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/7fb95aa1ba5a96b6f0e50e59df2dd3425839bd7c"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_G/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f6b070ae71fef438fff79b8e43c2948bbdc818c",
+      "size": 10595,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9f6b070ae71fef438fff79b8e43c2948bbdc818c"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_H",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e1d9841b6131ea0bb29950a142e162c4944be965",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/e1d9841b6131ea0bb29950a142e162c4944be965"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_H/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78ab42abb94312a324d67999ec91b7123f49a367",
+      "size": 10831,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/78ab42abb94312a324d67999ec91b7123f49a367"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_I",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "895c0d361d5a96dd03e721d2f08d32b3453531a8",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/895c0d361d5a96dd03e721d2f08d32b3453531a8"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_I/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8cdcf084ef4b301567378246359f579ff30a2b9",
+      "size": 43547,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/f8cdcf084ef4b301567378246359f579ff30a2b9"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_J",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ae55874828b9a9cf03a4fa774f024d2a2af8dd40",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/ae55874828b9a9cf03a4fa774f024d2a2af8dd40"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_J/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e215826bd0908d4640312b0b3a346af6b3b706ba",
+      "size": 42952,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e215826bd0908d4640312b0b3a346af6b3b706ba"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_K",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e9010541d94ffd93d8f2f3d47956b577a7557053",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/e9010541d94ffd93d8f2f3d47956b577a7557053"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_K/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7de554ca34d7c324ef865a86f08050da269f6a45",
+      "size": 43202,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/7de554ca34d7c324ef865a86f08050da269f6a45"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_L",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d84012c585eb35275fbc152df6da7aacf6d8d1d7",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/d84012c585eb35275fbc152df6da7aacf6d8d1d7"
+    },
+    {
+      "path": "old-data/robocup2017/groups/group_L/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eca5f95644abbcb30759980fdcc4604e895f5891",
+      "size": 43395,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/eca5f95644abbcb30759980fdcc4604e895f5891"
+    },
+    {
+      "path": "old-data/robocup2017/groups/results.xsl",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "a1b429d901e8f8d7a07e28a7a33762ebb0997de8",
+      "size": 14,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a1b429d901e8f8d7a07e28a7a33762ebb0997de8"
+    },
+    {
+      "path": "old-data/robocup2017/groups/tournament.css",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "240df22c27b9ac7783c59c198aa38f9d6ab95fbe",
+      "size": 17,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/240df22c27b9ac7783c59c198aa38f9d6ab95fbe"
+    },
+    {
+      "path": "old-data/robocup2017/places",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fb5230e2c5130b850d02c230c0c9f0e0f8d47c0c",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/fb5230e2c5130b850d02c230c0c9f0e0f8d47c0c"
+    },
+    {
+      "path": "old-data/robocup2017/places/results.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae68a6b6129a0546b82da98e63467e70543f9604",
+      "size": 9850,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/ae68a6b6129a0546b82da98e63467e70543f9604"
+    },
+    {
+      "path": "old-data/robocup2017/results.xsl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b0aa2c019c9eac98e5b24cde2eb978afd342d5c",
+      "size": 7691,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/2b0aa2c019c9eac98e5b24cde2eb978afd342d5c"
+    },
+    {
+      "path": "old-data/robocup2017/tournament.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3666af9c21bf1c5e3381a95ac94d8427bb12dc07",
+      "size": 2362,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3666af9c21bf1c5e3381a95ac94d8427bb12dc07"
+    },
+    {
+      "path": "old-data/robocup2019",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "77bdbc8c28e2a8e0deb3b67e2d5e66c71c70b7c2",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/77bdbc8c28e2a8e0deb3b67e2d5e66c71c70b7c2"
+    },
+    {
+      "path": "old-data/robocup2019/cfp.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba4e39dda6c10da660b5ab7cba25663b9dbc0749",
+      "size": 12412,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/ba4e39dda6c10da660b5ab7cba25663b9dbc0749"
+    },
+    {
+      "path": "old-data/robocup2019/index.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a48c4175a15dacfdec5e4369cd36f327ec1bc8d8",
+      "size": 542,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a48c4175a15dacfdec5e4369cd36f327ec1bc8d8"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9e5610098af9af9ca82071d569bb7c83ac0c05f",
+      "size": 633210,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d9e5610098af9af9ca82071d569bb7c83ac0c05f"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94633aa8856877fb35cb15e74a8acf5e3e4cc09a",
+      "size": 1256,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/94633aa8856877fb35cb15e74a8acf5e3e4cc09a"
+    },
+    {
+      "path": "plugins",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "48a4ff829817003f232ef4b1a72f16a11060d7bb",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/48a4ff829817003f232ef4b1a72f16a11060d7bb"
+    },
+    {
+      "path": "plugins/blog-list-plugin.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "961fdf396b7d3cc107a799b6072f138d0559087a",
+      "size": 3274,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/961fdf396b7d3cc107a799b6072f138d0559087a"
+    },
+    {
+      "path": "rcssserver-manual-20030211.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04ce6ef591fcc3ad147d2dd5873a237d3043832b",
+      "size": 651368,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/04ce6ef591fcc3ad147d2dd5873a237d3043832b"
+    },
+    {
+      "path": "sidebars.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d33489dce5590796a4a002bc3b41e1596dbc1783",
+      "size": 924,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d33489dce5590796a4a002bc3b41e1596dbc1783"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d83c96897d64475c986db4bb67afbcd46ce68391",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/d83c96897d64475c986db4bb67afbcd46ce68391"
+    },
+    {
+      "path": "src/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9b4bb9e3b895b79d2258ea61ba92cc10a0e603d7",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/9b4bb9e3b895b79d2258ea61ba92cc10a0e603d7"
+    },
+    {
+      "path": "src/components/HomepageFeatures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "048efaa94fabdbbf01d7e0e98a08bca7217e58dd",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/048efaa94fabdbbf01d7e0e98a08bca7217e58dd"
+    },
+    {
+      "path": "src/components/HomepageFeatures/featureBlogs.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "471102aca55e98207de190ac6a686b0627fae0c4",
+      "size": 1552,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/471102aca55e98207de190ac6a686b0627fae0c4"
+    },
+    {
+      "path": "src/components/HomepageFeatures/index.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da7bffd616cebddc803a41fd0d953ced369d7def",
+      "size": 666,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/da7bffd616cebddc803a41fd0d953ced369d7def"
+    },
+    {
+      "path": "src/components/HomepageFeatures/myblogs.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cb405f50f361e65163a252e351894fc40619ff9",
+      "size": 1550,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/8cb405f50f361e65163a252e351894fc40619ff9"
+    },
+    {
+      "path": "src/components/HomepageFeatures/styles.module.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d8e6b3d4001759d168c12a268f49bcc234c3df5",
+      "size": 165,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9d8e6b3d4001759d168c12a268f49bcc234c3df5"
+    },
+    {
+      "path": "src/css",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0d210a79e238f646d5b55868785960fe9bc06861",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/0d210a79e238f646d5b55868785960fe9bc06861"
+    },
+    {
+      "path": "src/css/custom.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c309a7fd0796449e81971ae38969eb6a696e378c",
+      "size": 2604,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/c309a7fd0796449e81971ae38969eb6a696e378c"
+    },
+    {
+      "path": "src/pages",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3248f200b2a20dbd82ee40f09a8deb761e8f5dba",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/3248f200b2a20dbd82ee40f09a8deb761e8f5dba"
+    },
+    {
+      "path": "src/pages/index.module.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d41ecb0461cc0f20eebd6da0232f1cc4fb73105",
+      "size": 607,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/6d41ecb0461cc0f20eebd6da0232f1cc4fb73105"
+    },
+    {
+      "path": "src/pages/index.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b947e6a38d73c4e1d6e284c1371c899fac339dd4",
+      "size": 1111,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b947e6a38d73c4e1d6e284c1371c899fac339dd4"
+    },
+    {
+      "path": "src/pages/markdown-page.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9756c5b6685a7fa67f41e11bc2cb6b990c2b12b2",
+      "size": 118,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/9756c5b6685a7fa67f41e11bc2cb6b990c2b12b2"
+    },
+    {
+      "path": "static",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "51dab996b019a82d0397c56f4013cebccba99d26",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/51dab996b019a82d0397c56f4013cebccba99d26"
+    },
+    {
+      "path": "static/.nojekyll",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "static/img",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a44d9594e817047ba465a913b5c22f80194900c7",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/a44d9594e817047ba465a913b5c22f80194900c7"
+    },
+    {
+      "path": "static/img/blog",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f47cb5d80f48152a41c5759bf6d97b8f78ddd2b2",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/f47cb5d80f48152a41c5759bf6d97b8f78ddd2b2"
+    },
+    {
+      "path": "static/img/blog/RoboCup2025.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "127dd9cc51c32a62fe6848ad3b5b12df59e8debf",
+      "size": 824806,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/127dd9cc51c32a62fe6848ad3b5b12df59e8debf"
+    },
+    {
+      "path": "static/img/blog/RoboCup2026-flyer.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2098b38740f4c49d05211e60f687d8ecf7f52bd9",
+      "size": 101934,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/2098b38740f4c49d05211e60f687d8ecf7f52bd9"
+    },
+    {
+      "path": "static/img/blog/RoboCup2026-live.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e76060b30092cc0a2546aa02e493d479aec6034e",
+      "size": 587705,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/e76060b30092cc0a2546aa02e493d479aec6034e"
+    },
+    {
+      "path": "static/img/blog/rc2025-logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11be8b13c45fa22d9e680ac5d5a0e84b807b1332",
+      "size": 65724,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/11be8b13c45fa22d9e680ac5d5a0e84b807b1332"
+    },
+    {
+      "path": "static/img/blog/ss2d-competition.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b546b9bc51a56b84b51555024f4574b07842a28c",
+      "size": 34724,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/b546b9bc51a56b84b51555024f4574b07842a28c"
+    },
+    {
+      "path": "static/img/blog/ss2d.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21607bf8262f7e5fa1fa2f8dc4dac1da8455d8a7",
+      "size": 305404,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/21607bf8262f7e5fa1fa2f8dc4dac1da8455d8a7"
+    },
+    {
+      "path": "static/img/header.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d490d406302f4adc786e39b086d881fba91cdee3",
+      "size": 51262,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/d490d406302f4adc786e39b086d881fba91cdee3"
+    },
+    {
+      "path": "static/img/logo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "249e75aa981e6729d7ba3316823b5fa7a3dc10ba",
+      "size": 38183,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/249e75aa981e6729d7ba3316823b5fa7a3dc10ba"
+    },
+    {
+      "path": "static/pdfs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf0ed9492c2724b10b09b51da9eb370aa667c803",
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/trees/cf0ed9492c2724b10b09b51da9eb370aa667c803"
+    },
+    {
+      "path": "static/pdfs/information-board-2019.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8106957f172776c4c45bd0bbf1c7d12270e0f81e",
+      "size": 746561,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/8106957f172776c4c45bd0bbf1c7d12270e0f81e"
+    },
+    {
+      "path": "static/pdfs/information-board-2021.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00d188e081f2d047ff15f2458174cbc5091de903",
+      "size": 6204503,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/00d188e081f2d047ff15f2458174cbc5091de903"
+    },
+    {
+      "path": "static/pdfs/information-board-2022.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e5b48f46707d27f0198f86fb637eb86316e0838",
+      "size": 10301490,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/7e5b48f46707d27f0198f86fb637eb86316e0838"
+    },
+    {
+      "path": "static/pdfs/information-board-2023.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59aec5a3968ba08895d742731de9bb99d3ba1c0d",
+      "size": 8196952,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/59aec5a3968ba08895d742731de9bb99d3ba1c0d"
+    },
+    {
+      "path": "static/pdfs/information-board-2024.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0b2bf3637b84590882ebea51b4964a513c76f74",
+      "size": 505751,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/f0b2bf3637b84590882ebea51b4964a513c76f74"
+    },
+    {
+      "path": "static/pdfs/information-board-2025.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ae28438549dfd46acf76bd702c8a4389b4e397e",
+      "size": 368364,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/3ae28438549dfd46acf76bd702c8a4389b4e397e"
+    },
+    {
+      "path": "static/pdfs/information-board-2026.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a402049da11b562290cdcf215929f0d423ba4091",
+      "size": 23186722,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/a402049da11b562290cdcf215929f0d423ba4091"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "314eab8a418b9f2897db24a6426de1447efa5e6a",
+      "size": 176,
+      "url": "https://api.github.com/repos/rcsoccersim/rcsoccersim.github.io/git/blobs/314eab8a418b9f2897db24a6426de1447efa5e6a"
+    }
+  ],
+  "truncated": false
+}

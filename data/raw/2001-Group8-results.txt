@@ -1,0 +1,12 @@
+WrightEagle2001 crocaroos 47 0 (21 0)
+AT_Humboldt saloo 10 0 (short: 2999 cycles)
+AT_Humboldt saloo 3 0 (short: 2999 cycles)
+crocaroos ChaMeleons 0 8 (0 5)
+WrightEagle2001 AT_Humboldt 4 0
+ChaMeleons saloo 1 0 (short: 2999 cycles)
+saloo ChaMeleons 0 0 (short: 2999 cycles)
+AT_Humboldt crocaroos 18 0 (6 0)
+AT_Humboldt ChaMeleons 3 0 (2 0)
+ChaMeleons WrightEagle2001 0 19 (0 5)
+WrightEagle2001 saloo 27 0 (11 0)
+saloo crocaroos 17 0 (11 0)

@@ -1,0 +1,10 @@
+Essex_Wizards DirtyDozen 15 0 (10 0)
+UTUtd NITStones 23 0 (11 0)
+FCPortugal2000 DirtyDozen 24 0 (10 0)
+UTUtd Essex_Wizards 2 5 (1 1)
+FCPortugal2000 NITStones 29 0 (17 0)
+UTUtd DirtyDozen 4 0 (1 0)
+FCPortugal2000 UTUtd 12 0 (4 0)
+NITStones Essex_Wizards 0 23 (0 10)
+Essex_Wizards FCPortugal2000 0 17 (0 6)
+NITStones DirtyDozen 3 1

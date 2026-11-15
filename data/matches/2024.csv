@@ -1,0 +1,148 @@
+stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url
+Seeding round,Group A,,HELIOS,4,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,HELIOS,4,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,HELIOS,1,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,HELIOS,2,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,AETeam,0,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,AETeam,1,FRA-UNIted,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,AETeam,5,ITAndroids,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,RoboCIn,0,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,RoboCIn,1,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group A,,FRA-UNIted,0,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,CYRUS,5,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,CYRUS,3,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,CYRUS,0,YuShan2024,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,CYRUS,2,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,Mars,0,Oxsy,4,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,Mars,0,YuShan2024,6,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,Mars,0,R2D2,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,Oxsy,1,YuShan2024,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,Oxsy,1,R2D2,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Seeding round,Group B,,YuShan2024,3,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,HELIOS,0,CYRUS,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,HELIOS,1,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,HELIOS,3,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,HELIOS,4,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,CYRUS,4,RoboCIn,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,CYRUS,0,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,CYRUS,1,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,RoboCIn,4,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,RoboCIn,3,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group C,,R2D2,0,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,YuShan2024,1,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,YuShan2024,3,Oxsy,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,YuShan2024,5,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,YuShan2024,8,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,FRA-UNIted,0,Oxsy,4,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,FRA-UNIted,2,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,FRA-UNIted,2,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,Oxsy,2,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,Oxsy,7,Mars,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+First round,Group D,,AETeam,5,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,HELIOS,6,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,HELIOS,0,RoboCIn,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,HELIOS,1,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,HELIOS,3,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,Oxsy,1,RoboCIn,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,Oxsy,5,AETeam,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,Oxsy,1,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,RoboCIn,3,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,RoboCIn,3,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group E,,AETeam,1,ITAndroids,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,YuShan2024,1,CYRUS,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,YuShan2024,3,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,YuShan2024,4,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,YuShan2024,9,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,CYRUS,2,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,CYRUS,1,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,CYRUS,6,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,FRA-UNIted,1,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,FRA-UNIted,6,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Second round,Group F,,R2D2,1,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,RoboCIn,0,CYRUS,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,RoboCIn,2,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,RoboCIn,0,R2D2,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,RoboCIn,0,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,CYRUS,2,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,CYRUS,5,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,CYRUS,1,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,ITAndroids,0,R2D2,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,ITAndroids,0,AETeam,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group G,,R2D2,1,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,YuShan2024,0,HELIOS,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,YuShan2024,1,FRA-UNIted,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,YuShan2024,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,YuShan2024,7,Mars,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,HELIOS,1,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,HELIOS,9,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,HELIOS,10,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,FRA-UNIted,0,Oxsy,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,FRA-UNIted,4,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Third round,Group H,,Oxsy,4,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,CYRUS,1,YuShan2024,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,CYRUS,0,HELIOS,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,CYRUS,3,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,CYRUS,2,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,CYRUS,2,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,CYRUS,3,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,CYRUS,3,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,YuShan2024,1,HELIOS,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,YuShan2024,2,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,YuShan2024,0,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,YuShan2024,0,FRA-UNIted,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,YuShan2024,2,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,YuShan2024,5,AETeam,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,HELIOS,5,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,HELIOS,8,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,HELIOS,3,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,HELIOS,8,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,HELIOS,4,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,RoboCIn,3,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,RoboCIn,2,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,RoboCIn,2,R2D2,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,RoboCIn,2,AETeam,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,Oxsy,2,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,Oxsy,0,R2D2,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,Oxsy,5,AETeam,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,FRA-UNIted,1,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,FRA-UNIted,2,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group I,,R2D2,1,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (first leg),Group J,,ITAndroids,2,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,CYRUS,1,YuShan2024,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,CYRUS,0,HELIOS,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,CYRUS,3,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,CYRUS,1,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,CYRUS,1,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,CYRUS,0,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,CYRUS,0,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,YuShan2024,0,HELIOS,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,YuShan2024,0,RoboCIn,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,YuShan2024,4,Oxsy,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,YuShan2024,2,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,YuShan2024,6,R2D2,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,YuShan2024,3,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,HELIOS,1,RoboCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,HELIOS,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,HELIOS,3,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,HELIOS,5,R2D2,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,HELIOS,5,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,RoboCIn,3,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,RoboCIn,1,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,RoboCIn,2,R2D2,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,RoboCIn,3,AETeam,3,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,Oxsy,2,FRA-UNIted,4,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,Oxsy,1,R2D2,4,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,Oxsy,3,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,FRA-UNIted,0,R2D2,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,FRA-UNIted,2,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group K,,R2D2,1,AETeam,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Main round (second leg),Group L,,ITAndroids,3,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),9th,,ITAndroids,4,Mars,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),8th,,AETeam,6,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),7th,,Oxsy,2,AETeam,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),6th,,FRA-UNIted,1,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),5th,,RoboCIn,0,FRA-UNIted,2,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),4th,,R2D2,1,FRA-UNIted,1,2,3,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),3rd,,YuShan2024,0,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),Semi-Final,,CYRUS,0,YuShan2024,0,4,3,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf
+Final round (step ladder),Final,,HELIOS,2,CYRUS,2,4,3,https://rcsoccersim.github.io/pdfs/information-board-2024.pdf

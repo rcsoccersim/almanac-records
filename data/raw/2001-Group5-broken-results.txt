@@ -1,0 +1,7 @@
+FCPortugal 11monkeys3 29 0 (16 0)
+RMITGoannas RoboLog2k1 0 24 (0 12)
+RoboLog2k1 11monkeys3 11 0 (4 0)
+RMITGoannas TUT-groove 0 30 (0 16)
+FCPortugal RMITGoannas 32 0 (14 0)
+11monkeys3 TUT-groove 0 4 (0 1)
+RoboLog2k1 FCPortugal 0 8 (0 4)

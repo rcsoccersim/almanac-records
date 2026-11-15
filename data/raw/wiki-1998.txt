@@ -1,0 +1,458 @@
+{{Use dmy dates|date=January 2024}}
+{{Infobox international football competition
+| tourney_name   = [[RoboCup 2D Soccer Simulation League]]
+| year           = 1998
+| other_titles   = Robocup France 1998
+| image          = 
+| size           = 175px
+| caption        = 1998 Robocup official logo
+| city           = {{flagicon|France}} Paris
+| dates          = July 1998
+| num_teams      = 34
+| champion_other = {{flagicon|USA}} CMUnited
+| count          = 1
+| second_other   = {{flagicon|GER}} AT_Humboldt
+| third_other    = {{flagicon|NED}} Windmill Wanderers
+| fourth_other   = {{flagicon|USA}} ISIS
+| matches        = 
+| goals          = 
+| prevseason     = [[1997 Robocup 2D Soccer Simulation League|1997]]
+| nextseason     = [[1999 Robocup 2D Soccer Simulation League|1999]]
+}}
+
+The '''1998 Robocup 2D Soccer Simulation League''' was a simulated soccer competition contested in the 1st Annual RoboCup International Symposium, held in Paris, France.
+
+==Round stage==
+
+===Group A===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|res_col_header=Q
+|show_positions=n
+
+|team1=WWA|name_WWA={{flagicon|NED}} Windmill Wanderers
+|team2=AND|name_AND={{flagicon|JPN}} Andhill
+|team3=DEL|name_DEL={{flagicon|GER}} Delphine
+|team4=UFSC|name_UFSC={{flagicon|BRA}} UFSC
+|team5=DSV|name_DSV={{flagicon|SWE}} DSV
+|win_WWA=4|draw_WWA=0|loss_WWA=0|gf_WWA=36|ga_WWA=0
+|win_AND=3|draw_AND=0|loss_AND=1|gf_AND=54|ga_AND=1
+|win_DEL=2|draw_DEL=0|loss_DEL=2|gf_DEL=11|ga_DEL=30
+|win_UFSC=0|draw_UFSC=0|loss_UFSC=4|gf_UFSC=0|ga_UFSC=29
+|win_DSV=0|draw_DSV=0|loss_DSV=4|gf_DSV=1|ga_DSV=43
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R|result5=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group B===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|res_col_header=Q
+|show_positions=n
+
+|team1=H97|name_H97={{flagicon|GER}} AT_Humboldt97
+|team2=NRC|name_NRC={{flagicon|Iran}} NRC
+|team3=LOU|name_LOU={{flagicon|Belgium}} Louvains
+|team4=CER|name_CER={{flagicon|FRA}} CER
+|win_H97=3|draw_H97=0|loss_H97=0|gf_H97=21|ga_H97=0
+|win_NRC=2|draw_NRC=0|loss_NRC=1|gf_NRC=4|ga_NRC=8
+|win_LOU=1|draw_LOU=0|loss_LOU=2|gf_LOU=1|ga_LOU=11
+|win_CER=0|draw_CER=0|loss_CER=3|gf_CER=0|ga_CER=7
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group C===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group C
+|res_col_header=Q
+|show_positions=n
+
+|team1=ATH|name_ATH={{flagicon|GER}} AT_Humboldt
+|team2=AIA|name_AIA={{flagicon|NED}} AIACS
+|team3=TUC|name_TUC={{flagicon|Romania}} TU Cluj
+|team4=DAR|name_DAR={{flagicon|USA}} Darbotics
+|team5=ERI|name_ERI={{flagicon|JPN}} ERIKA
+|win_ATH=4|draw_ATH=0|loss_ATH=0|gf_ATH=59|ga_ATH=0
+|win_AIA=3|draw_AIA=0|loss_AIA=1|gf_AIA=40|ga_AIA=6
+|win_TUC=2|draw_TUC=0|loss_TUC=2|gf_TUC=8|ga_TUC=30
+|win_DAR=1|draw_DAR=0|loss_DAR=3|gf_DAR=2|ga_DAR=30
+|win_ERI=0|draw_ERI=0|loss_ERI=4|gf_ERI=0|ga_ERI=43
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R|result5=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group D===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group D
+|res_col_header=Q
+|show_positions=n
+
+|team1=GEM|name_GEM={{flagicon|JPN}} Gemini
+|team2=COS|name_COS={{flagicon|GER}} Cosmoz
+|team3=FOO|name_FOO={{flagicon|FRA}} Footux
+|team4=TEX|name_TEX={{flagicon|USA}} Texas
+|win_GEM=3|draw_GEM=0|loss_GEM=0|gf_GEM=38|ga_GEM=0
+|win_COS=2|draw_COS=0|loss_COS=1|gf_COS=18|ga_COS=6
+|win_FOO=1|draw_FOO=0|loss_FOO=2|gf_FOO=2|ga_FOO=37
+|win_TEX=0|draw_TEX=0|loss_TEX=3|gf_TEX=0|ga_TEX=25
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group E===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group E
+|res_col_header=Q
+|show_positions=n
+
+|team1=MIY|name_MIY={{flagicon|JPN}} Miya2
+|team2=PST|name_PST={{flagicon|ITA}} PaSo Team
+|team3=DUN|name_DUN={{flagicon|USA}} Darwin United
+|team4=USP|name_USP={{flagicon|GER}} Ulm-Sparrow
+|win_MIY=2|draw_MIY=1|loss_MIY=0|gf_MIY=4|ga_MIY=0
+|win_PST=2|draw_PST=0|loss_PST=1|gf_PST=11|ga_PST=3
+|win_DUN=1|draw_DUN=1|loss_DUN=1|gf_DUN=1|ga_DUN=5
+|win_USP=0|draw_USP=0|loss_USP=3|gf_USP=2|ga_USP=10
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group F===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group F
+|res_col_header=Q
+|show_positions=n
+
+|team1=MRB|name_MRB={{flagicon|GER}} Mainz Rolling Brains
+|team2=CFI|name_CFI={{flagicon|Finland}} CAT Finland
+|team3=UCB|name_UCB={{flagicon|Canada}} UCB Dynamo
+|team4=NIT|name_NIT={{flagicon|JPN}} NIT
+|win_MRB=2|draw_MRB=1|loss_MRB=0|gf_MRB=14|ga_MRB=1
+|win_CFI=2|draw_CFI=0|loss_CFI=1|gf_CFI=8|ga_CFI=4
+|win_UCB=1|draw_UCB=1|loss_UCB=1|gf_UCB=4|ga_UCB=2
+|win_NIT=0|draw_NIT=0|loss_NIT=3|gf_NIT=2|ga_NIT=21
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group G===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group G
+|res_col_header=Q
+|show_positions=n
+
+|team1=ISI|name_ISI={{flagicon|USA}} ISIS
+|team2=LLI|name_LLI={{flagicon|Sweden}} Linköping Lizards
+|team3=KAP|name_KAP={{flagicon|JPN}} Kappa
+|team4=BRA|name_BRA={{flagicon|GER}} Brainstormers
+|win_ISI=2|draw_ISI=1|loss_ISI=0|gf_ISI=23|ga_ISI=2
+|win_LLI=2|draw_LLI=1|loss_LLI=0|gf_LLI=10|ga_LLI=2
+|win_KAP=1|draw_KAP=0|loss_KAP=2|gf_KAP=4|ga_KAP=13
+|win_BRA=0|draw_BRA=0|loss_BRA=3|gf_BRA=0|ga_BRA=20
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group H===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group H
+|res_col_header=Q
+|show_positions=n
+
+|team1=CMU|name_CMU={{flagicon|USA}} CMUnited
+|team2=TUM|name_TUM={{flagicon|GER}} TUM
+|team3=KAS|name_KAS={{flagicon|JPN}} Kasugabito
+|team4=UU |name_UU ={{flagicon|NED}} UU
+|win_CMU=3|draw_CMU=0|loss_CMU=0|gf_CMU=29|ga_CMU=0
+|win_TUM=2|draw_TUM=0|loss_TUM=1|gf_TUM=22|ga_TUM=3
+|win_KAS=1|draw_KAS=0|loss_KAS=2|gf_KAS=9|ga_KAS=11
+|win_UU =0|draw_UU =0|loss_UU =3|gf_UU =0|ga_UU =46
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+== Knockout stage ==
+{{16TeamBracket-2Elim
+| boldwinner = high
+
+| RD1-seed01  = 
+| RD1-team01  = {{flagicon|NED}} Windmill Wanderers
+| RD1-score01 = 4
+| RD1-seed02  = 
+| RD1-team02  = {{flagicon|GER}} TUM
+| RD1-score02 = 0
+
+| RD1-seed03  = 
+| RD1-team03  = {{flagicon|GER}} AT_Humboldt97
+| RD1-score03 = 1
+| RD1-seed04  = 
+| RD1-team04  = {{flagicon|Sweden}} Linköping Lizards
+| RD1-score04 = 3
+
+| RD1-seed05  = 
+| RD1-team05  = {{flagicon|GER}} AT_Humboldt
+| RD1-score05 = 8
+| RD1-seed06  = 
+| RD1-team06  = {{flagicon|FIN}} CAT Finland
+| RD1-score06 = 0
+
+| RD1-seed07  = 
+| RD1-team07  = {{flagicon|JPN}} Gemini
+| RD1-score07 = 8
+| RD1-seed08  = 
+| RD1-team08  = {{flagicon|ITA}} PaSo Team
+| RD1-score08 = 0
+
+| RD1-seed09  = 
+| RD1-team09  = {{flagicon|JPN}} Miya2
+| RD1-score09 = 0
+| RD1-seed10  = 
+| RD1-team10  = {{flagicon|GER}} Cosmoz
+| RD1-score10 = 6
+
+| RD1-seed11  = 
+| RD1-team11  = {{flagicon|GER}} Mainz Rolling Brains
+| RD1-score11 = 7
+| RD1-seed12  = 
+| RD1-team12  = {{flagicon|NED}} AIACS
+| RD1-score12 = 2
+
+| RD1-seed13  = 
+| RD1-team13  = {{flagicon|USA}} ISIS
+| RD1-score13 = 6
+| RD1-seed14  = 
+| RD1-team14  = {{flagicon|FRA}} MicRob
+| RD1-score14 = 0
+
+| RD1-seed15  = 
+| RD1-team15  = {{flagicon|USA}} CMUnited
+| RD1-score15 = 8
+| RD1-seed16  = 
+| RD1-team16  = {{flagicon|JPN}} Andhill
+| RD1-score16 = 0
+
+| RD2-seed01  = 
+| RD2-team01  = {{flagicon|NED}} Windmill Wanderers
+| RD2-score01 = 8
+| RD2-seed02  = 
+| RD2-team02  = {{flagicon|SWE}} Linköping Lizards
+| RD2-score02 = 0
+
+| RD2-seed03  = 
+| RD2-team03  = {{flagicon|GER}} AT_Humboldt
+| RD2-score03 = 10
+| RD2-seed04  = 
+| RD2-team04  = {{flagicon|JPN}} Gemini
+| RD2-score04 = 0
+
+| RD2-seed05  = 
+| RD2-team05  = {{flagicon|GER}} Cosmoz
+| RD2-score05 = 8
+| RD2-seed06  = 
+| RD2-team06  = {{flagicon|GER}} Mainz Rolling Brains
+| RD2-score06 = 0
+
+| RD2-seed07  = 
+| RD2-team07  = {{flagicon|USA}} ISIS
+| RD2-score07 = 0
+| RD2-seed08  = 
+| RD2-team08  = {{flagicon|USA}} CMUnited
+| RD2-score08 = 12
+
+| RD3-seed01  = 
+| RD3-team01  = {{flagicon|NED}} Windmill Wanderers
+| RD3-score01 = 2
+| RD3-seed02  = 
+| RD3-team02  = {{flagicon|GER}} AT_Humboldt
+| RD3-score02 = 0
+
+| RD3-seed03  = 
+| RD3-team03  = {{flagicon|GER}} Mainz Rolling Brains
+| RD3-score03 = 0
+| RD3-seed04  = 
+| RD3-team04  = {{flagicon|USA}} CMUnited
+| RD3-score04 = 13
+
+| RD4-seed01  = 
+| RD4-team01  = {{flagicon|NED}} Windmill Wanderers
+| RD4-score01 = 0
+| RD4-seed02  = 
+| RD4-team02  = {{flagicon|USA}} CMUnited
+| RD4-score02 = 1
+
+| RD1b-seed01=
+| RD1b-team01={{flagicon|GER}} TUM
+| RD1b-score01=7
+| RD1b-seed02=
+| RD1b-team02={{flagicon|GER}} AT_Humboldt97
+| RD1b-score02=1
+
+| RD1b-seed03=
+| RD1b-team03={{flagicon|FRA}} MicRob
+| RD1b-score03=0
+| RD1b-seed04=
+| RD1b-team04={{flagicon|JPN}} Andhill
+| RD1b-score04=23
+
+| RD1b-seed05=
+| RD1b-team05={{flagicon|FIN}} CAT Finland
+| RD1b-score05=6
+| RD1b-seed06=
+| RD1b-team06={{flagicon|ITA}} PaSo Team
+| RD1b-score06=0
+
+| RD1b-seed07=
+| RD1b-team07={{flagicon|JPN}} Miya2
+| RD1b-score07=0
+| RD1b-seed08=
+| RD1b-team08={{flagicon|NED}} AIACS
+| RD1b-score08=11
+
+| RD2b-seed01=
+| RD2b-team01={{flagicon|JPN}} Gemini
+| RD2b-score01=5
+| RD2b-seed02=
+| RD2b-team02={{flagicon|GER}} TUM
+| RD2b-score02=2
+
+| RD2b-seed03=
+| RD2b-team03={{flagicon|GER}} Cosmoz
+| RD2b-score03=0
+| RD2b-seed04=
+| RD2b-team04={{flagicon|JPN}} Andhill
+| RD2b-score04=12
+
+| RD2b-seed05=
+| RD2b-team05={{flagicon|Sweden}} Linköping Lizards
+| RD2b-score05=1
+| RD2b-seed06=
+| RD2b-team06={{flagicon|FIN}} CAT Finland
+| RD2b-score06=2
+
+| RD2b-seed07=
+| RD2b-team07={{flagicon|USA}} ISIS
+| RD2b-score07=4
+| RD2b-seed08=
+| RD2b-team08={{flagicon|NED}} AIACS
+| RD2b-score08=2
+
+| RD3b-seed01=
+| RD3b-team01={{flagicon|JPN}} Gemini
+| RD3b-score01=0
+| RD3b-seed02=
+| RD3b-team02={{flagicon|JPN}} Andhill
+| RD3b-score02=9
+
+| RD3b-seed03=
+| RD3b-team03={{flagicon|FIN}} CAT Finland
+| RD3b-score03=1
+| RD3b-seed04=
+| RD3b-team04={{flagicon|USA}} ISIS
+| RD3b-score04=2
+
+| RD4b-seed01=
+| RD4b-team01={{flagicon|GER}} AT_Humboldt97
+| RD4b-score01=8
+| RD4b-seed02=
+| RD4b-team02={{flagicon|JPN}} Andhill
+| RD4b-score02=0
+
+| RD4b-seed03=
+| RD4b-team03={{flagicon|GER}} Mainz Rolling Brains
+| RD4b-score03=0
+| RD4b-seed04=
+| RD4b-team04={{flagicon|USA}} ISIS
+| RD4b-score04=2
+
+| RD5b-seed01=
+| RD5b-team01={{flagicon|GER}} AT_Humboldt97
+| RD5b-score01=12
+| RD5b-seed02=
+| RD5b-team02={{flagicon|USA}} ISIS
+| RD5b-score02=0
+
+| RD6b-seed01=
+| RD6b-team01={{flagicon|NED}} Windmill Wanderers
+| RD6b-score01=1
+| RD6b-seed02=
+| RD6b-team02={{flagicon|GER}} AT_Humboldt97
+| RD6b-score02=2
+
+| RD7-seed1  = 
+| RD7-team1  = {{flagicon|USA}} CMUnited
+| RD7-score1 = 3
+| RD7-seed2  = 
+| RD7-team2  = {{flagicon|GER}} AT_Humboldt
+| RD7-score2 = 0
+
+}}
+
+== Honours ==
+
+{| class="wikitable" style="margin: 0 auto; width: 220px;"
+|-
+!1998 Robocup 2D Soccer Simulation League
+|-
+!{{flagicon|USA|size=100px}}
+|-
+|align="center"|'''CMUnited'''<br />'''Winner'''<br /><small>(1st title)</small>
+|}
+
+==See also==
+* [[RoboCup]]
+* [[RoboCup Simulation League]]
+* [[RoboCup 3D Soccer Simulation League]]
+
+==External links==
+* [https://web.archive.org/web/20140425091933/http://sourceforge.net/apps/mediawiki/sserver/index.php?title=Main_Page RoboCup Soccer Simulator Wiki]
+* [https://sourceforge.net/projects/team-assistant/ Team Assistant for 3D Visualisation]
+* [https://web.archive.org/web/20140309052634/http://www.socsim.robocup.org/files/ Official Data Repository (Log Files, Team Binaries...)]
+
+{{RoboCup Leagues}}
+{{Robot Soccer Competitions}}
+
+
+[[Category:RoboCup]]
+[[Category:Robot soccer competitions]]
+[[Category:1998 in robotics]]

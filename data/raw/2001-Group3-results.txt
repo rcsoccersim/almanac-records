@@ -1,0 +1,10 @@
+ATeam Arvand 0 0 (short: 5999 cycles)
+FuzzyFoo-2001 Gemini 1 4 (0 2)
+FuzzyFoo-2001 Arvand 0 11 (0 5)
+vW Gemini 0 14 (0 7)
+Gemini ATeam 0 1 (0 0)
+FuzzyFoo-2001 vW 4 0 (1 0)
+Arvand vW 16 0 (8 0)
+FuzzyFoo-2001 ATeam 0 6 (0 2)
+Arvand Gemini 2 0
+vW ATeam 0 8 (0 4)

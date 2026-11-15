@@ -1,0 +1,4 @@
+/TODO/Soccer/Simulation/2D/logs/RoboCup/2010/Qualification/results.html
+/TODO/Soccer/Simulation/2D/logs/RoboCup/2010/Qualification/results.xml
+/TODO/Soccer/Simulation/2D/logs/RoboCup/2010/Qualification/results.xsl
+/TODO/Soccer/Simulation/2D/logs/RoboCup/2010/Qualification/tournament.css

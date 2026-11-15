@@ -1,0 +1,17 @@
+GironaUIE YowAI2001 0 21 (0 12)
+SimCanuck Cyberoos2001 0 19 (0 7)
+Respina2001 LuckyLuebeck 8 0 (4 0)
+SimCanuck YowAI2001 0 21 (0 9)
+LuckyLuebeck Cyberoos2001 0 3 (0 0)
+Cyberoos2001 GironaUIE 22 0 (10 0)
+GironaUIE Respina2001 0 3
+Respina2001 YowAI2001 0 3 (0 2)
+LuckyLuebeck SimCanuck 14 0 (5 0)
+YowAI2001 LuckyLuebeck 5 0 (2 0)
+Respina2001 Cyberoos2001 0 7 (short: 3050 cycles)
+Cyberoos2001 Respina2001 0 1 (short: 2999 cycles)
+Respina2001 SimCanuck 12 0 (short: 2999 cycles)
+SimCanuck Respina2001 0 11 (short: 2999 cycles)
+GironaUIE SimCanuck 1 0
+Cyberoos2001 YowAI2001 2 1
+LuckyLuebeck GironaUIE 14 0 (7 0)

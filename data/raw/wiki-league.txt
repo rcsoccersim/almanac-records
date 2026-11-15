@@ -1,0 +1,686 @@
+{{infobox football tournament
+| logo                 = 
+| caption              = Robocup official logo
+| founded              = 1997
+| region               = International
+| current champions    =  {{flagicon|Japan}} Helios
+| most successful team =  {{flagicon|Japan}} Helios (8 titles)
+| website              = {{URL|http://www.robocup.org}}
+| current              = 
+}}
+{{Season sidebar
+| title = Tournaments
+| list = 
+* [[1997 Robocup 2D Soccer Simulation League|1997]]
+* [[1998 Robocup 2D Soccer Simulation League|1998]]
+* [[1999 Robocup 2D Soccer Simulation League|1999]]
+* [[2000 Robocup 2D Soccer Simulation League|2000]]
+* [[2001 Robocup 2D Soccer Simulation League|2001]]
+* [[2002 Robocup 2D Soccer Simulation League|2002]]
+* [[2003 Robocup 2D Soccer Simulation League|2003]]
+* [[2004 Robocup 2D Soccer Simulation League|2004]]
+* [[2005 Robocup 2D Soccer Simulation League|2005]]
+* [[2006 Robocup 2D Soccer Simulation League|2006]]
+* [[2007 Robocup 2D Soccer Simulation League|2007]]
+* [[2008 Robocup 2D Soccer Simulation League|2008]]
+* [[2009 Robocup 2D Soccer Simulation League|2009]]
+* [[2010 Robocup 2D Soccer Simulation League|2010]]
+* [[2011 Robocup 2D Soccer Simulation League|2011]]
+* [[2012 Robocup 2D Soccer Simulation League|2012]]
+* [[2013 Robocup 2D Soccer Simulation League|2013]]
+* [[2014 Robocup 2D Soccer Simulation League|2014]]
+* [[2015 Robocup 2D Soccer Simulation League|2015]]
+* [[2016 Robocup 2D Soccer Simulation League|2016]]
+* [[2017 Robocup 2D Soccer Simulation League|2017]]
+* [[2018 Robocup 2D Soccer Simulation League|2018]]
+* [https://docs.google.com/document/d/1BNe1-sV_5-AZvmM9SAc4TQwgX4_jbwIenl0QnEGUOyY/edit?usp=sharing 2019]
+* [https://docs.google.com/document/d/18FbbsghP-4K5P_G2hUpANdibdUzqepqLAmdL2jZ_FMM/edit?usp=sharing 2021]
+* [https://docs.google.com/document/d/1mP4SHTXTgdkruqdR7llE3jNgcOpjlB1-N-zHoGmsx0I/edit?usp=sharing 2022]
+* [https://docs.google.com/document/d/1cTkWiUoDbj9lIQBSaObfzY2TfyoFIf4I0ViokpEC0NU/edit?usp=sharing 2023]
+* [https://docs.google.com/document/d/1LZI8iDtDIxBufzyQpeKdrYMLOe_qbWMZ3VlWmxIGV-Y/edit?usp=sharing 2024]
+* [https://docs.google.com/document/d/1AoW2-1BtQmArtJRWDX3IMYe5ZH-CHN_gt5mXX7CvGn0/edit?usp=sharing 2025]
+}}
+
+[[File:RoboCup-2D-Soccer-Simulation-Field.jpg|thumb|2D Soccer Simulation Screenshot]]
+The [[RoboCup]] '''2D Simulated Soccer League''' is the oldest of the [[RoboCup Simulation League|RoboCup Soccer Simulation Leagues]].  It consists of a number of [[competition]]s with [[Computer simulations|computer simulated]] [[soccer]] matches as the main event.
+
+There are no physical [[robot]]s in this league but spectators can watch the action on a large screen, which looks like a giant computer game. Each simulated robot player may have its own play strategy and characteristic and every simulated team actually consists of a collection of programs. Many computers are networked together in order for this competition to take place.
+
+==Rules==
+In the 2D Simulation League, two teams of eleven autonomous software programs (called agents) each play soccer in a two-dimensional virtual soccer stadium represented by a central server, called SoccerServer.<ref>{{Citation |title=rcsoccersim/rcssserver |date=2024-04-09 |url=https://github.com/rcsoccersim/rcssserver |access-date=2024-04-23 |publisher=The RoboCup Soccer Simulator}}</ref> This server knows everything about the game, i.e. the current position of all players and the ball, the physics and so on. The game further relies on the communication between the server and each agent. On the one hand each player receives relative and noisy input of his virtual sensors (visual, acoustic and physical) and may on the other hand perform some basic commands (like dashing, turning or kicking) in order to influence its environment.
+
+The big challenge in the Simulation League is to conclude from all possible world states (derived from the sensor input by calculating a sight on the world as absolute and noise-free as possible) to the best possible action to execute. As a game is divided into 6000 cycles this task has to be accomplished in time slot of 100 ms (the length of each cycle).<ref>{{Cite web |title=The RoboCup Soccer Simulator |url=https://rcsoccersim.github.io/ |access-date=2024-04-23 |website=The RoboCup Soccer Simulator |language=en-US}}</ref>
+
+==Results==
+{| class="wikitable" style="text-align:center;width:100%"
+|-
+!width=5%|Year
+!width=10%|Host
+!rowspan="30" style="width:1%;background:#fff"|
+!width=14%|Winner
+!width=10%|Score
+!width=14%|Runner-up
+!rowspan="30" style="width:1%;background:#fff"|
+!width=14%|Third place
+!width=10%|Score
+!width=14%|Fourth place
+!rowspan="30" style="width:1%;background:#fff"|
+!width=4%|Number of teams
+|-
+|- style="background:#D0E6FF"
+|1997 <br /> ''[[1997 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Japan}} [[Nagoya]]
+|{{flagicon|Germany|size=30px}}<br /> AT-Humboldt
+|'''11–2'''
+|{{flagicon|Japan|size=30px}}<br /> Andhill
+|{{flagicon|USA|size=30px}}<br /> ISIS
+|'''2–1'''
+|{{flagicon|USA|size=30px}}<br /> CMUnited
+|29
+|-
+|1998 <br /> ''[[1998 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|France}} Paris
+|{{flagicon|USA|size=30px}}<br /> CMUnited
+|'''3–0'''
+|{{flagicon|Germany|size=30px}}<br /> AT-Humboldt
+|{{flagicon|Netherlands|size=30px}}<br /> Windmill Wanderers
+|'''–''' 
+|{{flagicon|USA|size=30px}}<br /> ISIS
+|36
+|- style="background:#D0E6FF"
+|1999 <br /> ''[[1999 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Sweden}} [[Stockholm]]
+|{{flagicon|USA|size=30px}}<br /> CMUnited
+|'''7–0'''
+|{{flagicon|Germany|size=30px}}<br /> magmaFreiburg
+|{{flagicon|UK|size=30px}}<br /> Essex Wizards
+|'''–'''
+|{{flagicon|Japan|size=30px}}<br /> 11 Monkeys
+|24
+|-
+|2000 <br /> ''[[2000 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Australia}} [[Melbourne]]
+|{{flagicon|Portugal|size=30px}}<br /> FCPortugal
+|'''1–0'''
+|{{flagicon|Germany|size=30px}}<br /> Brainstormers
+|{{flagicon|USA|size=30px}}<br /> ATT-CMUnited
+|'''–'''
+|{{flagicon|USA|size=30px}}<br /> CMUnited
+|24
+|- style="background:#D0E6FF"
+|2001 <br /> ''[[2001 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|United States}} [[Seattle]]
+|{{flagicon|China|size=30px}}<br /> TsinghuAeolus
+|'''1–0'''
+|{{flagicon|Germany|size=30px}}<br /> Brainstormers
+|{{flagicon|Portugal|size=30px}}<br /> FCPortugal
+|'''–'''
+|{{flagicon|Netherlands|size=30px}}<br /> UvA Trilearn
+|24
+|-
+|2002 <br /> ''[[2002 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Japan}} [[Fukuoka]]
+|{{flagicon|China|size=30px}}<br /> TsinghuAeolus
+|'''7–0'''
+|{{flagicon|China|size=30px}}<br /> Everest
+|{{flagicon|Germany|size=30px}}<br /> Brainstormers
+|'''–'''
+|{{flagicon|Portugal|size=30px}}<br /> FCPortugal
+|24
+|- style="background:#D0E6FF"
+|2003 <br /> ''[[Robocup 2003|Details]]''
+|{{flagicon|Italy}} [[Padua|Padova]]
+|{{flagicon|Netherlands|size=30px}}<br /> UvA Trilearn
+|'''4-3'''
+|{{flagicon|China|size=30px}}<br /> TsinghuAeolus
+|{{flagicon|Germany|size=30px}}<br /> Brainstormers
+|'''2–1'''
+|{{flagicon|China|size=30px}}<br /> Everest
+|24
+|-
+|2004 <br /> ''[[2004 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Portugal}} [[Lisbon]]
+|{{flagicon|Russia|size=30px}}<br /> STEP
+|'''8-1'''
+|{{flagicon|Germany|size=30px}}<br /> Brainstormers
+|{{flagicon|Iran|size=30px}}<br /> Mersad
+|'''1-0'''
+|{{flagicon|China|size=30px}}<br /> TsinghuAeolus
+|24
+|- style="background:#D0E6FF"
+|2005 <br /> ''[[2005 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Japan}} [[Osaka]]
+|'''{{flagicon|Germany|size=30px}}'''<br /> Brainstormers
+|'''3-0'''
+|{{flagicon|China|size=30px}}<br /> WrightEagle
+|{{flagicon|Japan|size=30px}}<br /> TokyoTechSFC
+|'''–'''
+|{{flagicon|Russia|size=30px}}<br /> STEP
+|17
+|-
+|2006 <br /> ''[[2006 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Germany}} [[Bremen]]
+|{{flagicon|China|size=30px}}<br /> WrightEagle
+|'''2-1'''
+|'''{{flagicon|Germany|size=30px}}'''<br /> Brainstormers
+|{{flagicon|Japan|size=30px}}<br /> Ri-one
+|'''–'''
+|{{flagicon|Japan|size=30px}}<br /> TokyoTech
+|16
+|- style="background:#D0E6FF"
+|2007 <br /> ''[[2007 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|United States}} [[Atlanta]]
+|'''{{flagicon|Germany|size=30px}}'''<br /> Brainstormers
+|'''3-0'''
+|{{flagicon|China|size=30px}}<br /> WrightEagle
+|{{flagicon|Japan|size=30px}}<br /> HELIOS
+|'''2-1'''
+|{{flagicon|Japan|size=30px}}<br /> OPU_hana_2D
+|15
+|-
+|2008 <br /> ''[[2008 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|China}} [[Suzhou, Jiangsu|Suzhou]]
+|'''{{flagicon|Germany|size=30px}}'''<br /> Brainstormers
+|'''4–3'''
+|{{flagicon|China|size=30px}}<br /> WrightEagle
+|{{flagicon|Japan|size=30px}}<br /> HELIOS
+|'''–'''
+|{{flagicon|China|size=30px}}<br /> AmoyNQ
+|15
+|- style="background:#D0E6FF"
+|2009 <br /> ''[[2009 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Austria}} [[Graz]]
+|'''{{flagicon|China|size=30px}}'''<br /> WrightEagle
+|'''2–1'''
+|{{flagicon|Japan|size=30px}}<br /> HELIOS
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|'''1–0'''
+|{{flagicon|Germany|size=30px}}<br /> Brainstormers
+|19
+|-
+|2010 <br /> ''[[2010 Robocup 2D Soccer Simulation League|Details]]''
+|{{flag|Singapore}}
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''2–1'''
+|{{flagicon|China|size=30px}}<br /> WrightEagle
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|'''–'''
+|{{flagicon|Iran|size=30px}}<br /> ESKILAS
+|20
+|- style="background:#D0E6FF"
+|2011 <br /> ''[[2011 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Turkey}} [[Istanbul]]
+|'''{{flagicon|China|size=30px}}'''<br /> WrightEagle
+|'''3–2'''
+|{{flagicon|Japan|size=30px}}<br /> HELIOS
+|{{flagicon|Iran|size=30px}}<br /> MarliK
+|'''3–2'''
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|19
+|- 
+|2012 <br /> ''[[2012 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Mexico}} [[Mexico City]]
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''4–1'''
+|{{flagicon|China|size=30px}}<br /> WrightEagle
+|{{flagicon|Iran|size=30px}}<br /> MarliK
+|'''1-0'''
+|{{flagicon|AUS|size=30px}}<br /> Gliders
+|19
+|- style="background:#D0E6FF"
+|2013 <br /> ''[[2013 Robocup 2D Soccer Simulation World Cup|Details]]''
+|{{flagicon|Netherlands}} [[Eindhoven]]
+|'''{{flagicon|China|size=30px}}'''<br /> WrightEagle
+|'''2–0'''
+|{{flagicon|Japan|size=30px}}<br /> HELIOS
+|'''{{flagicon|China|size=30px}}'''<br /> YuShan
+|'''–'''
+|'''{{flagicon|Iran|size=30px}}'''<br /> Axiom
+|20
+|- 
+|2014 <br /> ''[[2014 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Brazil}} [[João Pessoa, Paraíba|João Pessoa]]
+|'''{{flagicon|China|size=30px}}'''<br /> WrightEagle
+|'''3–2'''<br />
+|'''{{flagicon|AUS|size=30px}}'''<br /> Gliders
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|'''2-1'''
+|{{flagicon|Japan|size=30px}}<br /> HELIOS
+|15
+|- style="background:#D0E6FF"
+|2015 <br /> ''[[2015 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|China}} [[Hefei]]
+|'''{{flagicon|China|size=30px}}'''<br /> WrightEagle
+|'''4–0'''<br />
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|{{flagicon|AUS|size=30px}}<br /> Gliders
+|'''–'''
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|19
+|- 
+|2016 <br /> ''[[2016 Robocup 2D Soccer Simulation League|Details]]''
+|{{flagicon|Germany}} [[Leipzig]]
+|'''{{flagicon|AUS|size=30px}}'''<br /> Gliders
+|'''2–1'''<br />
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|{{flagicon|Japan|size=30px}}<br /> Rione
+|'''–'''
+|{{flagicon|China|size=30px}}<br /> CSU
+|18
+|- style="background:#D0E6FF"
+|2017  <br /> ''[[2017 Robocup 2D Soccer Simulation League|Details]]''
+|'''{{flagicon|Japan|size=30px}}''' Nagoya
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''2–0'''<br />
+|'''{{flagicon|Germany|size=30px}}'''<br /> FRA-United
+|'''{{flagicon|Romania|size=30px}}'''<br /> Oxsy
+|'''0-0(2-1)'''<br />
+|'''{{flagicon|Iran|size=30px}}'''<br /> Cyrus
+|16
+|-
+|2018 <br /> ''[[2018 Robocup 2D Soccer Simulation League|Details]]''
+|'''{{flagicon|Canada|size=30px}}''' Montreal
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''1–0'''
+|'''{{flagicon|Iran|size=30px}}'''<br /> Cyrus
+|{{flagicon|China|size=30px}}<br /> MT
+|'''2-0'''
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|13
+|- style="background:#D0E6FF"
+|2019
+''[https://docs.google.com/document/d/1BNe1-sV_5-AZvmM9SAc4TQwgX4_jbwIenl0QnEGUOyY/edit?usp=sharing Details]''
+|{{flagicon|Australia}} Sydney
+|{{flagicon|Australia|size=30px}}<br /> Fractals
+|'''1–0'''
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''{{flagicon|Iran|size=30px}}'''<br /> Cyrus
+|'''3-1'''
+|'''{{flagicon|China|size=30px}}'''<br /> YuShan
+|15
+|- 
+|2021
+''[https://docs.google.com/document/d/18FbbsghP-4K5P_G2hUpANdibdUzqepqLAmdL2jZ_FMM/edit?usp=sharing Details]''
+|'''[[File:{{Ambox globe}}|28px]]''' Online WorldWide
+|'''{{flagicon|Canada|size=30px}}'''<br /> Cyrus
+|'''1–0'''
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''{{flagicon|China|size=30px}}'''<br /> YuShan
+|'''2-1'''
+|'''{{flagicon|China|size=30px}}'''<br /> HfutEngine
+|16
+|- style="background:#D0E6FF"
+|2022 
+''[https://docs.google.com/document/d/1mP4SHTXTgdkruqdR7llE3jNgcOpjlB1-N-zHoGmsx0I/edit?usp=sharing Details]''
+|'''{{flagicon|Thailand|size=30px}}''' Bangkok
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''1–0'''
+|'''{{flagicon|Canada|size=30px}}'''<br /> Cyrus
+|{{flagicon|China|size=30px}}<br /> YuShan
+|'''7-0'''
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|12
+|- style="background:#D0E6FF"
+|2023 
+''[https://docs.google.com/document/d/1cTkWiUoDbj9lIQBSaObfzY2TfyoFIf4I0ViokpEC0NU/edit?usp=sharing Details]''
+|'''{{flagicon|France}}''' Bordeaux
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''1–0'''
+|'''{{flagicon|Canada|size=30px}}'''<br /> Cyrus
+|{{flagicon|China|size=30px}}<br /> YuShan
+|'''5-3'''
+|{{flagicon|Romania|size=30px}}<br /> Oxsy
+|14
+|- style="background:#D0E6FF"
+|2024 
+''[https://docs.google.com/document/d/1LZI8iDtDIxBufzyQpeKdrYMLOe_qbWMZ3VlWmxIGV-Y/edit?usp=sharing Details]''
+|'''{{flagicon|Netherlands}}''' Eindhoven
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''2–2(4-3)'''
+|'''{{flagicon|Canada|size=30px}}'''<br /> Cyrus
+|{{flagicon|China|size=30px}}<br /> YuShan
+|'''1-0'''
+|{{flagicon|Germany|size=30px}}<br /> FRA-United
+|10
+|- style="background:#D0E6FF"
+|2025 
+''[https://docs.google.com/document/d/1AoW2-1BtQmArtJRWDX3IMYe5ZH-CHN_gt5mXX7CvGn0/edit?usp=sharing Details]''
+|'''{{flagicon|Brazil}}''' Salvador
+|'''{{flagicon|Japan|size=30px}}'''<br /> HELIOS
+|'''2–0'''
+|{{flagicon|China|size=30px}}<br /> YuShan
+|{{flagicon|China|size=30px}}<br /> YuShan
+|6-2
+|'''{{flagicon|Brazil}}''' 
+RobôCIn
+|9
+|- style="background:#D0E6FF"
+|}
+
+===Teams reaching the top four===
+{| class="wikitable sortable"
+|-
+! Team !! Titles !! Runners-up !! Third place !! Fourth place
+|-
+| style="background:#fff68f" |{{flagicon|Japan}} HELIOS
+| style="background:#fff68f" |8 (2010, 2012, 2017, 2018, 2022, 2023, 2024, 2025)
+|6 (2009, 2011, 2013, 2015, 2019, 2021)
+|2 (2007, 2008)
+|1 (2014)
+|-
+|style="background:#fff68f"|{{flagicon|China}} WrightEagle
+|style="background:#fff68f"|6 (2006, 2009, 2011, 2013, 2014, 2015)
+|5 (2005, 2007, 2008, 2010, 2012)
+|
+|
+|-
+|style="background:#fff68f"|{{flagicon|GER}} Brainstormers
+|style="background:#fff68f"|3 (2005, 2007, 2008)
+|4 (2000, 2001, 2004, 2006)
+|2 (2002, 2003)
+|1 (2009)
+|-
+|style="background:#fff68f"|{{flagicon|China}} TsinghuAeolus
+|style="background:#fff68f"|2 (2001, 2002)
+|1 (2003)
+|
+|1 (2004)
+|-
+|style="background:#fff68f"|{{flagicon|USA}} CMUnited
+|style="background:#fff68f"|2 (1998, 1999)
+|
+|
+|2 (1997, 2000)
+|-
+|style="background:#fff68f"|{{flagicon|Canada}} Cyrus
+|style="background:#fff68f"|1 (2021)
+| 3 (2022, 2023, 2024)
+|
+|
+|-
+|style="background:#fff68f"|{{flagicon|Germany}}  AT-Humboldt
+|style="background:#fff68f"|1 (1997)
+|1 (1998)
+|
+|1 (2006)
+|-
+|style="background:#fff68f"|{{flagicon|Portugal}} FCPortugal
+|style="background:#fff68f"|1 (2000)
+|
+|1 (2001)
+|1 (2002)
+|-
+|style="background:#fff68f"|{{flagicon|Netherlands}} Uva Trilearn
+|style="background:#fff68f"|1 (2003)
+|
+|
+|1 (2001)
+|-
+|style="background:#fff68f"|{{flagicon|Russia}} STEP
+|style="background:#fff68f"|1 (2004)
+|
+|
+|1 (2005)
+|-
+|style="background:#fff68f"|{{flagicon|AUS}} Gliders
+|style="background:#fff68f"|1 (2016)
+|1 (2014)
+|1 (2015)
+|1 (2012)
+|-
+|style="background:#fff68f"|{{flagicon|Australia}} Fractals
+|style="background:#fff68f"|1 (2019)
+|
+|
+|
+|-
+|{{flagicon|Iran}} Cyrus
+|
+|1 (2018)
+|1 (2019)
+|1 (2017)
+|-
+|{{flagicon|China}} Everest
+|
+|1 (2002)
+|
+|1 (2003)
+|-
+|{{flagicon|Germany}}  FRA-United
+|
+|1 (2017)
+|1 (2025)
+|1 (2024)
+|-
+|{{flagicon|China}} YuShan
+|
+|1 (2025)
+|5 (2013, 2021, 2022, 2023, 2024)
+|1 (2019)
+|-
+|{{flagicon|Romania}} Oxsy
+|
+|
+|4 (2009, 2010, 2014, 2017)
+|4 (2011, 2015, 2018, 2022)
+|-
+|{{flagicon|Iran}} MarliK
+|
+|
+|2 (2011, 2012)
+|
+|-
+|{{flagicon|USA}} ISIS
+|
+|
+|1 (1997)
+|1 (1998)
+|-
+|{{flagicon|China}} MT
+|
+|
+|1 (2018)
+|
+|-
+|{{flagicon|Japan}} Ri-one
+|
+|
+|1 (2006)
+|
+|-
+|{{flagicon|Japan}} TokyoTechSFC
+|
+|
+|1 (2005)
+|
+|-
+|{{flagicon|Iran}} Mersad
+|
+|
+|1 (2004)
+|
+|-
+|{{flagicon|USA}} ATT-CMUnited
+|
+|
+|1 (2000)
+|
+|-
+|{{flagicon|UK}} Essex Wizards
+|
+|
+|1 (1999)
+|
+|-
+|{{flagicon|Netherlands}} Windmill Wanderers
+|
+|
+|1 (1998)
+|
+|-
+|{{flagicon|China}} HfutEngine
+|
+|
+|
+|1 (2021)
+|-
+|{{flagicon|Iran}} Axiom
+|
+|
+|
+|1 (2013)
+|-
+|{{flagicon|Iran}} ESKILAS
+|
+|
+|
+|1 (2010)
+|-
+|{{flagicon|Japan}} OPU_hana_2D
+|
+|
+|
+|1 (2007)
+|-
+|{{flagicon|Japan}} 11 Monkeys
+|
+|
+|
+|1 (1999)
+|-
+|{{flagicon|Brazil}} RobôCIn
+|
+|
+|
+|1 (2025)
+|}
+
+==Titles per country==
+
+{| class="wikitable sortable"
+|-
+!bgcolor=#11ACD32|Country
+!bgcolor=#11ACD32|Titles
+!bgcolor=#11ACD32|Runners-up
+|---- bgcolor=#f5f5dc
+|{{flagicon|China|size=20px}} China
+|8
+|7
+|---- bgcolor=#f5f5dc
+|{{flagicon|Japan|size=20px}} Japan
+|8
+|6
+|---- bgcolor=#f5f5dc
+|{{flagicon|GER|size=20px}} Germany
+|4
+|7
+|---- bgcolor=#f5f5dc
+|{{flagicon|Australia|size=20px}} Australia
+|2
+|1
+|---- bgcolor=#f5f5dc
+|{{flagicon|USA|size=20px}} United States
+|2
+|0
+|---- bgcolor=#f5f5dc
+|{{flagicon|Canada|size=20px}} Canada
+|1
+|1
+|---- bgcolor=#f5f5dc
+|{{flagicon|Netherlands|size=20px}} Netherlands
+|1
+|0
+|---- bgcolor=#f5f5dc
+|{{flagicon|Russia|size=20px}} Russia
+|1
+|0
+|---- bgcolor=#f5f5dc
+|{{flagicon|Portugal|size=20px}} Portugal
+|1
+|0
+|---- bgcolor=#f5f5dc
+|{{flagicon|Iran|size=20px}} [[Iran]]
+|0
+|1
+|}
+
+==Teams==
+{| class="wikitable sortable"
+|-
+!Country<br>
+!Team(s)<br>
+!University/Institute/School<br>
+|-
+|{{flagu|Australia}}
+|Gliders<br>Receptivity<br>Fractals
+|align="center"|CSIRO Computational Informatics<br><br><br>
+|-
+|{{flag|Brazil}}
+| Asimov2D<br>GPR2D<br>ITAndroids<br>UFSJ2D<br>Warthog2D<br>Expertinos<br>Robotbulls<br>PMec-Allejos<br>RobôCIn
+|align="center"|Federal Institute of Espírito Santo<br>Parana Federal Technological University<br>Aeronautics Technological Institute<br>Federal University of São João del-Rei<br>University of São Paulo<br>Federal University of Itajubá<br>National Institute of Telecommunications<br> Federal University of Goiás<br>Federal University of Pernambuco
+|-
+|{{flagu|Canada}}
+|Cyrus
+|align="center"|Dalhousie University
+|-
+|{{flagu|China}}
+|AUA2D<br>Apollo2D<br>Everest<br>HfutEngine<br>TsinghuAeolus<br>MT<br>WrightEagle<br>YuShan<br>GDUT_TiJi<br>Alice2D
+|align="center"|Anhui University of Architecture<br><br>Beijing Institute of Technology<br>Nanjing University of Posts and Telecommunications<br>Tsinghua University<br>Hefei University<br>University of Science and Technology of China<br>Anhui University of Technology<br>Guangdong University of Technology<br>Hefei Normal University
+|-
+|{{flagu|Germany}}
+|FRA-United
+|align="center"|Frankfurt University of Applied Sciences 
+|-
+|{{flagu|India}}
+|InfoGraphics
+|align="center"|Indian Institute of Technology, Kharagpur 
+|-
+|{{flag|Iran}}
+|Cyrus<br>Tehran2D<br>MasterPiece<br>051<br>Armik<br>AUTParsian<br>Axiom<br>Shiraz<br>HERMES<br>Nexus2D<br>Unique<br>Riton<br>Artemis<br>Soccereus<br>AbouAliSina<br>ESKILAS<br>LegenDary<br>MarliK<br>NADCO-2D<br>Genius<br>Razi<br>Persepolis<br>The 8<br>RoboSampad<br>Hades2D
+|align="center"|Atomic Energy High School<br>Atomic Energy High School<br><br><br>Amirkabir University of Technology (Tehran Polytechnic)<br>Iran University of Science and Technology (IUST)<br><br>Shiraz University Of Technology<br>Allame Helli1 high school<br>Mashhad University<br><br><br>Allame Helli High School<br><br>AbouAliSina HighSchool<br>Islamic Azad University of Mashhad<br>University of Guilan, Shahid Beheshti University<br>University Of Guilan, UGM-LaB<br>Islamic Azad University, NADCO Educational Robotics Corporation<br>Ghazal High School<br><br><br>Shahid Beheshti Highschool of Ardabil<br><br>
+|-
+|{{flagu|Japan}}
+|HELIOS<br>RaiC<br>Ri-one
+|align="center"|Fukuoka University, AIST, Osaka Prefecture University<br>Fukui National College of Technology<br>Ritsumeikan University
+|-
+|{{flag|Netherlands}}
+|Windmill Wanderers<br>UvA Trilearn
+|align="center"|Universiteit van Amsterdam
+|-
+|{{flag|Portugal}}
+|FCPortugal
+|align="center"|Aveiro University, Porto University
+|-
+|{{ROU}}
+|Oxsy
+|align="center"|Compa-IT 
+|-
+|}
+
+==See also==
+* [[RoboCup]]
+* [[RoboCup Simulation League]]
+* [[RoboCup 3D Soccer Simulation League]]
+
+== References ==
+{{reflist}}
+
+==External links==
+* [https://ssim.robocup.org/ RoboCup Soccer Simulation League]
+* [https://rcsoccersim.github.io/ The RoboCup Soccer Simulator]
+* [https://web.archive.org/web/20140425091933/http://sourceforge.net/apps/mediawiki/sserver/index.php?title=Main_Page RoboCup Soccer Simulator Wiki]
+* [https://sourceforge.net/projects/team-assistant/ Team Assistant for 3D Visualisation]
+* [http://archive.robocup.info/Soccer/Simulation/2D/ RoboCup Historical Data Repository (Log Files, Team Binaries...)]
+* [https://wrighteagle2d.github.io/ The WrightEagle Team]
+* [http://rctools.osdn.jp/pukiwiki/ The Helios Team]
+* [http://www.oxsy.ro/blog/ The Oxsy Team]
+* [http://ml.informatik.uni-freiburg.de/research/bs2d The Brainstormers Team]
+* [https://www.cs.cmu.edu/~pstone/RoboCup/CMUnited-sim.html The CMUnited Team]
+* [http://www.oliverobst.eu/research/robocup/gliders/ The Gliders Team]
+* [https://github.com/drdeng/alice  The Alice Team]
+
+{{RoboCup Leagues}}
+{{Robot Soccer Competitions}}
+
+[[Category:RoboCup]]
+[[Category:Robot soccer competitions]]

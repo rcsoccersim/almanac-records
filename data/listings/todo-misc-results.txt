@@ -1,0 +1,18 @@
+/TODO/Soccer/Simulation/2D/misc/results/ChinaOpens/2011/results.html
+/TODO/Soccer/Simulation/2D/misc/results/ChinaOpens/2011/style.css
+/TODO/Soccer/Simulation/2D/misc/results/ChinaOpens/2012/overview.html
+/TODO/Soccer/Simulation/2D/misc/results/ChinaOpens/2012/qualification.html
+/TODO/Soccer/Simulation/2D/misc/results/ChinaOpens/2012/register.html
+/TODO/Soccer/Simulation/2D/misc/results/ChinaOpens/2012/results.html
+/TODO/Soccer/Simulation/2D/misc/results/ChinaOpens/2012/style.css
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Major/GroupA.html
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Major/GroupB.html
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Major/GroupC1.html
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Major/GroupC2.html
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Major/Soccer2D Board.pdf
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Starter/GroupA.html
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Starter/GroupB.html
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Starter/MainRound.html
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Starter/QualificationRound.html.gz
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Starter/Soccer2D-Starter Board.pdf
+/TODO/Soccer/Simulation/2D/misc/results/RCAP/2018/Summary of RoboCup Asia Pacific 2018 - Soccer Simulation 2D League.pdf

@@ -1,0 +1,358 @@
+{{more footnotes needed|date=September 2014}}
+
+{{Use dmy dates|date=January 2024}}
+{{Infobox international football competition
+| tourney_name   = [[RoboCup 2D Soccer Simulation League]]
+| year           = 1997
+| other_titles   = RoboCup-97
+| image          = 
+| size           = 175px
+| caption        = 1997 Robocup official logo
+| city           = {{flagicon|JPN}} Nagoya
+| dates          = 23–29 August
+| num_teams      = 29
+| champion_other = {{flagicon|GER}} AT_Humboldt
+| count          = 1
+| second_other   = {{flagicon|Japan}} Andhill
+| third_other    = {{flagicon|USA}} ISIS
+| fourth_other   = {{flagicon|USA}} CMUnited
+| matches        = 52
+| goals          = 1116
+| nextseason     = [[1998 Robocup 2D Soccer Simulation League|1998]]
+}}
+
+The '''1997 [[RoboCup 2D Soccer Simulation League]]''' was the first RoboCup competition promoted in conjunction with [[International Joint Conference on Artificial Intelligence]] held in [[Nagoya]], Japan, from 23 to 29 August 1997.
+
+This event was supported by important sponsors and organizations such as [[Namco]], [[Sun Microsystems]], ElectroTechnical Laboratory, Softopia Japan, International Academy of Media Arts and Sciences, Japanese Society for Artificial Intelligence, Robotics Society of Japan, IEEE R&A Society, Nihon Silicon Graphics-Cray Inc., Fujita Corporation, Net-One Systems, SOUM Corp.
+
+It was also supported by Chubu Bureau of Ministry of International Trade and Industry, [[Aichi]] Prefectural Government, and City of Nagoya.
+
+==Format==
+
+Initially, the first stage was disputed by 29 teams divided by five groups of four and three groups of three. The classification was the same used by [[FIFA]] in the [[FIFA World Cup]] format of the last two decades, where each group engaged in a [[round-robin tournament]] within itself. The two highest ranked teams in each group advanced to the knockout stage. Teams were awarded three points for a win and one for a draw.
+
+In the [[knockout stage]] there were four rounds (round of 16, quarter-finals, semi-finals, and the final), with each eliminating the losers. The two semi-final losers competed in a third place play-off. For any match in the knockout stage, a draw after 6000 cycles was followed by more 6000 cycles to determine a winner. If the teams were still tied, a [[penalty shoot-out]] was held to determine a winner.
+
+==Round stage==
+
+===Group A===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group A
+|res_col_header=Q
+|show_positions=n
+
+|team1=MEL|name_MEL={{flagicon|USA}} FC Mellon
+|team2=KI |name_KI ={{flagicon|JPN}} Kinki Ichimura
+|team3=LAI|name_LAI={{flagicon|ESP}} LAI
+|team4=RMK|name_RMK={{flagicon|AUS}} RM Knights
+|win_MEL=3|draw_MEL=0|loss_MEL=0|gf_MEL=31|ga_MEL=6
+|win_KI =2|draw_KI =0|loss_KI =1|gf_KI =25|ga_KI =6
+|win_LAI=1|draw_LAI=0|loss_LAI=2|gf_LAI=11|ga_LAI=17
+|win_RMK=0|draw_RMK=0|loss_RMK=3|gf_RMK=2|ga_RMK=17
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group B===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group B
+|res_col_header=Q
+|show_positions=n
+
+|team1=CMU|name_CMU={{flagicon|USA}} CMUnited
+|team2=RIE|name_RIE={{flagicon|Finland}} Riekki
+|team3=HCH|name_HCH={{flagicon|AUS}} The Headless Chicken
+|team4=NST|name_NST={{flagicon|JPN}} NIT-Stones
+|win_CMU=3|draw_CMU=0|loss_CMU=0|gf_CMU=37|ga_CMU=3
+|win_RIE=2|draw_RIE=0|loss_RIE=1|gf_RIE=11|ga_RIE=4
+|win_HCH=1|draw_HCH=0|loss_HCH=2|gf_HCH=8|ga_HCH=15
+|win_NST=0|draw_NST=0|loss_NST=3|gf_NST=1|ga_NST=35
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group C===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group C
+|res_col_header=Q
+|show_positions=n
+
+|team1=OHT|name_OHT={{flagicon|JPN}} Ohta
+|team2=PRO|name_PRO={{flagicon|JPN}} Project MAGI
+|team3=MRO|name_MRO={{flagicon|France}} MicRob
+|team4=BAL|name_BAL={{flagicon|USA}} Balch
+|win_OHT=3|draw_OHT=0|loss_OHT=0|gf_OHT=49|ga_OHT=8
+|win_PRO=2|draw_PRO=0|loss_PRO=1|gf_PRO=21|ga_PRO=29
+|win_MRO=1|draw_MRO=0|loss_MRO=2|gf_MRO=21|ga_MRO=24
+|win_BAL=0|draw_BAL=0|loss_BAL=3|gf_BAL=3|ga_BAL=33
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group D===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group D
+|res_col_header=Q
+|show_positions=n
+
+|team1=ATH|name_ATH={{flagicon|GER}} At_Humboldt
+|team2=AHI|name_AHI={{flagicon|JPN}} AndHill
+|team3=KAS|name_KAS={{flagicon|JPN}} Kasugabito
+|team4=TSI|name_TSI={{flagicon|USA}} Team Sicily
+|win_ATH=3|draw_ATH=0|loss_ATH=0|gf_ATH=55|ga_ATH=4
+|win_AHI=2|draw_AHI=0|loss_AHI=1|gf_AHI=50|ga_AHI=7
+|win_KAS=1|draw_KAS=0|loss_KAS=2|gf_KAS=4|ga_KAS=47
+|win_TSI=0|draw_TSI=0|loss_TSI=3|gf_TSI=1|ga_TSI=52
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group E===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group E
+|res_col_header=Q
+|show_positions=n
+
+|team1=PAG|name_PAG={{flagicon|ITA}} Pagello
+|team2=HAA|name_HAA={{flagicon|JPN}} HAARLEM
+|team3=ORI|name_ORI={{flagicon|JPN}} Orient
+|win_PAG=2|draw_PAG=0|loss_PAG=0|gf_PAG=11|ga_PAG=3
+|win_HAA=1|draw_HAA=0|loss_HAA=1|gf_HAA=6|ga_HAA=9
+|win_ORI=0|draw_ORI=0|loss_ORI=2|gf_ORI=3|ga_ORI=8
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group F===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group F
+|res_col_header=Q
+|show_positions=n
+
+|team1=OGA|name_OGA={{flagicon|JPN}} Ogalets
+|team2=LUK|name_LUK={{flagicon|USA}} Luke
+|team3=UBC|name_UBC={{flagicon|Canada}} UBC Dynamo
+|team4=TUT|name_TUT={{flagicon|JPN}} TUT
+|win_OGA=3|draw_OGA=0|loss_OGA=0|gf_OGA=31|ga_OGA=2
+|win_LUK=2|draw_LUK=0|loss_LUK=1|gf_LUK=23|ga_LUK=8
+|win_UBC=1|draw_UBC=0|loss_UBC=2|gf_UBC=12|ga_UBC=12
+|win_TUT=0|draw_TUT=0|loss_TUT=3|gf_TUT=0|ga_TUT=44
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R|result4=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group G===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group G
+|res_col_header=Q
+|show_positions=n
+
+|team1=KK |name_KK ={{flagicon|JPN}} Kinki Kosue
+|team2=CHA|name_CHA={{flagicon|Sweden}} Charlmers
+|team3=GAM|name_GAM={{flagicon|JPN}} GAMMA
+|win_KK =2|draw_KK =0|loss_KK =0|gf_KK =26|ga_KK =2
+|win_CHA=1|draw_CHA=0|loss_CHA=1|gf_CHA=11|ga_CHA=10
+|win_GAM=0|draw_GAM=0|loss_GAM=2|gf_GAM=0|ga_GAM=25
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R
+|update=complete|source=
+}}</onlyinclude>
+
+===Group H===
+
+<onlyinclude>{{#invoke:sports table|main|style=WDL
+|section=Group H
+|res_col_header=Q
+|show_positions=n
+
+|team1=ISI|name_ISI={{flagicon|USA}} ISIS
+|team2=TGC|name_TGC={{flagicon|JPN}} Team-GC
+|team3=I&W|name_I&W={{flagicon|JPN}} Inoe&Wilkin
+|win_ISI=2|draw_ISI=0|loss_ISI=0|gf_ISI=27|ga_ISI=0
+|win_TGC=1|draw_TGC=0|loss_TGC=1|gf_TGC=4|ga_TGC=17
+|win_I&W=0|draw_I&W=0|loss_I&W=2|gf_I&W=0|ga_I&W=14
+
+|col_A=#ccffcc|text_A=
+|result1=A|result2=A
+|col_R=#ffcccc|text_R=
+|result3=R
+|update=complete|source=
+}}</onlyinclude>
+
+== Knockout stage ==
+
+{{Round16
+<!-- Date-Place/Team 1/Score 1/Team 2/Score 2 -->
+<!-- round of 16  -->
+||{{flagicon|USA}} CMUnited|24|{{flagicon|JPN}} Team-GC|0
+||{{flagicon|USA}} FC Mellon|12|{{flagicon|Sweden}} Charlmers|1
+||{{flagicon|JPN}} Ohta|16|{{flagicon|USA}} Luke|4
+||{{flagicon|GER}} AT_Humboldt|7|{{flagicon|JPN}} HAARLEM|0
+||{{flagicon|ITA}} Pagello|0|{{flagicon|JPN}} Andhill|5
+||{{flagicon|JPN}} Ogalets|3|{{flagicon|JPN}} Project MAGI|4
+||{{flagicon|JPN}} Kinki Kosue |7|{{flagicon|Finland}} Riekki|0
+||{{flagicon|USA}} ISIS|6|{{flagicon|JPN}} Kinki Ichimura|3
+<!-- quarter finals  -->
+||{{flagicon|USA}} CMUnited|6|{{flagicon|USA}} FC Mellon|0
+||{{flagicon|JPN}} Ohta|7|{{flagicon|GER}} AT_Humboldt|14
+||{{flagicon|JPN}} Andhill|17|{{flagicon|JPN}} Project MAGI|3
+||{{flagicon|JPN}} Kinki Kosue|1|{{flagicon|USA}} ISIS|2
+<!-- semi finals -->
+||{{flagicon|USA}} CMUnited|0|{{flagicon|GER}} AT_Humboldt|6
+||{{flagicon|USA}} ISIS|0|{{flagicon|JPN}} Andhill|14
+<!-- final -->
+||{{flagicon|GER}} AT_Humboldt|11|{{flagicon|JPN}} Andhill|2
+<!-- consol=name -->
+||{{flagicon|USA}} ISIS|2|{{flagicon|USA}} CMUnited|1
+}}
+
+===Final standings===
+
+{{#invoke:sports table|main|style=WDL
+|res_col_header=Q
+|show_positions=n
+
+|team1=ATH|name_ATH={{flagicon|GER}} AT_Humboldt
+|team2=AND|name_AND={{flagicon|JPN}} Andhill
+|team3=ISI|name_ISI={{flagicon|USA}} ISIS
+|team4=CMU|name_CMU={{flagicon|USA}} CMUnited
+|team5=OHT|name_OHT={{flagicon|JPN}} Ohta
+|team6=MEL|name_MEL={{flagicon|USA}} FC Mellon
+|team7=KK |name_KK ={{flagicon|JPN}} Kinki Kosue
+|team8=PRO|name_PRO={{flagicon|JPN}} Project MAGI
+|team9=OGA|name_OGA={{flagicon|JPN}} Ogalets
+|team10=PAG|name_PAG={{flagicon|ITA}} Pagello
+|team11=KI |name_KI ={{flagicon|JPN}} Kinki Ichimura
+|team12=LUK|name_LUK={{flagicon|USA}} Luke
+|team13=RIE|name_RIE={{flagicon|FIN}} Riekki
+|team14=CHA|name_CHA={{flagicon|SWE}} Charlmers
+|team15=HAA|name_HAA={{flagicon|JPN}} HAARLEM
+|team16=TCG|name_TCG={{flagicon|JPN}} Team-CG
+|team17=UCB|name_UCB={{flagicon|CAN}} UCB Dynamo
+|team18=MRO|name_MRO={{flagicon|FRA}} MicRob
+|team19=LAI|name_LAI={{flagicon|ESP}} LAI
+|team20=HCH|name_HCH={{flagicon|AUS}} The Headless Chicken
+|team21=KAS|name_KAS={{flagicon|JPN}} Kasugabito
+|team22=ORI|name_ORI={{flagicon|JPN}} Orient
+|team23=I&W|name_I&W={{flagicon|JPN}} Inoe&Wilkin
+|team24=RMK|name_RMK={{flagicon|AUS}} RM Knights
+|team25=GAM|name_GAM={{flagicon|JPN}} GAMMA
+|team26=BAL|name_BAL={{flagicon|USA}} Balch
+|team27=NST|name_NST={{flagicon|JPN}} NIT-Stones
+|team28=TUT|name_TUT={{flagicon|JPN}} TUT
+|team29=TSI|name_TSI={{flagicon|USA}} Team Sicily
+|win_ATH=7|draw_ATH=0|loss_ATH=0|gf_ATH=93|ga_ATH=13
+|win_AND=5|draw_AND=0|loss_AND=2|gf_AND=88|ga_AND=22
+|win_ISI=5|draw_ISI=0|loss_ISI=1|gf_ISI=37|ga_ISI=19
+|win_CMU=6|draw_CMU=0|loss_CMU=1|gf_CMU=68|ga_CMU=11
+|win_OHT=4|draw_OHT=0|loss_OHT=1|gf_OHT=72|ga_OHT=26
+|win_MEL=4|draw_MEL=0|loss_MEL=1|gf_MEL=43|ga_MEL=13
+|win_KK =3|draw_KK =0|loss_KK =1|gf_KK =34|ga_KK =4
+|win_PRO=3|draw_PRO=0|loss_PRO=2|gf_PRO=28|ga_PRO=49
+|win_OGA=3|draw_OGA=0|loss_OGA=1|gf_OGA=34|ga_OGA=6
+|win_PAG=2|draw_PAG=0|loss_PAG=1|gf_PAG=11|ga_PAG=8
+|win_KI =2|draw_KI =0|loss_KI =2|gf_KI =28|ga_KI =12
+|win_LUK=2|draw_LUK=0|loss_LUK=2|gf_LUK=27|ga_LUK=24
+|win_RIE=2|draw_RIE=0|loss_RIE=2|gf_RIE=11|ga_RIE=11
+|win_CHA=1|draw_CHA=0|loss_CHA=2|gf_CHA=12|ga_CHA=22
+|win_HAA=1|draw_HAA=0|loss_HAA=2|gf_HAA=6|ga_HAA=16
+|win_TCG=1|draw_TCG=0|loss_TCG=2|gf_TCG=4|ga_TCG=41
+|win_UCB=1|draw_UCB=0|loss_UCB=2|gf_UCB=12|ga_UCB=12
+|win_MRO=1|draw_MRO=0|loss_MRO=2|gf_MRO=21|ga_MRO=24
+|win_LAI=1|draw_LAI=0|loss_LAI=2|gf_LAI=11|ga_LAI=17
+|win_HCH=1|draw_HCH=0|loss_HCH=2|gf_HCH=8|ga_HCH=15
+|win_KAS=1|draw_KAS=0|loss_KAS=2|gf_KAS=4|ga_KAS=47
+|win_ORI=0|draw_ORI=0|loss_ORI=2|gf_ORI=3|ga_ORI=8
+|win_I&W=0|draw_I&W=0|loss_I&W=2|gf_I&W=0|ga_I&W=14
+|win_RMK=0|draw_RMK=0|loss_RMK=3|gf_RMK=2|ga_RMK=17
+|win_GAM=0|draw_GAM=0|loss_GAM=2|gf_GAM=0|ga_GAM=25
+|win_BAL=0|draw_BAL=0|loss_BAL=3|gf_BAL=3|ga_BAL=33
+|win_NST=0|draw_NST=0|loss_NST=3|gf_NST=1|ga_NST=34
+|win_TUT=0|draw_TUT=0|loss_TUT=3|gf_TUT=0|ga_TUT=44
+|win_TSI=0|draw_TSI=0|loss_TSI=3|gf_TSI=1|ga_TSI=52
+
+|col_1ST=gold|text_1ST=
+|result1=1ST
+|col_2ND=silver|text_2ND=
+|result2=2ND
+|col_3RD=#A67D3D|text_3RD=
+|result3=3RD
+|col_4TH=beige|text_4TH=
+|result4=4TH
+|class_rules=1) points; 2) goal difference; 3) number of goals scored.
+|update=complete
+|source=
+}}
+{{end}}
+
+== Honours ==
+
+{| class="wikitable" style="margin: 0 auto; width: 220px;"
+|-
+!1997 Robocup 2D Soccer Simulation League
+|-
+!{{flagicon|GER|size=100px}}
+|-
+|align="center"|'''AT_Humboldt'''<br />'''Winner'''<br /><small>(1st title)</small>
+|}
+
+==See also==
+* [[RoboCup]]
+* [[RoboCup Simulation League]]
+* [[RoboCup 3D Soccer Simulation League]]
+
+==References==
+{{reflist}}
+* {{cite web|url=http://www.sonycsl.co.jp/person/kitano/RoboCup/RoboCup97.html|title=RoboCup-97|publisher=sonycsl.co.jp|accessdate=2014-09-12}}
+* {{cite web|url=http://people.dsv.su.se/~johank/RoboCup/manual/ver5.1release/browsable/browsablenode7.html|title=RoboCup-97|publisher=people.dsv.su.se|accessdate=2014-09-12|archive-url=https://web.archive.org/web/20160303231027/http://people.dsv.su.se/~johank/RoboCup/manual/ver5.1release/browsable/browsablenode7.html|archive-date=3 March 2016|url-status=dead|df=dmy-all}}
+* {{cite web|url=http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html |title=Results of RoboCup-97 Simulation League |accessdate=2014-09-12 |url-status=dead |archiveurl=https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html |archivedate=16 May 1998 }}
+* {{cite web|url=http://aaaipress.org/ojs/index.php/aimagazine/article/viewFile/1391/1291|title=aaaipress.org/ojs/index.php/aimagazine/article/viewFile/1391/1291|publisher=aaaipress.org|accessdate=2014-09-12}}{{dead link|date=December 2017}}
+* {{cite web|url=http://www.informatik.uni-trier.de/~ley/db/conf/robocup/robocup1997.html|title=dblp: RoboCup 1997|publisher=informatik.uni-trier.de|accessdate=2014-09-12}}
+* {{cite web|url=https://www.cs.cmu.edu/~robosoccer/sim/CMUnited97-sim.html|title=CMUnited RoboCup-97 Simulator Team Page|publisher=cs.cmu.edu|accessdate=2014-09-12}}
+* {{cite web|url=http://www.cs.utexas.edu/~pstone/Papers/99aij/node29.html|title=RoboCup-97|publisher=cs.utexas.edu|accessdate=2014-09-12}}
+
+==External links==
+* [https://web.archive.org/web/20140425091933/http://sourceforge.net/apps/mediawiki/sserver/index.php?title=Main_Page RoboCup Soccer Simulator Wiki]
+* [https://sourceforge.net/projects/team-assistant/ Team Assistant for 3D Visualisation]
+* [https://web.archive.org/web/20140309052634/http://www.socsim.robocup.org/files/ Official Data Repository (Log Files, Team Binaries...)]
+
+{{RoboCup Leagues}}
+{{Robot Soccer Competitions}}
+
+[[Category:RoboCup]]
+[[Category:Robot soccer competitions]]
+[[Category:1997 in robotics]]

@@ -1,0 +1,17 @@
+TUT-groove FCPortugal2000 0 5 (0 2)
+MRB Cyberoos2001 2 4 (2 3)
+UvA_Trilearn ATeam 4 0 (1 0)
+MRB FCPortugal2000 0 5 (0 2)
+ATeam Cyberoos2001 0 5 (short: 2999 cycles)
+Cyberoos2001 ATeam 0 0 (short: 2999 cycles)
+TUT-groove UvA_Trilearn 0 3 (0 1)
+FCPortugal2000 UvA_Trilearn 0 6 (0 5)
+Cyberoos2001 TUT-groove 3 0 (2 0)
+MRB ATeam 1 0
+FCPortugal2000 ATeam 4 0 (short: 2999 cycles)
+ATeam FCPortugal2000 0 5 (short: 2999 cycles)
+UvA_Trilearn Cyberoos2001 8 0 (3 0)
+TUT-groove MRB 0 3
+FCPortugal2000 Cyberoos2001 14 0 (8 0)
+UvA_Trilearn MRB 5 0 (2 0)
+ATeam TUT-groove 0 0 (short: 5999 cycles)

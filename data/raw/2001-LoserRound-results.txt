@@ -1,0 +1,6 @@
+YowAI2001 WrightEagle2001 0 2 (0 1)
+FCTripletta FCPortugal2000 0 4 (0 1)
+UvA_Trilearn FCPortugal2000 6 1 (4 0)
+Brainstormers01 WrightEagle2001 1 0 (0 0)
+UvA_Trilearn Brainstormers01 0 1
+FCPortugal2001 Brainstormers01 0 1 (0 0)

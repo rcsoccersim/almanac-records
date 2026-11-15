@@ -1,0 +1,8 @@
+DrWeb Anderlecht 1 2 (1 1)
+ATTUnited01 Anderlecht 11 0 (6 0)
+MRB DrWeb 4 0 (1 0)
+ATTUnited01 Zeng01 0 0 (short: 5999 cycles)
+MRB Anderlecht 4 0 (3 0)
+MRB ATTUnited01 0 2 (0 1)
+DrWeb Zeng01 0 4 (0 1)
+Anderlecht Zeng01 0 7 (0 3)

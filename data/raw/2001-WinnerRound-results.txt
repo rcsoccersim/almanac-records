@@ -1,0 +1,7 @@
+UvA_Trilearn WrightEagle2001 2 1 (1 0) (OT 1233 cycles)
+FCTripletta Tsinghuaeolus 0 5 (0 3)
+YowAI2001 FCPortugal2001 0 8 (0 4)
+FCPortugal2000 Brainstormers01 0 1 (0 0) (OT 424 cycles)
+UvA_Trilearn FCPortugal2001 1 4 (0 0)
+Tsinghuaeolus Brainstormers01 1 0
+Tsinghuaeolus FCPortugal2001 3 0 (1 0)

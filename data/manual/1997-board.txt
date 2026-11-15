@@ -1,0 +1,80 @@
+# RoboCup-97 simulation league, transcribed from the organisers' results page
+# https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
+# That page identifies group teams by entrant and affiliation (A1: Vicente Matellan, Universidad
+# Carlos III ...). Team names are those used by the English Wikipedia article for the same
+# entrants; "Waseda" has no team name in either source.
+# Knockout scores: the page's bracket, as tabulated in the Wikipedia article.
+#
+# Countries (from the affiliations on the results page):
+#   LAI = Spain; FC Mellon = United States; RM Knights = Australia; Kinki Ichimura = Japan
+#   Riekki = Finland; CMUnited = United States; The Headless Chicken = Australia; NIT-Stones = Japan
+#   MicRob = France; Balch = United States; Project MAGI = Japan; Ohta = Japan
+#   AT_Humboldt = Germany; Team Sicily = United States; Kasugabito = Japan; Andhill = Japan
+#   Pagello = Italy; HAARLEM = Japan; Orient = Japan
+#   UBC Dynamo = Canada; Luke = United States; Ogalets = Japan; TUT = Japan
+#   Chalmers = Sweden; GAMMA = Japan; Kinki Kosue = Japan
+#   ISIS = United States; Team-GC = Japan; Waseda = Japan
+
+Group A   LAI   FC Mellon   RM Knights   Kinki Ichimura
+LAI               1-9   10-0   0-8
+FC Mellon         9-1   16-0   6-5
+RM Knights        0-10  0-16   0-12
+Kinki Ichimura    8-0   5-6    12-0
+
+Group B   Riekki   CMUnited   The Headless Chicken   NIT-Stones
+Riekki                 3-4   1-0    7-0
+CMUnited               4-3   13-0   20-0
+The Headless Chicken   0-1   0-13   8-1
+NIT-Stones             0-7   0-20   1-8
+
+Group C   MicRob   Balch   Project MAGI   Ohta
+MicRob         7-1   7-9    7-14
+Balch          1-7   2-11   0-15
+Project MAGI   9-7   11-2   1-20
+Ohta           14-7  15-0   20-1
+
+Group D   AT_Humboldt   Team Sicily   Kasugabito   Andhill
+AT_Humboldt    25-0   23-0   7-4
+Team Sicily    0-25   1-4    0-23
+Kasugabito     0-23   4-1    0-23
+Andhill        4-7    23-0   23-0
+
+Group E   Pagello   HAARLEM   Orient
+Pagello   7-2   4-1
+HAARLEM   2-7   4-2
+Orient    1-4   2-4
+
+Group F   UBC Dynamo   Luke   Ogalets   TUT
+UBC Dynamo   2-5   1-7    9-0
+Luke         5-2   1-6    17-0
+Ogalets      7-1   6-1    18-0
+TUT          0-9   0-17   0-18
+
+Group G   Chalmers   GAMMA   Kinki Kosue
+Chalmers      9-0    2-10
+GAMMA         0-9    0-16
+Kinki Kosue   10-2   16-0
+
+Group H   ISIS   Team-GC   Waseda
+ISIS      17-0   10-0
+Team-GC   0-17   4-0
+Waseda    0-10   0-4
+
+Rank   Defender   score   Challenger
+Round of 16      CMUnited      24-0   Team-GC
+Round of 16      FC Mellon     12-1   Chalmers
+Round of 16      Ohta          16-4   Luke
+Round of 16      AT_Humboldt   7-0    HAARLEM
+Round of 16      Pagello       0-5    Andhill
+Round of 16      Ogalets       3-4    Project MAGI
+Round of 16      Kinki Kosue   7-0    Riekki
+Round of 16      ISIS          6-3    Kinki Ichimura
+Quarter-finals   CMUnited      6-0    FC Mellon
+Quarter-finals   Ohta          7-14   AT_Humboldt
+Quarter-finals   Andhill       17-3   Project MAGI
+Quarter-finals   Kinki Kosue   1-2    ISIS
+Semi-finals      CMUnited      0-6    AT_Humboldt
+Semi-finals      ISIS          0-14   Andhill
+Third place      ISIS          2-1    CMUnited
+Final            AT_Humboldt   11-2   Andhill
+Final standings

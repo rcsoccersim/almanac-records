@@ -1,0 +1,5 @@
+project-description.md
+.obsidian/
+# source PDFs are large; their text extracts (data/raw/rcss-*-board.txt) are versioned
+data/raw/*.pdf
+__pycache__/
