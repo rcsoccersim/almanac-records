@@ -31,6 +31,12 @@ Results are read from the scores in the archived log file names. The final round
 | 2 | ![Romania](flags/ro.png) Oxsy | 2 | 1 | 0 | 1 | 10 | 7 | +3 | 3 |
 | 3 | ![Iran](flags/ir.png) Hades2D | 2 | 0 | 0 | 2 | 2 | 14 | -12 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![Romania](flags/ro.png) Oxsy | 0–5 | ![Canada](flags/ca.png) **CYRUS** |
+| 13 July | ![Iran](flags/ir.png) Hades2D | 2–10 | ![Romania](flags/ro.png) **Oxsy** |
+| 13 July | ![Iran](flags/ir.png) Hades2D | 0–4 | ![Canada](flags/ca.png) **CYRUS** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -38,6 +44,12 @@ Results are read from the scores in the archived log file names. The final round
 | 1 | ![China](flags/cn.png) Hfutengine2022 | 2 | 2 | 0 | 0 | 6 | 3 | +3 | 6 |
 | 2 | ![China](flags/cn.png) MT2022 | 2 | 0 | 1 | 1 | 3 | 4 | -1 | 1 |
 | 3 | ![Brazil](flags/br.png) ITAndroids | 2 | 0 | 1 | 1 | 2 | 4 | -2 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![Brazil](flags/br.png) ITAndroids | 1–3 | ![China](flags/cn.png) **Hfutengine2022** |
+| 13 July | ![China](flags/cn.png) MT2022 | 1–1 | ![Brazil](flags/br.png) ITAndroids |
+| 13 July | ![China](flags/cn.png) MT2022 | 2–3 | ![China](flags/cn.png) **Hfutengine2022** |
 
 ### Group C
 
@@ -47,6 +59,12 @@ Results are read from the scores in the archived log file names. The final round
 | 2 | ![Germany](flags/de.png) FRA-UNIted | 2 | 1 | 1 | 0 | 3 | 1 | +2 | 4 |
 | 3 | ![Brazil](flags/br.png) RoboCIn | 2 | 0 | 0 | 2 | 0 | 5 | -5 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![Brazil](flags/br.png) RoboCIn | 0–3 | ![China](flags/cn.png) **YuShan2022** |
+| 13 July | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![Brazil](flags/br.png) RoboCIn |
+| 13 July | ![Germany](flags/de.png) FRA-UNIted | 1–1 | ![China](flags/cn.png) YuShan2022 |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -54,6 +72,12 @@ Results are read from the scores in the archived log file names. The final round
 | 1 | ![Japan](flags/jp.png) HELIOS2022 | 2 | 2 | 0 | 0 | 12 | 1 | +11 | 6 |
 | 2 | ![Iran](flags/ir.png) Tehran2D | 2 | 0 | 1 | 1 | 2 | 3 | -1 | 1 |
 | 3 | ![China](flags/cn.png) Alice2D | 2 | 0 | 1 | 1 | 1 | 11 | -10 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![Japan](flags/jp.png) **HELIOS2022** | 10–0 | ![China](flags/cn.png) Alice2D |
+| 13 July | ![Iran](flags/ir.png) Tehran2D | 1–2 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 13 July | ![Iran](flags/ir.png) Tehran2D | 1–1 | ![China](flags/cn.png) Alice2D |
 
 ## Round 1
 
@@ -68,6 +92,24 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | ![Brazil](flags/br.png) RoboCIn | 5 | 1 | 0 | 4 | 3 | 11 | -8 | 3 |
 | 6 | ![Iran](flags/ir.png) Hades2D | 5 | 0 | 0 | 5 | 4 | 16 | -12 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![China](flags/cn.png) Hfutengine2022 | 0–1 | ![Canada](flags/ca.png) **CYRUS** |
+| 13 July | ![Germany](flags/de.png) FRA-UNIted | 1–1 | ![China](flags/cn.png) Hfutengine2022 |
+| 13 July | ![Iran](flags/ir.png) Tehran2D | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 13 July | ![Iran](flags/ir.png) Hades2D | 1–4 | ![Iran](flags/ir.png) **Tehran2D** |
+| 13 July | ![Brazil](flags/br.png) **RoboCIn** | 3–1 | ![Iran](flags/ir.png) Hades2D |
+| 13 July | ![Germany](flags/de.png) **FRA-UNIted** | 3–2 | ![Canada](flags/ca.png) CYRUS |
+| 13 July | ![Iran](flags/ir.png) Tehran2D | 1–1 | ![China](flags/cn.png) Hfutengine2022 |
+| 13 July | ![Iran](flags/ir.png) Hades2D | 2–5 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 13 July | ![Brazil](flags/br.png) RoboCIn | 0–2 | ![Iran](flags/ir.png) **Tehran2D** |
+| 13 July | ![Iran](flags/ir.png) Tehran2D | 0–5 | ![Canada](flags/ca.png) **CYRUS** |
+| 13 July | ![Iran](flags/ir.png) Hades2D | 0–2 | ![China](flags/cn.png) **Hfutengine2022** |
+| 13 July | ![Brazil](flags/br.png) RoboCIn | 0–3 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 13 July | ![Iran](flags/ir.png) Hades2D | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 13 July | ![Brazil](flags/br.png) RoboCIn | 0–3 | ![China](flags/cn.png) **Hfutengine2022** |
+| 13 July | ![Brazil](flags/br.png) RoboCIn | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -78,6 +120,24 @@ Results are read from the scores in the archived log file names. The final round
 | 4 | ![China](flags/cn.png) YuShan2022 | 5 | 3 | 0 | 2 | 13 | 9 | +4 | 9 |
 | 5 | ![Brazil](flags/br.png) ITAndroids | 5 | 1 | 0 | 4 | 9 | 22 | -13 | 3 |
 | 6 | ![China](flags/cn.png) Alice2D | 5 | 0 | 0 | 5 | 4 | 24 | -20 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![Japan](flags/jp.png) **HELIOS2022** | 6–0 | ![China](flags/cn.png) YuShan2022 |
+| 13 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | ![Japan](flags/jp.png) HELIOS2022 |
+| 13 July | ![China](flags/cn.png) **MT2022** | 4–2 | ![Romania](flags/ro.png) Oxsy |
+| 13 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | ![China](flags/cn.png) **MT2022** |
+| 13 July | ![China](flags/cn.png) Alice2D | 3–9 | ![Brazil](flags/br.png) **ITAndroids** |
+| 13 July | ![Romania](flags/ro.png) Oxsy | 1–2 | ![China](flags/cn.png) **YuShan2022** |
+| 13 July | ![China](flags/cn.png) MT2022 | 1–2 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 13 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
+| 13 July | ![China](flags/cn.png) Alice2D | 0–1 | ![China](flags/cn.png) **MT2022** |
+| 13 July | ![China](flags/cn.png) **MT2022** | 1–0 | ![China](flags/cn.png) YuShan2022 |
+| 13 July | ![Brazil](flags/br.png) ITAndroids | 0–7 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 13 July | ![China](flags/cn.png) Alice2D | 0–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 13 July | ![Brazil](flags/br.png) ITAndroids | 0–9 | ![China](flags/cn.png) **YuShan2022** |
+| 13 July | ![China](flags/cn.png) Alice2D | 0–7 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 13 July | ![China](flags/cn.png) Alice2D | 1–2 | ![China](flags/cn.png) **YuShan2022** |
 
 ## Round 2
 
@@ -92,6 +152,24 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | ![China](flags/cn.png) Alice2D | 5 | 2 | 0 | 3 | 10 | 16 | -6 | 6 |
 | 6 | ![Brazil](flags/br.png) RoboCIn | 5 | 0 | 1 | 4 | 4 | 15 | -11 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 July | ![China](flags/cn.png) MT2022 | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 14 July | ![China](flags/cn.png) Hfutengine2022 | 0–0 | ![China](flags/cn.png) MT2022 |
+| 14 July | ![Romania](flags/ro.png) **Oxsy** | 3–1 | ![China](flags/cn.png) Hfutengine2022 |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 2–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 14 July | ![China](flags/cn.png) **Alice2D** | 4–0 | ![Brazil](flags/br.png) RoboCIn |
+| 14 July | ![China](flags/cn.png) Hfutengine2022 | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 14 July | ![Romania](flags/ro.png) Oxsy | 2–3 | ![China](flags/cn.png) **MT2022** |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 1–3 | ![China](flags/cn.png) **Hfutengine2022** |
+| 14 July | ![China](flags/cn.png) **Alice2D** | 3–2 | ![Romania](flags/ro.png) Oxsy |
+| 14 July | ![Romania](flags/ro.png) **Oxsy** | 1–0 | ![Canada](flags/ca.png) CYRUS |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 0–0 | ![China](flags/cn.png) MT2022 |
+| 14 July | ![China](flags/cn.png) Alice2D | 2–4 | ![China](flags/cn.png) **Hfutengine2022** |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 1–4 | ![Canada](flags/ca.png) **CYRUS** |
+| 14 July | ![China](flags/cn.png) Alice2D | 0–6 | ![China](flags/cn.png) **MT2022** |
+| 14 July | ![China](flags/cn.png) Alice2D | 1–4 | ![Canada](flags/ca.png) **CYRUS** |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -102,6 +180,24 @@ Results are read from the scores in the archived log file names. The final round
 | 4 | ![Iran](flags/ir.png) Tehran2D | 5 | 3 | 0 | 2 | 9 | 11 | -2 | 9 |
 | 5 | ![Brazil](flags/br.png) ITAndroids | 5 | 1 | 0 | 4 | 7 | 13 | -6 | 3 |
 | 6 | ![Iran](flags/ir.png) Hades2D | 5 | 0 | 0 | 5 | 4 | 26 | -22 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 July | ![Germany](flags/de.png) FRA-UNIted | 1–2 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![China](flags/cn.png) YuShan2022 | 1–3 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 14 July | ![Iran](flags/ir.png) Tehran2D | 2–4 | ![China](flags/cn.png) **YuShan2022** |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 1–2 | ![Iran](flags/ir.png) **Tehran2D** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 1–5 | ![Brazil](flags/br.png) **ITAndroids** |
+| 14 July | ![China](flags/cn.png) YuShan2022 | 0–3 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![Iran](flags/ir.png) **Tehran2D** | 3–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 1–4 | ![China](flags/cn.png) **YuShan2022** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 0–1 | ![Iran](flags/ir.png) **Tehran2D** |
+| 14 July | ![Iran](flags/ir.png) Tehran2D | 1–6 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 0–3 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 3–6 | ![China](flags/cn.png) **YuShan2022** |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 0–3 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 0–7 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 0–7 | ![Japan](flags/jp.png) **HELIOS2022** |
 
 ## Round 3
 
@@ -116,6 +212,24 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | ![China](flags/cn.png) Alice2D | 5 | 1 | 0 | 4 | 3 | 15 | -12 | 3 |
 | 6 | ![Iran](flags/ir.png) Hades2D | 5 | 1 | 0 | 4 | 2 | 16 | -14 | 3 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 July | ![Iran](flags/ir.png) Tehran2D | 1–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 14 July | ![China](flags/cn.png) **MT2022** | 1–0 | ![Iran](flags/ir.png) Tehran2D |
+| 14 July | ![Germany](flags/de.png) FRA-UNIted | 1–1 | ![China](flags/cn.png) MT2022 |
+| 14 July | ![China](flags/cn.png) Alice2D | 0–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 14 July | ![Iran](flags/ir.png) **Hades2D** | 1–0 | ![China](flags/cn.png) Alice2D |
+| 14 July | ![China](flags/cn.png) MT2022 | 0–1 | ![Canada](flags/ca.png) **CYRUS** |
+| 14 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![Iran](flags/ir.png) Tehran2D |
+| 14 July | ![China](flags/cn.png) **Alice2D** | 3–1 | ![China](flags/cn.png) MT2022 |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 0–3 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 14 July | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![Canada](flags/ca.png) CYRUS |
+| 14 July | ![China](flags/cn.png) Alice2D | 0–3 | ![Iran](flags/ir.png) **Tehran2D** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 0–1 | ![China](flags/cn.png) **MT2022** |
+| 14 July | ![China](flags/cn.png) Alice2D | 0–8 | ![Canada](flags/ca.png) **CYRUS** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 1–6 | ![Iran](flags/ir.png) **Tehran2D** |
+| 14 July | ![Iran](flags/ir.png) Hades2D | 0–6 | ![Canada](flags/ca.png) **CYRUS** |
+
 ### Group J
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -126,6 +240,24 @@ Results are read from the scores in the archived log file names. The final round
 | 4 | ![China](flags/cn.png) Hfutengine2022 | 5 | 2 | 2 | 1 | 5 | 5 | 0 | 8 |
 | 5 | ![Brazil](flags/br.png) RoboCIn | 5 | 1 | 0 | 4 | 5 | 12 | -7 | 3 |
 | 6 | ![Brazil](flags/br.png) ITAndroids | 5 | 0 | 0 | 5 | 2 | 20 | -18 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 July | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![China](flags/cn.png) YuShan2022 | 4–4 | ![Romania](flags/ro.png) Oxsy |
+| 14 July | ![China](flags/cn.png) Hfutengine2022 | 1–1 | ![China](flags/cn.png) YuShan2022 |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | ![China](flags/cn.png) **Hfutengine2022** |
+| 14 July | ![Brazil](flags/br.png) **RoboCIn** | 4–1 | ![Brazil](flags/br.png) ITAndroids |
+| 14 July | ![China](flags/cn.png) YuShan2022 | 1–3 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![China](flags/cn.png) Hfutengine2022 | 1–1 | ![Romania](flags/ro.png) Oxsy |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 0–6 | ![China](flags/cn.png) **YuShan2022** |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 0–1 | ![China](flags/cn.png) **Hfutengine2022** |
+| 14 July | ![China](flags/cn.png) Hfutengine2022 | 0–3 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 1–6 | ![Romania](flags/ro.png) **Oxsy** |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 0–5 | ![China](flags/cn.png) **YuShan2022** |
+| 14 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 1–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 14 July | ![Brazil](flags/br.png) RoboCIn | 0–1 | ![Japan](flags/jp.png) **HELIOS2022** |
 
 ## Main Round
 
@@ -140,6 +272,39 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | ![Germany](flags/de.png) FRA-UNIted | 10 | 2 | 0 | 8 | 18 | 34 | -16 | 6 |
 | 6 | ![China](flags/cn.png) MT2022 | 10 | 0 | 0 | 10 | 4 | 22 | -18 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 15 July | ![Canada](flags/ca.png) CYRUS | 0–1 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 15 July | ![China](flags/cn.png) MT2022 | 0–1 | ![Canada](flags/ca.png) **CYRUS** |
+| 15 July | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![China](flags/cn.png) MT2022 |
+| 15 July | ![Romania](flags/ro.png) **Oxsy** | 5–3 | ![Germany](flags/de.png) FRA-UNIted |
+| 15 July | ![China](flags/cn.png) YuShan2022 | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 15 July | ![China](flags/cn.png) MT2022 | 0–1 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 15 July | ![Germany](flags/de.png) FRA-UNIted | 0–4 | ![Canada](flags/ca.png) **CYRUS** |
+| 15 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | ![China](flags/cn.png) MT2022 |
+| 15 July | ![China](flags/cn.png) **YuShan2022** | 5–3 | ![Germany](flags/de.png) FRA-UNIted |
+| 15 July | ![Germany](flags/de.png) FRA-UNIted | 0–2 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 15 July | ![Romania](flags/ro.png) Oxsy | 1–3 | ![Canada](flags/ca.png) **CYRUS** |
+| 15 July | ![China](flags/cn.png) **YuShan2022** | 2–0 | ![China](flags/cn.png) MT2022 |
+| 15 July | ![Romania](flags/ro.png) Oxsy | 0–2 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 15 July | ![China](flags/cn.png) YuShan2022 | 1–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 15 July | ![China](flags/cn.png) YuShan2022 | 0–4 | ![Japan](flags/jp.png) **HELIOS2022** |
+| 15 July | ![Romania](flags/ro.png) Oxsy | 0–0 | ![China](flags/cn.png) YuShan2022 |
+| 15 July | ![Germany](flags/de.png) FRA-UNIted | 2–6 | ![Romania](flags/ro.png) **Oxsy** |
+| 15 July | ![China](flags/cn.png) MT2022 | 0–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 15 July | ![Canada](flags/ca.png) **CYRUS** | 3–1 | ![China](flags/cn.png) MT2022 |
+| 15 July | ![Japan](flags/jp.png) HELIOS2022 | 2–2 | ![Canada](flags/ca.png) CYRUS |
+| 15 July | ![Germany](flags/de.png) FRA-UNIted | 3–5 | ![China](flags/cn.png) **YuShan2022** |
+| 15 July | ![China](flags/cn.png) MT2022 | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 15 July | ![Canada](flags/ca.png) **CYRUS** | 3–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 15 July | ![Japan](flags/jp.png) **HELIOS2022** | 4–1 | ![China](flags/cn.png) MT2022 |
+| 15 July | ![China](flags/cn.png) MT2022 | 1–3 | ![China](flags/cn.png) **YuShan2022** |
+| 15 July | ![Canada](flags/ca.png) CYRUS | 2–2 | ![Romania](flags/ro.png) Oxsy |
+| 15 July | ![Japan](flags/jp.png) **HELIOS2022** | 4–2 | ![Germany](flags/de.png) FRA-UNIted |
+| 15 July | ![Canada](flags/ca.png) **CYRUS** | 4–1 | ![China](flags/cn.png) YuShan2022 |
+| 15 July | ![Japan](flags/jp.png) **HELIOS2022** | 3–0 | ![Romania](flags/ro.png) Oxsy |
+| 15 July | ![Japan](flags/jp.png) **HELIOS2022** | 3–0 | ![China](flags/cn.png) YuShan2022 |
+
 ### Group L
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -151,31 +316,75 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | ![Iran](flags/ir.png) Hades2D | 10 | 2 | 2 | 6 | 10 | 31 | -21 | 8 |
 | 6 | ![Brazil](flags/br.png) ITAndroids | 10 | 1 | 2 | 7 | 9 | 20 | -11 | 5 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 15 July | ![Iran](flags/ir.png) Tehran2D | 1–4 | ![China](flags/cn.png) **Hfutengine2022** |
+| 15 July | ![Brazil](flags/br.png) RoboCIn | 1–1 | ![Iran](flags/ir.png) Tehran2D |
+| 15 July | ![China](flags/cn.png) **Alice2D** | 4–0 | ![Brazil](flags/br.png) RoboCIn |
+| 15 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | ![China](flags/cn.png) **Alice2D** |
+| 15 July | ![Iran](flags/ir.png) **Hades2D** | 3–2 | ![Brazil](flags/br.png) ITAndroids |
+| 15 July | ![Brazil](flags/br.png) RoboCIn | 0–4 | ![China](flags/cn.png) **Hfutengine2022** |
+| 15 July | ![China](flags/cn.png) Alice2D | 0–2 | ![Iran](flags/ir.png) **Tehran2D** |
+| 15 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | ![Brazil](flags/br.png) **RoboCIn** |
+| 15 July | ![Iran](flags/ir.png) Hades2D | 2–6 | ![China](flags/cn.png) **Alice2D** |
+| 15 July | ![China](flags/cn.png) Alice2D | 1–1 | ![China](flags/cn.png) Hfutengine2022 |
+| 15 July | ![Brazil](flags/br.png) ITAndroids | 2–2 | ![Iran](flags/ir.png) Tehran2D |
+| 15 July | ![Iran](flags/ir.png) Hades2D | 1–5 | ![Brazil](flags/br.png) **RoboCIn** |
+| 15 July | ![Brazil](flags/br.png) ITAndroids | 1–2 | ![China](flags/cn.png) **Hfutengine2022** |
+| 15 July | ![Iran](flags/ir.png) Hades2D | 0–3 | ![Iran](flags/ir.png) **Tehran2D** |
+| 15 July | ![Iran](flags/ir.png) Hades2D | 0–7 | ![China](flags/cn.png) **Hfutengine2022** |
+| 15 July | ![Brazil](flags/br.png) ITAndroids | 2–2 | ![Iran](flags/ir.png) Hades2D |
+| 15 July | ![China](flags/cn.png) **Alice2D** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
+| 15 July | ![Brazil](flags/br.png) RoboCIn | 0–3 | ![China](flags/cn.png) **Alice2D** |
+| 15 July | ![Iran](flags/ir.png) **Tehran2D** | 1–0 | ![Brazil](flags/br.png) RoboCIn |
+| 15 July | ![China](flags/cn.png) Hfutengine2022 | 1–2 | ![Iran](flags/ir.png) **Tehran2D** |
+| 15 July | ![China](flags/cn.png) **Alice2D** | 3–0 | ![Iran](flags/ir.png) Hades2D |
+| 15 July | ![Brazil](flags/br.png) **RoboCIn** | 3–1 | ![Brazil](flags/br.png) ITAndroids |
+| 15 July | ![Iran](flags/ir.png) **Tehran2D** | 3–2 | ![China](flags/cn.png) Alice2D |
+| 15 July | ![China](flags/cn.png) **Hfutengine2022** | 1–0 | ![Brazil](flags/br.png) RoboCIn |
+| 15 July | ![Brazil](flags/br.png) **RoboCIn** | 3–0 | ![Iran](flags/ir.png) Hades2D |
+| 15 July | ![Iran](flags/ir.png) Tehran2D | 0–1 | ![Brazil](flags/br.png) **ITAndroids** |
+| 15 July | ![China](flags/cn.png) **Hfutengine2022** | 3–2 | ![China](flags/cn.png) Alice2D |
+| 15 July | ![Iran](flags/ir.png) Tehran2D | 0–0 | ![Iran](flags/ir.png) Hades2D |
+| 15 July | ![China](flags/cn.png) **Hfutengine2022** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
+| 15 July | ![China](flags/cn.png) Hfutengine2022 | 0–2 | ![Iran](flags/ir.png) **Hades2D** |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| 11th Place | ![Iran](flags/ir.png) **Hades2D** | 2–1 | ![Brazil](flags/br.png) ITAndroids |
-| 11th Place | ![Brazil](flags/br.png) **ITAndroids** | 5–1 | ![Iran](flags/ir.png) Hades2D |
-| 10th Place | ![Brazil](flags/br.png) **RoboCIn** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
-| 10th Place | ![Brazil](flags/br.png) ITAndroids | 1–4 | ![Brazil](flags/br.png) **RoboCIn** |
-| 9th Place | ![Brazil](flags/br.png) RoboCIn | 0–0 | ![Iran](flags/ir.png) Tehran2D |
-| 9th Place | ![Iran](flags/ir.png) **Tehran2D** | 3–0 | ![Brazil](flags/br.png) RoboCIn |
-| 8th Place | ![China](flags/cn.png) Alice2D | 0–0 | ![Iran](flags/ir.png) Tehran2D |
-| 8th Place | ![Iran](flags/ir.png) **Tehran2D** | 1–0 | ![China](flags/cn.png) Alice2D |
-| 7th Place | ![Iran](flags/ir.png) Tehran2D | 0–1 | ![China](flags/cn.png) **Hfutengine2022** |
-| 7th Place | ![China](flags/cn.png) **Hfutengine2022** | 2–0 | ![Iran](flags/ir.png) Tehran2D |
-| 6th Place | ![China](flags/cn.png) MT2022 | 0–1 | ![China](flags/cn.png) **Hfutengine2022** |
-| 6th Place | ![China](flags/cn.png) Hfutengine2022 | 1–1 | ![China](flags/cn.png) MT2022 |
-| 5th Place | ![China](flags/cn.png) Hfutengine2022 | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
-| 5th Place | ![Germany](flags/de.png) FRA-UNIted | 1–2 | ![China](flags/cn.png) **Hfutengine2022** |
-| 4th Place | ![China](flags/cn.png) Hfutengine2022 | 1–3 | ![China](flags/cn.png) **YuShan2022** |
-| 4th Place | ![China](flags/cn.png) **YuShan2022** | 4–1 | ![China](flags/cn.png) Hfutengine2022 |
-| 3rd Place | ![China](flags/cn.png) **YuShan2022** | 1–0 | ![Romania](flags/ro.png) Oxsy |
-| 3rd Place | ![Romania](flags/ro.png) Oxsy | 0–6 | ![China](flags/cn.png) **YuShan2022** |
-| Semi Final | ![China](flags/cn.png) YuShan2022 | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
-| Semi Final | ![Canada](flags/ca.png) **CYRUS** | 5–0 | ![China](flags/cn.png) YuShan2022 |
-| Final | ![Japan](flags/jp.png) **HELIOS2022** | 1–0 | ![Canada](flags/ca.png) CYRUS |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| 4th Place |  | 3rd Place |  | Semi Final |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![China](flags/cn.png) Hfutengine2022 | 1, 1 | ![China](flags/cn.png) **YuShan2022** | 1, 6 | ![China](flags/cn.png) YuShan2022 | 0, 0 | ![Japan](flags/jp.png) **HELIOS2022** | 1 |
+| ![China](flags/cn.png) **YuShan2022** | 3, 4 | ![Romania](flags/ro.png) Oxsy | 0, 0 | ![Canada](flags/ca.png) **CYRUS** | 2, 5 | ![Canada](flags/ca.png) CYRUS | 0 |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| 11th Place | 16 July | ![Iran](flags/ir.png) **Hades2D** | 2–1 | ![Brazil](flags/br.png) ITAndroids |
+| 11th Place | 16 July | ![Brazil](flags/br.png) **ITAndroids** | 5–1 | ![Iran](flags/ir.png) Hades2D |
+| 10th Place | 16 July | ![Brazil](flags/br.png) **RoboCIn** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| 10th Place | 16 July | ![Brazil](flags/br.png) ITAndroids | 1–4 | ![Brazil](flags/br.png) **RoboCIn** |
+| 9th Place | 16 July | ![Brazil](flags/br.png) RoboCIn | 0–0 | ![Iran](flags/ir.png) Tehran2D |
+| 9th Place | 16 July | ![Iran](flags/ir.png) **Tehran2D** | 3–0 | ![Brazil](flags/br.png) RoboCIn |
+| 8th Place | 16 July | ![China](flags/cn.png) Alice2D | 0–0 | ![Iran](flags/ir.png) Tehran2D |
+| 8th Place | 16 July | ![Iran](flags/ir.png) **Tehran2D** | 1–0 | ![China](flags/cn.png) Alice2D |
+| 7th Place | 16 July | ![Iran](flags/ir.png) Tehran2D | 0–1 | ![China](flags/cn.png) **Hfutengine2022** |
+| 7th Place | 16 July | ![China](flags/cn.png) **Hfutengine2022** | 2–0 | ![Iran](flags/ir.png) Tehran2D |
+| 6th Place | 16 July | ![China](flags/cn.png) MT2022 | 0–1 | ![China](flags/cn.png) **Hfutengine2022** |
+| 6th Place | 16 July | ![China](flags/cn.png) Hfutengine2022 | 1–1 | ![China](flags/cn.png) MT2022 |
+| 5th Place | 16 July | ![China](flags/cn.png) Hfutengine2022 | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 5th Place | 16 July | ![Germany](flags/de.png) FRA-UNIted | 1–2 | ![China](flags/cn.png) **Hfutengine2022** |
+| 4th Place | 16 July | ![China](flags/cn.png) Hfutengine2022 | 1–3 | ![China](flags/cn.png) **YuShan2022** |
+| 4th Place | 16 July | ![China](flags/cn.png) **YuShan2022** | 4–1 | ![China](flags/cn.png) Hfutengine2022 |
+| 3rd Place | 16 July | ![China](flags/cn.png) **YuShan2022** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| 3rd Place | 16 July | ![Romania](flags/ro.png) Oxsy | 0–6 | ![China](flags/cn.png) **YuShan2022** |
+| Semi Final | 16 July | ![China](flags/cn.png) YuShan2022 | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
+| Semi Final | 16 July | ![Canada](flags/ca.png) **CYRUS** | 5–0 | ![China](flags/cn.png) YuShan2022 |
+| Final | 16 July | ![Japan](flags/jp.png) **HELIOS2022** | 1–0 | ![Canada](flags/ca.png) CYRUS |
 
 ## Final standings
 

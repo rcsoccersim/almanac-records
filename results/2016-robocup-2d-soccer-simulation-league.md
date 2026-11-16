@@ -31,6 +31,15 @@ Results are read from the scores in the archived log file names.
 | 3 | ![Brazil](flags/br.png) ITAndroids | 3 | 1 | 0 | 2 | 2 | 4 | -2 | 3 |
 | 4 | ![Germany](flags/de.png) FRA-UNIted | 3 | 0 | 0 | 3 | 0 | 7 | -7 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 30 June | ![Australia](flags/au.png) **Gliders2016** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| 30 June | ![Brazil](flags/br.png) **ITAndroids** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 30 June | ![Germany](flags/de.png) FRA-UNIted | 0–2 | **HillStone** |
+| 30 June | HillStone | 1–4 | ![Australia](flags/au.png) **Gliders2016** |
+| 30 June | ![Australia](flags/au.png) **Gliders2016** | 4–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 30 June | ![Brazil](flags/br.png) ITAndroids | 1–3 | **HillStone** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -41,6 +50,18 @@ Results are read from the scores in the archived log file names.
 | 4 | ![Iran](flags/ir.png) CYRUS | 4 | 1 | 1 | 2 | 2 | 10 | -8 | 4 |
 | 5 | LeftEagle | 3 | 0 | 0 | 3 | 0 | 10 | -10 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 30 June | ![Romania](flags/ro.png) Oxsy | 0–0 | ![China](flags/cn.png) MT2016 |
+| 30 June | LeftEagle | 0–2 | ![Iran](flags/ir.png) **CYRUS** |
+| 30 June | ![Iran](flags/ir.png) CYRUS | 0–0 | Ziziphus |
+| 30 June | Ziziphus | 0–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 30 June | ![Romania](flags/ro.png) **Oxsy** | 5–0 | LeftEagle |
+| 30 June | ![China](flags/cn.png) **MT2016** | 6–0 | ![Iran](flags/ir.png) CYRUS |
+| 30 June | LeftEagle | 0–3 | **Ziziphus** |
+| 30 June | ![Iran](flags/ir.png) CYRUS | 0–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 30 June | Ziziphus | 0–6 | ![China](flags/cn.png) **MT2016** |
+
 ### Group C
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -49,6 +70,15 @@ Results are read from the scores in the archived log file names.
 | 2 | ![China](flags/cn.png) HfutEngine2016 | 3 | 1 | 1 | 1 | 2 | 1 | +1 | 4 |
 | 3 | Shiraz2016 | 3 | 1 | 1 | 1 | 1 | 3 | -2 | 4 |
 | 4 | ![Japan](flags/jp.png) Ri-one | 3 | 0 | 1 | 2 | 0 | 3 | -3 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 30 June | **HERMES** | 1–0 | ![China](flags/cn.png) HfutEngine2016 |
+| 30 June | ![China](flags/cn.png) HfutEngine2016 | 0–0 | Shiraz2016 |
+| 30 June | **Shiraz2016** | 1–0 | ![Japan](flags/jp.png) Ri-one |
+| 30 June | ![Japan](flags/jp.png) Ri-one | 0–0 | HERMES |
+| 30 June | **HERMES** | 3–0 | Shiraz2016 |
+| 30 June | ![China](flags/cn.png) **HfutEngine2016** | 2–0 | ![Japan](flags/jp.png) Ri-one |
 
 ### Group D
 
@@ -60,6 +90,19 @@ Results are read from the scores in the archived log file names.
 | 4 | CSU_Yunlu | 4 | 0 | 4 | 0 | 0 | 0 | 0 | 4 |
 | 5 | FCP_GPR_2016 | 4 | 0 | 1 | 3 | 0 | 8 | -8 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 30 June | ![Japan](flags/jp.png) **HELIOS2016** | 4–0 | FCP_GPR_2016 |
+| 30 June | FCP_GPR_2016 | 0–0 | CSU_Yunlu |
+| 30 June | CSU_Yunlu | 0–0 | FURY |
+| 30 June | FURY | 0–1 | ![Iran](flags/ir.png) **MarliK2016** |
+| 30 June | ![Iran](flags/ir.png) MarliK2016 | 0–1 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 30 June | ![Japan](flags/jp.png) HELIOS2016 | 0–0 | CSU_Yunlu |
+| 30 June | FCP_GPR_2016 | 0–3 | **FURY** |
+| 30 June | CSU_Yunlu | 0–0 | ![Iran](flags/ir.png) MarliK2016 |
+| 30 June | FURY | 0–2 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 30 June | ![Iran](flags/ir.png) **MarliK2016** | 1–0 | FCP_GPR_2016 |
+
 ## Preliminary Round
 
 ### Group E
@@ -70,6 +113,15 @@ Results are read from the scores in the archived log file names.
 | 2 | ![Iran](flags/ir.png) CYRUS | 3 | 2 | 0 | 1 | 3 | 3 | 0 | 6 |
 | 3 | Shiraz2016 | 3 | 1 | 0 | 2 | 3 | 8 | -5 | 3 |
 | 4 | ![Iran](flags/ir.png) MarliK2016 | 3 | 0 | 0 | 3 | 1 | 8 | -7 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | ![Australia](flags/au.png) **Gliders2016** | 3–0 | ![Iran](flags/ir.png) CYRUS |
+| 1 July | ![Iran](flags/ir.png) **CYRUS** | 2–0 | Shiraz2016 |
+| 1 July | **Shiraz2016** | 2–1 | ![Iran](flags/ir.png) MarliK2016 |
+| 1 July | ![Iran](flags/ir.png) MarliK2016 | 0–5 | ![Australia](flags/au.png) **Gliders2016** |
+| 1 July | ![Australia](flags/au.png) **Gliders2016** | 5–1 | Shiraz2016 |
+| 1 July | ![Iran](flags/ir.png) **CYRUS** | 1–0 | ![Iran](flags/ir.png) MarliK2016 |
 
 ### Group F
 
@@ -83,6 +135,20 @@ Results are read from the scores in the archived log file names.
 
 Pairings with more than one archived game (all are counted above): MT2016 v Ri-one.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | HillStone | 2–5 | ![China](flags/cn.png) **MT2016** |
+| 1 July | ![China](flags/cn.png) MT2016 | 0–0 | ![Japan](flags/jp.png) Ri-one |
+| 1 July | ![Japan](flags/jp.png) **Ri-one** | 2–0 | FURY |
+| 1 July | **FURY** | 5–1 | LeftEagle |
+| 1 July | LeftEagle | 0–4 | **HillStone** |
+| 1 July | HillStone | 1–5 | ![Japan](flags/jp.png) **Ri-one** |
+| 1 July | ![China](flags/cn.png) **MT2016** | 2–0 | FURY |
+| 1 July | ![Japan](flags/jp.png) **Ri-one** | 5–1 | LeftEagle |
+| 1 July | **FURY** | 3–1 | HillStone |
+| 1 July | LeftEagle | 0–5 | ![China](flags/cn.png) **MT2016** |
+| 1 July | ![China](flags/cn.png) **MT2016** | 2–2 (3–1 tie-break) | ![Japan](flags/jp.png) Ri-one |
+
 ### Group G
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -91,6 +157,15 @@ Pairings with more than one archived game (all are counted above): MT2016 v Ri-o
 | 2 | CSU_Yunlu | 3 | 2 | 0 | 1 | 3 | 2 | +1 | 6 |
 | 3 | HERMES | 3 | 1 | 0 | 2 | 4 | 3 | +1 | 3 |
 | 4 | ![Brazil](flags/br.png) ITAndroids | 3 | 1 | 0 | 2 | 2 | 7 | -5 | 3 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 1 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | HERMES |
+| 1 July | HERMES | 0–1 | **CSU_Yunlu** |
+| 1 July | CSU_Yunlu | 1–2 | ![Brazil](flags/br.png) **ITAndroids** |
+| 1 July | ![Brazil](flags/br.png) ITAndroids | 0–4 | **HERMES** |
+| 1 July | ![Romania](flags/ro.png) Oxsy | 0–1 | **CSU_Yunlu** |
 
 ### Group H
 
@@ -101,6 +176,19 @@ Pairings with more than one archived game (all are counted above): MT2016 v Ri-o
 | 3 | Ziziphus | 4 | 1 | 3 | 0 | 2 | 1 | +1 | 6 |
 | 4 | FCP_GPR_2016 | 4 | 1 | 1 | 2 | 1 | 4 | -3 | 4 |
 | 5 | ![China](flags/cn.png) HfutEngine2016 | 4 | 0 | 2 | 2 | 1 | 4 | -3 | 2 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | Ziziphus |
+| 1 July | Ziziphus | 1–1 | ![China](flags/cn.png) HfutEngine2016 |
+| 1 July | ![China](flags/cn.png) HfutEngine2016 | 0–2 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 1 July | ![Japan](flags/jp.png) **HELIOS2016** | 3–0 | FCP_GPR_2016 |
+| 1 July | FCP_GPR_2016 | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 1 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![China](flags/cn.png) HfutEngine2016 |
+| 1 July | Ziziphus | 0–0 | ![Japan](flags/jp.png) HELIOS2016 |
+| 1 July | ![China](flags/cn.png) HfutEngine2016 | 0–1 | **FCP_GPR_2016** |
+| 1 July | ![Japan](flags/jp.png) HELIOS2016 | 0–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 1 July | FCP_GPR_2016 | 0–1 | **Ziziphus** |
 
 ## Qualifying Round
 
@@ -117,6 +205,37 @@ Pairings with more than one archived game (all are counted above): MT2016 v Ri-o
 | 7 | HillStone | 7 | 2 | 0 | 5 | 6 | 21 | -15 | 6 |
 | 8 | FCP_GPR_2016 | 7 | 0 | 0 | 7 | 5 | 20 | -15 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | ![Australia](flags/au.png) Gliders2016 | 0–0 | CSU_Yunlu |
+| 1 July | CSU_Yunlu | 1–1 | ![Japan](flags/jp.png) Ri-one |
+| 1 July | ![Japan](flags/jp.png) Ri-one | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 1 July | ![Germany](flags/de.png) FRA-UNIted | 1–2 | **Shiraz2016** |
+| 1 July | **Shiraz2016** | 1–0 | HERMES |
+| 1 July | **HERMES** | 3–0 | HillStone |
+| 1 July | **HillStone** | 2–0 | FCP_GPR_2016 |
+| 1 July | FCP_GPR_2016 | 1–5 | ![Australia](flags/au.png) **Gliders2016** |
+| 1 July | ![Australia](flags/au.png) **Gliders2016** | 3–0 | ![Japan](flags/jp.png) Ri-one |
+| 1 July | CSU_Yunlu | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 1 July | ![Japan](flags/jp.png) Ri-one | 0–1 | **Shiraz2016** |
+| 1 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | HERMES |
+| 1 July | Shiraz2016 | 0–4 | **HillStone** |
+| 1 July | **HERMES** | 4–1 | FCP_GPR_2016 |
+| 1 July | HillStone | 0–6 | ![Australia](flags/au.png) **Gliders2016** |
+| 1 July | FCP_GPR_2016 | 0–2 | **CSU_Yunlu** |
+| 1 July | ![Australia](flags/au.png) **Gliders2016** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 1 July | **CSU_Yunlu** | 3–1 | Shiraz2016 |
+| 1 July | ![Japan](flags/jp.png) **Ri-one** | 1–0 | HERMES |
+| 1 July | ![Germany](flags/de.png) **FRA-UNIted** | 4–0 | HillStone |
+| 1 July | **Shiraz2016** | 3–2 | FCP_GPR_2016 |
+| 1 July | **HERMES** | 3–1 | ![Australia](flags/au.png) Gliders2016 |
+| 1 July | HillStone | 0–3 | **CSU_Yunlu** |
+| 1 July | FCP_GPR_2016 | 1–2 | ![Japan](flags/jp.png) **Ri-one** |
+| 1 July | ![Australia](flags/au.png) **Gliders2016** | 6–0 | Shiraz2016 |
+| 1 July | CSU_Yunlu | 2–2 | HERMES |
+| 1 July | ![Japan](flags/jp.png) **Ri-one** | 5–0 | HillStone |
+| 1 July | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | FCP_GPR_2016 |
+
 ### Group J
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -129,6 +248,37 @@ Pairings with more than one archived game (all are counted above): MT2016 v Ri-o
 | 6 | ![Iran](flags/ir.png) MarliK2016 | 7 | 2 | 0 | 5 | 3 | 10 | -7 | 6 |
 | 7 | Ziziphus | 7 | 1 | 0 | 6 | 3 | 15 | -12 | 3 |
 | 8 | ![Brazil](flags/br.png) ITAndroids | 7 | 1 | 0 | 6 | 3 | 17 | -14 | 3 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | ![China](flags/cn.png) MT2016 | 0–3 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 1 July | ![Japan](flags/jp.png) **HELIOS2016** | 5–0 | ![Iran](flags/ir.png) CYRUS |
+| 1 July | ![Iran](flags/ir.png) CYRUS | 2–2 | ![Romania](flags/ro.png) Oxsy |
+| 1 July | ![Romania](flags/ro.png) **Oxsy** | 8–1 | FURY |
+| 1 July | **FURY** | 2–1 | Ziziphus |
+| 1 July | **Ziziphus** | 1–0 | ![Iran](flags/ir.png) MarliK2016 |
+| 1 July | ![Iran](flags/ir.png) **MarliK2016** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| 1 July | ![Brazil](flags/br.png) ITAndroids | 0–3 | ![China](flags/cn.png) **MT2016** |
+| 1 July | ![China](flags/cn.png) **MT2016** | 2–1 | ![Iran](flags/ir.png) CYRUS |
+| 1 July | ![Japan](flags/jp.png) **HELIOS2016** | 2–0 | ![Romania](flags/ro.png) Oxsy |
+| 1 July | ![Iran](flags/ir.png) CYRUS | 0–3 | **FURY** |
+| 1 July | ![Romania](flags/ro.png) **Oxsy** | 5–0 | Ziziphus |
+| 1 July | **FURY** | 1–0 | ![Iran](flags/ir.png) MarliK2016 |
+| 1 July | Ziziphus | 0–1 | ![Brazil](flags/br.png) **ITAndroids** |
+| 1 July | ![Iran](flags/ir.png) MarliK2016 | 0–2 | ![China](flags/cn.png) **MT2016** |
+| 1 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 1 July | ![China](flags/cn.png) **MT2016** | 4–0 | ![Romania](flags/ro.png) Oxsy |
+| 1 July | ![Japan](flags/jp.png) **HELIOS2016** | 2–0 | FURY |
+| 1 July | ![Iran](flags/ir.png) **CYRUS** | 2–1 | Ziziphus |
+| 1 July | ![Romania](flags/ro.png) **Oxsy** | 4–0 | ![Iran](flags/ir.png) MarliK2016 |
+| 1 July | **FURY** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
+| 1 July | Ziziphus | 0–3 | ![China](flags/cn.png) **MT2016** |
+| 1 July | ![Iran](flags/ir.png) MarliK2016 | 0–2 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 1 July | ![Brazil](flags/br.png) ITAndroids | 2–4 | ![Iran](flags/ir.png) **CYRUS** |
+| 1 July | ![China](flags/cn.png) **MT2016** | 3–1 | FURY |
+| 1 July | ![Japan](flags/jp.png) **HELIOS2016** | 2–0 | Ziziphus |
+| 1 July | ![Iran](flags/ir.png) CYRUS | 0–1 | ![Iran](flags/ir.png) **MarliK2016** |
+| 1 July | ![Romania](flags/ro.png) **Oxsy** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
 
 ## Main Round
 
@@ -143,6 +293,37 @@ Pairings with more than one archived game (all are counted above): MT2016 v Ri-o
 | 7 | FURY | 7 | 0 | 4 | 3 | 0 | 4 | -4 | 4 |
 | 8 | ![China](flags/cn.png) MT2016 | 7 | 0 | 4 | 3 | 4 | 9 | -5 | 4 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 2 July | ![Australia](flags/au.png) **Gliders2016** | 2–0 | CSU_Yunlu |
+| 2 July | **CSU_Yunlu** | 4–1 | Shiraz2016 |
+| 2 July | **Shiraz2016** | 2–1 | ![Japan](flags/jp.png) Ri-one |
+| 2 July | ![Japan](flags/jp.png) Ri-one | 0–0 | ![Japan](flags/jp.png) HELIOS2016 |
+| 2 July | ![Japan](flags/jp.png) **HELIOS2016** | 2–0 | ![China](flags/cn.png) MT2016 |
+| 2 July | ![China](flags/cn.png) MT2016 | 1–1 | ![Romania](flags/ro.png) Oxsy |
+| 2 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | FURY |
+| 2 July | FURY | 0–0 | ![Australia](flags/au.png) Gliders2016 |
+| 2 July | ![Australia](flags/au.png) **Gliders2016** | 1–0 | Shiraz2016 |
+| 2 July | **CSU_Yunlu** | 4–1 | ![Japan](flags/jp.png) Ri-one |
+| 2 July | Shiraz2016 | 0–4 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 2 July | ![Japan](flags/jp.png) **Ri-one** | 1–0 | ![China](flags/cn.png) MT2016 |
+| 2 July | ![Japan](flags/jp.png) **HELIOS2016** | 3–1 | ![Romania](flags/ro.png) Oxsy |
+| 2 July | ![China](flags/cn.png) MT2016 | 0–0 | FURY |
+| 2 July | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Australia](flags/au.png) **Gliders2016** |
+| 2 July | FURY | 0–1 | **CSU_Yunlu** |
+| 2 July | ![Australia](flags/au.png) **Gliders2016** | 6–1 | ![Japan](flags/jp.png) Ri-one |
+| 2 July | CSU_Yunlu | 0–3 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 2 July | Shiraz2016 | 2–2 | ![China](flags/cn.png) MT2016 |
+| 2 July | ![Japan](flags/jp.png) **Ri-one** | 3–2 | ![Romania](flags/ro.png) Oxsy |
+| 2 July | ![Japan](flags/jp.png) HELIOS2016 | 0–0 | FURY |
+| 2 July | ![China](flags/cn.png) MT2016 | 0–2 | ![Australia](flags/au.png) **Gliders2016** |
+| 2 July | ![Romania](flags/ro.png) Oxsy | 0–0 | CSU_Yunlu |
+| 2 July | FURY | 0–0 | Shiraz2016 |
+| 2 July | ![Australia](flags/au.png) Gliders2016 | 0–3 | ![Japan](flags/jp.png) **HELIOS2016** |
+| 2 July | CSU_Yunlu | 1–1 | ![China](flags/cn.png) MT2016 |
+| 2 July | Shiraz2016 | 0–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 2 July | ![Japan](flags/jp.png) **Ri-one** | 1–0 | FURY |
+
 ## Consolation Round
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -156,22 +337,73 @@ Pairings with more than one archived game (all are counted above): MT2016 v Ri-o
 | 7 | FCP_GPR_2016 | 7 | 1 | 1 | 5 | 6 | 14 | -8 | 4 |
 | 8 | Ziziphus | 7 | 1 | 1 | 5 | 6 | 16 | -10 | 4 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 2 July | HERMES | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 2 July | ![Germany](flags/de.png) FRA-UNIted | 1–1 | HillStone |
+| 2 July | HillStone | 1–3 | **FCP_GPR_2016** |
+| 2 July | FCP_GPR_2016 | 3–4 | ![Iran](flags/ir.png) **CYRUS** |
+| 2 July | ![Iran](flags/ir.png) CYRUS | 1–1 | ![Iran](flags/ir.png) MarliK2016 |
+| 2 July | ![Iran](flags/ir.png) **MarliK2016** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| 2 July | ![Brazil](flags/br.png) **ITAndroids** | 3–1 | Ziziphus |
+| 2 July | Ziziphus | 0–6 | **HERMES** |
+| 2 July | **HERMES** | 7–1 | HillStone |
+| 2 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | FCP_GPR_2016 |
+| 2 July | HillStone | 2–5 | ![Iran](flags/ir.png) **CYRUS** |
+| 2 July | FCP_GPR_2016 | 0–2 | ![Iran](flags/ir.png) **MarliK2016** |
+| 2 July | ![Iran](flags/ir.png) CYRUS | 1–1 | ![Brazil](flags/br.png) ITAndroids |
+| 2 July | ![Iran](flags/ir.png) MarliK2016 | 1–2 | **Ziziphus** |
+| 2 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | **HERMES** |
+| 2 July | Ziziphus | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 2 July | **HERMES** | 2–0 | FCP_GPR_2016 |
+| 2 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Iran](flags/ir.png) CYRUS |
+| 2 July | HillStone | 1–3 | ![Iran](flags/ir.png) **MarliK2016** |
+| 2 July | FCP_GPR_2016 | 0–4 | ![Brazil](flags/br.png) **ITAndroids** |
+| 2 July | ![Iran](flags/ir.png) **CYRUS** | 2–1 | Ziziphus |
+| 2 July | ![Iran](flags/ir.png) MarliK2016 | 1–1 | HERMES |
+| 2 July | ![Brazil](flags/br.png) **ITAndroids** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 2 July | Ziziphus | 2–3 | **HillStone** |
+| 2 July | **HERMES** | 2–1 | ![Iran](flags/ir.png) CYRUS |
+| 2 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![Iran](flags/ir.png) MarliK2016 |
+| 2 July | **HillStone** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| 2 July | FCP_GPR_2016 | 0–0 | Ziziphus |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| Semi Finals |  | Final |  |
+|---|---:|---|---:|
+| ![Japan](flags/jp.png) **HELIOS2016** | 3, 4 |  |  |
+| ![Japan](flags/jp.png) Ri-one | 0, 0 | ![Japan](flags/jp.png) HELIOS2016 | 1 |
+|  |  | ![Australia](flags/au.png) **Gliders2016** | 2 |
+| ![Australia](flags/au.png) **Gliders2016** | 2, 2 |  |  |
+| CSU_Yunlu | 1, 1 |  |  |
+
+Third place:
+
+| Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| Semi Finals | ![Japan](flags/jp.png) **HELIOS2016** | 3–0 | ![Japan](flags/jp.png) Ri-one |
-| Semi Finals | ![Japan](flags/jp.png) Ri-one | 0–4 | ![Japan](flags/jp.png) **HELIOS2016** |
-| Semi Finals | ![Australia](flags/au.png) **Gliders2016** | 2–1 | CSU_Yunlu |
-| Semi Finals | CSU_Yunlu | 1–2 | ![Australia](flags/au.png) **Gliders2016** |
-| 15th Place | FCP_GPR_2016 | 1–2 | **Ziziphus** |
-| 13th Place | ![Brazil](flags/br.png) **ITAndroids** | 3–2 | HillStone |
-| 11th Place | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Iran](flags/ir.png) CYRUS |
-| 9th Place | HERMES | 0–1 | ![Iran](flags/ir.png) **MarliK2016** |
-| 7th Place | FURY | 0–0 (2–4 tie-break) | ![China](flags/cn.png) **MT2016** |
-| 5th Place | ![Romania](flags/ro.png) **Oxsy** | 4–0 | Shiraz2016 |
-| 3rd Place | ![Japan](flags/jp.png) **Ri-one** | 3–0 | CSU_Yunlu |
-| Final | ![Japan](flags/jp.png) HELIOS2016 | 1–2 | ![Australia](flags/au.png) **Gliders2016** |
+| 3 July | ![Japan](flags/jp.png) **Ri-one** | 3–0 | CSU_Yunlu |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Semi Finals | 3 July | ![Japan](flags/jp.png) **HELIOS2016** | 3–0 | ![Japan](flags/jp.png) Ri-one |
+| Semi Finals | 3 July | ![Japan](flags/jp.png) Ri-one | 0–4 | ![Japan](flags/jp.png) **HELIOS2016** |
+| Semi Finals | 3 July | ![Australia](flags/au.png) **Gliders2016** | 2–1 | CSU_Yunlu |
+| Semi Finals | 3 July | CSU_Yunlu | 1–2 | ![Australia](flags/au.png) **Gliders2016** |
+| 15th Place | 3 July | FCP_GPR_2016 | 1–2 | **Ziziphus** |
+| 13th Place | 3 July | ![Brazil](flags/br.png) **ITAndroids** | 3–2 | HillStone |
+| 11th Place | 3 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Iran](flags/ir.png) CYRUS |
+| 9th Place | 3 July | HERMES | 0–1 | ![Iran](flags/ir.png) **MarliK2016** |
+| 7th Place | 3 July | FURY | 0–0 (2–4 tie-break) | ![China](flags/cn.png) **MT2016** |
+| 5th Place | 3 July | ![Romania](flags/ro.png) **Oxsy** | 4–0 | Shiraz2016 |
+| 3rd Place | 3 July | ![Japan](flags/jp.png) **Ri-one** | 3–0 | CSU_Yunlu |
+| Final | 3 July | ![Japan](flags/jp.png) HELIOS2016 | 1–2 | ![Australia](flags/au.png) **Gliders2016** |
 
 ## Final standings
 

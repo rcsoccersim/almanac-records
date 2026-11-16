@@ -33,6 +33,16 @@ Results are read from the scores in the archived log file names. Some pairings h
 
 Pairings with more than one archived game (all are counted above): ATTCMUnited2000 v ATeam; ATTCMUnited2000 v OZ.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 30 August | ATeam | 0–6 | ![United States](flags/us.png) **ATTCMUnited2000** |
+| 30 August | ATeam | 0–7 | ![United States](flags/us.png) **ATTCMUnited2000** |
+| 30 August | **OZ** | 4–2 | VirtualWerder |
+| 30 August | OZ | 0–0 | ![United States](flags/us.png) ATTCMUnited2000 |
+| 30 August | OZ | 0–1 | ![United States](flags/us.png) **ATTCMUnited2000** |
+| 30 August | ![United States](flags/us.png) **ATTCMUnited2000** | 6–0 | VirtualWerder |
+| 30 August | ATeam | 0–16 | **VirtualWerder** |
+
 ### Group 2
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -42,6 +52,15 @@ Pairings with more than one archived game (all are counted above): ATTCMUnited20
 | 3 | SharifII | 3 | 1 | 0 | 2 | 1 | 12 | -11 | 3 |
 | 4 | sbc | 3 | 0 | 0 | 3 | 0 | 6 | -6 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 30 August | ![United States](flags/us.png) **CMUnited99** | 8–0 | SharifII |
+| 30 August | SharifII | 0–4 | ![Japan](flags/jp.png) **Gemini** |
+| 30 August | ![United States](flags/us.png) **CMUnited99** | 2–0 | ![Japan](flags/jp.png) Gemini |
+| 30 August | sbc | 0–4 | ![United States](flags/us.png) **CMUnited99** |
+| 30 August | ![Japan](flags/jp.png) **Gemini** | 1–0 | sbc |
+| 30 August | **SharifII** | 1–0 | sbc |
+
 ### Group 3
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -50,6 +69,15 @@ Pairings with more than one archived game (all are counted above): ATTCMUnited20
 | 2 | TakAI | 3 | 2 | 0 | 1 | 25 | 3 | +22 | 6 |
 | 3 | gnez | 3 | 1 | 0 | 2 | 5 | 18 | -13 | 3 |
 | 4 | ![Italy](flags/it.png) pasoTeam_2kbugs | 3 | 0 | 0 | 3 | 0 | 51 | -51 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 30 August | ![Germany](flags/de.png) **magmaFreiburg** | 14–0 | gnez |
+| 30 August | **TakAI** | 21–0 | ![Italy](flags/it.png) pasoTeam_2kbugs |
+| 30 August | TakAI | 0–3 | ![Germany](flags/de.png) **magmaFreiburg** |
+| 30 August | ![Italy](flags/it.png) pasoTeam_2kbugs | 0–5 | **gnez** |
+| 30 August | ![Germany](flags/de.png) **magmaFreiburg** | 25–0 | ![Italy](flags/it.png) pasoTeam_2kbugs |
+| 30 August | gnez | 0–4 | **TakAI** |
 
 ### Group 4
 
@@ -61,6 +89,19 @@ Pairings with more than one archived game (all are counted above): ATTCMUnited20
 | 4 | KU-Yam2000 | 4 | 0 | 1 | 3 | 1 | 38 | -37 | 1 |
 | 5 | HCIV | 4 | 0 | 1 | 3 | 1 | 40 | -39 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 29 August | ![United Kingdom](flags/gb.png) **Essex_Wizards** | 7–0 | SpatialTimer |
+| 29 August | **Arvand** | 18–0 | HCIV |
+| 29 August | Arvand | 0–0 | ![United Kingdom](flags/gb.png) Essex_Wizards |
+| 29 August | HCIV | 1–1 | KU-Yam2000 |
+| 29 August | HCIV | 0–10 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
+| 29 August | **SpatialTimer** | 3–0 | KU-Yam2000 |
+| 29 August | KU-Yam2000 | 0–16 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
+| 29 August | **Arvand** | 3–0 | SpatialTimer |
+| 29 August | HCIV | 0–11 | **SpatialTimer** |
+| 29 August | **Arvand** | 18–0 | KU-Yam2000 |
+
 ### Group 5
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -70,6 +111,15 @@ Pairings with more than one archived game (all are counted above): ATTCMUnited20
 | 3 | Zeng00 | 3 | 1 | 1 | 1 | 21 | 18 | +3 | 4 |
 | 4 | Oulu2000 | 3 | 0 | 0 | 3 | 0 | 93 | -93 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 29 August | ![Portugal](flags/pt.png) **FCPortugal** | 33–0 | Oulu2000 |
+| 29 August | RoboLog2K | 0–0 | Zeng00 |
+| 29 August | ![Portugal](flags/pt.png) **FCPortugal** | 18–0 | Zeng00 |
+| 29 August | ![Portugal](flags/pt.png) **FCPortugal** | 20–0 | RoboLog2K |
+| 29 August | Oulu2000 | 0–21 | **Zeng00** |
+| 29 August | **RoboLog2K** | 39–0 | Oulu2000 |
+
 ### Group 6
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -78,6 +128,15 @@ Pairings with more than one archived game (all are counted above): ATTCMUnited20
 | 2 | ![China](flags/cn.png) Wright_Eagle | 3 | 2 | 0 | 1 | 15 | 1 | +14 | 6 |
 | 3 | ![Germany](flags/de.png) MRB | 3 | 1 | 0 | 2 | 7 | 17 | -10 | 3 |
 | 4 | Kakitsubata | 3 | 0 | 0 | 3 | 0 | 33 | -33 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 29 August | ![China](flags/cn.png) Wright_Eagle | 0–1 | ![Germany](flags/de.png) **Brainstormers_2K** |
+| 29 August | Kakitsubata | 0–7 | ![Germany](flags/de.png) **MRB** |
+| 29 August | ![Germany](flags/de.png) **Brainstormers_2K** | 18–0 | Kakitsubata |
+| 29 August | ![Germany](flags/de.png) MRB | 0–10 | ![Germany](flags/de.png) **Brainstormers_2K** |
+| 29 August | ![China](flags/cn.png) **Wright_Eagle** | 8–0 | Kakitsubata |
+| 29 August | ![Germany](flags/de.png) MRB | 0–7 | ![China](flags/cn.png) **Wright_Eagle** |
 
 ### Group 7
 
@@ -91,6 +150,21 @@ Pairings with more than one archived game (all are counted above): ATTCMUnited20
 
 Pairings with more than one archived game (all are counted above): Cyberoos2000 v LuckyLuebeck; LuckyLuebeck v YowAI2000.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 28 August | LuckyLuebeck | 0–9 | **YowAI2000** |
+| 28 August | **YowAI2000** | 9–0 | LuckyLuebeck |
+| 28 August | **Cyberoos2000** | 27–0 | gsp |
+| 28 August | gsp | 0–28 | **YowAI2000** |
+| 28 August | Polytech100 | 0–3 | **Cyberoos2000** |
+| 28 August | Cyberoos2000 | 0–4 | **YowAI2000** |
+| 28 August | **LuckyLuebeck** | 1–0 | Polytech100 |
+| 28 August | Polytech100 | 0–6 | **YowAI2000** |
+| 28 August | LuckyLuebeck | 0–7 | **Cyberoos2000** |
+| 28 August | LuckyLuebeck | 0–6 | **Cyberoos2000** |
+| 28 August | **Polytech100** | 16–0 | gsp |
+| 28 August | **LuckyLuebeck** | 12–0 | gsp |
+
 ### Group 8
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -100,99 +174,134 @@ Pairings with more than one archived game (all are counted above): Cyberoos2000 
 | 3 | PSI | 3 | 1 | 0 | 2 | 3 | 15 | -12 | 3 |
 | 4 | Harmony | 3 | 0 | 0 | 3 | 0 | 25 | -25 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 28 August | **11monkeys2** | 10–0 | PSI |
+| 28 August | Harmony | 0–9 | ![Germany](flags/de.png) **AT_Humboldt** |
+| 28 August | Harmony | 0–13 | **11monkeys2** |
+| 28 August | **11monkeys2** | 4–0 | ![Germany](flags/de.png) AT_Humboldt |
+| 28 August | Harmony | 0–3 | **PSI** |
+| 28 August | ![Germany](flags/de.png) **AT_Humboldt** | 5–0 | PSI |
+
 ## Round 1A
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 1A | ![Germany](flags/de.png) AT_Humboldt | 0–4 | ![United States](flags/us.png) **ATTCMUnited2000** |
-| Round 1A | ![United States](flags/us.png) CMUnited99 | 0–0 | Cyberoos2000 |
-| Round 1A | ![United States](flags/us.png) CMUnited99 | 0–0 | Cyberoos2000 |
-| Round 1A | Cyberoos2000 | 0–1 | ![United States](flags/us.png) **CMUnited99** |
-| Round 1A | ![China](flags/cn.png) Wright_Eagle | 0–0 | ![Germany](flags/de.png) magmaFreiburg |
-| Round 1A | ![Germany](flags/de.png) magmaFreiburg | 0–0 | ![China](flags/cn.png) Wright_Eagle |
-| Round 1A | **Arvand** | 5–0 | RoboLog2K |
-| Round 1A | RoboLog2K | 0–3 | **Arvand** |
-| Round 1A | ![United Kingdom](flags/gb.png) Essex_Wizards | 0–7 | ![Portugal](flags/pt.png) **FCPortugal** |
-| Round 1A | TakAI | 0–7 | ![Germany](flags/de.png) **Brainstormers_2K** |
-| Round 1A | **YowAI2000** | 2–0 | ![Japan](flags/jp.png) Gemini |
-| Round 1A | 11monkeys2 | 0–1 | **OZ** |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 1A | 2 September | ![Germany](flags/de.png) AT_Humboldt | 0–4 | ![United States](flags/us.png) **ATTCMUnited2000** |
+| Round 1A | 2 September | ![United States](flags/us.png) CMUnited99 | 0–0 | Cyberoos2000 |
+| Round 1A | 2 September | ![United States](flags/us.png) CMUnited99 | 0–0 | Cyberoos2000 |
+| Round 1A | 2 September | Cyberoos2000 | 0–1 | ![United States](flags/us.png) **CMUnited99** |
+| Round 1A | 2 September | ![China](flags/cn.png) Wright_Eagle | 0–0 | ![Germany](flags/de.png) magmaFreiburg |
+| Round 1A | 2 September | ![Germany](flags/de.png) magmaFreiburg | 0–0 | ![China](flags/cn.png) Wright_Eagle |
+| Round 1A | 2 September | **Arvand** | 5–0 | RoboLog2K |
+| Round 1A | 2 September | RoboLog2K | 0–3 | **Arvand** |
+| Round 1A | 2 September | ![United Kingdom](flags/gb.png) Essex_Wizards | 0–7 | ![Portugal](flags/pt.png) **FCPortugal** |
+| Round 1A | 2 September | TakAI | 0–7 | ![Germany](flags/de.png) **Brainstormers_2K** |
+| Round 1A | 2 September | **YowAI2000** | 2–0 | ![Japan](flags/jp.png) Gemini |
+| Round 1A | 2 September | 11monkeys2 | 0–1 | **OZ** |
 
 ## Round 1B
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 1B | Cyberoos2000 | 0–0 | ![Germany](flags/de.png) AT_Humboldt |
-| Round 1B | RoboLog2K | 0–5 | ![China](flags/cn.png) **Wright_Eagle** |
-| Round 1B | 11monkeys2 | 0–3 | ![Japan](flags/jp.png) **Gemini** |
-| Round 1B | TakAI | 0–7 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 1B | 2 September | Cyberoos2000 | 0–0 | ![Germany](flags/de.png) AT_Humboldt |
+| Round 1B | 2 September | RoboLog2K | 0–5 | ![China](flags/cn.png) **Wright_Eagle** |
+| Round 1B | 2 September | 11monkeys2 | 0–3 | ![Japan](flags/jp.png) **Gemini** |
+| Round 1B | 2 September | TakAI | 0–7 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
 
 ## Round 2A
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 2A | ![United States](flags/us.png) ATTCMUnited2000 | 0–0 | ![United States](flags/us.png) CMUnited99 |
-| Round 2A | ![Germany](flags/de.png) Brainstormers_2K | 0–3 | ![Portugal](flags/pt.png) **FCPortugal** |
-| Round 2A | ![Germany](flags/de.png) magmaFreiburg | 0–0 | Arvand |
-| Round 2A | ![Germany](flags/de.png) magmaFreiburg | 0–0 | Arvand |
-| Round 2A | YowAI2000 | 0–0 | OZ |
-| Round 2A | **YowAI2000** | 1–0 | OZ |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 2A | 2 September | ![United States](flags/us.png) ATTCMUnited2000 | 0–0 | ![United States](flags/us.png) CMUnited99 |
+| Round 2A | 2 September | ![Germany](flags/de.png) Brainstormers_2K | 0–3 | ![Portugal](flags/pt.png) **FCPortugal** |
+| Round 2A | 2 September | ![Germany](flags/de.png) magmaFreiburg | 0–0 | Arvand |
+| Round 2A | 2 September | ![Germany](flags/de.png) magmaFreiburg | 0–0 | Arvand |
+| Round 2A | 2 September | YowAI2000 | 0–0 | OZ |
+| Round 2A | 2 September | **YowAI2000** | 1–0 | OZ |
 
 ## Round 2B
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 2B | Cyberoos2000 | 0–2 | **Arvand** |
-| Round 2B | ![United States](flags/us.png) CMUnited99 | 0–0 | ![China](flags/cn.png) Wright_Eagle |
-| Round 2B | ![China](flags/cn.png) Wright_Eagle | 0–1 | ![United States](flags/us.png) **CMUnited99** |
-| Round 2B | ![Germany](flags/de.png) **Brainstormers_2K** | 7–0 | ![Japan](flags/jp.png) Gemini |
-| Round 2B | OZ | 0–4 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 2B | 2 September | Cyberoos2000 | 0–2 | **Arvand** |
+| Round 2B | 2 September | ![United States](flags/us.png) CMUnited99 | 0–0 | ![China](flags/cn.png) Wright_Eagle |
+| Round 2B | 2 September | ![China](flags/cn.png) Wright_Eagle | 0–1 | ![United States](flags/us.png) **CMUnited99** |
+| Round 2B | 2 September | ![Germany](flags/de.png) **Brainstormers_2K** | 7–0 | ![Japan](flags/jp.png) Gemini |
+| Round 2B | 2 September | OZ | 0–4 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
 
 ## Round 2C
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 2C | ![Germany](flags/de.png) **Brainstormers_2K** | 2–0 | Arvand |
-| Round 2C | Arvand | 0–0 | ![Germany](flags/de.png) Brainstormers_2K |
-| Round 2C | ![United States](flags/us.png) CMUnited99 | 1–1 | ![United Kingdom](flags/gb.png) Essex_Wizards |
-| Round 2C | ![United Kingdom](flags/gb.png) Essex_Wizards | 0–0 | ![United States](flags/us.png) CMUnited99 |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 2C | 2 September | ![Germany](flags/de.png) **Brainstormers_2K** | 2–0 | Arvand |
+| Round 2C | 2 September | Arvand | 0–0 | ![Germany](flags/de.png) Brainstormers_2K |
+| Round 2C | 2 September | ![United States](flags/us.png) CMUnited99 | 1–1 | ![United Kingdom](flags/gb.png) Essex_Wizards |
+| Round 2C | 2 September | ![United Kingdom](flags/gb.png) Essex_Wizards | 0–0 | ![United States](flags/us.png) CMUnited99 |
 
 ## Round 3A
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 3A | ![Portugal](flags/pt.png) **FCPortugal** | 6–0 | YowAI2000 |
-| Round 3A | ![Germany](flags/de.png) magmaFreiburg | 0–1 | ![United States](flags/us.png) **ATTCMUnited2000** |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 3A | 2 September | ![Portugal](flags/pt.png) **FCPortugal** | 6–0 | YowAI2000 |
+| Round 3A | 2 September | ![Germany](flags/de.png) magmaFreiburg | 0–1 | ![United States](flags/us.png) **ATTCMUnited2000** |
 
 ## Round 3B
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 3B | ![United States](flags/us.png) **CMUnited99** | 1–0 | YowAI2000 |
-| Round 3B | ![Germany](flags/de.png) **Brainstormers_2K** | 2–0 | ![Germany](flags/de.png) magmaFreiburg |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 3B | 2 September | ![United States](flags/us.png) **CMUnited99** | 1–0 | YowAI2000 |
+| Round 3B | 2 September | ![Germany](flags/de.png) **Brainstormers_2K** | 2–0 | ![Germany](flags/de.png) magmaFreiburg |
 
 ## Round 4A
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 4A | ![Portugal](flags/pt.png) **FCPortugal** | 6–0 | ![United States](flags/us.png) ATTCMUnited2000 |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 4A | 2 September | ![Portugal](flags/pt.png) **FCPortugal** | 6–0 | ![United States](flags/us.png) ATTCMUnited2000 |
 
 ## Round 4C
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 4C | ![United States](flags/us.png) ATTCMUnited2000 | 0–5 | ![Germany](flags/de.png) **Brainstormers_2K** |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 4C | 2 September | ![United States](flags/us.png) ATTCMUnited2000 | 0–5 | ![Germany](flags/de.png) **Brainstormers_2K** |
 
 ## Round 4B
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Round 4B | ![United States](flags/us.png) CMUnited99 | 0–4 | ![Germany](flags/de.png) **Brainstormers_2K** |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Round 4B | 2 September | ![United States](flags/us.png) CMUnited99 | 0–4 | ![Germany](flags/de.png) **Brainstormers_2K** |
 
 ## Final
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Final | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | ![Germany](flags/de.png) Brainstormers_2K |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| Round 2A / Round 2B / Round 1A / Round 4C |  | Round 3A / Round 1A / Round 3B |  | Round 4A / Round 4B |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![Germany](flags/de.png) Brainstormers_2K | 0 |  |  |  |  |  |  |
+| ![Portugal](flags/pt.png) **FCPortugal** | 3 | ![Portugal](flags/pt.png) **FCPortugal** | 6 |  |  |  |  |
+|  |  | YowAI2000 | 0 |  |  |  |  |
+| **YowAI2000** | 0, 1 |  |  | ![Portugal](flags/pt.png) **FCPortugal** | 6 |  |  |
+| OZ | 0, 0 |  |  | ![United States](flags/us.png) ATTCMUnited2000 | 0 |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  | ![Germany](flags/de.png) AT_Humboldt | 0 |  |  |  |  |
+|  |  | ![United States](flags/us.png) **ATTCMUnited2000** | 4 |  |  | ![Portugal](flags/pt.png) **FCPortugal** | 1 |
+|  |  |  |  |  |  | ![Germany](flags/de.png) Brainstormers_2K | 0 |
+| ![United States](flags/us.png) **CMUnited99** | 0, 1 |  |  |  |  |  |  |
+| ![China](flags/cn.png) Wright_Eagle | 0, 0 | ![United States](flags/us.png) **CMUnited99** | 1 |  |  |  |  |
+|  |  | YowAI2000 | 0 |  |  |  |  |
+| **YowAI2000** | 2 |  |  | ![United States](flags/us.png) CMUnited99 | 0 |  |  |
+| ![Japan](flags/jp.png) Gemini | 0 |  |  | ![Germany](flags/de.png) **Brainstormers_2K** | 4 |  |  |
+|  |  |  |  |  |  |  |  |
+| ![United States](flags/us.png) ATTCMUnited2000 | 0 | ![Germany](flags/de.png) **Brainstormers_2K** | 2 |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers_2K** | 5 | ![Germany](flags/de.png) magmaFreiburg | 0 |  |  |  |  |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Final | 3 September | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | ![Germany](flags/de.png) Brainstormers_2K |
 
 ## Final standings
 

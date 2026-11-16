@@ -24,7 +24,7 @@ The plan has two stages. The first, now complete, is the set of Markdown pages i
 - **One parser per kind of source.** Where the file names are not enough, the results come from somewhere else: the organisers' results page for 1997, the archive's `TABLE` file for 1998 (one line per half), and the league's information boards for 2024–2026. `build_pages.py parse` turns all of them into the same table, one CSV per year with one row per match.
 - **Team names.** The same team is spelled several ways across games and usually carries the year (`HELIOS2019`, `Helios_2019`). Names are compared by a key that ignores case, punctuation and the trailing year. The few cases that still differ, such as abbreviations and typos, are listed in [`data/aliases.csv`](data/aliases.csv).
 - **Countries and flags.** A team gets a flag only when a saved source states its country. Those statements are collected in [`data/teams.csv`](data/teams.csv), each with its source. Flags are downloaded from Wikimedia Commons.
-- **Pages.** `build_pages.py render` computes the group tables from the match rows and writes the pages. The text that cannot be computed, such as the host city, the dates and notes about a particular year, is in [`data/competitions.csv`](data/competitions.csv). The podium comes from the league's awards page.
+- **Pages.** `build_pages.py render` computes the group tables from the match rows and writes the pages. Each group table is followed by its matches, and the knockout stage opens with a bracket showing the road to the final, built from the results. The text that cannot be computed, such as the host city, the dates and notes about a particular year, is in [`data/competitions.csv`](data/competitions.csv). The podium comes from the league's awards page.
 
 ---
 
@@ -125,6 +125,8 @@ Every page ends with the links to the evidence for its own results.
 - **1999 has no scores.** The archived logs of that year are named after the two teams only, so the page lists who played whom.
 - **1998 is incomplete.** Some groups have fewer games in the `TABLE` file than a full round-robin.
 - **2002 has no rounds.** The archive sorts that year's logs by server and day, so the matches are grouped by date instead of by stage.
+- **The bracket follows the results, not the draw.** It is rebuilt from who won what, so in the double-elimination years (2001, 2005–2011, 2013) it shows only the games the two finalists came through, and a team can appear in it more than once. It is cut to the last four rounds. 1999, 2002, 2014 and 2015 have no bracket.
+- **The 2024 bracket stops at the semi-final.** The information board gives the game for third place as YuShan2024 0–1 FRA-UNIted, yet YuShan2024 played the semi-final. The page reports the board as it is.
 - **Restarted games appear more than once.** When a fixture has several logs, each is listed.
 - The docstring of `build_pages.py` says the 1999 data is entered by hand and never overwritten. It is not: `parse` regenerates it like every other year.
 

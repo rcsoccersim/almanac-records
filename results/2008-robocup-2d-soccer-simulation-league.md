@@ -47,6 +47,198 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 19 | MecaTeam | 19 | 1 | 0 | 18 | 8 | 215 | -207 | 3 |
 | 20 | KickOffTUG | 19 | 0 | 0 | 19 | 0 | 142 | -142 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 March | **apollo** | 8–0 | Bahia2D |
+| 27 March | Bahia2D | 0–6 | **CZU** |
+| 27 March | CZU | 0–1 | **Dainamite** |
+| 27 March | **Dainamite** | 7–0 | TiJi |
+| 27 March | TiJi | 0–5 | ![China](flags/cn.png) **HfutEngine2D** |
+| 27 March | JMU | 0–2 | ![China](flags/cn.png) **HfutEngine2D** |
+| 27 March | KickOffTUG | 0–3 | **JMU** |
+| 27 March | **LEAKINDROPS** | 6–0 | KickOffTUG |
+| 27 March | MecaTeam | 0–13 | **LEAKINDROPS** |
+| 27 March | **NCL08** | 13–0 | MecaTeam |
+| 27 March | Nemesis | 0–1 | **NCL08** |
+| 27 March | Nexus | 0–10 | **Nemesis** |
+| 27 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 16–0 | Nexus |
+| 27 March | **OxBlue08** | 3–1 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 27 March | ![Romania](flags/ro.png) **Oxsy** | 4–0 | OxBlue08 |
+| 27 March | ![Japan](flags/jp.png) Ri-one_2008 | 0–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 27 March | Strive | 1–1 | ![Japan](flags/jp.png) Ri-one_2008 |
+| 27 March | YowAI | 0–1 | **Strive** |
+| 27 March | YowAI | 0–2 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 27 March | ![China](flags/cn.png) **AmoiensisNQ** | 1–0 | apollo |
+| 27 March | CZU | 1–2 | **apollo** |
+| 27 March | **Dainamite** | 8–0 | Bahia2D |
+| 27 March | **CZU** | 7–0 | TiJi |
+| 27 March | **Dainamite** | 2–1 | ![China](flags/cn.png) HfutEngine2D |
+| 27 March | TiJi | 1–5 | **JMU** |
+| 27 March | ![China](flags/cn.png) **HfutEngine2D** | 10–0 | KickOffTUG |
+| 27 March | **LEAKINDROPS** | 1–0 | JMU |
+| 27 March | **MecaTeam** | 4–0 | KickOffTUG |
+| 27 March | LEAKINDROPS | 0–1 | **NCL08** |
+| 27 March | **Nemesis** | 20–0 | MecaTeam |
+| 27 March | **NCL08** | 8–0 | Nexus |
+| 27 March | Nemesis | 0–1 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 27 March | **OxBlue08** | 16–0 | Nexus |
+| 27 March | ![Japan](flags/jp.png) OPU_hana_2D | 2–2 | ![Romania](flags/ro.png) Oxsy |
+| 27 March | OxBlue08 | 0–0 | ![Japan](flags/jp.png) Ri-one_2008 |
+| 27 March | Strive | 0–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 27 March | ![Japan](flags/jp.png) **Ri-one_2008** | 5–0 | YowAI |
+| 27 March | ![China](flags/cn.png) **AmoiensisNQ** | 7–0 | Strive |
+| 27 March | Bahia2D | 0–13 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 27 March | apollo | 0–0 | Dainamite |
+| 27 March | Bahia2D | 0–5 | **TiJi** |
+| 27 March | ![China](flags/cn.png) **HfutEngine2D** | 3–2 | CZU |
+| 27 March | JMU | 0–1 | **Dainamite** |
+| 27 March | KickOffTUG | 0–5 | **TiJi** |
+| 27 March | ![China](flags/cn.png) **HfutEngine2D** | 2–0 | LEAKINDROPS |
+| 27 March | MecaTeam | 0–14 | **JMU** |
+| 27 March | KickOffTUG | 0–6 | **NCL08** |
+| 27 March | LEAKINDROPS | 0–0 | Nemesis |
+| 27 March | **Nexus** | 3–2 | MecaTeam |
+| 27 March | NCL08 | 1–3 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 27 March | OxBlue08 | 1–1 | Nemesis |
+| 27 March | ![Romania](flags/ro.png) **Oxsy** | 19–0 | Nexus |
+| 27 March | ![Japan](flags/jp.png) OPU_hana_2D | 0–2 | ![Japan](flags/jp.png) **Ri-one_2008** |
+| 27 March | **OxBlue08** | 9–2 | Strive |
+| 27 March | ![Romania](flags/ro.png) **Oxsy** | 7–0 | YowAI |
+| 27 March | ![China](flags/cn.png) **AmoiensisNQ** | 3–1 | ![Japan](flags/jp.png) Ri-one_2008 |
+| 27 March | YowAI | 0–5 | **apollo** |
+| 27 March | CZU | 1–7 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 27 March | TiJi | 0–5 | **apollo** |
+| 27 March | Bahia2D | 0–7 | ![China](flags/cn.png) **HfutEngine2D** |
+| 27 March | JMU | 0–2 | **CZU** |
+| 27 March | **Dainamite** | 10–0 | KickOffTUG |
+| 27 March | **LEAKINDROPS** | 5–0 | TiJi |
+| 27 March | ![China](flags/cn.png) **HfutEngine2D** | 10–0 | MecaTeam |
+| 27 March | NCL08 | 0–2 | **JMU** |
+| 27 March | **Nemesis** | 10–0 | KickOffTUG |
+| 27 March | Nexus | 0–8 | **LEAKINDROPS** |
+| 27 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 15–0 | MecaTeam |
+| 27 March | OxBlue08 | 1–1 | NCL08 |
+| 27 March | ![Romania](flags/ro.png) Oxsy | 2–2 | Nemesis |
+| 27 March | ![Japan](flags/jp.png) **Ri-one_2008** | 2–0 | Nexus |
+| 27 March | Strive | 0–1 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 27 March | **OxBlue08** | 6–0 | YowAI |
+| 27 March | ![China](flags/cn.png) AmoiensisNQ | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 27 March | **apollo** | 2–0 | Strive |
+| 27 March | **Bahia2D** | 3–2 | YowAI |
+| 27 March | ![China](flags/cn.png) **AmoiensisNQ** | 3–2 | Dainamite |
+| 27 March | ![China](flags/cn.png) HfutEngine2D | 0–2 | **apollo** |
+| 27 March | **JMU** | 12–0 | Bahia2D |
+| 27 March | **CZU** | 7–0 | KickOffTUG |
+| 27 March | LEAKINDROPS | 0–1 | **Dainamite** |
+| 27 March | **TiJi** | 5–0 | MecaTeam |
+| 27 March | ![China](flags/cn.png) HfutEngine2D | 3–3 | NCL08 |
+| 27 March | **Nemesis** | 3–0 | JMU |
+| 27 March | **Nexus** | 3–0 | KickOffTUG |
+| 27 March | LEAKINDROPS | 1–1 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 27 March | **OxBlue08** | 20–0 | MecaTeam |
+| 28 March | NCL08 | 1–7 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 March | ![Japan](flags/jp.png) Ri-one_2008 | 2–4 | **Nemesis** |
+| 28 March | **Strive** | 10–0 | Nexus |
+| 28 March | YowAI | 0–5 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 28 March | ![China](flags/cn.png) **AmoiensisNQ** | 2–1 | OxBlue08 |
+| 28 March | ![Japan](flags/jp.png) Ri-one_2008 | 2–2 | apollo |
+| 28 March | **Strive** | 9–0 | Bahia2D |
+| 28 March | YowAI | 0–6 | **CZU** |
+| 28 March | TiJi | 0–8 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 28 March | JMU | 0–2 | **apollo** |
+| 28 March | **Bahia2D** | 10–0 | KickOffTUG |
+| 28 March | CZU | 0–3 | **LEAKINDROPS** |
+| 28 March | **Dainamite** | 16–0 | MecaTeam |
+| 28 March | **NCL08** | 13–0 | TiJi |
+| 28 March | ![China](flags/cn.png) HfutEngine2D | 0–1 | **Nemesis** |
+| 28 March | Nexus | 1–1 | JMU |
+| 28 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 5–0 | KickOffTUG |
+| 28 March | **OxBlue08** | 5–0 | LEAKINDROPS |
+| 28 March | ![Romania](flags/ro.png) **Oxsy** | 24–1 | MecaTeam |
+| 28 March | ![Japan](flags/jp.png) Ri-one_2008 | 0–5 | **NCL08** |
+| 28 March | **Nemesis** | 3–0 | Strive |
+| 28 March | Nexus | 0–2 | **YowAI** |
+| 28 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 1–0 | ![China](flags/cn.png) AmoiensisNQ |
+| 28 March | ![Romania](flags/ro.png) **Oxsy** | 1–0 | apollo |
+| 28 March | ![Japan](flags/jp.png) **Ri-one_2008** | 6–0 | Bahia2D |
+| 28 March | **Strive** | 2–0 | CZU |
+| 28 March | YowAI | 0–10 | **Dainamite** |
+| 28 March | ![China](flags/cn.png) AmoiensisNQ | 0–1 | ![China](flags/cn.png) **HfutEngine2D** |
+| 28 March | KickOffTUG | 0–11 | **apollo** |
+| 28 March | **LEAKINDROPS** | 14–0 | Bahia2D |
+| 28 March | **CZU** | 15–0 | MecaTeam |
+| 28 March | Dainamite | 1–1 | NCL08 |
+| 28 March | **Nemesis** | 5–1 | TiJi |
+| 28 March | ![China](flags/cn.png) **HfutEngine2D** | 12–0 | Nexus |
+| 28 March | JMU | 1–2 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 28 March | KickOffTUG | 0–17 | **OxBlue08** |
+| 28 March | ![Romania](flags/ro.png) **Oxsy** | 4–1 | LEAKINDROPS |
+| 28 March | ![Japan](flags/jp.png) **Ri-one_2008** | 2–0 | MecaTeam |
+| 28 March | **NCL08** | 4–1 | Strive |
+| 28 March | **Nemesis** | 7–0 | YowAI |
+| 28 March | ![China](flags/cn.png) **AmoiensisNQ** | 6–0 | Nexus |
+| 28 March | apollo | 0–1 | **OxBlue08** |
+| 28 March | Bahia2D | 0–25 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 March | ![Japan](flags/jp.png) **Ri-one_2008** | 7–1 | CZU |
+| 28 March | Strive | 0–6 | **Dainamite** |
+| 28 March | **YowAI** | 1–0 | TiJi |
+| 28 March | JMU | 0–1 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 28 March | **LEAKINDROPS** | 2–1 | apollo |
+| 28 March | MecaTeam | 1–2 | **Bahia2D** |
+| 28 March | CZU | 0–1 | **NCL08** |
+| 28 March | Nemesis | 0–0 | Dainamite |
+| 28 March | **TiJi** | 3–2 | Nexus |
+| 28 March | ![China](flags/cn.png) HfutEngine2D | 0–1 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 28 March | JMU | 1–1 | OxBlue08 |
+| 28 March | KickOffTUG | 0–13 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 March | ![Japan](flags/jp.png) Ri-one_2008 | 0–1 | **LEAKINDROPS** |
+| 28 March | MecaTeam | 0–12 | **Strive** |
+| 28 March | **NCL08** | 5–0 | YowAI |
+| 28 March | ![China](flags/cn.png) **AmoiensisNQ** | 3–1 | Nemesis |
+| 28 March | ![Japan](flags/jp.png) OPU_hana_2D | 0–1 | **apollo** |
+| 28 March | **OxBlue08** | 14–0 | Bahia2D |
+| 28 March | CZU | 2–11 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 March | Dainamite | 0–3 | ![Japan](flags/jp.png) **Ri-one_2008** |
+| 28 March | TiJi | 0–4 | **Strive** |
+| 28 March | ![China](flags/cn.png) **HfutEngine2D** | 8–0 | YowAI |
+| 28 March | KickOffTUG | 0–12 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 28 March | **apollo** | 14–0 | MecaTeam |
+| 28 March | Bahia2D | 0–8 | **NCL08** |
+| 28 March | CZU | 1–1 | Nemesis |
+| 28 March | Nexus | 0–7 | **Dainamite** |
+| 28 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 10–0 | TiJi |
+| 28 March | ![China](flags/cn.png) HfutEngine2D | 1–1 | OxBlue08 |
+| 28 March | JMU | 1–3 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 March | ![Japan](flags/jp.png) **Ri-one_2008** | 1–0 | KickOffTUG |
+| 28 March | **Strive** | 2–0 | LEAKINDROPS |
+| 28 March | **YowAI** | 1–0 | MecaTeam |
+| 28 March | ![China](flags/cn.png) AmoiensisNQ | 0–2 | **NCL08** |
+| 28 March | **apollo** | 2–0 | Nexus |
+| 28 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 16–0 | Bahia2D |
+| 28 March | **Dainamite** | 2–1 | ![Romania](flags/ro.png) Oxsy |
+| 28 March | ![Japan](flags/jp.png) **Ri-one_2008** | 2–0 | TiJi |
+| 28 March | ![China](flags/cn.png) **HfutEngine2D** | 1–0 | Strive |
+| 28 March | YowAI | 0–6 | **JMU** |
+| 28 March | LEAKINDROPS | 2–2 | ![China](flags/cn.png) AmoiensisNQ |
+| 28 March | **apollo** | 2–0 | NCL08 |
+| 28 March | Bahia2D | 0–13 | **Nemesis** |
+| 28 March | **CZU** | 7–0 | Nexus |
+| 28 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 2–1 | Dainamite |
+| 28 March | TiJi | 1–8 | **OxBlue08** |
+| 28 March | ![Romania](flags/ro.png) **Oxsy** | 10–0 | ![China](flags/cn.png) HfutEngine2D |
+| 28 March | **JMU** | 1–0 | ![Japan](flags/jp.png) Ri-one_2008 |
+| 28 March | KickOffTUG | 0–5 | **Strive** |
+| 28 March | **LEAKINDROPS** | 3–0 | YowAI |
+| 28 March | MecaTeam | 0–16 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 28 March | apollo | 0–2 | **Nemesis** |
+| 28 March | Bahia2D | 1–3 | **Nexus** |
+| 28 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 1–0 | CZU |
+| 28 March | OxBlue08 | 0–0 | Dainamite |
+| 28 March | TiJi | 0–10 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 March | ![China](flags/cn.png) HfutEngine2D | 0–2 | ![Japan](flags/jp.png) **Ri-one_2008** |
+| 28 March | **Strive** | 1–0 | JMU |
+| 28 March | KickOffTUG | 0–4 | **YowAI** |
+
 ## Seeding Round
 
 ### Group A
@@ -58,6 +250,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![Japan](flags/jp.png) OPU_hana_2D | 3 | 1 | 0 | 2 | 4 | 22 | -18 | 3 |
 | 4 | Strive2D | 3 | 0 | 0 | 3 | 4 | 11 | -7 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 16 July | Strive2D | 2–4 | ![Germany](flags/de.png) **Brainstormers08** |
+| 16 July | ![Japan](flags/jp.png) **OPU_hana_2D** | 4–1 | Strive2D |
+| 16 July | ![Japan](flags/jp.png) **Ri-one** | 12–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 16 July | ![Japan](flags/jp.png) Ri-one | 0–7 | ![Germany](flags/de.png) **Brainstormers08** |
+| 16 July | ![Japan](flags/jp.png) OPU_hana_2D | 0–9 | ![Germany](flags/de.png) **Brainstormers08** |
+| 16 July | ![Japan](flags/jp.png) **Ri-one** | 3–1 | Strive2D |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -66,6 +267,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | ![China](flags/cn.png) WE2008 | 3 | 1 | 1 | 1 | 2 | 3 | -1 | 4 |
 | 3 | Nemesis | 3 | 0 | 2 | 1 | 1 | 5 | -4 | 2 |
 | 4 | ![China](flags/cn.png) Hfut_Engine | 3 | 0 | 1 | 2 | 0 | 2 | -2 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 16 July | ![China](flags/cn.png) **AmoyNQ** | 2–0 | ![China](flags/cn.png) WE2008 |
+| 16 July | ![China](flags/cn.png) **AmoyNQ** | 1–0 | ![China](flags/cn.png) Hfut_Engine |
+| 16 July | ![China](flags/cn.png) Hfut_Engine | 0–0 | Nemesis |
+| 16 July | Nemesis | 1–1 | ![China](flags/cn.png) WE2008 |
+| 16 July | ![China](flags/cn.png) Hfut_Engine | 0–1 | ![China](flags/cn.png) **WE2008** |
+| 16 July | Nemesis | 0–4 | ![China](flags/cn.png) **AmoyNQ** |
 
 ### Group C
 
@@ -76,6 +286,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![Germany](flags/de.png) ATH | 3 | 0 | 1 | 2 | 0 | 6 | -6 | 1 |
 | 4 | LEAKINDROPS | 3 | 0 | 1 | 2 | 0 | 7 | -7 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 16 July | LEAKINDROPS | 0–5 | ![Japan](flags/jp.png) **HELIOS2008** |
+| 16 July | ![Germany](flags/de.png) ATH | 0–0 | LEAKINDROPS |
+| 16 July | **OxBlue08** | 4–0 | ![Germany](flags/de.png) ATH |
+| 16 July | OxBlue08 | 0–9 | ![Japan](flags/jp.png) **HELIOS2008** |
+| 16 July | ![Germany](flags/de.png) ATH | 0–2 | ![Japan](flags/jp.png) **HELIOS2008** |
+| 16 July | **OxBlue08** | 2–0 | LEAKINDROPS |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -83,6 +302,12 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 1 | ![Romania](flags/ro.png) Oxsy | 2 | 2 | 0 | 0 | 7 | 1 | +6 | 6 |
 | 2 | Dainamite | 2 | 1 | 0 | 1 | 3 | 4 | -1 | 3 |
 | 3 | NCL08 | 2 | 0 | 0 | 2 | 2 | 7 | -5 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 16 July | Dainamite | 0–3 | ![Romania](flags/ro.png) **Oxsy** |
+| 16 July | NCL08 | 1–3 | **Dainamite** |
+| 16 July | NCL08 | 1–4 | ![Romania](flags/ro.png) **Oxsy** |
 
 ## Main Round
 
@@ -98,6 +323,30 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 6 | LEAKINDROPS | 6 | 1 | 0 | 5 | 1 | 26 | -25 | 3 |
 | 7 | ![Japan](flags/jp.png) OPU_hana_2D | 6 | 0 | 1 | 5 | 2 | 20 | -18 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 17 July | ![China](flags/cn.png) AmoyNQ | 0–2 | ![Germany](flags/de.png) **Brainstormers08** |
+| 17 July | OxBlue08 | 0–2 | ![China](flags/cn.png) **AmoyNQ** |
+| 17 July | **Dainamite** | 2–1 | OxBlue08 |
+| 17 July | ![Japan](flags/jp.png) OPU_hana_2D | 0–2 | **Dainamite** |
+| 17 July | Nemesis | 0–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 17 July | LEAKINDROPS | 0–4 | **Nemesis** |
+| 17 July | LEAKINDROPS | 0–10 | ![Germany](flags/de.png) **Brainstormers08** |
+| 17 July | OxBlue08 | 0–4 | ![Germany](flags/de.png) **Brainstormers08** |
+| 17 July | Dainamite | 0–6 | ![China](flags/cn.png) **AmoyNQ** |
+| 17 July | ![Japan](flags/jp.png) OPU_hana_2D | 2–4 | **OxBlue08** |
+| 17 July | Nemesis | 1–1 | Dainamite |
+| 17 July | **LEAKINDROPS** | 1–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 17 July | Nemesis | 0–3 | ![Germany](flags/de.png) **Brainstormers08** |
+| 17 July | LEAKINDROPS | 0–7 | ![China](flags/cn.png) **AmoyNQ** |
+| 17 July | Dainamite | 0–4 | ![Germany](flags/de.png) **Brainstormers08** |
+| 17 July | ![Japan](flags/jp.png) OPU_hana_2D | 0–4 | ![China](flags/cn.png) **AmoyNQ** |
+| 17 July | Nemesis | 1–3 | **OxBlue08** |
+| 17 July | LEAKINDROPS | 0–1 | **Dainamite** |
+| 17 July | ![Japan](flags/jp.png) OPU_hana_2D | 0–9 | ![Germany](flags/de.png) **Brainstormers08** |
+| 17 July | Nemesis | 0–4 | ![China](flags/cn.png) **AmoyNQ** |
+| 17 July | **OxBlue08** | 4–0 | LEAKINDROPS |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -111,30 +360,87 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 7 | Strive2D | 7 | 0 | 2 | 5 | 4 | 39 | -35 | 2 |
 | 8 | ![Germany](flags/de.png) ATH | 7 | 0 | 1 | 6 | 4 | 30 | -26 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 July | ![Romania](flags/ro.png) **Oxsy** | 4–3 | ![Japan](flags/jp.png) HELIOS2008 |
+| 18 July | ![Japan](flags/jp.png) Ri-one | 4–6 | ![Romania](flags/ro.png) **Oxsy** |
+| 18 July | ![China](flags/cn.png) **WE2008** | 6–0 | ![Japan](flags/jp.png) Ri-one |
+| 18 July | ![Germany](flags/de.png) ATH | 0–14 | ![China](flags/cn.png) **WE2008** |
+| 18 July | **NCL08** | 2–0 | ![Germany](flags/de.png) ATH |
+| 18 July | Strive2D | 1–1 | NCL08 |
+| 18 July | ![China](flags/cn.png) **Hfut_Engine** | 2–0 | Strive2D |
+| 18 July | ![China](flags/cn.png) Hfut_Engine | 0–5 | ![Japan](flags/jp.png) **HELIOS2008** |
+| 18 July | ![Japan](flags/jp.png) Ri-one | 1–3 | ![Japan](flags/jp.png) **HELIOS2008** |
+| 18 July | ![China](flags/cn.png) **WE2008** | 4–2 | ![Romania](flags/ro.png) Oxsy |
+| 18 July | ![Germany](flags/de.png) ATH | 3–4 | ![Japan](flags/jp.png) **Ri-one** |
+| 18 July | NCL08 | 0–9 | ![China](flags/cn.png) **WE2008** |
+| 18 July | ![Germany](flags/de.png) ATH | 1–1 | Strive2D |
+| 18 July | ![China](flags/cn.png) **Hfut_Engine** | 5–0 | NCL08 |
+| 18 July | Strive2D | 1–10 | ![Japan](flags/jp.png) **HELIOS2008** |
+| 18 July | ![China](flags/cn.png) Hfut_Engine | 2–2 | ![Romania](flags/ro.png) Oxsy |
+| 18 July | ![China](flags/cn.png) **WE2008** | 4–1 | ![Japan](flags/jp.png) HELIOS2008 |
+| 18 July | ![Germany](flags/de.png) ATH | 0–6 | ![Romania](flags/ro.png) **Oxsy** |
+| 18 July | NCL08 | 1–7 | ![Japan](flags/jp.png) **Ri-one** |
+| 18 July | Strive2D | 0–11 | ![China](flags/cn.png) **WE2008** |
+| 18 July | ![China](flags/cn.png) **Hfut_Engine** | 2–0 | ![Germany](flags/de.png) ATH |
+| 18 July | ![Japan](flags/jp.png) **HELIOS2008** | 4–0 | NCL08 |
+| 18 July | Strive2D | 1–13 | ![Romania](flags/ro.png) **Oxsy** |
+| 18 July | ![China](flags/cn.png) **Hfut_Engine** | 4–1 | ![Japan](flags/jp.png) Ri-one |
+| 18 July | ![Germany](flags/de.png) ATH | 0–1 | ![Japan](flags/jp.png) **HELIOS2008** |
+| 18 July | NCL08 | 2–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 18 July | Strive2D | 0–1 | ![Japan](flags/jp.png) **Ri-one** |
+| 18 July | ![China](flags/cn.png) Hfut_Engine | 1–4 | ![China](flags/cn.png) **WE2008** |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| DE-R0 | ![Germany](flags/de.png) **Brainstormers08** | 4–0 | ![China](flags/cn.png) Hfut_Engine |
-| DE-R0 | **DyNamyte** | 1–0 | ![Romania](flags/ro.png) Oxsy |
-| DE-R0 | ![Japan](flags/jp.png) HELIOS2008 | 1–2 | ![China](flags/cn.png) **AnoyMQ** |
-| DE-R0 | OxBlue08 | 1–2 | ![China](flags/cn.png) **WE2008** |
-| WR1 | ![Germany](flags/de.png) **Brainstormers08** | 5–0 | DyNamyte |
-| WR1 | ![China](flags/cn.png) AnoyMQ | 0–4 | ![China](flags/cn.png) **WE2008** |
-| LR1A | ![China](flags/cn.png) Hfut_Engine | 4–5 | ![Romania](flags/ro.png) **Oxsy** |
-| LR1A | ![Japan](flags/jp.png) **HELIOS2008** | 5–1 | OxBlue08 |
-| LR1B | ![China](flags/cn.png) **AnoyMQ** | 2–0 | ![Romania](flags/ro.png) Oxsy |
-| LR1B | DyNamyte | 0–1 | ![Japan](flags/jp.png) **HELIOS2008** |
-| LPF | ![China](flags/cn.png) AnoyMQ | 0–0 (4–5 tie-break) | ![Japan](flags/jp.png) **HELIOS2008** |
-| WF | ![Germany](flags/de.png) **Brainstormers08** | 2–0 | ![China](flags/cn.png) WE2008 |
-| LF | ![Japan](flags/jp.png) HELIOS2008 | 1–1 (5–6 tie-break) | ![China](flags/cn.png) **WE2008** |
-| 13th Place | ![Japan](flags/jp.png) **OPU_hana_2D** | 3–1 | Strive2D |
-| 11th Place | **NCL08** | 1–1 (2–0 tie-break) | LEAKINDROPS |
-| 9th Place | ![Japan](flags/jp.png) **Ri-one** | 2–1 | Nemesis |
-| 7th Place | ![China](flags/cn.png) **Hfut_Engine** | 4–0 | OxBlue08 |
-| 5th Place | ![Romania](flags/ro.png) **Oxsy** | 5–2 | Dainamite |
-| Final | ![China](flags/cn.png) **WE2008** | 2–0 | ![Germany](flags/de.png) Brainstormers08 |
-| Final | ![Germany](flags/de.png) **Brainstormers08** | 0–0 (4–3 tie-break) | ![China](flags/cn.png) WE2008 |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| LR1B / DE-R0 |  | LPF / WR1 |  | LF / WF |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![China](flags/cn.png) **AnoyMQ** | 2 |  |  |  |  |  |  |
+| ![Romania](flags/ro.png) Oxsy | 0 | ![China](flags/cn.png) AnoyMQ | 0 (4) |  |  |  |  |
+|  |  | ![Japan](flags/jp.png) **HELIOS2008** | 0 (5) |  |  |  |  |
+| DyNamyte | 0 |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) **HELIOS2008** | 1 |  |  | ![Japan](flags/jp.png) HELIOS2008 | 1 (5) |  |  |
+|  |  |  |  | ![China](flags/cn.png) **WE2008** | 1 (6) |  |  |
+| ![Japan](flags/jp.png) HELIOS2008 | 1 |  |  |  |  |  |  |
+| ![China](flags/cn.png) **AnoyMQ** | 2 | ![China](flags/cn.png) AnoyMQ | 0 |  |  | ![China](flags/cn.png) WE2008 | 2, 0 (3) |
+|  |  | ![China](flags/cn.png) **WE2008** | 4 |  |  | ![Germany](flags/de.png) **Brainstormers08** | 0, 0 (4) |
+| OxBlue08 | 1 |  |  |  |  |  |  |
+| ![China](flags/cn.png) **WE2008** | 2 |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers08** | 4 |  |  |  |  |  |  |
+| ![China](flags/cn.png) Hfut_Engine | 0 | ![Germany](flags/de.png) **Brainstormers08** | 5 | ![Germany](flags/de.png) **Brainstormers08** | 2 |  |  |
+|  |  | DyNamyte | 0 | ![China](flags/cn.png) WE2008 | 0 |  |  |
+| **DyNamyte** | 1 |  |  |  |  |  |  |
+| ![Romania](flags/ro.png) Oxsy | 0 |  |  |  |  |  |  |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| DE-R0 | 19 July | ![Germany](flags/de.png) **Brainstormers08** | 4–0 | ![China](flags/cn.png) Hfut_Engine |
+| DE-R0 | 19 July | **DyNamyte** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| DE-R0 | 19 July | ![Japan](flags/jp.png) HELIOS2008 | 1–2 | ![China](flags/cn.png) **AnoyMQ** |
+| DE-R0 | 19 July | OxBlue08 | 1–2 | ![China](flags/cn.png) **WE2008** |
+| WR1 | 19 July | ![Germany](flags/de.png) **Brainstormers08** | 5–0 | DyNamyte |
+| WR1 | 19 July | ![China](flags/cn.png) AnoyMQ | 0–4 | ![China](flags/cn.png) **WE2008** |
+| LR1A | 19 July | ![China](flags/cn.png) Hfut_Engine | 4–5 | ![Romania](flags/ro.png) **Oxsy** |
+| LR1A | 19 July | ![Japan](flags/jp.png) **HELIOS2008** | 5–1 | OxBlue08 |
+| LR1B | 19 July | ![China](flags/cn.png) **AnoyMQ** | 2–0 | ![Romania](flags/ro.png) Oxsy |
+| LR1B | 19 July | DyNamyte | 0–1 | ![Japan](flags/jp.png) **HELIOS2008** |
+| LPF | 19 July | ![China](flags/cn.png) AnoyMQ | 0–0 (4–5 tie-break) | ![Japan](flags/jp.png) **HELIOS2008** |
+| WF | 19 July | ![Germany](flags/de.png) **Brainstormers08** | 2–0 | ![China](flags/cn.png) WE2008 |
+| LF | 19 July | ![Japan](flags/jp.png) HELIOS2008 | 1–1 (5–6 tie-break) | ![China](flags/cn.png) **WE2008** |
+| 13th Place | 20 July | ![Japan](flags/jp.png) **OPU_hana_2D** | 3–1 | Strive2D |
+| 11th Place | 20 July | **NCL08** | 1–1 (2–0 tie-break) | LEAKINDROPS |
+| 9th Place | 20 July | ![Japan](flags/jp.png) **Ri-one** | 2–1 | Nemesis |
+| 7th Place | 20 July | ![China](flags/cn.png) **Hfut_Engine** | 4–0 | OxBlue08 |
+| 5th Place | 20 July | ![Romania](flags/ro.png) **Oxsy** | 5–2 | Dainamite |
+| Final | 20 July | ![China](flags/cn.png) **WE2008** | 2–0 | ![Germany](flags/de.png) Brainstormers08 |
+| Final | 20 July | ![Germany](flags/de.png) **Brainstormers08** | 0–0 (4–3 tie-break) | ![China](flags/cn.png) WE2008 |
 
 ## Final standings
 

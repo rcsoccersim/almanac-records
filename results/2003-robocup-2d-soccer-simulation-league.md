@@ -35,6 +35,25 @@ Results are read from the scores in the archived log file names. Some pairings h
 
 Pairings with more than one archived game (all are counted above): FCPortugal2003 v Gemini.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | FC_DrWEB | 0–14 | ![Portugal](flags/pt.png) **FCPortugal2003** |
+| 6 July | **Arian** | 6–0 | FC_DrWEB |
+| 6 July | ![Japan](flags/jp.png) Gemini | 0–0 | Arian |
+| 6 July | ![Germany](flags/de.png) **AT-Humboldt** | 9–0 | ![Japan](flags/jp.png) Gemini |
+| 6 July | ![Germany](flags/de.png) AT-Humboldt | 0–4 | ![Portugal](flags/pt.png) **FCPortugal2003** |
+| 6 July | Arian | 0–9 | ![Portugal](flags/pt.png) **FCPortugal2003** |
+| 6 July | ![Japan](flags/jp.png) Gemini | 0–0 | FC_DrWEB |
+| 6 July | ![Germany](flags/de.png) **AT-Humboldt** | 1–0 | Arian |
+| 6 July | ![Japan](flags/jp.png) Gemini | 0–5 | ![Portugal](flags/pt.png) **FCPortugal2003** |
+| 6 July | ![Japan](flags/jp.png) Gemini | 0–20 | ![Portugal](flags/pt.png) **FCPortugal2003** |
+| 6 July | ![Germany](flags/de.png) **AT-Humboldt** | 10–0 | FC_DrWEB |
+| 6 July | ![Portugal](flags/pt.png) FCPortugal2003 | 0–0 | UTUtd2003 |
+| 6 July | Arian | 0–0 | UTUtd2003 |
+| 6 July | FC_DrWEB | 0–12 | **UTUtd2003** |
+| 6 July | ![Japan](flags/jp.png) Gemini | 0–4 | **UTUtd2003** |
+| 6 July | ![Germany](flags/de.png) AT-Humboldt | 0–0 | UTUtd2003 |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -45,6 +64,24 @@ Pairings with more than one archived game (all are counted above): FCPortugal200
 | 4 | Puppets | 5 | 2 | 1 | 2 | 11 | 5 | +6 | 7 |
 | 5 | Thunder | 5 | 1 | 0 | 4 | 13 | 13 | 0 | 3 |
 | 6 | chagamma | 5 | 0 | 0 | 5 | 1 | 52 | -51 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | Puppets | 0–4 | **YowAI2003** |
+| 6 July | Thunder | 0–2 | **Puppets** |
+| 6 July | **ZJUBase** | 2–0 | Thunder |
+| 6 July | chagamma | 0–6 | **ZJUBase** |
+| 6 July | chagamma | 0–16 | **YowAI2003** |
+| 6 July | Thunder | 0–6 | **YowAI2003** |
+| 6 July | ZJUBase | 0–0 | Puppets |
+| 6 July | chagamma | 0–13 | **Thunder** |
+| 6 July | **ZJUBase** | 2–0 | YowAI2003 |
+| 6 July | chagamma | 0–9 | **Puppets** |
+| 6 July | YowAI2003 | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 6 July | Puppets | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
+| 6 July | Thunder | 0–3 | ![Romania](flags/ro.png) **Oxsy** |
+| 6 July | ZJUBase | 0–0 | ![Romania](flags/ro.png) Oxsy |
+| 6 July | chagamma | 1–8 | ![Romania](flags/ro.png) **Oxsy** |
 
 ### Group C
 
@@ -59,6 +96,26 @@ Pairings with more than one archived game (all are counted above): FCPortugal200
 
 Pairings with more than one archived game (all are counted above): Avan_2003 v VirtualWerder; RoboLog2k3 v SFUnleashed03.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 5 July | SFUnleashed03 | 0–4 | ![Germany](flags/de.png) **Brainstormers03** |
+| 5 July | Avan_2003 | 0–4 | **SFUnleashed03** |
+| 5 July | **hana** | 2–0 | Avan_2003 |
+| 5 July | RoboLog2k3 | 0–0 | hana |
+| 5 July | VirtualWerder | 0–0 | RoboLog2k3 |
+| 5 July | VirtualWerder | 0–17 | ![Germany](flags/de.png) **Brainstormers03** |
+| 5 July | Avan_2003 | 0–8 | ![Germany](flags/de.png) **Brainstormers03** |
+| 5 July | hana | 0–2 | **SFUnleashed03** |
+| 5 July | **RoboLog2k3** | 1–0 | Avan_2003 |
+| 5 July | VirtualWerder | 0–2 | **hana** |
+| 5 July | RoboLog2k3 | 0–5 | ![Germany](flags/de.png) **Brainstormers03** |
+| 5 July | VirtualWerder | 0–2 | **SFUnleashed03** |
+| 5 July | hana | 0–17 | ![Germany](flags/de.png) **Brainstormers03** |
+| 5 July | RoboLog2k3 | 0–4 | **SFUnleashed03** |
+| 5 July | VirtualWerder | 0–0 | Avan_2003 |
+| 5 July | RoboLog2k3 | 0–0 | SFUnleashed03 |
+| 5 July | VirtualWerder | 0–1 | **Avan_2003** |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -69,6 +126,24 @@ Pairings with more than one archived game (all are counted above): Avan_2003 v V
 | 4 | Nexus | 5 | 2 | 0 | 3 | 43 | 6 | +37 | 6 |
 | 5 | SIRIM | 5 | 1 | 0 | 4 | 9 | 36 | -27 | 3 |
 | 6 | EKA-PWr | 5 | 0 | 0 | 5 | 0 | 119 | -119 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 5 July | Aria | 1–1 | Cyberoos2003 |
+| 5 July | SIRIM | 0–5 | **Aria** |
+| 5 July | EKA-PWr | 0–8 | **SIRIM** |
+| 5 July | EKA-PWr | 0–24 | **Cyberoos2003** |
+| 5 July | SIRIM | 0–10 | **Cyberoos2003** |
+| 5 July | EKA-PWr | 0–17 | **Aria** |
+| 5 July | **Cyberoos2003** | 2–1 | Nexus |
+| 5 July | **Aria** | 2–0 | Nexus |
+| 5 July | SIRIM | 1–7 | **Nexus** |
+| 5 July | EKA-PWr | 0–35 | **Nexus** |
+| 5 July | Cyberoos2003 | 0–3 | ![China](flags/cn.png) **Everest** |
+| 5 July | Aria | 0–1 | ![China](flags/cn.png) **Everest** |
+| 5 July | SIRIM | 0–14 | ![China](flags/cn.png) **Everest** |
+| 5 July | EKA-PWr | 0–35 | ![China](flags/cn.png) **Everest** |
+| 5 July | Nexus | 0–1 | ![China](flags/cn.png) **Everest** |
 
 ### Group E
 
@@ -83,6 +158,20 @@ Pairings with more than one archived game (all are counted above): Avan_2003 v V
 
 Pairings with more than one archived game (all are counted above): RoboLog2k3 v Zenit-NewERA.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | Zenit-NewERA | 0–0 | RoboLog2k3 |
+| 6 July | Zenit-NewERA | 0–0 | RoboLog2k3 |
+| 6 July | Zenit-NewERA | 0–7 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 6 July | **RoboSina** | 1–0 | Zenit-NewERA |
+| 6 July | YAMAARASHI | 0–2 | **RoboSina** |
+| 6 July | **BoldHearts** | 4–0 | YAMAARASHI |
+| 6 July | BoldHearts | 0–34 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 6 July | RoboSina | 0–7 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 6 July | YAMAARASHI | 0–12 | **Zenit-NewERA** |
+| 6 July | BoldHearts | 0–3 | **RoboSina** |
+| 6 July | BoldHearts | 1–8 | **Zenit-NewERA** |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -94,6 +183,24 @@ Pairings with more than one archived game (all are counted above): RoboLog2k3 v 
 | 5 | UTAustinVilla_UTAustinVilla | 5 | 1 | 1 | 3 | 5 | 18 | -13 | 4 |
 | 6 | ISocRob2003 | 5 | 0 | 1 | 4 | 1 | 15 | -14 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 7 July | Amistres | 0–3 | ![China](flags/cn.png) **WE2003** |
+| 7 July | **Kimia** | 2–0 | Amistres |
+| 7 July | UTAustinVilla_UTAustinVilla | 1–3 | **Kimia** |
+| 7 July | ISocRob2003 | 1–1 | UTAustinVilla_UTAustinVilla |
+| 7 July | ISocRob2003 | 0–4 | ![China](flags/cn.png) **WE2003** |
+| 7 July | Kimia | 0–2 | ![China](flags/cn.png) **WE2003** |
+| 7 July | **UTAustinVilla_UTAustinVilla** | 1–0 | Amistres |
+| 7 July | ISocRob2003 | 0–7 | **Kimia** |
+| 7 July | UTAustinVilla_UTAustinVilla | 0–11 | ![China](flags/cn.png) **WE2003** |
+| 7 July | ISocRob2003 | 0–2 | **Amistres** |
+| 7 July | ![China](flags/cn.png) **WE2003** | 7–0 | PolyteCS03 |
+| 7 July | **Amistres** | 3–0 | PolyteCS03 |
+| 7 July | **Kimia** | 2–0 | PolyteCS03 |
+| 7 July | UTAustinVilla_UTAustinVilla | 2–3 | **PolyteCS03** |
+| 7 July | ISocRob2003 | 0–1 | **PolyteCS03** |
+
 ### Group G
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -104,6 +211,19 @@ Pairings with more than one archived game (all are counted above): RoboLog2k3 v 
 | 4 | mgmaFurtwangen | 4 | 1 | 1 | 2 | 2 | 4 | -2 | 4 |
 | 5 | Caspian | 4 | 0 | 1 | 3 | 2 | 14 | -12 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | UI-AI | 0–0 | ![Japan](flags/jp.png) HELIOS2003 |
+| 6 July | OZ | 0–0 | UI-AI |
+| 6 July | OZ | 0–2 | ![Japan](flags/jp.png) **HELIOS2003** |
+| 6 July | ![Japan](flags/jp.png) **HELIOS2003** | 8–0 | Caspian |
+| 6 July | **UI-AI** | 3–0 | Caspian |
+| 6 July | OZ | 1–1 | Caspian |
+| 6 July | ![Japan](flags/jp.png) **HELIOS2003** | 2–0 | mgmaFurtwangen |
+| 6 July | UI-AI | 0–0 | mgmaFurtwangen |
+| 6 July | **OZ** | 1–0 | mgmaFurtwangen |
+| 6 July | Caspian | 1–2 | **mgmaFurtwangen** |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -113,6 +233,18 @@ Pairings with more than one archived game (all are counted above): RoboLog2k3 v 
 | 3 | a4ty | 3 | 1 | 0 | 2 | 12 | 33 | -21 | 3 |
 | 4 | Iranians | 3 | 1 | 0 | 2 | 4 | 37 | -33 | 3 |
 | 5 | Sahand | 4 | 0 | 0 | 4 | 0 | 87 | -87 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | ![Germany](flags/de.png) MRB | 0–3 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 6 July | Sahand | 0–32 | ![Germany](flags/de.png) **MRB** |
+| 6 July | **a4ty** | 12–0 | Sahand |
+| 6 July | Iranians | 0–31 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 6 July | Sahand | 0–39 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 6 July | a4ty | 0–8 | ![Germany](flags/de.png) **MRB** |
+| 6 July | **Iranians** | 4–0 | Sahand |
+| 6 July | a4ty | 0–25 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 6 July | Iranians | 0–6 | ![Germany](flags/de.png) **MRB** |
 
 ## Qualifying Round
 
@@ -130,6 +262,25 @@ Pairings with more than one archived game (all are counted above): RoboLog2k3 v 
 
 Pairings with more than one archived game (all are counted above): TsinghuAeolus v mgmaFurtwangen.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 7 July | ![China](flags/cn.png) TsinghuAeolus | 0–0 | ![China](flags/cn.png) WE2003 |
+| 7 July | ![China](flags/cn.png) **WE2003** | 1–0 | ![Germany](flags/de.png) MRB |
+| 7 July | YowAI2003 | 0–1 | ![Germany](flags/de.png) **MRB** |
+| 7 July | ![China](flags/cn.png) **TsinghuAeolus** | 14–0 | YowAI2003 |
+| 7 July | ![China](flags/cn.png) **TsinghuAeolus** | 9–0 | ![Germany](flags/de.png) MRB |
+| 7 July | YowAI2003 | 0–1 | ![China](flags/cn.png) **WE2003** |
+| 7 July | UTUtdsasa | 0–16 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 7 July | ![China](flags/cn.png) **WE2003** | 2–0 | UTUtdsasa |
+| 7 July | ![Germany](flags/de.png) MRB | 0–0 | UTUtd2003 |
+| 7 July | UTUtd2003 | 0–0 | YowAI2003 |
+| 7 July | mgmaFurtwangen | 0–6 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 7 July | mgmaFurtwangen | 0–24 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 7 July | ![China](flags/cn.png) **WE2003** | 2–0 | mgmaFurtwangen |
+| 7 July | mgmaFurtwangen | 0–4 | ![Germany](flags/de.png) **MRB** |
+| 7 July | YowAI2003 | 0–0 | mgmaFurtwangen |
+| 7 July | **UTUtd2003** | 2–0 | mgmaFurtwangen |
+
 ### Group L
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -143,6 +294,26 @@ Pairings with more than one archived game (all are counted above): TsinghuAeolus
 
 Pairings with more than one archived game (all are counted above): HELIOS2003 v UvA_Trilearn.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 7 July | ![Netherlands](flags/nl.png) UvA_Trilearn | 0–0 | ![Japan](flags/jp.png) HELIOS2003 |
+| 7 July | ![Netherlands](flags/nl.png) UvA_Trilearn | 0–0 | ![Japan](flags/jp.png) HELIOS2003 |
+| 7 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 2–1 | ![Japan](flags/jp.png) HELIOS2003 |
+| 7 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 5–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 7 July | ZJUBase | 0–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 7 July | **ZJUBase** | 2–0 | hana |
+| 7 July | **Aria** | 7–0 | hana |
+| 7 July | ![Japan](flags/jp.png) **HELIOS2003** | 1–0 | Aria |
+| 7 July | ![Japan](flags/jp.png) HELIOS2003 | 0–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 7 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 6–0 | ZJUBase |
+| 7 July | hana | 0–3 | ![Germany](flags/de.png) **AT-Humboldt** |
+| 7 July | Aria | 0–0 | ZJUBase |
+| 7 July | hana | 0–8 | ![Japan](flags/jp.png) **HELIOS2003** |
+| 7 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 6–0 | Aria |
+| 7 July | ![Japan](flags/jp.png) **HELIOS2003** | 1–0 | ZJUBase |
+| 7 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 26–0 | hana |
+| 7 July | ![Germany](flags/de.png) AT-Humboldt | 0–1 | **Aria** |
+
 ## Main Round
 
 ### Group M
@@ -155,6 +326,24 @@ Pairings with more than one archived game (all are counted above): HELIOS2003 v 
 | 4 | ![Japan](flags/jp.png) HELIOS2003 | 5 | 1 | 1 | 3 | 1 | 8 | -7 | 4 |
 | 5 | Cyberoos2003 | 5 | 1 | 0 | 4 | 2 | 34 | -32 | 3 |
 | 6 | ![Germany](flags/de.png) MRB | 5 | 0 | 1 | 4 | 0 | 17 | -17 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 8 July | ![Germany](flags/de.png) **Brainstormers03** | 10–0 | Cyberoos2003 |
+| 8 July | ![China](flags/cn.png) **TsinghuAeolus** | 4–3 | ![Germany](flags/de.png) Brainstormers03 |
+| 8 July | ![Germany](flags/de.png) MRB | 0–6 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 8 July | ![Japan](flags/jp.png) HELIOS2003 | 0–0 | ![Germany](flags/de.png) MRB |
+| 8 July | ![Portugal](flags/pt.png) **FCPortugal2003** | 2–0 | ![Japan](flags/jp.png) HELIOS2003 |
+| 8 July | ![Portugal](flags/pt.png) **FCPortugal2003** | 8–0 | Cyberoos2003 |
+| 8 July | Cyberoos2003 | 0–15 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 8 July | ![Germany](flags/de.png) MRB | 0–5 | ![Germany](flags/de.png) **Brainstormers03** |
+| 8 July | ![Japan](flags/jp.png) HELIOS2003 | 0–5 | ![China](flags/cn.png) **TsinghuAeolus** |
+| 8 July | ![Portugal](flags/pt.png) **FCPortugal2003** | 4–0 | ![Germany](flags/de.png) MRB |
+| 8 July | ![Japan](flags/jp.png) **HELIOS2003** | 1–0 | Cyberoos2003 |
+| 8 July | ![Germany](flags/de.png) Brainstormers03 | 0–0 | ![Portugal](flags/pt.png) FCPortugal2003 |
+| 8 July | **Cyberoos2003** | 2–0 | ![Germany](flags/de.png) MRB |
+| 8 July | ![Japan](flags/jp.png) HELIOS2003 | 0–1 | ![Germany](flags/de.png) **Brainstormers03** |
+| 8 July | ![China](flags/cn.png) **TsinghuAeolus** | 3–0 | ![Portugal](flags/pt.png) FCPortugal2003 |
 
 ### Group N
 
@@ -170,19 +359,58 @@ Pairings with more than one archived game (all are counted above): HELIOS2003 v 
 
 Pairings with more than one archived game (all are counted above): Aria v UvA_Trilearn.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 8 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 4–0 | Zenit-NewERA |
+| 8 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 11–0 | Aria |
+| 8 July | Aria | 1–1 | RoboSina |
+| 8 July | RoboSina | 0–0 | ![China](flags/cn.png) WE2003 |
+| 8 July | ![China](flags/cn.png) **WE2003** | 1–0 | Zenit-NewERA |
+| 8 July | Zenit-NewERA | 0–0 | Aria |
+| 8 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 6–0 | RoboSina |
+| 8 July | Aria | 0–0 | ![China](flags/cn.png) WE2003 |
+| 8 July | RoboSina | 0–0 | Zenit-NewERA |
+| 8 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 3–1 | ![China](flags/cn.png) WE2003 |
+| 8 July | ![China](flags/cn.png) **Everest0706** | 5–1 | Zenit-NewERA |
+| 8 July | ![China](flags/cn.png) Everest | 1–7 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 8 July | Aria | 2–3 | ![China](flags/cn.png) **Everest** |
+| 8 July | ![China](flags/cn.png) **Everest** | 2–0 | RoboSina |
+| 8 July | ![China](flags/cn.png) Everest | 0–0 | ![China](flags/cn.png) WE2003 |
+| 8 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 5–0 | Aria |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| Semi Finals |  | Final |  |
+|---|---:|---|---:|
+| ![Germany](flags/de.png) Brainstormers03 | 1 |  |  |
+| ![Netherlands](flags/nl.png) **UvA_Trilearn** | 4 | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 4 |
+|  |  | ![China](flags/cn.png) TsinghuAeolus | 3 |
+| ![China](flags/cn.png) **TsinghuAeolus** | 5 |  |  |
+| ![China](flags/cn.png) Everest | 0 |  |  |
+
+Third place:
+
+| Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 11th Place | **Zenit-NewERA** | 2–1 | ![Germany](flags/de.png) MRB |
-| 9th Place | RoboSina | 0–0 | Cyberoos2003 |
-| 7th Place | ![Japan](flags/jp.png) HELIOS2003 | 0–0 | Aria |
-| 7th Place | ![Japan](flags/jp.png) HELIOS2003 | 0–0 | Aria |
-| 5th Place | ![China](flags/cn.png) WE2003 | 0–1 | ![Portugal](flags/pt.png) **FCPortugal2003** |
-| Semi Finals | ![Germany](flags/de.png) Brainstormers03 | 1–4 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
-| Semi Finals | ![China](flags/cn.png) **TsinghuAeolus** | 5–0 | ![China](flags/cn.png) Everest |
-| 3rd Place | ![China](flags/cn.png) Everest | 1–2 | ![Germany](flags/de.png) **Brainstormers03** |
-| Final | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 4–3 | ![China](flags/cn.png) TsinghuAeolus |
+| 9 July | ![China](flags/cn.png) Everest | 1–2 | ![Germany](flags/de.png) **Brainstormers03** |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| 11th Place | 8 July | **Zenit-NewERA** | 2–1 | ![Germany](flags/de.png) MRB |
+| 9th Place | 8 July | RoboSina | 0–0 | Cyberoos2003 |
+| 7th Place | 8 July | ![Japan](flags/jp.png) HELIOS2003 | 0–0 | Aria |
+| 7th Place | 8 July | ![Japan](flags/jp.png) HELIOS2003 | 0–0 | Aria |
+| 5th Place | 8 July | ![China](flags/cn.png) WE2003 | 0–1 | ![Portugal](flags/pt.png) **FCPortugal2003** |
+| Semi Finals | 8 July | ![Germany](flags/de.png) Brainstormers03 | 1–4 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| Semi Finals | 8 July | ![China](flags/cn.png) **TsinghuAeolus** | 5–0 | ![China](flags/cn.png) Everest |
+| 3rd Place | 9 July | ![China](flags/cn.png) Everest | 1–2 | ![Germany](flags/de.png) **Brainstormers03** |
+| Final | 9 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 4–3 | ![China](flags/cn.png) TsinghuAeolus |
 
 ## Final standings
 

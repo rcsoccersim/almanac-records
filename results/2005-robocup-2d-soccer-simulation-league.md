@@ -34,6 +34,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | SEU_T | 4 | 1 | 0 | 3 | 1 | 8 | -7 | 3 |
 | 5 | ![Germany](flags/de.png) AT-Humboldt | 4 | 0 | 0 | 4 | 0 | 13 | -13 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![Germany](flags/de.png) AT-Humboldt | 0–1 | **SEU_T** |
+| 13 July | ![Iran](flags/ir.png) Mersad | 0–4 | ![China](flags/cn.png) **WE2005** |
+| 13 July | SEU_T | 0–2 | **Apollo** |
+| 13 July | ![China](flags/cn.png) **WE2005** | 7–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 13 July | **Apollo** | 1–0 | ![Iran](flags/ir.png) Mersad |
+| 13 July | ![Iran](flags/ir.png) **Mersad** | 1–0 | SEU_T |
+| 13 July | SEU_T | 0–5 | ![China](flags/cn.png) **WE2005** |
+| 13 July | ![China](flags/cn.png) **WE2005** | 6–1 | Apollo |
+| 13 July | **Apollo** | 4–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 13 July | ![Iran](flags/ir.png) **Mersad** | 1–0 | ![Germany](flags/de.png) AT-Humboldt |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -42,6 +55,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | ZJUBase | 3 | 2 | 0 | 1 | 4 | 1 | +3 | 6 |
 | 3 | ![Portugal](flags/pt.png) FCPortugal2005 | 3 | 0 | 1 | 2 | 1 | 5 | -4 | 1 |
 | 4 | ![Romania](flags/ro.png) Oxsy | 3 | 0 | 1 | 2 | 2 | 9 | -7 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 July | ![Portugal](flags/pt.png) FCPortugal2005 | 1–1 | ![Romania](flags/ro.png) Oxsy |
+| 13 July | ![Japan](flags/jp.png) **TokyoTech2005** | 1–0 | ZJUBase |
+| 13 July | ![Japan](flags/jp.png) **TokyoTech2005** | 5–1 | ![Romania](flags/ro.png) Oxsy |
+| 13 July | **ZJUBase** | 3–0 | ![Romania](flags/ro.png) Oxsy |
+| 13 July | **ZJUBase** | 1–0 | ![Portugal](flags/pt.png) FCPortugal2005 |
+| 13 July | ![Portugal](flags/pt.png) FCPortugal2005 | 0–3 | ![Japan](flags/jp.png) **TokyoTech2005** |
 
 ### Group C
 
@@ -52,6 +74,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | Aria | 3 | 1 | 0 | 2 | 2 | 3 | -1 | 3 |
 | 4 | YowAI2005 | 3 | 0 | 0 | 3 | 0 | 9 | -9 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 July | ![China](flags/cn.png) **TsinghuAeolus** | 1–0 | Aria |
+| 14 July | ![Russia](flags/ru.png) **STEP04** | 6–0 | YowAI2005 |
+| 14 July | ![Russia](flags/ru.png) **STEP04** | 2–1 | ![China](flags/cn.png) TsinghuAeolus |
+| 14 July | ![China](flags/cn.png) **TsinghuAeolus** | 1–0 | YowAI2005 |
+| 14 July | **Aria** | 2–0 | YowAI2005 |
+| 14 July | ![Russia](flags/ru.png) **STEP04** | 2–0 | Aria |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -60,6 +91,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | RoboSina | 3 | 1 | 1 | 1 | 4 | 2 | +2 | 4 |
 | 3 | ![Netherlands](flags/nl.png) UvA_Trilearn | 3 | 0 | 2 | 1 | 6 | 9 | -3 | 2 |
 | 4 | NUBOT | 3 | 0 | 1 | 2 | 4 | 9 | -5 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 July | NUBOT | 0–3 | **RoboSina** |
+| 14 July | ![Germany](flags/de.png) **Brainstormers05** | 4–1 | ![Netherlands](flags/nl.png) UvA_Trilearn |
+| 14 July | NUBOT | 0–2 | ![Germany](flags/de.png) **Brainstormers05** |
+| 14 July | NUBOT | 4–4 | ![Netherlands](flags/nl.png) UvA_Trilearn |
+| 14 July | RoboSina | 1–1 | ![Netherlands](flags/nl.png) UvA_Trilearn |
+| 14 July | RoboSina | 0–1 | ![Germany](flags/de.png) **Brainstormers05** |
 
 ## Main Round
 
@@ -76,6 +116,37 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 7 | ![China](flags/cn.png) TsinghuAeolus | 7 | 1 | 3 | 3 | 4 | 8 | -4 | 6 |
 | 8 | YowAI2005 | 7 | 0 | 1 | 6 | 0 | 36 | -36 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 15 July | **RoboSina** | 2–0 | NUBOT |
+| 15 July | YowAI2005 | 0–0 | ![China](flags/cn.png) TsinghuAeolus |
+| 15 July | ![Portugal](flags/pt.png) FCPortugal2005 | 0–3 | ![Japan](flags/jp.png) **TokyoTech2005** |
+| 15 July | ![Iran](flags/ir.png) Mersad | 1–1 | ![China](flags/cn.png) WE2005 |
+| 15 July | ![China](flags/cn.png) **TsinghuAeolus** | 3–0 | NUBOT |
+| 15 July | YowAI2005 | 0–6 | ![Japan](flags/jp.png) **TokyoTech2005** |
+| 15 July | ![Portugal](flags/pt.png) FCPortugal2005 | 0–8 | ![China](flags/cn.png) **WE2005** |
+| 15 July | **NUBOT** | 3–2 | ![Iran](flags/ir.png) Mersad |
+| 15 July | **RoboSina** | 1–0 | YowAI2005 |
+| 15 July | ![China](flags/cn.png) TsinghuAeolus | 1–1 | ![Portugal](flags/pt.png) FCPortugal2005 |
+| 15 July | ![Iran](flags/ir.png) Mersad | 0–2 | ![Japan](flags/jp.png) **TokyoTech2005** |
+| 15 July | RoboSina | 0–6 | ![China](flags/cn.png) **WE2005** |
+| 15 July | NUBOT | 1–1 | ![Japan](flags/jp.png) TokyoTech2005 |
+| 15 July | ![China](flags/cn.png) **WE2005** | 18–0 | YowAI2005 |
+| 15 July | ![Portugal](flags/pt.png) **FCPortugal2005** | 3–1 | NUBOT |
+| 15 July | ![Iran](flags/ir.png) **Mersad** | 2–0 | YowAI2005 |
+| 15 July | ![Portugal](flags/pt.png) FCPortugal2005 | 0–1 | **RoboSina** |
+| 15 July | ![Iran](flags/ir.png) Mersad | 0–0 | ![China](flags/cn.png) TsinghuAeolus |
+| 15 July | ![Japan](flags/jp.png) **TokyoTech2005** | 1–0 | RoboSina |
+| 15 July | ![China](flags/cn.png) TsinghuAeolus | 0–3 | ![China](flags/cn.png) **WE2005** |
+| 15 July | ![China](flags/cn.png) **WE2005** | 4–3 | NUBOT |
+| 15 July | **NUBOT** | 6–0 | YowAI2005 |
+| 15 July | ![Portugal](flags/pt.png) **FCPortugal2005** | 3–0 | YowAI2005 |
+| 15 July | ![Portugal](flags/pt.png) FCPortugal2005 | 0–1 | ![Iran](flags/ir.png) **Mersad** |
+| 15 July | RoboSina | 0–1 | ![Iran](flags/ir.png) **Mersad** |
+| 15 July | **RoboSina** | 2–0 | ![China](flags/cn.png) TsinghuAeolus |
+| 15 July | ![Japan](flags/jp.png) **TokyoTech2005** | 2–0 | ![China](flags/cn.png) TsinghuAeolus |
+| 15 July | ![Japan](flags/jp.png) TokyoTech2005 | 2–3 | ![China](flags/cn.png) **WE2005** |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -89,36 +160,93 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 7 | Aria | 7 | 1 | 1 | 5 | 2 | 13 | -11 | 4 |
 | 8 | SEU_T | 7 | 0 | 1 | 6 | 1 | 23 | -22 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 16 July | **ZJUBase** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| 16 July | **Apollo** | 1–0 | SEU_T |
+| 16 July | Aria | 0–3 | ![Russia](flags/ru.png) **STEP04** |
+| 16 July | ![Germany](flags/de.png) **Brainstormers05** | 4–0 | ![Netherlands](flags/nl.png) UvA_Trilearn |
+| 16 July | ![Romania](flags/ro.png) **Oxsy** | 1–0 | Apollo |
+| 16 July | ![Russia](flags/ru.png) **STEP04** | 5–0 | SEU_T |
+| 16 July | Aria | 0–2 | ![Germany](flags/de.png) **Brainstormers05** |
+| 16 July | ![Netherlands](flags/nl.png) UvA_Trilearn | 2–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 16 July | **ZJUBase** | 2–0 | SEU_T |
+| 16 July | Aria | 0–2 | **Apollo** |
+| 16 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 3–1 | ![Russia](flags/ru.png) STEP04 |
+| 16 July | ![Germany](flags/de.png) Brainstormers05 | 1–1 | ZJUBase |
+| 16 July | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Russia](flags/ru.png) **STEP04** |
+| 16 July | ![Germany](flags/de.png) **Brainstormers05** | 3–0 | SEU_T |
+| 16 July | ![Romania](flags/ro.png) **Oxsy** | 5–1 | Aria |
+| 16 July | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 6–0 | SEU_T |
+| 16 July | ZJUBase | 0–1 | **Aria** |
+| 16 July | **Apollo** | 4–2 | ![Netherlands](flags/nl.png) UvA_Trilearn |
+| 16 July | ZJUBase | 0–2 | ![Russia](flags/ru.png) **STEP04** |
+| 16 July | ![Germany](flags/de.png) Brainstormers05 | 0–0 | Apollo |
+| 16 July | ![Romania](flags/ro.png) Oxsy | 2–2 | ![Germany](flags/de.png) Brainstormers05 |
+| 16 July | ![Romania](flags/ro.png) **Oxsy** | 6–1 | SEU_T |
+| 16 July | Aria | 0–0 | SEU_T |
+| 16 July | Aria | 0–1 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 16 July | ZJUBase | 1–1 | ![Netherlands](flags/nl.png) UvA_Trilearn |
+| 16 July | **Apollo** | 1–0 | ZJUBase |
+| 16 July | ![Russia](flags/ru.png) **STEP04** | 4–2 | Apollo |
+| 16 July | ![Germany](flags/de.png) Brainstormers05 | 0–1 | ![Russia](flags/ru.png) **STEP04** |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| DE-R0 | ![China](flags/cn.png) WE2005 | 1–2 | ![Germany](flags/de.png) **Brainstormers05** |
-| DE-R0 | **RoboSina** | 3–1 | ![Romania](flags/ro.png) Oxsy |
-| DE-R0 | ![Japan](flags/jp.png) TokyoTech2005 | 2–2 (0–0 tie-break) | Apollo |
-| DE-R0 | ![Japan](flags/jp.png) **TokyoTech2005** | 1–0 | Apollo |
-| DE-R0 | ![Iran](flags/ir.png) **Mersad** | 3–1 | ![Russia](flags/ru.png) STEP04 |
-| LR1A | ![Romania](flags/ro.png) Oxsy | 0–6 | ![China](flags/cn.png) **WE2005** |
-| LR1A | Apollo | 1–3 | ![Russia](flags/ru.png) **STEP04** |
-| WR1 | RoboSina | 1–4 | ![Germany](flags/de.png) **Brainstormers05** |
-| WR1 | ![Japan](flags/jp.png) **TokyoTech2005** | 3–0 | ![Iran](flags/ir.png) Mersad |
-| LR1B | ![Iran](flags/ir.png) Mersad | 0–4 | ![China](flags/cn.png) **WE2005** |
-| LR1B | RoboSina | 0–1 | ![Russia](flags/ru.png) **STEP04** |
-| LPF | ![China](flags/cn.png) WE2005 | 1–1 (0–0 tie-break) | ![Russia](flags/ru.png) STEP04 |
-| LPF | ![Russia](flags/ru.png) STEP04 | 0–1 | ![China](flags/cn.png) **WE2005** |
-| WF | ![Germany](flags/de.png) **Brainstormers05** | 2–0 | ![Japan](flags/jp.png) TokyoTech2005 |
-| LF | ![China](flags/cn.png) WE2005 | 4–4 (0–0 tie-break) | ![Japan](flags/jp.png) TokyoTech2005 |
-| LF | ![China](flags/cn.png) **WE2005** | 1–0 | ![Japan](flags/jp.png) TokyoTech2005 |
-| 7th Place | Apollo | 2–2 (0–0 tie-break) | ![Romania](flags/ro.png) Oxsy |
-| 7th Place | ![Romania](flags/ro.png) Oxsy | 0–1 | **Apollo** |
-| 5th Place | RoboSina | 0–0 (0–0 tie-break) | ![Iran](flags/ir.png) Mersad |
-| 5th Place | ![Iran](flags/ir.png) Mersad | 0–1 | **RoboSina** |
-| Final | ![Germany](flags/de.png) **Brainstormers05** | 3–0 | ![China](flags/cn.png) WE2005 |
-| 15th Place | **SEU_T** | 3–1 | YowAI2005 |
-| 13th Place | ![China](flags/cn.png) **TsinghuAeolus** | 2–1 | Aria |
-| 11th Place | ZJUBase | 0–0 (0–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal2005 |
-| 11th Place | ZJUBase | 0–0 (0–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal2005 |
-| 9th Place | ![Netherlands](flags/nl.png) UvA_Trilearn | 5–6 | **NUBOT** |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| DE-R0 / LR1B |  | WR1 / LPF |  | WF / LF |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| **RoboSina** | 3 |  |  |  |  |  |  |
+| ![Romania](flags/ro.png) Oxsy | 1 | RoboSina | 1 |  |  |  |  |
+|  |  | ![Germany](flags/de.png) **Brainstormers05** | 4 |  |  |  |  |
+| ![China](flags/cn.png) WE2005 | 1 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers05** | 2 |  |  | ![Germany](flags/de.png) **Brainstormers05** | 2 |  |  |
+|  |  |  |  | ![Japan](flags/jp.png) TokyoTech2005 | 0 |  |  |
+| ![Japan](flags/jp.png) **TokyoTech2005** | 2 (0), 1 |  |  |  |  |  |  |
+| Apollo | 2 (0), 0 | ![Japan](flags/jp.png) **TokyoTech2005** | 3 |  |  | ![Germany](flags/de.png) **Brainstormers05** | 3 |
+|  |  | ![Iran](flags/ir.png) Mersad | 0 |  |  | ![China](flags/cn.png) WE2005 | 0 |
+| ![Iran](flags/ir.png) **Mersad** | 3 |  |  |  |  |  |  |
+| ![Russia](flags/ru.png) STEP04 | 1 |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| ![Iran](flags/ir.png) Mersad | 0 |  |  |  |  |  |  |
+| ![China](flags/cn.png) **WE2005** | 4 | ![China](flags/cn.png) **WE2005** | 1 (0), 1 | ![China](flags/cn.png) **WE2005** | 4 (0), 1 |  |  |
+|  |  | ![Russia](flags/ru.png) STEP04 | 1 (0), 0 | ![Japan](flags/jp.png) TokyoTech2005 | 4 (0), 0 |  |  |
+| RoboSina | 0 |  |  |  |  |  |  |
+| ![Russia](flags/ru.png) **STEP04** | 1 |  |  |  |  |  |  |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| DE-R0 | 17 July | ![China](flags/cn.png) WE2005 | 1–2 | ![Germany](flags/de.png) **Brainstormers05** |
+| DE-R0 | 17 July | **RoboSina** | 3–1 | ![Romania](flags/ro.png) Oxsy |
+| DE-R0 | 17 July | ![Japan](flags/jp.png) TokyoTech2005 | 2–2 (0–0 tie-break) | Apollo |
+| DE-R0 | 17 July | ![Japan](flags/jp.png) **TokyoTech2005** | 1–0 | Apollo |
+| DE-R0 | 17 July | ![Iran](flags/ir.png) **Mersad** | 3–1 | ![Russia](flags/ru.png) STEP04 |
+| LR1A | 17 July | ![Romania](flags/ro.png) Oxsy | 0–6 | ![China](flags/cn.png) **WE2005** |
+| LR1A | 17 July | Apollo | 1–3 | ![Russia](flags/ru.png) **STEP04** |
+| WR1 | 17 July | RoboSina | 1–4 | ![Germany](flags/de.png) **Brainstormers05** |
+| WR1 | 17 July | ![Japan](flags/jp.png) **TokyoTech2005** | 3–0 | ![Iran](flags/ir.png) Mersad |
+| LR1B | 17 July | ![Iran](flags/ir.png) Mersad | 0–4 | ![China](flags/cn.png) **WE2005** |
+| LR1B | 17 July | RoboSina | 0–1 | ![Russia](flags/ru.png) **STEP04** |
+| LPF | 17 July | ![China](flags/cn.png) WE2005 | 1–1 (0–0 tie-break) | ![Russia](flags/ru.png) STEP04 |
+| LPF | 17 July | ![Russia](flags/ru.png) STEP04 | 0–1 | ![China](flags/cn.png) **WE2005** |
+| WF | 17 July | ![Germany](flags/de.png) **Brainstormers05** | 2–0 | ![Japan](flags/jp.png) TokyoTech2005 |
+| LF | 17 July | ![China](flags/cn.png) WE2005 | 4–4 (0–0 tie-break) | ![Japan](flags/jp.png) TokyoTech2005 |
+| LF | 17 July | ![China](flags/cn.png) **WE2005** | 1–0 | ![Japan](flags/jp.png) TokyoTech2005 |
+| 7th Place | 17 July | Apollo | 2–2 (0–0 tie-break) | ![Romania](flags/ro.png) Oxsy |
+| 7th Place | 17 July | ![Romania](flags/ro.png) Oxsy | 0–1 | **Apollo** |
+| 5th Place | 17 July | RoboSina | 0–0 (0–0 tie-break) | ![Iran](flags/ir.png) Mersad |
+| 5th Place | 17 July | ![Iran](flags/ir.png) Mersad | 0–1 | **RoboSina** |
+| Final | 17 July | ![Germany](flags/de.png) **Brainstormers05** | 3–0 | ![China](flags/cn.png) WE2005 |
+| 15th Place | 17 July | **SEU_T** | 3–1 | YowAI2005 |
+| 13th Place | 17 July | ![China](flags/cn.png) **TsinghuAeolus** | 2–1 | Aria |
+| 11th Place | 17 July | ZJUBase | 0–0 (0–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal2005 |
+| 11th Place | 17 July | ZJUBase | 0–0 (0–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal2005 |
+| 9th Place | 17 July | ![Netherlands](flags/nl.png) UvA_Trilearn | 5–6 | **NUBOT** |
 
 ## Final standings
 

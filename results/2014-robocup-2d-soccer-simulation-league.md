@@ -30,6 +30,12 @@ Results are read from the scores in the archived log file names.
 | 2 | AUT-Parsian | 2 | 1 | 0 | 1 | 2 | 5 | -3 | 3 |
 | 3 | FCP_GPR_2014 | 2 | 0 | 0 | 2 | 0 | 7 | -7 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 July | ![Japan](flags/jp.png) **HELIOS2014** | 5–0 | AUT-Parsian |
+| 21 July | **AUT-Parsian** | 2–0 | FCP_GPR_2014 |
+| 21 July | FCP_GPR_2014 | 0–5 | ![Japan](flags/jp.png) **HELIOS2014** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -38,6 +44,15 @@ Results are read from the scores in the archived log file names.
 | 2 | ![Iran](flags/ir.png) CYRUS2014 | 3 | 2 | 0 | 1 | 4 | 1 | +3 | 6 |
 | 3 | UFSJ2D | 3 | 1 | 1 | 1 | 2 | 2 | 0 | 4 |
 | 4 | ![China](flags/cn.png) HfutEngine | 3 | 0 | 0 | 3 | 1 | 9 | -8 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 July | ![Australia](flags/au.png) **Gliders2014** | 1–0 | ![Iran](flags/ir.png) CYRUS2014 |
+| 21 July | ![Iran](flags/ir.png) **CYRUS2014** | 2–0 | UFSJ2D |
+| 21 July | **UFSJ2D** | 2–0 | ![China](flags/cn.png) HfutEngine |
+| 21 July | ![China](flags/cn.png) HfutEngine | 1–5 | ![Australia](flags/au.png) **Gliders2014** |
+| 21 July | ![Australia](flags/au.png) Gliders2014 | 0–0 | UFSJ2D |
+| 21 July | ![Iran](flags/ir.png) **CYRUS2014** | 2–0 | ![China](flags/cn.png) HfutEngine |
 
 ### Group C
 
@@ -48,6 +63,15 @@ Results are read from the scores in the archived log file names.
 | 3 | ![China](flags/cn.png) YuShan2014 | 3 | 1 | 0 | 2 | 5 | 6 | -1 | 3 |
 | 4 | HERMES | 3 | 0 | 2 | 1 | 2 | 4 | -2 | 2 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 July | ![China](flags/cn.png) **YuShan2014** | 2–0 | HERMES |
+| 21 July | HERMES | 1–1 | tokA1 |
+| 21 July | **tokA1** | 4–1 | ![Japan](flags/jp.png) Ri-one2014 |
+| 21 July | ![Japan](flags/jp.png) **Ri-one2014** | 4–2 | ![China](flags/cn.png) YuShan2014 |
+| 21 July | ![China](flags/cn.png) YuShan2014 | 1–2 | **tokA1** |
+| 21 July | HERMES | 1–1 | ![Japan](flags/jp.png) Ri-one2014 |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -56,6 +80,15 @@ Results are read from the scores in the archived log file names.
 | 2 | ![China](flags/cn.png) WrightEagle | 3 | 2 | 1 | 0 | 9 | 1 | +8 | 7 |
 | 3 | Infographics | 3 | 1 | 0 | 2 | 6 | 2 | +4 | 3 |
 | 4 | Enigma | 3 | 0 | 0 | 3 | 1 | 23 | -22 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 July | ![China](flags/cn.png) **WrightEagle** | 7–0 | Enigma |
+| 21 July | Enigma | 1–10 | ![Romania](flags/ro.png) **Oxsy** |
+| 21 July | ![Romania](flags/ro.png) **Oxsy** | 1–0 | Infographics |
+| 21 July | Infographics | 0–1 | ![China](flags/cn.png) **WrightEagle** |
+| 21 July | ![China](flags/cn.png) WrightEagle | 1–1 | ![Romania](flags/ro.png) Oxsy |
+| 21 July | Enigma | 0–6 | **Infographics** |
 
 ## Qualifying Round
 
@@ -72,6 +105,37 @@ Results are read from the scores in the archived log file names.
 | 7 | ![China](flags/cn.png) HfutEngine | 7 | 1 | 1 | 5 | 4 | 20 | -16 | 4 |
 | 8 | Enigma | 7 | 0 | 0 | 7 | 2 | 30 | -28 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 22 July | ![Japan](flags/jp.png) **HELIOS2014** | 1–0 | FCP_GPR_2014 |
+| 22 July | FCP_GPR_2014 | 0–1 | ![Iran](flags/ir.png) **CYRUS2014** |
+| 22 July | ![Iran](flags/ir.png) **CYRUS2014** | 3–0 | ![China](flags/cn.png) HfutEngine |
+| 22 July | ![China](flags/cn.png) HfutEngine | 1–2 | **tokA1** |
+| 22 July | tokA1 | 2–5 | ![China](flags/cn.png) **YuShan2014** |
+| 22 July | ![China](flags/cn.png) **YuShan2014** | 2–0 | ![China](flags/cn.png) WrightEagle |
+| 22 July | ![China](flags/cn.png) **WrightEagle** | 6–0 | Enigma |
+| 22 July | Enigma | 0–7 | ![Japan](flags/jp.png) **HELIOS2014** |
+| 22 July | ![Japan](flags/jp.png) HELIOS2014 | 0–0 | ![Iran](flags/ir.png) CYRUS2014 |
+| 22 July | FCP_GPR_2014 | 1–1 | ![China](flags/cn.png) HfutEngine |
+| 22 July | ![Iran](flags/ir.png) **CYRUS2014** | 2–1 | tokA1 |
+| 22 July | ![China](flags/cn.png) HfutEngine | 0–3 | ![China](flags/cn.png) **YuShan2014** |
+| 22 July | tokA1 | 0–5 | ![China](flags/cn.png) **WrightEagle** |
+| 22 July | ![China](flags/cn.png) **YuShan2014** | 5–0 | Enigma |
+| 22 July | ![China](flags/cn.png) WrightEagle | 1–3 | ![Japan](flags/jp.png) **HELIOS2014** |
+| 22 July | Enigma | 0–3 | **FCP_GPR_2014** |
+| 22 July | ![Japan](flags/jp.png) **HELIOS2014** | 2–0 | ![China](flags/cn.png) HfutEngine |
+| 22 July | FCP_GPR_2014 | 1–2 | **tokA1** |
+| 22 July | ![Iran](flags/ir.png) CYRUS2014 | 0–1 | ![China](flags/cn.png) **YuShan2014** |
+| 22 July | ![China](flags/cn.png) HfutEngine | 0–8 | ![China](flags/cn.png) **WrightEagle** |
+| 22 July | **tokA1** | 5–1 | Enigma |
+| 22 July | ![China](flags/cn.png) YuShan2014 | 0–2 | ![Japan](flags/jp.png) **HELIOS2014** |
+| 22 July | ![China](flags/cn.png) **WrightEagle** | 1–0 | FCP_GPR_2014 |
+| 22 July | Enigma | 0–2 | ![Iran](flags/ir.png) **CYRUS2014** |
+| 22 July | ![Japan](flags/jp.png) **HELIOS2014** | 6–0 | tokA1 |
+| 22 July | FCP_GPR_2014 | 0–0 | ![China](flags/cn.png) YuShan2014 |
+| 22 July | ![Iran](flags/ir.png) CYRUS2014 | 0–0 | ![China](flags/cn.png) WrightEagle |
+| 22 July | ![China](flags/cn.png) **HfutEngine** | 2–1 | Enigma |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -83,6 +147,30 @@ Results are read from the scores in the archived log file names.
 | 5 | HERMES | 6 | 1 | 2 | 3 | 4 | 10 | -6 | 5 |
 | 6 | AUT-Parsian | 6 | 1 | 0 | 5 | 7 | 17 | -10 | 3 |
 | 7 | ![Japan](flags/jp.png) Ri-one2014 | 6 | 0 | 1 | 5 | 5 | 22 | -17 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 22 July | AUT-Parsian | 1–3 | ![Australia](flags/au.png) **Gliders2014** |
+| 22 July | ![Australia](flags/au.png) **Gliders2014** | 5–0 | UFSJ2D |
+| 22 July | **UFSJ2D** | 2–0 | ![Japan](flags/jp.png) Ri-one2014 |
+| 22 July | ![Japan](flags/jp.png) Ri-one2014 | 1–1 | HERMES |
+| 22 July | HERMES | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 22 July | ![Romania](flags/ro.png) Oxsy | 1–1 | Infographics |
+| 22 July | **Infographics** | 1–0 | AUT-Parsian |
+| 22 July | AUT-Parsian | 0–1 | **UFSJ2D** |
+| 22 July | ![Australia](flags/au.png) **Gliders2014** | 4–0 | ![Japan](flags/jp.png) Ri-one2014 |
+| 22 July | UFSJ2D | 0–0 | HERMES |
+| 22 July | ![Japan](flags/jp.png) Ri-one2014 | 0–7 | ![Romania](flags/ro.png) **Oxsy** |
+| 22 July | HERMES | 1–2 | **Infographics** |
+| 22 July | ![Romania](flags/ro.png) **Oxsy** | 7–1 | AUT-Parsian |
+| 22 July | Infographics | 0–4 | ![Australia](flags/au.png) **Gliders2014** |
+| 22 July | **AUT-Parsian** | 5–4 | ![Japan](flags/jp.png) Ri-one2014 |
+| 22 July | ![Australia](flags/au.png) **Gliders2014** | 5–1 | HERMES |
+| 22 July | UFSJ2D | 0–0 | ![Romania](flags/ro.png) Oxsy |
+| 22 July | ![Japan](flags/jp.png) Ri-one2014 | 0–3 | **Infographics** |
+| 22 July | **HERMES** | 1–0 | AUT-Parsian |
+| 22 July | ![Romania](flags/ro.png) Oxsy | 0–2 | ![Australia](flags/au.png) **Gliders2014** |
+| 22 July | **Infographics** | 2–0 | UFSJ2D |
 
 ## Main Round
 
@@ -97,6 +185,37 @@ Results are read from the scores in the archived log file names.
 | 7 | Infographics | 7 | 1 | 1 | 5 | 6 | 12 | -6 | 4 |
 | 8 | UFSJ2D | 7 | 0 | 2 | 5 | 1 | 18 | -17 | 2 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 23 July | ![China](flags/cn.png) **WrightEagle** | 3–0 | UFSJ2D |
+| 23 July | UFSJ2D | 0–0 | ![Iran](flags/ir.png) CYRUS2014 |
+| 23 July | ![Iran](flags/ir.png) CYRUS2014 | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 23 July | ![Romania](flags/ro.png) Oxsy | 1–1 | ![China](flags/cn.png) YuShan2014 |
+| 23 July | ![China](flags/cn.png) **YuShan2014** | 2–0 | Infographics |
+| 23 July | Infographics | 0–1 | ![Japan](flags/jp.png) **HELIOS2014** |
+| 23 July | ![Japan](flags/jp.png) HELIOS2014 | 0–2 | ![Australia](flags/au.png) **Gliders2014** |
+| 23 July | ![Australia](flags/au.png) Gliders2014 | 0–2 | ![China](flags/cn.png) **WrightEagle** |
+| 23 July | ![China](flags/cn.png) **WrightEagle** | 4–0 | ![Iran](flags/ir.png) CYRUS2014 |
+| 23 July | UFSJ2D | 0–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 23 July | ![Iran](flags/ir.png) **CYRUS2014** | 1–0 | ![China](flags/cn.png) YuShan2014 |
+| 23 July | ![Romania](flags/ro.png) Oxsy | 0–0 | Infographics |
+| 23 July | ![China](flags/cn.png) YuShan2014 | 0–2 | ![Japan](flags/jp.png) **HELIOS2014** |
+| 23 July | Infographics | 0–5 | ![Australia](flags/au.png) **Gliders2014** |
+| 23 July | ![Japan](flags/jp.png) HELIOS2014 | 2–2 | ![China](flags/cn.png) WrightEagle |
+| 23 July | ![Australia](flags/au.png) Gliders2014 | 1–1 | UFSJ2D |
+| 23 July | ![China](flags/cn.png) **WrightEagle** | 6–2 | ![Romania](flags/ro.png) Oxsy |
+| 23 July | UFSJ2D | 0–1 | ![China](flags/cn.png) **YuShan2014** |
+| 23 July | ![Iran](flags/ir.png) **CYRUS2014** | 1–0 | Infographics |
+| 23 July | ![Romania](flags/ro.png) Oxsy | 1–4 | ![Japan](flags/jp.png) **HELIOS2014** |
+| 23 July | ![China](flags/cn.png) YuShan2014 | 1–2 | ![Australia](flags/au.png) **Gliders2014** |
+| 23 July | Infographics | 0–3 | ![China](flags/cn.png) **WrightEagle** |
+| 23 July | ![Japan](flags/jp.png) **HELIOS2014** | 2–0 | UFSJ2D |
+| 23 July | ![Australia](flags/au.png) **Gliders2014** | 4–0 | ![Iran](flags/ir.png) CYRUS2014 |
+| 23 July | ![China](flags/cn.png) **WrightEagle** | 1–0 | ![China](flags/cn.png) YuShan2014 |
+| 23 July | UFSJ2D | 0–6 | **Infographics** |
+| 23 July | ![Iran](flags/ir.png) CYRUS2014 | 0–0 | ![Japan](flags/jp.png) HELIOS2014 |
+| 23 July | ![Romania](flags/ro.png) Oxsy | 0–2 | ![Australia](flags/au.png) **Gliders2014** |
+
 ## Consolation Round
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -109,6 +228,30 @@ Results are read from the scores in the archived log file names.
 | 6 | HERMES | 6 | 1 | 1 | 4 | 3 | 9 | -6 | 4 |
 | 7 | Enigma | 6 | 0 | 0 | 6 | 1 | 19 | -18 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 23 July | Enigma | 0–4 | ![Japan](flags/jp.png) **Ri-one2014** |
+| 23 July | ![Japan](flags/jp.png) Ri-one2014 | 0–2 | **FCP_GPR_2014** |
+| 23 July | FCP_GPR_2014 | 0–0 | ![China](flags/cn.png) HfutEngine |
+| 23 July | ![China](flags/cn.png) **HfutEngine** | 3–0 | AUT-Parsian |
+| 23 July | AUT-Parsian | 3–5 | **tokA1** |
+| 23 July | **tokA1** | 3–0 | HERMES |
+| 23 July | **HERMES** | 1–0 | Enigma |
+| 23 July | Enigma | 0–5 | **FCP_GPR_2014** |
+| 23 July | ![Japan](flags/jp.png) Ri-one2014 | 2–3 | ![China](flags/cn.png) **HfutEngine** |
+| 23 July | **FCP_GPR_2014** | 2–0 | AUT-Parsian |
+| 23 July | ![China](flags/cn.png) HfutEngine | 3–8 | **tokA1** |
+| 23 July | AUT-Parsian | 0–0 | HERMES |
+| 23 July | **tokA1** | 6–0 | Enigma |
+| 23 July | HERMES | 2–4 | ![Japan](flags/jp.png) **Ri-one2014** |
+| 23 July | Enigma | 1–2 | ![China](flags/cn.png) **HfutEngine** |
+| 23 July | ![Japan](flags/jp.png) Ri-one2014 | 2–4 | **AUT-Parsian** |
+| 23 July | FCP_GPR_2014 | 0–2 | **tokA1** |
+| 23 July | ![China](flags/cn.png) **HfutEngine** | 1–0 | HERMES |
+| 23 July | **AUT-Parsian** | 1–0 | Enigma |
+| 23 July | tokA1 | 2–3 | ![Japan](flags/jp.png) **Ri-one2014** |
+| 23 July | HERMES | 0–1 | **FCP_GPR_2014** |
+
 ## Elimination
 
 ### Places 13 to 15
@@ -119,14 +262,20 @@ Results are read from the scores in the archived log file names.
 | 2 | HERMES | 2 | 1 | 1 | 0 | 1 | 0 | +1 | 4 |
 | 3 | Enigma | 2 | 0 | 0 | 2 | 1 | 7 | -6 | 0 |
 
-| Round | Team 1 | Score | Team 2 |
+| Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| Final | ![China](flags/cn.png) **WrightEagle** | 3–2 | ![Australia](flags/au.png) Gliders2014 |
-| 3rd Place | ![Japan](flags/jp.png) HELIOS2014 | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
-| 5th Place | ![Iran](flags/ir.png) **CYRUS2014** | 1–0 | ![China](flags/cn.png) YuShan2014 |
-| 7th Place | **Infographics** | 1–0 | UFSJ2D |
-| 9th Place | **tokA1** | 2–2 (3–2 tie-break) | FCP_GPR_2014 |
-| 11th Place | ![China](flags/cn.png) HfutEngine | 2–3 | ![Japan](flags/jp.png) **Ri-one2014** |
+| 24 July | AUT-Parsian | 0–0 | HERMES |
+| 24 July | **HERMES** | 1–0 | Enigma |
+| 24 July | Enigma | 1–6 | **AUT-Parsian** |
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Final | 24 July | ![China](flags/cn.png) **WrightEagle** | 3–2 | ![Australia](flags/au.png) Gliders2014 |
+| 3rd Place | 24 July | ![Japan](flags/jp.png) HELIOS2014 | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 5th Place | 24 July | ![Iran](flags/ir.png) **CYRUS2014** | 1–0 | ![China](flags/cn.png) YuShan2014 |
+| 7th Place | 24 July | **Infographics** | 1–0 | UFSJ2D |
+| 9th Place | 24 July | **tokA1** | 2–2 (3–2 tie-break) | FCP_GPR_2014 |
+| 11th Place | 24 July | ![China](flags/cn.png) HfutEngine | 2–3 | ![Japan](flags/jp.png) **Ri-one2014** |
 
 ## Final standings
 

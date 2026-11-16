@@ -31,6 +31,15 @@ Results are read from the scores in the archived log file names.
 | 3 | HillStone | 3 | 1 | 1 | 1 | 6 | 5 | +1 | 4 |
 | 4 | Ziziphus | 3 | 0 | 0 | 3 | 0 | 14 | -14 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | ![Romania](flags/ro.png) **Oxsy** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 27 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | HillStone |
+| 27 July | **HillStone** | 5–0 | Ziziphus |
+| 27 July | Ziziphus | 0–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 27 July | ![Romania](flags/ro.png) **Oxsy** | 5–1 | HillStone |
+| 27 July | ![Germany](flags/de.png) **FRA-UNIted** | 4–0 | Ziziphus |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -39,6 +48,15 @@ Results are read from the scores in the archived log file names.
 | 2 | ![China](flags/cn.png) MT2017 | 3 | 2 | 0 | 1 | 5 | 2 | +3 | 6 |
 | 3 | Nexus2D | 3 | 1 | 0 | 2 | 2 | 6 | -4 | 3 |
 | 4 | ![Brazil](flags/br.png) ITAndroids | 3 | 0 | 0 | 3 | 1 | 11 | -10 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | ![Japan](flags/jp.png) **HELIOS2017** | 5–0 | ![Brazil](flags/br.png) ITAndroids |
+| 27 July | ![Brazil](flags/br.png) ITAndroids | 1–4 | ![China](flags/cn.png) **MT2017** |
+| 27 July | ![China](flags/cn.png) **MT2017** | 1–0 | Nexus2D |
+| 27 July | Nexus2D | 0–5 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 27 July | ![Japan](flags/jp.png) **HELIOS2017** | 1–0 | ![China](flags/cn.png) MT2017 |
+| 27 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | **Nexus2D** |
 
 ### Group C
 
@@ -49,6 +67,15 @@ Results are read from the scores in the archived log file names.
 | 3 | CSU_Yunlu | 3 | 1 | 0 | 2 | 2 | 4 | -2 | 3 |
 | 4 | Fifty-Storms | 3 | 0 | 1 | 2 | 0 | 4 | -4 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | CSU_Yunlu | 0–2 | ![China](flags/cn.png) **Alice** |
+| 27 July | ![China](flags/cn.png) Alice | 0–0 | Fifty-Storms |
+| 27 July | Fifty-Storms | 0–3 | ![China](flags/cn.png) **HfutEngine2017** |
+| 27 July | ![China](flags/cn.png) **HfutEngine2017** | 2–1 | CSU_Yunlu |
+| 27 July | **CSU_Yunlu** | 1–0 | Fifty-Storms |
+| 27 July | ![China](flags/cn.png) **Alice** | 2–0 | ![China](flags/cn.png) HfutEngine2017 |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -57,6 +84,15 @@ Results are read from the scores in the archived log file names.
 | 2 | ![Japan](flags/jp.png) Ri-one | 3 | 1 | 2 | 0 | 4 | 0 | +4 | 5 |
 | 3 | ![Iran](flags/ir.png) CYRUS | 3 | 1 | 2 | 0 | 2 | 0 | +2 | 5 |
 | 4 | WIT | 3 | 0 | 0 | 3 | 0 | 17 | -17 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | ![Japan](flags/jp.png) Ri-one | 0–0 | ![Iran](flags/ir.png) CYRUS |
+| 27 July | ![Iran](flags/ir.png) **CYRUS** | 2–0 | WIT |
+| 27 July | WIT | 0–11 | **PersianGulf2017** |
+| 27 July | PersianGulf2017 | 0–0 | ![Japan](flags/jp.png) Ri-one |
+| 27 July | ![Japan](flags/jp.png) **Ri-one** | 4–0 | WIT |
+| 27 July | ![Iran](flags/ir.png) CYRUS | 0–0 | PersianGulf2017 |
 
 ## Preliminary Round
 
@@ -69,6 +105,15 @@ Results are read from the scores in the archived log file names.
 | 3 | ![Brazil](flags/br.png) ITAndroids | 3 | 0 | 2 | 1 | 2 | 3 | -1 | 2 |
 | 4 | CSU_Yunlu | 3 | 0 | 1 | 2 | 3 | 7 | -4 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![Brazil](flags/br.png) ITAndroids |
+| 27 July | ![Brazil](flags/br.png) ITAndroids | 1–1 | CSU_Yunlu |
+| 27 July | CSU_Yunlu | 1–2 | ![Japan](flags/jp.png) **Ri-one** |
+| 27 July | ![Japan](flags/jp.png) Ri-one | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 27 July | ![Romania](flags/ro.png) **Oxsy** | 4–1 | CSU_Yunlu |
+| 27 July | ![Brazil](flags/br.png) ITAndroids | 0–0 | ![Japan](flags/jp.png) Ri-one |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -77,6 +122,15 @@ Results are read from the scores in the archived log file names.
 | 2 | ![Germany](flags/de.png) FRA-UNIted | 3 | 1 | 1 | 1 | 3 | 3 | 0 | 4 |
 | 3 | ![Iran](flags/ir.png) CYRUS | 3 | 1 | 1 | 1 | 4 | 7 | -3 | 4 |
 | 4 | Fifty-Storms | 3 | 0 | 0 | 3 | 0 | 7 | -7 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | ![Germany](flags/de.png) FRA-UNIted | 1–2 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 27 July | ![Japan](flags/jp.png) **HELIOS2017** | 4–0 | Fifty-Storms |
+| 27 July | Fifty-Storms | 0–2 | ![Iran](flags/ir.png) **CYRUS** |
+| 27 July | ![Iran](flags/ir.png) CYRUS | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 27 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | Fifty-Storms |
+| 27 July | ![Japan](flags/jp.png) **HELIOS2017** | 6–1 | ![Iran](flags/ir.png) CYRUS |
 
 ### Group G
 
@@ -87,6 +141,15 @@ Results are read from the scores in the archived log file names.
 | 3 | HillStone | 3 | 1 | 1 | 1 | 4 | 3 | +1 | 4 |
 | 4 | WIT | 3 | 0 | 0 | 3 | 0 | 15 | -15 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | HillStone | 1–1 | ![China](flags/cn.png) MT2017 |
+| 27 July | ![China](flags/cn.png) **MT2017** | 2–0 | ![China](flags/cn.png) Alice |
+| 27 July | ![China](flags/cn.png) **Alice** | 4–0 | WIT |
+| 27 July | WIT | 0–3 | **HillStone** |
+| 27 July | HillStone | 0–2 | ![China](flags/cn.png) **Alice** |
+| 27 July | ![China](flags/cn.png) **MT2017** | 8–0 | WIT |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -95,6 +158,15 @@ Results are read from the scores in the archived log file names.
 | 2 | Ziziphus | 3 | 1 | 1 | 1 | 4 | 4 | 0 | 4 |
 | 3 | Nexus2D | 3 | 1 | 0 | 2 | 6 | 8 | -2 | 3 |
 | 4 | PersianGulf2017 | 3 | 1 | 0 | 2 | 5 | 12 | -7 | 3 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 27 July | **Ziziphus** | 2–1 | Nexus2D |
+| 27 July | Nexus2D | 0–3 | ![China](flags/cn.png) **HfutEngine2017** |
+| 27 July | ![China](flags/cn.png) **HfutEngine2017** | 7–1 | PersianGulf2017 |
+| 27 July | **PersianGulf2017** | 1–0 | Ziziphus |
+| 27 July | Ziziphus | 2–2 | ![China](flags/cn.png) HfutEngine2017 |
+| 27 July | **Nexus2D** | 5–3 | PersianGulf2017 |
 
 ## Qualifying Round
 
@@ -111,6 +183,37 @@ Results are read from the scores in the archived log file names.
 | 7 | ![Brazil](flags/br.png) ITAndroids | 7 | 1 | 1 | 5 | 5 | 12 | -7 | 4 |
 | 8 | PersianGulf2017 | 7 | 0 | 2 | 5 | 4 | 12 | -8 | 2 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 28 July | ![Romania](flags/ro.png) Oxsy | 2–2 | ![China](flags/cn.png) MT2017 |
+| 28 July | ![China](flags/cn.png) **MT2017** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 28 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | Ziziphus |
+| 28 July | **Ziziphus** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| 28 July | ![Brazil](flags/br.png) ITAndroids | 1–2 | **HillStone** |
+| 28 July | **HillStone** | 1–0 | Fifty-Storms |
+| 28 July | Fifty-Storms | 1–1 | PersianGulf2017 |
+| 28 July | PersianGulf2017 | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 July | ![Romania](flags/ro.png) **Oxsy** | 4–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 28 July | ![China](flags/cn.png) **MT2017** | 7–0 | Ziziphus |
+| 28 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![Brazil](flags/br.png) ITAndroids |
+| 28 July | Ziziphus | 0–3 | **HillStone** |
+| 28 July | ![Brazil](flags/br.png) ITAndroids | 1–2 | **Fifty-Storms** |
+| 28 July | **HillStone** | 2–0 | PersianGulf2017 |
+| 28 July | Fifty-Storms | 0–3 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 July | PersianGulf2017 | 2–3 | ![China](flags/cn.png) **MT2017** |
+| 28 July | ![Romania](flags/ro.png) **Oxsy** | 8–0 | Ziziphus |
+| 28 July | ![China](flags/cn.png) **MT2017** | 3–1 | ![Brazil](flags/br.png) ITAndroids |
+| 28 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | HillStone |
+| 28 July | Ziziphus | 0–2 | **Fifty-Storms** |
+| 28 July | ![Brazil](flags/br.png) **ITAndroids** | 2–0 | PersianGulf2017 |
+| 28 July | HillStone | 1–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 28 July | Fifty-Storms | 0–2 | ![China](flags/cn.png) **MT2017** |
+| 28 July | PersianGulf2017 | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 28 July | ![Romania](flags/ro.png) **Oxsy** | 4–0 | ![Brazil](flags/br.png) ITAndroids |
+| 28 July | ![China](flags/cn.png) **MT2017** | 4–2 | HillStone |
+| 28 July | ![Germany](flags/de.png) **FRA-UNIted** | 3–0 | Fifty-Storms |
+| 28 July | **Ziziphus** | 2–1 | PersianGulf2017 |
+
 ### Group J
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -123,6 +226,37 @@ Results are read from the scores in the archived log file names.
 | 6 | Nexus2D | 7 | 2 | 1 | 4 | 11 | 11 | 0 | 7 |
 | 7 | CSU_Yunlu | 7 | 1 | 1 | 5 | 7 | 14 | -7 | 4 |
 | 8 | WIT | 7 | 0 | 0 | 7 | 5 | 37 | -32 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 28 July | WIT | 1–4 | **CSU_Yunlu** |
+| 28 July | CSU_Yunlu | 2–2 | Nexus2D |
+| 28 July | Nexus2D | 0–1 | ![Iran](flags/ir.png) **CYRUS** |
+| 28 July | ![Iran](flags/ir.png) CYRUS | 1–1 | ![China](flags/cn.png) Alice |
+| 28 July | ![China](flags/cn.png) **Alice** | 3–1 | ![Japan](flags/jp.png) Ri-one |
+| 28 July | ![Japan](flags/jp.png) **Ri-one** | 3–1 | ![China](flags/cn.png) HfutEngine2017 |
+| 28 July | ![China](flags/cn.png) HfutEngine2017 | 0–2 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 28 July | ![Japan](flags/jp.png) **HELIOS2017** | 11–0 | WIT |
+| 28 July | WIT | 1–7 | **Nexus2D** |
+| 28 July | CSU_Yunlu | 0–1 | ![Iran](flags/ir.png) **CYRUS** |
+| 28 July | Nexus2D | 0–2 | ![China](flags/cn.png) **Alice** |
+| 28 July | ![Iran](flags/ir.png) **CYRUS** | 1–0 | ![Japan](flags/jp.png) Ri-one |
+| 28 July | ![China](flags/cn.png) Alice | 1–3 | ![China](flags/cn.png) **HfutEngine2017** |
+| 28 July | ![Japan](flags/jp.png) Ri-one | 0–3 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 28 July | ![China](flags/cn.png) **HfutEngine2017** | 6–1 | WIT |
+| 28 July | ![Japan](flags/jp.png) **HELIOS2017** | 1–0 | CSU_Yunlu |
+| 28 July | WIT | 0–1 | ![Iran](flags/ir.png) **CYRUS** |
+| 28 July | CSU_Yunlu | 0–4 | ![China](flags/cn.png) **Alice** |
+| 28 July | **Nexus2D** | 1–0 | ![Japan](flags/jp.png) Ri-one |
+| 28 July | ![Iran](flags/ir.png) CYRUS | 1–1 | ![China](flags/cn.png) HfutEngine2017 |
+| 28 July | ![China](flags/cn.png) Alice | 0–1 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 28 July | ![Japan](flags/jp.png) **Ri-one** | 5–1 | WIT |
+| 28 July | ![China](flags/cn.png) **HfutEngine2017** | 3–1 | CSU_Yunlu |
+| 28 July | ![Japan](flags/jp.png) **HELIOS2017** | 3–0 | Nexus2D |
+| 28 July | WIT | 1–3 | ![China](flags/cn.png) **Alice** |
+| 28 July | CSU_Yunlu | 0–2 | ![Japan](flags/jp.png) **Ri-one** |
+| 28 July | Nexus2D | 1–2 | ![China](flags/cn.png) **HfutEngine2017** |
+| 28 July | ![Iran](flags/ir.png) CYRUS | 0–0 | ![Japan](flags/jp.png) HELIOS2017 |
 
 ## Main Round
 
@@ -137,6 +271,37 @@ Results are read from the scores in the archived log file names.
 | 7 | ![China](flags/cn.png) Alice | 7 | 1 | 0 | 6 | 8 | 20 | -12 | 3 |
 | 8 | HillStone | 7 | 1 | 0 | 6 | 5 | 19 | -14 | 3 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 29 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![China](flags/cn.png) HfutEngine2017 |
+| 29 July | ![China](flags/cn.png) **HfutEngine2017** | 4–1 | HillStone |
+| 29 July | HillStone | 0–4 | ![China](flags/cn.png) **Alice** |
+| 29 July | ![China](flags/cn.png) Alice | 1–2 | ![China](flags/cn.png) **MT2017** |
+| 29 July | ![China](flags/cn.png) MT2017 | 0–1 | ![Iran](flags/ir.png) **CYRUS** |
+| 29 July | ![Iran](flags/ir.png) CYRUS | 0–0 | ![Romania](flags/ro.png) Oxsy |
+| 29 July | ![Romania](flags/ro.png) Oxsy | 1–2 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 29 July | ![Japan](flags/jp.png) **HELIOS2017** | 4–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 29 July | ![Germany](flags/de.png) FRA-UNIted | 1–2 | **HillStone** |
+| 29 July | ![China](flags/cn.png) **HfutEngine2017** | 5–1 | ![China](flags/cn.png) Alice |
+| 29 July | HillStone | 2–3 | ![China](flags/cn.png) **MT2017** |
+| 29 July | ![China](flags/cn.png) Alice | 1–2 | ![Iran](flags/ir.png) **CYRUS** |
+| 29 July | ![China](flags/cn.png) MT2017 | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
+| 29 July | ![Iran](flags/ir.png) CYRUS | 0–1 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 29 July | ![Romania](flags/ro.png) Oxsy | 1–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 29 July | ![Japan](flags/jp.png) **HELIOS2017** | 1–0 | ![China](flags/cn.png) HfutEngine2017 |
+| 29 July | ![Germany](flags/de.png) **FRA-UNIted** | 4–0 | ![China](flags/cn.png) Alice |
+| 29 July | ![China](flags/cn.png) HfutEngine2017 | 0–1 | ![China](flags/cn.png) **MT2017** |
+| 29 July | HillStone | 0–1 | ![Iran](flags/ir.png) **CYRUS** |
+| 29 July | ![China](flags/cn.png) Alice | 1–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 29 July | ![China](flags/cn.png) MT2017 | 0–4 | ![Japan](flags/jp.png) **HELIOS2017** |
+| 29 July | ![Iran](flags/ir.png) CYRUS | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 29 July | ![Romania](flags/ro.png) Oxsy | 0–2 | ![China](flags/cn.png) **HfutEngine2017** |
+| 29 July | ![Japan](flags/jp.png) **HELIOS2017** | 4–0 | HillStone |
+| 29 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![China](flags/cn.png) MT2017 |
+| 29 July | ![China](flags/cn.png) HfutEngine2017 | 0–0 | ![Iran](flags/ir.png) CYRUS |
+| 29 July | HillStone | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 29 July | ![China](flags/cn.png) Alice | 0–2 | ![Japan](flags/jp.png) **HELIOS2017** |
+
 ## Consolation Round
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -150,21 +315,63 @@ Results are read from the scores in the archived log file names.
 | 7 | ![Brazil](flags/br.png) ITAndroids | 7 | 2 | 1 | 4 | 10 | 14 | -4 | 7 |
 | 8 | WIT | 7 | 1 | 1 | 5 | 6 | 32 | -26 | 4 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 29 July | **PersianGulf2017** | 5–1 | WIT |
+| 29 July | WIT | 1–1 | ![Brazil](flags/br.png) ITAndroids |
+| 29 July | ![Brazil](flags/br.png) ITAndroids | 2–3 | **CSU_Yunlu** |
+| 29 July | **CSU_Yunlu** | 2–1 | Ziziphus |
+| 29 July | Ziziphus | 0–1 | **Nexus2D** |
+| 29 July | Nexus2D | 0–3 | **Fifty-Storms** |
+| 29 July | **Fifty-Storms** | 1–0 | ![Japan](flags/jp.png) Ri-one |
+| 29 July | ![Japan](flags/jp.png) **Ri-one** | 2–0 | PersianGulf2017 |
+| 29 July | **PersianGulf2017** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
+| 29 July | WIT | 0–5 | **CSU_Yunlu** |
+| 29 July | ![Brazil](flags/br.png) **ITAndroids** | 3–1 | Ziziphus |
+| 29 July | **CSU_Yunlu** | 2–1 | Nexus2D |
+| 29 July | Ziziphus | 0–1 | **Fifty-Storms** |
+| 29 July | Nexus2D | 2–2 | ![Japan](flags/jp.png) Ri-one |
+| 29 July | **Fifty-Storms** | 2–1 | PersianGulf2017 |
+| 29 July | ![Japan](flags/jp.png) **Ri-one** | 4–1 | WIT |
+| 29 July | PersianGulf2017 | 0–3 | **CSU_Yunlu** |
+| 29 July | WIT | 0–7 | **Ziziphus** |
+| 29 July | ![Brazil](flags/br.png) ITAndroids | 2–4 | **Nexus2D** |
+| 29 July | CSU_Yunlu | 1–1 | Fifty-Storms |
+| 29 July | **Ziziphus** | 2–0 | ![Japan](flags/jp.png) Ri-one |
+| 29 July | Nexus2D | 1–4 | **PersianGulf2017** |
+| 29 July | Fifty-Storms | 1–2 | **WIT** |
+| 29 July | ![Japan](flags/jp.png) **Ri-one** | 2–1 | ![Brazil](flags/br.png) ITAndroids |
+| 29 July | PersianGulf2017 | 1–1 | Ziziphus |
+| 29 July | WIT | 1–9 | **Nexus2D** |
+| 29 July | ![Brazil](flags/br.png) **ITAndroids** | 1–0 | Fifty-Storms |
+| 29 July | CSU_Yunlu | 0–1 | ![Japan](flags/jp.png) **Ri-one** |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| 15th Place | ![Brazil](flags/br.png) **ITAndroids** | 4–2 | WIT |
-| 8th Place | ![China](flags/cn.png) **Alice** | 2–1 | HillStone |
-| 13th Place | PersianGulf2017 | 2–2 (0–2 tie-break) | **Ziziphus** |
-| 7th Place | ![China](flags/cn.png) **MT2017** | 2–0 | ![China](flags/cn.png) Alice |
-| 6th Place | ![Romania](flags/ro.png) **Oxsy** | 4–1 | ![China](flags/cn.png) MT2017 |
-| 11th Place | Fifty-Storms | 0–1 | **Nexus2D** |
-| 5th Place | ![China](flags/cn.png) HfutEngine2017 | 2–2 (2–3 tie-break) | ![Romania](flags/ro.png) **Oxsy** |
-| 9th Place | **CSU_Yunlu** | 1–0 | ![Japan](flags/jp.png) Ri-one |
-| 4th Place | ![Iran](flags/ir.png) CYRUS | 0–0 (1–2 tie-break) | ![Romania](flags/ro.png) **Oxsy** |
-| 3rd Place | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Romania](flags/ro.png) Oxsy |
-| Final | ![Japan](flags/jp.png) **HELIOS2017** | 2–0 | ![Germany](flags/de.png) FRA-UNIted |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| 5th Place |  | 4th Place |  | 3rd Place |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![China](flags/cn.png) HfutEngine2017 | 2 (2) | ![Iran](flags/ir.png) CYRUS | 0 (1) | ![Germany](flags/de.png) **FRA-UNIted** | 1 | ![Japan](flags/jp.png) **HELIOS2017** | 2 |
+| ![Romania](flags/ro.png) **Oxsy** | 2 (3) | ![Romania](flags/ro.png) **Oxsy** | 0 (2) | ![Romania](flags/ro.png) Oxsy | 0 | ![Germany](flags/de.png) FRA-UNIted | 0 |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| 15th Place | 30 July | ![Brazil](flags/br.png) **ITAndroids** | 4–2 | WIT |
+| 8th Place | 30 July | ![China](flags/cn.png) **Alice** | 2–1 | HillStone |
+| 13th Place | 30 July | PersianGulf2017 | 2–2 (0–2 tie-break) | **Ziziphus** |
+| 7th Place | 30 July | ![China](flags/cn.png) **MT2017** | 2–0 | ![China](flags/cn.png) Alice |
+| 6th Place | 30 July | ![Romania](flags/ro.png) **Oxsy** | 4–1 | ![China](flags/cn.png) MT2017 |
+| 11th Place | 30 July | Fifty-Storms | 0–1 | **Nexus2D** |
+| 5th Place | 30 July | ![China](flags/cn.png) HfutEngine2017 | 2–2 (2–3 tie-break) | ![Romania](flags/ro.png) **Oxsy** |
+| 9th Place | 30 July | **CSU_Yunlu** | 1–0 | ![Japan](flags/jp.png) Ri-one |
+| 4th Place | 30 July | ![Iran](flags/ir.png) CYRUS | 0–0 (1–2 tie-break) | ![Romania](flags/ro.png) **Oxsy** |
+| 3rd Place | 30 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| Final | 30 July | ![Japan](flags/jp.png) **HELIOS2017** | 2–0 | ![Germany](flags/de.png) FRA-UNIted |
 
 ## Final standings
 

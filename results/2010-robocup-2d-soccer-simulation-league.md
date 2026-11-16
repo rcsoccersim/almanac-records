@@ -62,6 +62,604 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 34 | MecaTeam | 34 | 1 | 2 | 31 | 11 | 336 | -325 | 5 |
 | 35 | Bahia2D | 34 | 0 | 2 | 32 | 4 | 338 | -334 | 2 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 19 February | ADRO | 2–4 | **Apollo** |
+| 19 February | **Apollo** | 7–1 | AUA |
+| 19 February | **AUA** | 7–0 | Bahia2D |
+| 19 February | Bahia2D | 0–13 | ![Germany](flags/de.png) **Brainstormers** |
+| 19 February | ![Germany](flags/de.png) **Brainstormers** | 17–0 | FaBuLoUs |
+| 19 February | FaBuLoUs | 0–3 | **FC_PARS_2010** |
+| 19 February | **FC_PARS_2010** | 2–1 | ![Portugal](flags/pt.png) FCPortugal |
+| 19 February | ![Portugal](flags/pt.png) **FCPortugal** | 2–1 | Fifty-Storms |
+| 19 February | **Fifty-Storms** | 3–0 | GPC |
+| 19 February | GPC | 0–5 | **HELIUM2010** |
+| 19 February | HELIUM2010 | 0–2 | ![Iran](flags/ir.png) **ESKILAS** |
+| 19 February | ![Iran](flags/ir.png) **ESKILAS** | 3–0 | ![China](flags/cn.png) HfutEngine2010 |
+| 19 February | ![China](flags/cn.png) **HfutEngine2010** | 5–0 | Iran |
+| 19 February | **Iran** | 1–0 | KickOffTUG |
+| 19 February | KickOffTUG | 0–3 | **LEAKINDROPS** |
+| 19 February | **LEAKINDROPS** | 3–2 | Lion-Griffins |
+| 20 February | Lion-Griffins | 1–2 | ![China](flags/cn.png) **AmoyNQ** |
+| 20 February | ![China](flags/cn.png) **AmoyNQ** | 16–0 | MecaTeam |
+| 20 February | MecaTeam | 0–14 | **NCL10** |
+| 20 February | NCL10 | 1–8 | **NemesisRC09** |
+| 20 February | **NemesisRC09** | 16–0 | opuCI_2D |
+| 20 February | **opuCI_2D** | 3–0 | ozhan |
+| 20 February | ozhan | 0–1 | **ParaNoid** |
+| 20 February | **ParaNoid** | 7–0 | PersianGulf2d |
+| 20 February | PersianGulf2d | 0–1 | **PET_Soccer_2D** |
+| 20 February | PET_Soccer_2D | 0–1 | **RaiC10** |
+| 20 February | RaiC10 | 1–11 | ![Japan](flags/jp.png) **Ri-one** |
+| 20 February | RoboSina | 0–3 | **ShahedTech** |
+| 20 February | **ShahedTech** | 2–1 | Unique |
+| 20 February | Unique | 0–5 | **United2010** |
+| 20 February | **United2010** | 4–0 | UnKnown09 |
+| 20 February | UnKnown09 | 0–2 | **Vanda2D10** |
+| 20 February | **Vanda2D10** | 3–0 | XeneX |
+| 20 February | XeneX | 0–1 | **ADRO** |
+| 20 February | **ADRO** | 2–0 | AUA |
+| 20 February | **Apollo** | 9–0 | Bahia2D |
+| 20 February | AUA | 0–6 | ![Germany](flags/de.png) **Brainstormers** |
+| 20 February | Bahia2D | 0–0 | FaBuLoUs |
+| 20 February | ![Germany](flags/de.png) **Brainstormers** | 4–0 | FC_PARS_2010 |
+| 20 February | FaBuLoUs | 0–6 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 20 February | FC_PARS_2010 | 0–1 | **Fifty-Storms** |
+| 20 February | ![Portugal](flags/pt.png) **FCPortugal** | 9–0 | GPC |
+| 20 February | Fifty-Storms | 0–0 | HELIUM2010 |
+| 20 February | GPC | 0–7 | ![Iran](flags/ir.png) **ESKILAS** |
+| 20 February | HELIUM2010 | 0–4 | ![China](flags/cn.png) **HfutEngine2010** |
+| 20 February | ![Iran](flags/ir.png) **ESKILAS** | 1–0 | Iran |
+| 20 February | ![China](flags/cn.png) **HfutEngine2010** | 4–0 | KickOffTUG |
+| 20 February | Iran | 0–6 | **LEAKINDROPS** |
+| 20 February | KickOffTUG | 0–2 | **Lion-Griffins** |
+| 20 February | LEAKINDROPS | 1–2 | ![China](flags/cn.png) **AmoyNQ** |
+| 20 February | **Lion-Griffins** | 13–0 | MecaTeam |
+| 20 February | ![China](flags/cn.png) **AmoyNQ** | 11–1 | NCL10 |
+| 20 February | MecaTeam | 0–20 | **NemesisRC09** |
+| 20 February | NCL10 | 3–3 | opuCI_2D |
+| 20 February | **NemesisRC09** | 8–0 | ozhan |
+| 20 February | opuCI_2D | 0–0 | ParaNoid |
+| 20 February | **ozhan** | 10–0 | PersianGulf2d |
+| 20 February | **ParaNoid** | 9–0 | PET_Soccer_2D |
+| 20 February | PersianGulf2d | 0–5 | **RaiC10** |
+| 20 February | PET_Soccer_2D | 0–4 | ![Japan](flags/jp.png) **Ri-one** |
+| 20 February | ![Japan](flags/jp.png) **Ri-one** | 1–0 | RoboSina |
+| 20 February | **RoboSina** | 1–0 | Unique |
+| 20 February | ShahedTech | 1–2 | **United2010** |
+| 20 February | Unique | 0–1 | **UnKnown09** |
+| 20 February | **United2010** | 6–0 | Vanda2D10 |
+| 20 February | **UnKnown09** | 5–0 | XeneX |
+| 20 February | **Vanda2D10** | 1–0 | ADRO |
+| 20 February | XeneX | 2–6 | **Apollo** |
+| 20 February | **ADRO** | 10–0 | Bahia2D |
+| 20 February | Apollo | 1–9 | ![Germany](flags/de.png) **Brainstormers** |
+| 20 February | AUA | 0–1 | **FaBuLoUs** |
+| 20 February | Bahia2D | 0–17 | **FC_PARS_2010** |
+| 20 February | ![Germany](flags/de.png) **Brainstormers** | 2–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 20 February | FaBuLoUs | 1–6 | **Fifty-Storms** |
+| 20 February | **FC_PARS_2010** | 6–0 | GPC |
+| 20 February | ![Portugal](flags/pt.png) FCPortugal | 0–0 | HELIUM2010 |
+| 20 February | Fifty-Storms | 0–6 | ![Iran](flags/ir.png) **ESKILAS** |
+| 20 February | GPC | 0–4 | ![China](flags/cn.png) **HfutEngine2010** |
+| 20 February | HELIUM2010 | 0–0 | Iran |
+| 20 February | ![Iran](flags/ir.png) **ESKILAS** | 4–0 | KickOffTUG |
+| 20 February | ![China](flags/cn.png) HfutEngine2010 | 1–2 | **LEAKINDROPS** |
+| 20 February | Iran | 2–3 | **Lion-Griffins** |
+| 20 February | KickOffTUG | 0–1 | ![China](flags/cn.png) **AmoyNQ** |
+| 20 February | **LEAKINDROPS** | 16–0 | MecaTeam |
+| 20 February | Lion-Griffins | 0–0 | NCL10 |
+| 20 February | ![China](flags/cn.png) **AmoyNQ** | 2–0 | NemesisRC09 |
+| 20 February | MecaTeam | 2–2 | opuCI_2D |
+| 20 February | NCL10 | 0–1 | **ozhan** |
+| 20 February | **NemesisRC09** | 3–0 | ParaNoid |
+| 20 February | **opuCI_2D** | 4–0 | PersianGulf2d |
+| 20 February | **ozhan** | 2–0 | PET_Soccer_2D |
+| 20 February | **ParaNoid** | 11–0 | RaiC10 |
+| 20 February | PersianGulf2d | 0–10 | ![Japan](flags/jp.png) **Ri-one** |
+| 20 February | RaiC10 | 1–1 | RoboSina |
+| 20 February | ![Japan](flags/jp.png) Ri-one | 1–5 | **ShahedTech** |
+| 20 February | RoboSina | 0–2 | **United2010** |
+| 20 February | **ShahedTech** | 4–0 | UnKnown09 |
+| 20 February | Unique | 0–2 | **Vanda2D10** |
+| 20 February | **United2010** | 11–0 | XeneX |
+| 20 February | UnKnown09 | 0–0 | ADRO |
+| 20 February | Vanda2D10 | 2–2 | Apollo |
+| 20 February | **XeneX** | 2–1 | AUA |
+| 20 February | ADRO | 0–7 | ![Germany](flags/de.png) **Brainstormers** |
+| 20 February | **Apollo** | 8–0 | FaBuLoUs |
+| 20 February | AUA | 0–5 | **FC_PARS_2010** |
+| 20 February | Bahia2D | 0–10 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 20 February | ![Germany](flags/de.png) **Brainstormers** | 7–0 | Fifty-Storms |
+| 20 February | **FaBuLoUs** | 3–0 | GPC |
+| 20 February | FC_PARS_2010 | 0–1 | **HELIUM2010** |
+| 20 February | ![Portugal](flags/pt.png) FCPortugal | 0–1 | ![Iran](flags/ir.png) **ESKILAS** |
+| 20 February | Fifty-Storms | 0–4 | ![China](flags/cn.png) **HfutEngine2010** |
+| 20 February | GPC | 1–4 | **Iran** |
+| 20 February | **HELIUM2010** | 2–0 | KickOffTUG |
+| 20 February | ![Iran](flags/ir.png) ESKILAS | 0–0 | LEAKINDROPS |
+| 20 February | ![China](flags/cn.png) HfutEngine2010 | 0–2 | **Lion-Griffins** |
+| 20 February | Iran | 0–5 | ![China](flags/cn.png) **AmoyNQ** |
+| 20 February | **KickOffTUG** | 8–0 | MecaTeam |
+| 20 February | **LEAKINDROPS** | 3–0 | NCL10 |
+| 20 February | Lion-Griffins | 0–0 | NemesisRC09 |
+| 20 February | ![China](flags/cn.png) **AmoyNQ** | 4–0 | opuCI_2D |
+| 20 February | MecaTeam | 0–14 | **ozhan** |
+| 20 February | NCL10 | 2–5 | **ParaNoid** |
+| 20 February | **NemesisRC09** | 17–0 | PersianGulf2d |
+| 20 February | **opuCI_2D** | 1–0 | PET_Soccer_2D |
+| 20 February | **ozhan** | 3–1 | RaiC10 |
+| 21 February | **ParaNoid** | 2–0 | ![Japan](flags/jp.png) Ri-one |
+| 21 February | PET_Soccer_2D | 0–0 | RoboSina |
+| 21 February | RaiC10 | 1–8 | **ShahedTech** |
+| 21 February | ![Japan](flags/jp.png) **Ri-one** | 5–0 | Unique |
+| 21 February | **RoboSina** | 1–0 | UnKnown09 |
+| 21 February | **ShahedTech** | 3–0 | Vanda2D10 |
+| 21 February | **Unique** | 2–0 | XeneX |
+| 21 February | **United2010** | 8–0 | ADRO |
+| 21 February | UnKnown09 | 1–2 | **Apollo** |
+| 21 February | **Vanda2D10** | 3–0 | AUA |
+| 21 February | **XeneX** | 8–0 | Bahia2D |
+| 21 February | ADRO | 0–0 | FaBuLoUs |
+| 21 February | Apollo | 0–0 | FC_PARS_2010 |
+| 21 February | AUA | 0–4 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 21 February | Bahia2D | 0–13 | **Fifty-Storms** |
+| 21 February | ![Germany](flags/de.png) **Brainstormers** | 6–0 | GPC |
+| 21 February | FaBuLoUs | 0–4 | **HELIUM2010** |
+| 21 February | FC_PARS_2010 | 0–2 | ![Iran](flags/ir.png) **ESKILAS** |
+| 21 February | ![Portugal](flags/pt.png) FCPortugal | 1–3 | ![China](flags/cn.png) **HfutEngine2010** |
+| 21 February | **Fifty-Storms** | 2–0 | Iran |
+| 21 February | **GPC** | 3–0 | KickOffTUG |
+| 21 February | HELIUM2010 | 0–4 | **LEAKINDROPS** |
+| 21 February | ![Iran](flags/ir.png) **ESKILAS** | 1–0 | Lion-Griffins |
+| 21 February | ![China](flags/cn.png) HfutEngine2010 | 0–3 | ![China](flags/cn.png) **AmoyNQ** |
+| 21 February | **Iran** | 2–0 | MecaTeam |
+| 21 February | KickOffTUG | 0–0 | NCL10 |
+| 21 February | LEAKINDROPS | 0–2 | **NemesisRC09** |
+| 21 February | **Lion-Griffins** | 3–0 | opuCI_2D |
+| 21 February | ![China](flags/cn.png) **AmoyNQ** | 7–1 | ozhan |
+| 21 February | MecaTeam | 0–13 | **ParaNoid** |
+| 21 February | **NCL10** | 2–0 | PersianGulf2d |
+| 21 February | **NemesisRC09** | 11–0 | PET_Soccer_2D |
+| 21 February | **opuCI_2D** | 7–2 | RaiC10 |
+| 21 February | ozhan | 0–5 | ![Japan](flags/jp.png) **Ri-one** |
+| 21 February | PersianGulf2d | 0–3 | **RoboSina** |
+| 21 February | PET_Soccer_2D | 0–5 | **ShahedTech** |
+| 21 February | RaiC10 | 0–9 | **Unique** |
+| 21 February | ![Japan](flags/jp.png) Ri-one | 3–6 | **United2010** |
+| 21 February | RoboSina | 0–1 | **Vanda2D10** |
+| 21 February | **ShahedTech** | 6–0 | XeneX |
+| 21 February | **Unique** | 1–0 | ADRO |
+| 21 February | **United2010** | 1–0 | Apollo |
+| 21 February | UnKnown09 | 0–0 | AUA |
+| 21 February | **Vanda2D10** | 8–0 | Bahia2D |
+| 21 February | XeneX | 0–9 | ![Germany](flags/de.png) **Brainstormers** |
+| 21 February | ADRO | 1–2 | **FC_PARS_2010** |
+| 21 February | Apollo | 1–2 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 21 February | AUA | 0–2 | **Fifty-Storms** |
+| 21 February | Bahia2D | 1–1 | GPC |
+| 21 February | ![Germany](flags/de.png) **Brainstormers** | 6–0 | HELIUM2010 |
+| 21 February | FaBuLoUs | 0–13 | ![Iran](flags/ir.png) **ESKILAS** |
+| 21 February | FC_PARS_2010 | 1–2 | ![China](flags/cn.png) **HfutEngine2010** |
+| 21 February | ![Portugal](flags/pt.png) **FCPortugal** | 4–0 | Iran |
+| 21 February | **Fifty-Storms** | 4–0 | KickOffTUG |
+| 21 February | GPC | 0–5 | **LEAKINDROPS** |
+| 21 February | HELIUM2010 | 0–1 | **Lion-Griffins** |
+| 21 February | ![Iran](flags/ir.png) ESKILAS | 0–1 | ![China](flags/cn.png) **AmoyNQ** |
+| 21 February | ![China](flags/cn.png) **HfutEngine2010** | 7–0 | MecaTeam |
+| 21 February | Iran | 1–3 | **NCL10** |
+| 21 February | KickOffTUG | 0–3 | **NemesisRC09** |
+| 21 February | **LEAKINDROPS** | 4–0 | opuCI_2D |
+| 21 February | Lion-Griffins | 0–0 | ozhan |
+| 21 February | ![China](flags/cn.png) AmoyNQ | 0–0 | ParaNoid |
+| 21 February | MecaTeam | 0–1 | **PersianGulf2d** |
+| 21 February | **NCL10** | 4–0 | PET_Soccer_2D |
+| 21 February | **NemesisRC09** | 17–0 | RaiC10 |
+| 21 February | opuCI_2D | 1–4 | ![Japan](flags/jp.png) **Ri-one** |
+| 21 February | **ParaNoid** | 4–0 | RoboSina |
+| 21 February | PersianGulf2d | 0–16 | **ShahedTech** |
+| 21 February | PET_Soccer_2D | 0–7 | **Unique** |
+| 21 February | RaiC10 | 0–16 | **United2010** |
+| 21 February | ![Japan](flags/jp.png) **Ri-one** | 2–0 | UnKnown09 |
+| 21 February | **RoboSina** | 4–0 | XeneX |
+| 21 February | **ShahedTech** | 6–1 | ADRO |
+| 21 February | Unique | 1–3 | **Apollo** |
+| 21 February | **United2010** | 11–0 | AUA |
+| 21 February | **UnKnown09** | 6–0 | Bahia2D |
+| 21 February | Vanda2D10 | 0–1 | ![Germany](flags/de.png) **Brainstormers** |
+| 21 February | XeneX | 0–1 | **FaBuLoUs** |
+| 21 February | ADRO | 0–1 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 21 February | Apollo | 1–2 | **Fifty-Storms** |
+| 21 February | **AUA** | 1–0 | GPC |
+| 21 February | Bahia2D | 0–8 | **HELIUM2010** |
+| 21 February | ![Germany](flags/de.png) **Brainstormers** | 1–0 | ![Iran](flags/ir.png) ESKILAS |
+| 21 February | FaBuLoUs | 0–7 | ![China](flags/cn.png) **HfutEngine2010** |
+| 21 February | **FC_PARS_2010** | 2–0 | Iran |
+| 21 February | ![Portugal](flags/pt.png) **FCPortugal** | 4–0 | KickOffTUG |
+| 21 February | Fifty-Storms | 0–4 | **LEAKINDROPS** |
+| 21 February | GPC | 0–1 | **Lion-Griffins** |
+| 21 February | HELIUM2010 | 0–2 | ![China](flags/cn.png) **AmoyNQ** |
+| 21 February | ![Iran](flags/ir.png) **ESKILAS** | 13–0 | MecaTeam |
+| 21 February | ![China](flags/cn.png) **HfutEngine2010** | 3–0 | NCL10 |
+| 21 February | Iran | 0–7 | **NemesisRC09** |
+| 21 February | **KickOffTUG** | 2–1 | opuCI_2D |
+| 21 February | **LEAKINDROPS** | 3–0 | ozhan |
+| 21 February | Lion-Griffins | 0–1 | **ParaNoid** |
+| 21 February | ![China](flags/cn.png) **AmoyNQ** | 9–0 | PersianGulf2d |
+| 21 February | MecaTeam | 0–6 | **PET_Soccer_2D** |
+| 21 February | **NCL10** | 6–0 | RaiC10 |
+| 21 February | **NemesisRC09** | 1–0 | ![Japan](flags/jp.png) Ri-one |
+| 21 February | **ozhan** | 1–0 | RoboSina |
+| 21 February | ParaNoid | 1–2 | **ShahedTech** |
+| 21 February | PersianGulf2d | 0–8 | **Unique** |
+| 21 February | PET_Soccer_2D | 0–8 | **United2010** |
+| 21 February | RaiC10 | 0–5 | **UnKnown09** |
+| 21 February | ![Japan](flags/jp.png) **Ri-one** | 5–1 | Vanda2D10 |
+| 21 February | RoboSina | 0–1 | **ADRO** |
+| 22 February | ShahedTech | 1–2 | **Apollo** |
+| 22 February | **Unique** | 1–0 | AUA |
+| 22 February | **United2010** | 13–0 | Bahia2D |
+| 22 February | UnKnown09 | 0–12 | ![Germany](flags/de.png) **Brainstormers** |
+| 22 February | **Vanda2D10** | 12–0 | FaBuLoUs |
+| 22 February | XeneX | 1–3 | **FC_PARS_2010** |
+| 22 February | ADRO | 0–4 | **Fifty-Storms** |
+| 22 February | **Apollo** | 7–2 | GPC |
+| 22 February | AUA | 0–3 | **HELIUM2010** |
+| 22 February | Bahia2D | 0–12 | ![Iran](flags/ir.png) **ESKILAS** |
+| 22 February | ![Germany](flags/de.png) **Brainstormers** | 8–1 | ![China](flags/cn.png) HfutEngine2010 |
+| 22 February | FaBuLoUs | 0–0 | Iran |
+| 22 February | FC_PARS_2010 | 1–3 | **KickOffTUG** |
+| 22 February | ![Portugal](flags/pt.png) FCPortugal | 1–5 | **LEAKINDROPS** |
+| 22 February | Fifty-Storms | 0–4 | **Lion-Griffins** |
+| 22 February | GPC | 0–11 | ![China](flags/cn.png) **AmoyNQ** |
+| 22 February | **HELIUM2010** | 7–0 | MecaTeam |
+| 22 February | ![Iran](flags/ir.png) ESKILAS | 0–1 | **NCL10** |
+| 22 February | ![China](flags/cn.png) HfutEngine2010 | 0–2 | **NemesisRC09** |
+| 22 February | Iran | 0–0 | opuCI_2D |
+| 22 February | KickOffTUG | 0–0 | ozhan |
+| 22 February | **LEAKINDROPS** | 4–1 | ParaNoid |
+| 22 February | **Lion-Griffins** | 17–0 | PersianGulf2d |
+| 22 February | ![China](flags/cn.png) **AmoyNQ** | 7–0 | PET_Soccer_2D |
+| 22 February | MecaTeam | 0–14 | **RaiC10** |
+| 22 February | NCL10 | 0–2 | ![Japan](flags/jp.png) **Ri-one** |
+| 22 February | opuCI_2D | 0–1 | **RoboSina** |
+| 22 February | ozhan | 1–2 | **ShahedTech** |
+| 22 February | **ParaNoid** | 2–0 | Unique |
+| 22 February | PersianGulf2d | 0–16 | **United2010** |
+| 22 February | PET_Soccer_2D | 0–0 | UnKnown09 |
+| 22 February | RaiC10 | 0–6 | **Vanda2D10** |
+| 22 February | ![Japan](flags/jp.png) **Ri-one** | 5–0 | XeneX |
+| 22 February | RoboSina | 0–4 | **Apollo** |
+| 22 February | **ShahedTech** | 8–0 | AUA |
+| 22 February | **Unique** | 15–0 | Bahia2D |
+| 22 February | United2010 | 0–1 | ![Germany](flags/de.png) **Brainstormers** |
+| 22 February | **UnKnown09** | 1–0 | FaBuLoUs |
+| 22 February | Vanda2D10 | 0–1 | **FC_PARS_2010** |
+| 22 February | XeneX | 0–5 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 22 February | ADRO | 0–0 | GPC |
+| 22 February | Apollo | 0–1 | **HELIUM2010** |
+| 22 February | AUA | 0–4 | ![Iran](flags/ir.png) **ESKILAS** |
+| 22 February | Bahia2D | 0–13 | ![China](flags/cn.png) **HfutEngine2010** |
+| 22 February | ![Germany](flags/de.png) **Brainstormers** | 6–0 | Iran |
+| 22 February | FaBuLoUs | 0–3 | **KickOffTUG** |
+| 22 February | FC_PARS_2010 | 1–6 | **LEAKINDROPS** |
+| 22 February | ![Portugal](flags/pt.png) FCPortugal | 0–3 | **Lion-Griffins** |
+| 22 February | Fifty-Storms | 0–5 | ![China](flags/cn.png) **AmoyNQ** |
+| 22 February | **GPC** | 3–1 | MecaTeam |
+| 22 February | HELIUM2010 | 1–2 | **NCL10** |
+| 22 February | ![Iran](flags/ir.png) **ESKILAS** | 3–0 | NemesisRC09 |
+| 22 February | ![China](flags/cn.png) **HfutEngine2010** | 5–0 | opuCI_2D |
+| 22 February | Iran | 1–2 | **ozhan** |
+| 22 February | KickOffTUG | 0–0 | ParaNoid |
+| 22 February | **LEAKINDROPS** | 10–0 | PersianGulf2d |
+| 22 February | **Lion-Griffins** | 8–0 | PET_Soccer_2D |
+| 22 February | ![China](flags/cn.png) **AmoyNQ** | 6–0 | RaiC10 |
+| 22 February | MecaTeam | 0–7 | ![Japan](flags/jp.png) **Ri-one** |
+| 22 February | **NemesisRC09** | 1–0 | RoboSina |
+| 22 February | opuCI_2D | 0–6 | **ShahedTech** |
+| 22 February | **ozhan** | 2–0 | Unique |
+| 22 February | ParaNoid | 0–2 | **United2010** |
+| 22 February | PersianGulf2d | 0–5 | **UnKnown09** |
+| 22 February | PET_Soccer_2D | 0–4 | **Vanda2D10** |
+| 22 February | **RaiC10** | 5–0 | XeneX |
+| 22 February | ![Japan](flags/jp.png) **Ri-one** | 6–0 | ADRO |
+| 22 February | **RoboSina** | 3–2 | AUA |
+| 22 February | **ShahedTech** | 20–0 | Bahia2D |
+| 22 February | Unique | 0–3 | ![Germany](flags/de.png) **Brainstormers** |
+| 22 February | **United2010** | 11–0 | FaBuLoUs |
+| 22 February | UnKnown09 | 2–6 | **FC_PARS_2010** |
+| 22 February | Vanda2D10 | 0–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 22 February | XeneX | 1–6 | **Fifty-Storms** |
+| 22 February | ADRO | 0–1 | **HELIUM2010** |
+| 22 February | Apollo | 1–7 | ![Iran](flags/ir.png) **ESKILAS** |
+| 22 February | AUA | 0–2 | ![China](flags/cn.png) **HfutEngine2010** |
+| 22 February | Bahia2D | 0–11 | **Iran** |
+| 22 February | ![Germany](flags/de.png) **Brainstormers** | 4–0 | KickOffTUG |
+| 22 February | FaBuLoUs | 0–8 | **LEAKINDROPS** |
+| 22 February | FC_PARS_2010 | 1–1 | Lion-Griffins |
+| 22 February | ![Portugal](flags/pt.png) FCPortugal | 0–1 | ![China](flags/cn.png) **AmoyNQ** |
+| 22 February | **Fifty-Storms** | 10–0 | MecaTeam |
+| 22 February | GPC | 0–5 | **NCL10** |
+| 22 February | HELIUM2010 | 0–5 | **NemesisRC09** |
+| 22 February | ![Iran](flags/ir.png) **ESKILAS** | 5–0 | opuCI_2D |
+| 22 February | ![China](flags/cn.png) **HfutEngine2010** | 1–0 | ozhan |
+| 22 February | Iran | 0–4 | **ParaNoid** |
+| 22 February | **KickOffTUG** | 10–0 | PersianGulf2d |
+| 22 February | **LEAKINDROPS** | 8–0 | PET_Soccer_2D |
+| 22 February | **Lion-Griffins** | 18–0 | RaiC10 |
+| 22 February | ![China](flags/cn.png) **AmoyNQ** | 5–0 | ![Japan](flags/jp.png) Ri-one |
+| 22 February | **NCL10** | 4–2 | RoboSina |
+| 22 February | NemesisRC09 | 1–2 | **ShahedTech** |
+| 22 February | **opuCI_2D** | 2–1 | Unique |
+| 22 February | ozhan | 0–5 | **United2010** |
+| 22 February | **ParaNoid** | 3–0 | UnKnown09 |
+| 22 February | PersianGulf2d | 0–11 | **Vanda2D10** |
+| 22 February | PET_Soccer_2D | 0–1 | **XeneX** |
+| 22 February | RaiC10 | 1–2 | **ADRO** |
+| 22 February | ![Japan](flags/jp.png) **Ri-one** | 2–1 | Apollo |
+| 22 February | **RoboSina** | 3–0 | Bahia2D |
+| 22 February | ShahedTech | 0–3 | ![Germany](flags/de.png) **Brainstormers** |
+| 22 February | Unique | 0–0 | FaBuLoUs |
+| 22 February | **United2010** | 3–0 | FC_PARS_2010 |
+| 22 February | UnKnown09 | 0–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 22 February | **Vanda2D10** | 4–1 | Fifty-Storms |
+| 22 February | **XeneX** | 1–0 | GPC |
+| 23 February | ADRO | 0–8 | ![Iran](flags/ir.png) **ESKILAS** |
+| 23 February | Apollo | 1–3 | ![China](flags/cn.png) **HfutEngine2010** |
+| 23 February | AUA | 0–2 | **Iran** |
+| 23 February | Bahia2D | 0–3 | **KickOffTUG** |
+| 23 February | ![Germany](flags/de.png) **Brainstormers** | 1–0 | LEAKINDROPS |
+| 23 February | FaBuLoUs | 0–7 | **Lion-Griffins** |
+| 23 February | FC_PARS_2010 | 0–6 | ![China](flags/cn.png) **AmoyNQ** |
+| 23 February | ![Portugal](flags/pt.png) **FCPortugal** | 14–0 | MecaTeam |
+| 23 February | **Fifty-Storms** | 2–1 | NCL10 |
+| 23 February | GPC | 0–13 | **NemesisRC09** |
+| 23 February | HELIUM2010 | 1–2 | **opuCI_2D** |
+| 23 February | ![Iran](flags/ir.png) **ESKILAS** | 5–0 | ozhan |
+| 23 February | ![China](flags/cn.png) HfutEngine2010 | 1–3 | **ParaNoid** |
+| 23 February | **Iran** | 5–0 | PersianGulf2d |
+| 23 February | **KickOffTUG** | 1–0 | PET_Soccer_2D |
+| 23 February | **LEAKINDROPS** | 5–0 | RaiC10 |
+| 23 February | Lion-Griffins | 0–0 | ![Japan](flags/jp.png) Ri-one |
+| 23 February | MecaTeam | 0–9 | **RoboSina** |
+| 23 February | NCL10 | 2–3 | **ShahedTech** |
+| 23 February | **NemesisRC09** | 7–0 | Unique |
+| 23 February | opuCI_2D | 0–5 | **United2010** |
+| 23 February | **ozhan** | 2–1 | UnKnown09 |
+| 23 February | **ParaNoid** | 3–2 | Vanda2D10 |
+| 23 February | PersianGulf2d | 0–3 | **XeneX** |
+| 23 February | PET_Soccer_2D | 0–1 | **ADRO** |
+| 23 February | RaiC10 | 0–6 | **Apollo** |
+| 23 February | ![Japan](flags/jp.png) **Ri-one** | 4–0 | AUA |
+| 23 February | RoboSina | 0–4 | ![Germany](flags/de.png) **Brainstormers** |
+| 23 February | **ShahedTech** | 1–0 | FaBuLoUs |
+| 23 February | Unique | 1–1 | FC_PARS_2010 |
+| 23 February | **United2010** | 2–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 23 February | UnKnown09 | 0–1 | **Fifty-Storms** |
+| 23 February | **Vanda2D10** | 9–0 | GPC |
+| 23 February | XeneX | 0–2 | **HELIUM2010** |
+| 23 February | ADRO | 0–4 | ![China](flags/cn.png) **HfutEngine2010** |
+| 23 February | **Apollo** | 1–0 | Iran |
+| 23 February | AUA | 0–0 | KickOffTUG |
+| 23 February | Bahia2D | 0–11 | **LEAKINDROPS** |
+| 23 February | ![Germany](flags/de.png) **Brainstormers** | 2–0 | Lion-Griffins |
+| 23 February | FaBuLoUs | 0–11 | ![China](flags/cn.png) **AmoyNQ** |
+| 23 February | **FC_PARS_2010** | 16–0 | MecaTeam |
+| 23 February | ![Portugal](flags/pt.png) **FCPortugal** | 2–0 | NCL10 |
+| 23 February | Fifty-Storms | 1–7 | **NemesisRC09** |
+| 23 February | GPC | 0–1 | **opuCI_2D** |
+| 23 February | HELIUM2010 | 0–0 | ozhan |
+| 23 February | ![Iran](flags/ir.png) ESKILAS | 1–1 | ParaNoid |
+| 23 February | ![China](flags/cn.png) **HfutEngine2010** | 6–0 | PersianGulf2d |
+| 23 February | Iran | 1–1 | PET_Soccer_2D |
+| 23 February | **KickOffTUG** | 7–0 | RaiC10 |
+| 23 February | **LEAKINDROPS** | 2–0 | ![Japan](flags/jp.png) Ri-one |
+| 23 February | ![China](flags/cn.png) **AmoyNQ** | 13–0 | RoboSina |
+| 23 February | MecaTeam | 0–15 | **ShahedTech** |
+| 23 February | **NCL10** | 1–0 | Unique |
+| 23 February | **NemesisRC09** | 5–2 | United2010 |
+| 23 February | opuCI_2D | 0–0 | UnKnown09 |
+| 23 February | ozhan | 0–1 | **Vanda2D10** |
+| 23 February | **ParaNoid** | 6–0 | XeneX |
+| 23 February | PersianGulf2d | 0–7 | **ADRO** |
+| 23 February | PET_Soccer_2D | 0–7 | **Apollo** |
+| 23 February | RaiC10 | 3–4 | **AUA** |
+| 23 February | ![Japan](flags/jp.png) **Ri-one** | 15–0 | Bahia2D |
+| 23 February | **RoboSina** | 3–0 | FaBuLoUs |
+| 23 February | **ShahedTech** | 3–2 | FC_PARS_2010 |
+| 23 February | Unique | 0–1 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 23 February | **United2010** | 5–0 | Fifty-Storms |
+| 23 February | **UnKnown09** | 5–0 | GPC |
+| 23 February | Vanda2D10 | 1–1 | HELIUM2010 |
+| 23 February | XeneX | 0–6 | ![Iran](flags/ir.png) **ESKILAS** |
+| 23 February | **ADRO** | 1–0 | Iran |
+| 23 February | **Apollo** | 4–0 | KickOffTUG |
+| 23 February | AUA | 0–13 | **LEAKINDROPS** |
+| 23 February | Bahia2D | 0–16 | **Lion-Griffins** |
+| 23 February | ![Germany](flags/de.png) Brainstormers | 0–1 | ![China](flags/cn.png) **AmoyNQ** |
+| 23 February | FaBuLoUs | 1–1 | MecaTeam |
+| 23 February | **FC_PARS_2010** | 1–0 | NCL10 |
+| 23 February | ![Portugal](flags/pt.png) FCPortugal | 0–2 | **NemesisRC09** |
+| 23 February | **Fifty-Storms** | 2–1 | opuCI_2D |
+| 23 February | GPC | 0–4 | **ozhan** |
+| 23 February | HELIUM2010 | 0–2 | **ParaNoid** |
+| 23 February | ![Iran](flags/ir.png) **ESKILAS** | 14–0 | PersianGulf2d |
+| 23 February | ![China](flags/cn.png) **HfutEngine2010** | 1–0 | PET_Soccer_2D |
+| 23 February | Iran | 1–1 | RaiC10 |
+| 23 February | KickOffTUG | 1–1 | ![Japan](flags/jp.png) Ri-one |
+| 23 February | **Lion-Griffins** | 1–0 | RoboSina |
+| 23 February | ![China](flags/cn.png) **AmoyNQ** | 4–2 | ShahedTech |
+| 23 February | MecaTeam | 0–12 | **Unique** |
+| 23 February | NCL10 | 0–1 | **United2010** |
+| 23 February | **NemesisRC09** | 4–0 | UnKnown09 |
+| 23 February | opuCI_2D | 0–2 | **Vanda2D10** |
+| 23 February | **ozhan** | 4–0 | XeneX |
+| 23 February | **ParaNoid** | 3–0 | ADRO |
+| 23 February | PersianGulf2d | 0–12 | **Apollo** |
+| 23 February | PET_Soccer_2D | 0–1 | **AUA** |
+| 23 February | **RaiC10** | 9–1 | Bahia2D |
+| 23 February | ![Japan](flags/jp.png) Ri-one | 0–3 | ![Germany](flags/de.png) **Brainstormers** |
+| 23 February | RoboSina | 1–4 | **FC_PARS_2010** |
+| 23 February | **ShahedTech** | 3–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 23 February | **Unique** | 2–1 | Fifty-Storms |
+| 23 February | **United2010** | 10–0 | GPC |
+| 23 February | UnKnown09 | 0–0 | HELIUM2010 |
+| 23 February | Vanda2D10 | 0–4 | ![Iran](flags/ir.png) **ESKILAS** |
+| 23 February | XeneX | 0–7 | ![China](flags/cn.png) **HfutEngine2010** |
+| 23 February | **ADRO** | 1–0 | KickOffTUG |
+| 23 February | Apollo | 0–6 | **LEAKINDROPS** |
+| 23 February | AUA | 0–5 | **Lion-Griffins** |
+| 23 February | Bahia2D | 0–21 | ![China](flags/cn.png) **AmoyNQ** |
+| 23 February | ![Germany](flags/de.png) **Brainstormers** | 18–0 | MecaTeam |
+| 23 February | FaBuLoUs | 0–3 | **NCL10** |
+| 23 February | FC_PARS_2010 | 0–7 | **NemesisRC09** |
+| 24 February | ![Portugal](flags/pt.png) **FCPortugal** | 2–0 | opuCI_2D |
+| 24 February | Fifty-Storms | 1–1 | ozhan |
+| 24 February | GPC | 0–6 | **ParaNoid** |
+| 24 February | **HELIUM2010** | 7–0 | PersianGulf2d |
+| 24 February | ![Iran](flags/ir.png) **ESKILAS** | 10–0 | PET_Soccer_2D |
+| 24 February | ![China](flags/cn.png) **HfutEngine2010** | 5–0 | RaiC10 |
+| 24 February | Iran | 1–5 | ![Japan](flags/jp.png) **Ri-one** |
+| 24 February | LEAKINDROPS | 1–1 | RoboSina |
+| 24 February | **Lion-Griffins** | 4–1 | ShahedTech |
+| 24 February | ![China](flags/cn.png) **AmoyNQ** | 4–0 | Unique |
+| 24 February | MecaTeam | 0–23 | **United2010** |
+| 24 February | **NCL10** | 1–0 | UnKnown09 |
+| 24 February | **NemesisRC09** | 6–1 | Vanda2D10 |
+| 24 February | **opuCI_2D** | 2–0 | XeneX |
+| 24 February | **ozhan** | 2–0 | ADRO |
+| 24 February | **ParaNoid** | 1–0 | Apollo |
+| 24 February | PersianGulf2d | 0–3 | **AUA** |
+| 24 February | **PET_Soccer_2D** | 4–0 | Bahia2D |
+| 24 February | RaiC10 | 0–9 | ![Germany](flags/de.png) **Brainstormers** |
+| 24 February | ![Japan](flags/jp.png) **Ri-one** | 7–0 | FaBuLoUs |
+| 24 February | RoboSina | 0–1 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 24 February | **ShahedTech** | 4–0 | Fifty-Storms |
+| 24 February | **Unique** | 6–0 | GPC |
+| 24 February | **United2010** | 8–0 | HELIUM2010 |
+| 24 February | UnKnown09 | 0–4 | ![Iran](flags/ir.png) **ESKILAS** |
+| 24 February | Vanda2D10 | 1–1 | ![China](flags/cn.png) HfutEngine2010 |
+| 24 February | XeneX | 2–2 | Iran |
+| 24 February | ADRO | 1–4 | **LEAKINDROPS** |
+| 24 February | Apollo | 0–1 | **Lion-Griffins** |
+| 24 February | AUA | 0–4 | ![China](flags/cn.png) **AmoyNQ** |
+| 24 February | Bahia2D | 2–3 | **MecaTeam** |
+| 24 February | ![Germany](flags/de.png) **Brainstormers** | 7–0 | NCL10 |
+| 24 February | FaBuLoUs | 0–13 | **NemesisRC09** |
+| 24 February | **FC_PARS_2010** | 1–0 | opuCI_2D |
+| 24 February | ![Portugal](flags/pt.png) FCPortugal | 0–0 | ozhan |
+| 24 February | Fifty-Storms | 1–4 | **ParaNoid** |
+| 24 February | **GPC** | 3–0 | PersianGulf2d |
+| 24 February | **HELIUM2010** | 1–0 | PET_Soccer_2D |
+| 24 February | ![Iran](flags/ir.png) **ESKILAS** | 11–0 | RaiC10 |
+| 24 February | ![China](flags/cn.png) HfutEngine2010 | 1–1 | ![Japan](flags/jp.png) Ri-one |
+| 24 February | **KickOffTUG** | 3–0 | RoboSina |
+| 24 February | **LEAKINDROPS** | 3–0 | ShahedTech |
+| 24 February | Lion-Griffins | 0–0 | Unique |
+| 24 February | ![China](flags/cn.png) **AmoyNQ** | 4–0 | United2010 |
+| 24 February | MecaTeam | 0–5 | **UnKnown09** |
+| 24 February | **NCL10** | 3–2 | Vanda2D10 |
+| 24 February | **NemesisRC09** | 19–0 | XeneX |
+| 24 February | **opuCI_2D** | 3–0 | ADRO |
+| 24 February | ozhan | 1–1 | Apollo |
+| 24 February | **ParaNoid** | 7–0 | AUA |
+| 24 February | **PersianGulf2d** | 3–0 | Bahia2D |
+| 24 February | PET_Soccer_2D | 0–12 | ![Germany](flags/de.png) **Brainstormers** |
+| 24 February | **RaiC10** | 4–0 | FaBuLoUs |
+| 24 February | ![Japan](flags/jp.png) Ri-one | 1–1 | FC_PARS_2010 |
+| 24 February | RoboSina | 0–0 | Fifty-Storms |
+| 24 February | **ShahedTech** | 6–0 | GPC |
+| 24 February | Unique | 0–1 | **HELIUM2010** |
+| 24 February | United2010 | 0–1 | ![Iran](flags/ir.png) **ESKILAS** |
+| 24 February | UnKnown09 | 0–4 | ![China](flags/cn.png) **HfutEngine2010** |
+| 24 February | Vanda2D10 | 1–1 | Iran |
+| 24 February | **XeneX** | 3–0 | KickOffTUG |
+| 24 February | ADRO | 0–2 | **Lion-Griffins** |
+| 24 February | Apollo | 1–5 | ![China](flags/cn.png) **AmoyNQ** |
+| 24 February | **AUA** | 3–2 | MecaTeam |
+| 24 February | Bahia2D | 0–10 | **NCL10** |
+| 24 February | ![Germany](flags/de.png) **Brainstormers** | 2–0 | NemesisRC09 |
+| 24 February | FaBuLoUs | 0–4 | **opuCI_2D** |
+| 24 February | FC_PARS_2010 | 3–3 | ozhan |
+| 24 February | ![Portugal](flags/pt.png) FCPortugal | 1–1 | ParaNoid |
+| 24 February | **Fifty-Storms** | 4–0 | PersianGulf2d |
+| 24 February | GPC | 0–1 | **PET_Soccer_2D** |
+| 24 February | **HELIUM2010** | 4–0 | RaiC10 |
+| 24 February | ![Iran](flags/ir.png) **ESKILAS** | 3–0 | ![Japan](flags/jp.png) Ri-one |
+| 24 February | **Iran** | 1–0 | RoboSina |
+| 24 February | KickOffTUG | 0–3 | **ShahedTech** |
+| 24 February | **LEAKINDROPS** | 3–1 | Unique |
+| 24 February | Lion-Griffins | 1–1 | United2010 |
+| 24 February | ![China](flags/cn.png) **AmoyNQ** | 6–0 | UnKnown09 |
+| 24 February | MecaTeam | 0–10 | **Vanda2D10** |
+| 24 February | **NCL10** | 5–0 | XeneX |
+| 24 February | **NemesisRC09** | 4–0 | ADRO |
+| 24 February | opuCI_2D | 3–4 | **Apollo** |
+| 24 February | **ozhan** | 3–0 | AUA |
+| 24 February | **ParaNoid** | 12–0 | Bahia2D |
+| 24 February | PersianGulf2d | 0–15 | ![Germany](flags/de.png) **Brainstormers** |
+| 24 February | PET_Soccer_2D | 0–1 | **FaBuLoUs** |
+| 24 February | RaiC10 | 0–4 | **FC_PARS_2010** |
+| 24 February | ![Japan](flags/jp.png) Ri-one | 0–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 24 February | **RoboSina** | 4–0 | GPC |
+| 24 February | ShahedTech | 2–2 | HELIUM2010 |
+| 24 February | Unique | 0–2 | ![Iran](flags/ir.png) **ESKILAS** |
+| 24 February | **United2010** | 3–1 | ![China](flags/cn.png) HfutEngine2010 |
+| 24 February | **UnKnown09** | 2–1 | Iran |
+| 24 February | **Vanda2D10** | 4–0 | KickOffTUG |
+| 24 February | XeneX | 0–8 | **LEAKINDROPS** |
+| 24 February | ADRO | 0–6 | ![China](flags/cn.png) **AmoyNQ** |
+| 24 February | **Apollo** | 9–0 | MecaTeam |
+| 24 February | AUA | 0–5 | **NCL10** |
+| 24 February | Bahia2D | 0–20 | **NemesisRC09** |
+| 24 February | ![Germany](flags/de.png) **Brainstormers** | 6–0 | opuCI_2D |
+| 24 February | FaBuLoUs | 0–2 | **ozhan** |
+| 24 February | FC_PARS_2010 | 1–1 | ParaNoid |
+| 24 February | ![Portugal](flags/pt.png) **FCPortugal** | 7–0 | PersianGulf2d |
+| 24 February | **Fifty-Storms** | 2–1 | PET_Soccer_2D |
+| 24 February | **GPC** | 1–0 | RaiC10 |
+| 24 February | HELIUM2010 | 0–8 | ![Japan](flags/jp.png) **Ri-one** |
+| 24 February | ![China](flags/cn.png) **HfutEngine2010** | 3–0 | RoboSina |
+| 24 February | Iran | 1–1 | ShahedTech |
+| 25 February | **KickOffTUG** | 2–0 | Unique |
+| 25 February | **LEAKINDROPS** | 1–0 | United2010 |
+| 25 February | Lion-Griffins | 0–0 | UnKnown09 |
+| 25 February | ![China](flags/cn.png) **AmoyNQ** | 1–0 | Vanda2D10 |
+| 25 February | MecaTeam | 2–8 | **XeneX** |
+| 25 February | NCL10 | 0–0 | ADRO |
+| 25 February | NemesisRC09 | 1–1 | Apollo |
+| 25 February | opuCI_2D | 1–1 | AUA |
+| 25 February | **ozhan** | 5–0 | Bahia2D |
+| 25 February | ParaNoid | 0–1 | ![Germany](flags/de.png) **Brainstormers** |
+| 25 February | PersianGulf2d | 0–0 | FaBuLoUs |
+| 25 February | PET_Soccer_2D | 0–5 | **FC_PARS_2010** |
+| 25 February | RaiC10 | 0–4 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 25 February | ![Japan](flags/jp.png) **Ri-one** | 2–0 | Fifty-Storms |
+| 25 February | RoboSina | 0–2 | **HELIUM2010** |
+| 25 February | ShahedTech | 0–1 | ![Iran](flags/ir.png) **ESKILAS** |
+| 25 February | Unique | 1–2 | ![China](flags/cn.png) **HfutEngine2010** |
+| 25 February | **United2010** | 4–0 | Iran |
+| 25 February | UnKnown09 | 1–1 | KickOffTUG |
+| 25 February | Vanda2D10 | 0–4 | **LEAKINDROPS** |
+| 25 February | XeneX | 0–5 | **Lion-Griffins** |
+| 25 February | **ADRO** | 5–0 | MecaTeam |
+| 25 February | Apollo | 2–2 | NCL10 |
+| 25 February | AUA | 0–5 | **NemesisRC09** |
+| 25 February | Bahia2D | 0–9 | **opuCI_2D** |
+| 25 February | ![Germany](flags/de.png) **Brainstormers** | 3–0 | ozhan |
+| 25 February | FaBuLoUs | 0–4 | **ParaNoid** |
+| 25 February | **FC_PARS_2010** | 7–0 | PersianGulf2d |
+| 25 February | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | PET_Soccer_2D |
+| 25 February | **Fifty-Storms** | 6–1 | RaiC10 |
+| 25 February | GPC | 0–7 | ![Japan](flags/jp.png) **Ri-one** |
+| 25 February | ![Iran](flags/ir.png) **ESKILAS** | 5–0 | RoboSina |
+| 25 February | ![China](flags/cn.png) HfutEngine2010 | 2–8 | **ShahedTech** |
+| 25 February | Iran | 0–2 | **Unique** |
+| 25 February | KickOffTUG | 0–0 | United2010 |
+| 25 February | **LEAKINDROPS** | 6–0 | UnKnown09 |
+| 25 February | **Lion-Griffins** | 5–0 | Vanda2D10 |
+| 25 February | ![China](flags/cn.png) **AmoyNQ** | 6–0 | XeneX |
+
 ## Seeding Round
 
 ### Group A
@@ -73,6 +671,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | NCL10 | 3 | 1 | 0 | 2 | 2 | 22 | -20 | 3 |
 | 4 | Fifty-Storms | 3 | 0 | 0 | 3 | 1 | 43 | -42 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 June | ![China](flags/cn.png) **WrightEagle** | 15–0 | NCL10 |
+| 21 June | **NCL10** | 2–1 | Fifty-Storms |
+| 21 June | Fifty-Storms | 0–19 | **Nemesis2010** |
+| 21 June | Nemesis2010 | 0–10 | ![China](flags/cn.png) **WrightEagle** |
+| 21 June | ![China](flags/cn.png) **WrightEagle** | 22–0 | Fifty-Storms |
+| 21 June | NCL10 | 0–6 | **Nemesis2010** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -82,6 +689,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | Apollo | 4 | 2 | 1 | 1 | 5 | 8 | -3 | 7 |
 | 4 | RaiC-2010 | 4 | 1 | 1 | 2 | 3 | 4 | -1 | 4 |
 | 5 | Iran | 4 | 0 | 0 | 4 | 0 | 6 | -6 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 June | ![Iran](flags/ir.png) ESKILAS | 1–1 | RaiC-2010 |
+| 21 June | **RaiC-2010** | 1–0 | Iran |
+| 21 June | Iran | 0–1 | **Apollo** |
+| 21 June | Apollo | 2–2 | ![Portugal](flags/pt.png) FCPortugal |
+| 21 June | ![Portugal](flags/pt.png) FCPortugal | 1–1 | ![Iran](flags/ir.png) ESKILAS |
+| 21 June | ![Iran](flags/ir.png) **ESKILAS** | 1–0 | Iran |
+| 21 June | RaiC-2010 | 1–2 | **Apollo** |
+| 21 June | Iran | 0–3 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 21 June | Apollo | 0–5 | ![Iran](flags/ir.png) **ESKILAS** |
+| 21 June | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | RaiC-2010 |
 
 ### Group C
 
@@ -93,6 +713,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | AUA2010 | 4 | 1 | 0 | 3 | 8 | 21 | -13 | 3 |
 | 5 | Bahia2D | 4 | 0 | 0 | 4 | 0 | 59 | -59 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 June | ![Romania](flags/ro.png) **Oxsy** | 24–0 | Bahia2D |
+| 21 June | Bahia2D | 0–15 | ![China](flags/cn.png) **HfutEngine** |
+| 21 June | ![China](flags/cn.png) **HfutEngine** | 4–0 | AUA2010 |
+| 21 June | AUA2010 | 2–6 | **Unique** |
+| 21 June | Unique | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 21 June | ![Romania](flags/ro.png) Oxsy | 1–1 | ![China](flags/cn.png) HfutEngine |
+| 21 June | Bahia2D | 0–5 | **AUA2010** |
+| 21 June | ![China](flags/cn.png) HfutEngine | 1–1 | Unique |
+| 21 June | AUA2010 | 1–11 | ![Romania](flags/ro.png) **Oxsy** |
+| 21 June | **Unique** | 15–0 | Bahia2D |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -102,6 +735,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![Japan](flags/jp.png) HELIOS2010 | 4 | 2 | 0 | 2 | 9 | 23 | -14 | 6 |
 | 4 | ![Japan](flags/jp.png) Ri-one | 4 | 1 | 1 | 2 | 6 | 10 | -4 | 4 |
 | 5 | KickOffTUG | 4 | 0 | 0 | 4 | 1 | 6 | -5 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 21 June | ![Japan](flags/jp.png) HELIOS2010 | 3–4 | **opuCI_2D** |
+| 21 June | opuCI_2D | 0–6 | **FC_Pars** |
+| 21 June | **FC_Pars** | 6–2 | ![Japan](flags/jp.png) Ri-one |
+| 21 June | ![Japan](flags/jp.png) **Ri-one** | 1–0 | KickOffTUG |
+| 21 June | KickOffTUG | 0–2 | ![Japan](flags/jp.png) **HELIOS2010** |
+| 21 June | ![Japan](flags/jp.png) HELIOS2010 | 2–18 | **FC_Pars** |
+| 21 June | opuCI_2D | 2–2 | ![Japan](flags/jp.png) Ri-one |
+| 21 June | **FC_Pars** | 1–0 | KickOffTUG |
+| 21 June | ![Japan](flags/jp.png) Ri-one | 1–2 | ![Japan](flags/jp.png) **HELIOS2010** |
+| 21 June | KickOffTUG | 1–2 | **opuCI_2D** |
 
 ## Main Round
 
@@ -114,6 +760,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![Portugal](flags/pt.png) FCPortugal | 3 | 0 | 2 | 1 | 2 | 5 | -3 | 2 |
 | 4 | ![Japan](flags/jp.png) Ri-one | 3 | 0 | 1 | 2 | 4 | 24 | -20 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 22 June | ![China](flags/cn.png) **WrightEagle** | 3–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 22 June | ![Portugal](flags/pt.png) FCPortugal | 0–0 | Unique |
+| 22 June | **Unique** | 7–2 | ![Japan](flags/jp.png) Ri-one |
+| 22 June | ![Japan](flags/jp.png) Ri-one | 0–15 | ![China](flags/cn.png) **WrightEagle** |
+| 22 June | ![China](flags/cn.png) **WrightEagle** | 7–1 | Unique |
+| 22 June | ![Portugal](flags/pt.png) FCPortugal | 2–2 | ![Japan](flags/jp.png) Ri-one |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -123,6 +778,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![China](flags/cn.png) HfutEngine | 4 | 2 | 0 | 2 | 10 | 9 | +1 | 6 |
 | 4 | Iran | 4 | 1 | 0 | 3 | 3 | 22 | -19 | 3 |
 | 5 | Fifty-Storms | 4 | 0 | 0 | 4 | 0 | 31 | -31 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 22 June | ![Iran](flags/ir.png) **ESKILAS** | 5–1 | ![China](flags/cn.png) HfutEngine |
+| 22 June | ![China](flags/cn.png) HfutEngine | 0–4 | ![Japan](flags/jp.png) **HELIOS2010** |
+| 22 June | ![Japan](flags/jp.png) **HELIOS2010** | 16–0 | Fifty-Storms |
+| 22 June | Fifty-Storms | 0–3 | **Iran** |
+| 22 June | Iran | 0–4 | ![Iran](flags/ir.png) **ESKILAS** |
+| 22 June | ![Iran](flags/ir.png) ESKILAS | 1–5 | ![Japan](flags/jp.png) **HELIOS2010** |
+| 22 June | ![China](flags/cn.png) **HfutEngine** | 4–0 | Fifty-Storms |
+| 22 June | ![Japan](flags/jp.png) **HELIOS2010** | 13–0 | Iran |
+| 22 June | Fifty-Storms | 0–8 | ![Iran](flags/ir.png) **ESKILAS** |
+| 22 June | Iran | 0–5 | ![China](flags/cn.png) **HfutEngine** |
 
 ### Group G
 
@@ -134,6 +802,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | NCL10 | 4 | 1 | 0 | 3 | 14 | 15 | -1 | 3 |
 | 5 | Bahia2D | 4 | 0 | 0 | 4 | 0 | 71 | -71 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 22 June | ![Romania](flags/ro.png) **Oxsy** | 7–1 | opuCI_2D |
+| 22 June | **opuCI_2D** | 2–1 | NCL10 |
+| 22 June | NCL10 | 0–2 | **RaiC-2010** |
+| 22 June | **RaiC-2010** | 10–0 | Bahia2D |
+| 22 June | Bahia2D | 0–27 | ![Romania](flags/ro.png) **Oxsy** |
+| 22 June | ![Romania](flags/ro.png) **Oxsy** | 11–0 | NCL10 |
+| 22 June | **opuCI_2D** | 3–1 | RaiC-2010 |
+| 22 June | **NCL10** | 13–0 | Bahia2D |
+| 22 June | RaiC-2010 | 1–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 22 June | Bahia2D | 0–21 | **opuCI_2D** |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -144,7 +825,49 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | Apollo | 4 | 1 | 1 | 2 | 5 | 11 | -6 | 4 |
 | 5 | AUA2010 | 4 | 0 | 0 | 4 | 0 | 21 | -21 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 22 June | FC_Pars | 0–3 | **Nemesis2010** |
+| 22 June | **Nemesis2010** | 4–0 | Apollo |
+| 22 June | **Apollo** | 5–0 | AUA2010 |
+| 22 June | AUA2010 | 0–3 | **KickOffTUG** |
+| 22 June | KickOffTUG | 0–6 | **FC_Pars** |
+| 22 June | **FC_Pars** | 7–0 | Apollo |
+| 22 June | **Nemesis2010** | 9–0 | AUA2010 |
+| 22 June | Apollo | 0–0 | KickOffTUG |
+| 22 June | AUA2010 | 0–4 | **FC_Pars** |
+| 22 June | KickOffTUG | 0–0 | Nemesis2010 |
+
 ## Elimination
+
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| WR1 / LR2B |  | WR2 / DE-R0 / LPF |  | WF / LF |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![China](flags/cn.png) **WrightEagle** | 14 |  |  |  |  |  |  |
+| opuCI_2D | 0 | ![China](flags/cn.png) WrightEagle | 0 |  |  |  |  |
+|  |  | ![Japan](flags/jp.png) **HELIOS2010** | 1 |  |  |  |  |
+| ![Japan](flags/jp.png) **HELIOS2010** | 1 |  |  |  |  |  |  |
+| FC_Pars | 0 |  |  | ![Japan](flags/jp.png) **HELIOS2010** | 5 |  |  |
+|  |  |  |  | ![Romania](flags/ro.png) Oxsy | 2 |  |  |
+| ![Romania](flags/ro.png) **Oxsy** | 1 |  |  |  |  |  |  |
+| Unique | 0 | ![Romania](flags/ro.png) **Oxsy** | 3 |  |  |  |  |
+|  |  | Nemesis2010 | 2 |  |  |  |  |
+| **Nemesis2010** | 2 |  |  |  |  | ![Japan](flags/jp.png) **HELIOS2010** | 2 |
+| ![Portugal](flags/pt.png) FCPortugal | 0 |  |  |  |  | ![China](flags/cn.png) WrightEagle | 1 |
+|  |  |  |  |  |  |  |  |
+|  |  | ![Romania](flags/ro.png) **Oxsy** | 7 |  |  |  |  |
+|  |  | Apollo | 0 |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| ![China](flags/cn.png) **WrightEagle** | 10 |  |  | ![Romania](flags/ro.png) Oxsy | 3 |  |  |
+| Unique | 0 | ![China](flags/cn.png) **WrightEagle** | 3 | ![China](flags/cn.png) **WrightEagle** | 7 |  |  |
+|  |  | ![Iran](flags/ir.png) ESKILAS | 0 |  |  |  |  |
+| Nemesis2010 | 0 |  |  |  |  |  |  |
+| ![Iran](flags/ir.png) **ESKILAS** | 1 |  |  |  |  |  |  |
+
+### Matches
 
 ### Places 9 to 12
 
@@ -155,6 +878,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | KickOffTUG | 3 | 1 | 0 | 2 | 1 | 7 | -6 | 3 |
 | 4 | RaiC-2010 | 3 | 0 | 0 | 3 | 0 | 8 | -8 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 24 June | opuCI_2D | 2–2 | FC_Pars |
+| 24 June | **FC_Pars** | 5–0 | KickOffTUG |
+| 24 June | **KickOffTUG** | 1–0 | RaiC-2010 |
+| 24 June | RaiC-2010 | 0–4 | **opuCI_2D** |
+| 24 June | **opuCI_2D** | 2–0 | KickOffTUG |
+| 24 June | **FC_Pars** | 3–0 | RaiC-2010 |
+
 ### Places 13 to 16
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -164,6 +896,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | Iran | 3 | 1 | 0 | 2 | 2 | 5 | -3 | 3 |
 | 4 | ![Japan](flags/jp.png) Ri-one | 3 | 0 | 0 | 3 | 1 | 6 | -5 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 24 June | Apollo | 2–2 | NCL10 |
+| 24 June | **NCL10** | 2–0 | Iran |
+| 24 June | **Iran** | 2–0 | ![Japan](flags/jp.png) Ri-one |
+| 24 June | ![Japan](flags/jp.png) Ri-one | 0–2 | **Apollo** |
+| 24 June | **Apollo** | 3–0 | Iran |
+| 24 June | **NCL10** | 2–1 | ![Japan](flags/jp.png) Ri-one |
+
 ### Places 17 to 19
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -172,40 +913,46 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | AUA2010 | 2 | 1 | 0 | 1 | 3 | 5 | -2 | 3 |
 | 3 | Bahia2D | 2 | 0 | 0 | 2 | 0 | 20 | -20 | 0 |
 
-| Round | Team 1 | Score | Team 2 |
+| Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| DE-R0 | ![China](flags/cn.png) **WrightEagle** | 16–0 | Iran |
-| DE-R0 | **opuCI_2D** | 1–0 | KickOffTUG |
-| DE-R0 | ![Japan](flags/jp.png) **HELIOS2010** | 6–0 | ![Japan](flags/jp.png) Ri-one |
-| DE-R0 | **FC_Pars** | 8–1 | RaiC-2010 |
-| DE-R0 | ![Romania](flags/ro.png) **Oxsy** | 7–0 | Apollo |
-| DE-R0 | **Unique** | 3–0 | ![China](flags/cn.png) HfutEngine |
-| DE-R0 | **Nemesis2010** | 6–0 | NCL10 |
-| DE-R0 | ![Iran](flags/ir.png) ESKILAS | 0–1 | ![Portugal](flags/pt.png) **FCPortugal** |
-| WR1 | ![China](flags/cn.png) **WrightEagle** | 14–0 | opuCI_2D |
-| WR1 | ![Japan](flags/jp.png) **HELIOS2010** | 1–0 | FC_Pars |
-| WR1 | ![Romania](flags/ro.png) **Oxsy** | 1–0 | Unique |
-| WR1 | **Nemesis2010** | 2–0 | ![Portugal](flags/pt.png) FCPortugal |
-| LR1A | Apollo | 0–3 | ![China](flags/cn.png) **HfutEngine** |
-| LR1A | NCL10 | 1–4 | ![Iran](flags/ir.png) **ESKILAS** |
-| LR1A | Iran | 0–2 | **KickOffTUG** |
-| LR1A | ![Japan](flags/jp.png) Ri-one | 1–3 | **RaiC-2010** |
-| LR1B | opuCI_2D | 0–5 | ![China](flags/cn.png) **HfutEngine** |
-| LR1B | FC_Pars | 1–3 | ![Iran](flags/ir.png) **ESKILAS** |
-| LR1B | **Unique** | 2–0 | KickOffTUG |
-| LR1B | ![Portugal](flags/pt.png) **FCPortugal** | 5–0 | RaiC-2010 |
-| WR2 | ![China](flags/cn.png) WrightEagle | 0–1 | ![Japan](flags/jp.png) **HELIOS2010** |
-| WR2 | ![Romania](flags/ro.png) **Oxsy** | 3–2 | Nemesis2010 |
-| LR2A | ![China](flags/cn.png) HfutEngine | 1–4 | ![Iran](flags/ir.png) **ESKILAS** |
-| LR2A | **Unique** | 0–0 (1–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal |
-| LR2B | ![China](flags/cn.png) **WrightEagle** | 10–0 | Unique |
-| LR2B | Nemesis2010 | 0–1 | ![Iran](flags/ir.png) **ESKILAS** |
-| WF | ![Japan](flags/jp.png) **HELIOS2010** | 5–2 | ![Romania](flags/ro.png) Oxsy |
-| LPF | ![China](flags/cn.png) **WrightEagle** | 3–0 | ![Iran](flags/ir.png) ESKILAS |
-| LF | ![Romania](flags/ro.png) Oxsy | 3–7 | ![China](flags/cn.png) **WrightEagle** |
-| Final | ![Japan](flags/jp.png) **HELIOS2010** | 2–1 | ![China](flags/cn.png) WrightEagle |
-| 5th Place | Unique | 1–4 | **Nemesis2010** |
-| 7th Place | ![China](flags/cn.png) HfutEngine | 0–2 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 24 June | **Fifty-Storms** | 17–0 | Bahia2D |
+| 24 June | Bahia2D | 0–3 | **AUA2010** |
+| 24 June | AUA2010 | 0–5 | **Fifty-Storms** |
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| DE-R0 | 23 June | ![China](flags/cn.png) **WrightEagle** | 16–0 | Iran |
+| DE-R0 | 23 June | **opuCI_2D** | 1–0 | KickOffTUG |
+| DE-R0 | 23 June | ![Japan](flags/jp.png) **HELIOS2010** | 6–0 | ![Japan](flags/jp.png) Ri-one |
+| DE-R0 | 23 June | **FC_Pars** | 8–1 | RaiC-2010 |
+| DE-R0 | 23 June | ![Romania](flags/ro.png) **Oxsy** | 7–0 | Apollo |
+| DE-R0 | 23 June | **Unique** | 3–0 | ![China](flags/cn.png) HfutEngine |
+| DE-R0 | 23 June | **Nemesis2010** | 6–0 | NCL10 |
+| DE-R0 | 23 June | ![Iran](flags/ir.png) ESKILAS | 0–1 | ![Portugal](flags/pt.png) **FCPortugal** |
+| WR1 | 23 June | ![China](flags/cn.png) **WrightEagle** | 14–0 | opuCI_2D |
+| WR1 | 23 June | ![Japan](flags/jp.png) **HELIOS2010** | 1–0 | FC_Pars |
+| WR1 | 23 June | ![Romania](flags/ro.png) **Oxsy** | 1–0 | Unique |
+| WR1 | 23 June | **Nemesis2010** | 2–0 | ![Portugal](flags/pt.png) FCPortugal |
+| LR1A | 23 June | Apollo | 0–3 | ![China](flags/cn.png) **HfutEngine** |
+| LR1A | 23 June | NCL10 | 1–4 | ![Iran](flags/ir.png) **ESKILAS** |
+| LR1A | 23 June | Iran | 0–2 | **KickOffTUG** |
+| LR1A | 23 June | ![Japan](flags/jp.png) Ri-one | 1–3 | **RaiC-2010** |
+| LR1B | 23 June | opuCI_2D | 0–5 | ![China](flags/cn.png) **HfutEngine** |
+| LR1B | 23 June | FC_Pars | 1–3 | ![Iran](flags/ir.png) **ESKILAS** |
+| LR1B | 23 June | **Unique** | 2–0 | KickOffTUG |
+| LR1B | 23 June | ![Portugal](flags/pt.png) **FCPortugal** | 5–0 | RaiC-2010 |
+| WR2 | 23 June | ![China](flags/cn.png) WrightEagle | 0–1 | ![Japan](flags/jp.png) **HELIOS2010** |
+| WR2 | 23 June | ![Romania](flags/ro.png) **Oxsy** | 3–2 | Nemesis2010 |
+| LR2A | 23 June | ![China](flags/cn.png) HfutEngine | 1–4 | ![Iran](flags/ir.png) **ESKILAS** |
+| LR2A | 23 June | **Unique** | 0–0 (1–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal |
+| LR2B | 23 June | ![China](flags/cn.png) **WrightEagle** | 10–0 | Unique |
+| LR2B | 23 June | Nemesis2010 | 0–1 | ![Iran](flags/ir.png) **ESKILAS** |
+| WF | 24 June | ![Japan](flags/jp.png) **HELIOS2010** | 5–2 | ![Romania](flags/ro.png) Oxsy |
+| LPF | 24 June | ![China](flags/cn.png) **WrightEagle** | 3–0 | ![Iran](flags/ir.png) ESKILAS |
+| LF | 24 June | ![Romania](flags/ro.png) Oxsy | 3–7 | ![China](flags/cn.png) **WrightEagle** |
+| Final | 24 June | ![Japan](flags/jp.png) **HELIOS2010** | 2–1 | ![China](flags/cn.png) WrightEagle |
+| 5th Place | 24 June | Unique | 1–4 | **Nemesis2010** |
+| 7th Place | 24 June | ![China](flags/cn.png) HfutEngine | 0–2 | ![Portugal](flags/pt.png) **FCPortugal** |
 
 ## Final standings
 

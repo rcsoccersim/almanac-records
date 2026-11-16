@@ -400,6 +400,85 @@ def pretty(name):
     return name[:1].upper() + name[1:]
 
 
+def final_of(rows):
+    """The match that decided the title, or None when the data does not label one."""
+    finals = [r for r in rows if (r["group"] or r["stage"]).lower() in ("final", "f", "1st")]
+    finals = finals or [r for r in rows if r["stage"] == "Finals"]
+    return finals[-1] if finals else None
+
+
+ROUNDS = 4  # bracket depth, as in Wikipedia's Round16 template
+
+
+def side_of(game, team):
+    return "left" if key(game["left"], True) == key(team, True) else "right"
+
+
+def tie_winner(tie):
+    """'left' or 'right' of the tie (its first game's sides), or None.
+
+    The last decisive game settles it: that covers replays after a draw and a double-elimination final played
+    twice (2009). A tie with no decisive game has no winner.
+    """
+    for g in reversed(tie["games"]):
+        if winner(g):
+            return side_of(tie["games"][0], g[winner(g)])
+    return None
+
+
+def bracket(final, pool):
+    """Road to the final as a tree: a side's feeder is the latest earlier tie in `pool` that the team won.
+
+    A tie is all the games of one round between the same two teams (one game, a two-game tie, a replay),
+    placed in time at its last game. Derived from the results alone, so it also covers step ladders and double elimination (where it
+    shows only the games the finalists came through). Returns (tie, [left feeder, right feeder]) or None.
+    """
+    by_pair = {}
+    for r in sorted(pool, key=lambda r: r["when"]):  # stable: undated sources keep their own order
+        k = (r["stage"], r["group"], frozenset((key(r["left"], True), key(r["right"], True))))
+        t = by_pair.pop(k, None) or dict(stage=r["stage"], group=r["group"], left=r["left"], right=r["right"], games=[])
+        t["games"].append(r)
+        by_pair[k] = t  # re-inserted last: dict order is the order of each tie's last game
+    ties = list(by_pair.values())
+    top = next(i for i, t in enumerate(ties) if any(g is final for g in t["games"]))
+    used = {top}
+
+    def build(i, depth):
+        kids = []
+        for side in ("left", "right"):
+            kid = None
+            if depth + 1 < ROUNDS:
+                for j in range(i - 1, -1, -1):
+                    w = tie_winner(ties[j])
+                    if w and j not in used and key(ties[j][w], True) == key(ties[i][side], True):
+                        used.add(j)
+                        kid = build(j, depth + 1)
+                        break
+            kids.append(kid)
+        return ties[i], kids
+
+    tree = build(top, 0)
+    return tree if any(tree[1]) else None
+
+
+def bracket_grid(tree):
+    """Lay the tree out as rows x rounds: {(row, column): (match, side)}, final in the last column."""
+    def depth(n):
+        return 1 + max((depth(k) for k in n[1] if k), default=0)
+    cols, grid = depth(tree), {}
+
+    def place(n, top, col):
+        h = 0
+        for k in filter(None, n[1]):
+            h += (1 if h else 0) + place(k, top + h + (1 if h else 0), col - 1)
+        h = max(h, 2)
+        mid = top + h // 2 - 1  # the two teams of a match sit together, centred on its feeders
+        grid[mid, col], grid[mid + 1, col] = (n[0], "left"), (n[0], "right")
+        return h
+
+    return place(tree, 0, cols - 1), cols, grid
+
+
 def render(year, comp, podium, countries, used):
     rows = load_matches(year)
     scored = [r for r in rows if r["left_score"] != ""]
@@ -430,14 +509,50 @@ def render(year, comp, podium, countries, used):
             out += ["", f"Pairings with more than one archived game (all are counted above): {'; '.join(sorted(rep))}."]
         return out
 
-    def match_list(rs):
-        out = ["| Round | Team 1 | Score | Team 2 |", "|---|---:|:---:|---|"]
+    def match_list(rs, rounds=True):
+        dated = any(when_date(r["when"]) for r in rs)
+        out = ["| " + "Round | " * rounds + "Date | " * dated + "Team 1 | Score | Team 2 |",
+               "|" + "---|" * rounds + "---|" * dated + "---:|:---:|---|"]
         for r in rs:
             w = winner(r)
             score = "v" if r["left_score"] == "" else f"{r['left_score']}–{r['right_score']}"
             if r["left_pen"] != "":
                 score += f" ({r['left_pen']}–{r['right_pen']} {comp['decider']})"
-            out.append(f"| {pretty(r['group']) or pretty(r['stage'])} | {team(r['left'], w == 'left')} | {score} | {team(r['right'], w == 'right')} |")
+            d = when_date(r["when"])
+            out.append("| " + f"{pretty(r['group']) or pretty(r['stage'])} | " * rounds
+                       + (f"{d:%-d %B} | " if d else " | ") * dated
+                       + f"{team(r['left'], w == 'left')} | {score} | {team(r['right'], w == 'right')} |")
+        return out
+
+    def is_table(g, stage, rs):
+        n = len({t for r in rs for t in (r["left"], r["right"])})
+        return n >= 3 and rs[0]["left_score"] != "" and re.search(
+            r"group|places|qualification|^mainround$|^consolationround$", g or stage, re.I)
+
+    def bracket_table(tree):
+        height, cols, grid = bracket_grid(tree)
+        heads = []
+        for c in range(cols):
+            names = list(dict.fromkeys(pretty(t["group"]) or pretty(t["stage"])
+                                       for (_, cc), (t, _) in sorted(grid.items()) if cc == c))
+            codes = [re.fullmatch(r"(\D+)(\d+)", n) for n in names]
+            if len(names) > 2 and all(codes) and len({m.group(1) for m in codes}) == 1:  # E1 ... E8 -> E1–E8
+                names = [f"{names[0]}–{names[-1]}"]
+            heads.append(" / ".join(names))
+        out = ["| " + " | ".join(f"{h} | " for h in heads) + " |", "|" + "---|---:|" * cols]
+        for row in range(height):
+            cells = []
+            for c in range(cols):
+                if (row, c) not in grid:
+                    cells.append(" | ")
+                    continue
+                t, side = grid[row, c]
+                scores = []
+                for g in t["games"]:
+                    gs = side_of(g, t[side])
+                    scores.append(g[gs + "_score"] + (f" ({g[gs + '_pen']})" if g[gs + "_pen"] != "" else ""))
+                cells.append(f"{team(t[side], tie_winner(t) == side)} | {', '.join(scores)}")
+            out.append("| " + " | ".join(cells) + " |")
         return out
 
     teams = {key(t) for r in rows for t in (r["left"], r["right"])}
@@ -480,17 +595,32 @@ def render(year, comp, podium, countries, used):
         L += ["The elimination stage was a double-elimination bracket. Its rounds are labelled with the archive's "
               "folder codes: `DE-R0` (opening round), `WR…` and `WF` (winners' side and its final), `LR…`, `LPF` and "
               "`LF` (losers' side).", ""]
+    final = final_of(rows)
+    tree = final and bracket(final, [r for st, gs in stages.items() for g, rs in gs.items()
+                                     if not is_table(g, st, rs) for r in rs])
     for stage, groups in stages.items():
         L += [f"## {pretty(stage)}", ""]
+        if tree and stage == final["stage"]:
+            L += ["### Bracket", "",
+                  "The road to the final, built from the results: each side comes from the last earlier game it won. "
+                  "Winners are in bold; a number in brackets is the " + comp["decider"] + " score. Where two teams met more "
+                  "than once in a round, the scores of all their games are given.", ""]
+            L += bracket_table(tree) + [""]
+
+            def games(n):
+                return n[0]["games"] + [g for k in n[1] if k for g in games(k)]
+            shown = {id(g) for g in games(tree)}
+            third = [r for r in rows if re.match(r"(3rd|third).*place", r["group"], re.I) and id(r) not in shown]
+            if third:  # in a step ladder the game for third place is a step, and already in the bracket
+                L += ["Third place:", ""] + match_list(third, rounds=False) + [""]
+            L += ["### Matches", ""]
         loose = []
         for g in sorted(groups, key=lambda g: (len(g), g)) if all(re.match(r"group", g, re.I) for g in groups) else groups:
             rs = groups[g]
-            n = len({t for r in rs for t in (r["left"], r["right"])})
-            if n >= 3 and rs[0]["left_score"] != "" and re.search(
-                    r"group|places|qualification|^mainround$|^consolationround$", g or stage, re.I):
+            if is_table(g, stage, rs):
                 if g:
                     L += [f"### {pretty(g)}", ""]
-                L += table(rs) + [""]
+                L += table(rs) + [""] + match_list(rs, rounds=False) + [""]
             else:
                 loose += rs
         if loose:
@@ -569,13 +699,10 @@ def check():
         if not path.exists():
             continue
         rows = load_matches(year)
-        finals = [r for r in rows if (r["group"] or r["stage"]).lower() in ("final", "f", "1st")]
-        if not finals:
-            finals = [r for r in rows if r["stage"] == "Finals"]
-        if not finals:
+        r = final_of(rows)
+        if not r:
             print(f"{year}: no final found in the data (champion per awards page: {podium[year][0]})")
             continue
-        r = finals[-1]
         if r["left_score"] == "":
             print(f"{year}: archived logs carry no scores (champion per awards page: {podium[year][0]})")
             continue
@@ -584,6 +711,9 @@ def check():
         ok = w and key(won, True) == key(podium[year][0], True)
         bad += not ok
         print(f"{year}: final {r['left']} {r['left_score']}-{r['right_score']} {r['right']} -> {won}; awards page: {podium[year][0]} {'OK' if ok else 'MISMATCH'}")
+    rows = load_matches(1997)  # a plain 16-team knockout: 8 + 4 + 2 + 1 games, the third-place game left out
+    height, cols, grid = bracket_grid(bracket(final_of(rows), [r for r in rows if r["stage"] == "Knockout stage"]))
+    assert (cols, len(grid)) == (4, 30) and sum(c == 0 for _, c in grid) == 16, "1997 bracket"
     for f in sorted((ROOT / "results").glob("*.md")):
         text = f.read_text()
         for flag in set(re.findall(r"\]\((flags/[a-z]+\.png)\)", text)):

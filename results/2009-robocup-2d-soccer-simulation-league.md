@@ -58,6 +58,474 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 30 | parmida | 30 | 0 | 1 | 29 | 3 | 411 | -408 | 1 |
 | 31 | Delta2D | 30 | 0 | 1 | 29 | 0 | 611 | -611 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 16 February | Iran | 1–5 | **Apollo** |
+| 16 February | **Apollo** | 1–0 | ![Germany](flags/de.png) ATH09 |
+| 16 February | ![Germany](flags/de.png) **ATH09** | 8–0 | Bahia2D_TecnicoOficial |
+| 16 February | Bahia2D_TecnicoOficial | 0–16 | **DAInamite** |
+| 16 February | **DAInamite** | 30–0 | Delta2D |
+| 16 February | Delta2D | 0–14 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 16 February | ![Portugal](flags/pt.png) FCPortugal | 0–0 | Fifty-Storms09 |
+| 16 February | **Fifty-Storms09** | 18–1 | GEAR |
+| 16 February | GEAR | 1–4 | **HARA** |
+| 16 February | HARA | 0–3 | **HelliBASH** |
+| 16 February | **HelliBASH** | 4–1 | LEAKINDROPS |
+| 16 February | LEAKINDROPS | 0–2 | **lishang** |
+| 16 February | lishang | 0–7 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 16 February | ![China](flags/cn.png) **LsuAmoyNQ** | 9–0 | ![Iran](flags/ir.png) Marlik08 |
+| 16 February | ![Iran](flags/ir.png) Marlik08 | 0–3 | **Micro-sina** |
+| 16 February | Micro-sina | 1–2 | **NCL09** |
+| 16 February | NCL09 | 0–3 | **Nemesis2009** |
+| 16 February | **Nemesis2009** | 6–0 | opuCI_2D |
+| 16 February | opuCI_2D | 0–5 | **OxBlue09** |
+| 16 February | **OxBlue09** | 4–2 | ![Romania](flags/ro.png) Oxsy |
+| 16 February | ![Romania](flags/ro.png) **Oxsy** | 34–0 | parmida |
+| 16 February | parmida | 0–9 | **Pasargadae** |
+| 16 February | **Pasargadae** | 18–0 | PersianGulf2D |
+| 16 February | PersianGulf2D | 0–15 | **Radian09** |
+| 16 February | **Radian09** | 2–0 | raic09 |
+| 16 February | raic09 | 0–1 | **RoboSampad** |
+| 16 February | **RoboSampad** | 1–0 | SIMOPER2009 |
+| 16 February | SIMOPER2009 | 0–6 | **SpiritBreaker** |
+| 16 February | **SpiritBreaker** | 9–0 | UnKnown09 |
+| 16 February | **UnKnown09** | 7–0 | YowAI |
+| 16 February | YowAI | 0–11 | **Iran** |
+| 16 February | Iran | 0–2 | ![Germany](flags/de.png) **ATH09** |
+| 16 February | **Apollo** | 19–0 | Bahia2D_TecnicoOficial |
+| 16 February | ![Germany](flags/de.png) ATH09 | 0–1 | **DAInamite** |
+| 16 February | **Bahia2D_TecnicoOficial** | 12–0 | Delta2D |
+| 16 February | **DAInamite** | 6–2 | ![Portugal](flags/pt.png) FCPortugal |
+| 16 February | Delta2D | 0–21 | **Fifty-Storms09** |
+| 16 February | ![Portugal](flags/pt.png) **FCPortugal** | 4–2 | GEAR |
+| 16 February | Fifty-Storms09 | 2–2 | HARA |
+| 16 February | GEAR | 0–25 | **HelliBASH** |
+| 16 February | HARA | 0–1 | **LEAKINDROPS** |
+| 16 February | HelliBASH | 1–2 | **lishang** |
+| 16 February | LEAKINDROPS | 0–11 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 16 February | **lishang** | 6–0 | ![Iran](flags/ir.png) Marlik08 |
+| 16 February | ![China](flags/cn.png) LsuAmoyNQ | 0–0 | Micro-sina |
+| 16 February | ![Iran](flags/ir.png) Marlik08 | 0–3 | **NCL09** |
+| 16 February | Micro-sina | 0–7 | **Nemesis2009** |
+| 16 February | NCL09 | 0–0 | opuCI_2D |
+| 16 February | Nemesis2009 | 1–3 | **OxBlue09** |
+| 16 February | opuCI_2D | 0–6 | ![Romania](flags/ro.png) **Oxsy** |
+| 17 February | **OxBlue09** | 27–0 | parmida |
+| 17 February | ![Romania](flags/ro.png) **Oxsy** | 7–1 | Pasargadae |
+| 17 February | parmida | 1–4 | **PersianGulf2D** |
+| 17 February | Pasargadae | 0–2 | **Radian09** |
+| 17 February | PersianGulf2D | 0–10 | **raic09** |
+| 17 February | **Radian09** | 7–2 | RoboSampad |
+| 17 February | raic09 | 0–0 | SIMOPER2009 |
+| 17 February | RoboSampad | 1–21 | **SpiritBreaker** |
+| 17 February | SIMOPER2009 | 0–1 | **UnKnown09** |
+| 17 February | **SpiritBreaker** | 31–0 | YowAI |
+| 17 February | **UnKnown09** | 3–0 | Iran |
+| 17 February | YowAI | 0–16 | **Apollo** |
+| 17 February | **Iran** | 7–2 | Bahia2D_TecnicoOficial |
+| 17 February | Apollo | 2–2 | DAInamite |
+| 17 February | ![Germany](flags/de.png) **ATH09** | 9–0 | Delta2D |
+| 17 February | Bahia2D_TecnicoOficial | 1–4 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 17 February | **DAInamite** | 7–2 | Fifty-Storms09 |
+| 17 February | Delta2D | 0–3 | **GEAR** |
+| 17 February | ![Portugal](flags/pt.png) FCPortugal | 1–1 | HARA |
+| 17 February | Fifty-Storms09 | 1–9 | **HelliBASH** |
+| 17 February | GEAR | 0–4 | **LEAKINDROPS** |
+| 17 February | HARA | 0–3 | **lishang** |
+| 17 February | HelliBASH | 1–3 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 17 February | **LEAKINDROPS** | 1–0 | ![Iran](flags/ir.png) Marlik08 |
+| 17 February | **lishang** | 7–0 | Micro-sina |
+| 17 February | ![China](flags/cn.png) **LsuAmoyNQ** | 4–0 | NCL09 |
+| 17 February | ![Iran](flags/ir.png) Marlik08 | 0–20 | **Nemesis2009** |
+| 17 February | **Micro-sina** | 1–0 | opuCI_2D |
+| 17 February | NCL09 | 0–3 | **OxBlue09** |
+| 17 February | **Nemesis2009** | 4–3 | ![Romania](flags/ro.png) Oxsy |
+| 17 February | **opuCI_2D** | 7–0 | parmida |
+| 17 February | **OxBlue09** | 8–1 | Pasargadae |
+| 17 February | ![Romania](flags/ro.png) **Oxsy** | 33–0 | PersianGulf2D |
+| 17 February | parmida | 0–11 | **Radian09** |
+| 17 February | **Pasargadae** | 1–0 | raic09 |
+| 17 February | PersianGulf2D | 1–14 | **RoboSampad** |
+| 17 February | **Radian09** | 1–0 | SIMOPER2009 |
+| 17 February | raic09 | 0–15 | **SpiritBreaker** |
+| 17 February | RoboSampad | 1–5 | **UnKnown09** |
+| 17 February | **SIMOPER2009** | 8–0 | YowAI |
+| 17 February | **SpiritBreaker** | 19–0 | Iran |
+| 17 February | UnKnown09 | 1–3 | **Apollo** |
+| 17 February | YowAI | 0–11 | ![Germany](flags/de.png) **ATH09** |
+| 17 February | Iran | 0–1 | **DAInamite** |
+| 17 February | **Apollo** | 18–0 | Delta2D |
+| 17 February | ![Germany](flags/de.png) ATH09 | 1–1 | ![Portugal](flags/pt.png) FCPortugal |
+| 17 February | Bahia2D_TecnicoOficial | 1–12 | **Fifty-Storms09** |
+| 17 February | **DAInamite** | 14–0 | GEAR |
+| 17 February | Delta2D | 0–8 | **HARA** |
+| 17 February | ![Portugal](flags/pt.png) **FCPortugal** | 3–2 | HelliBASH |
+| 17 February | Fifty-Storms09 | 0–1 | **LEAKINDROPS** |
+| 17 February | GEAR | 0–17 | **lishang** |
+| 17 February | HARA | 0–9 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 17 February | **HelliBASH** | 12–0 | ![Iran](flags/ir.png) Marlik08 |
+| 17 February | LEAKINDROPS | 0–3 | **Micro-sina** |
+| 17 February | **lishang** | 2–0 | NCL09 |
+| 17 February | ![China](flags/cn.png) LsuAmoyNQ | 1–2 | **Nemesis2009** |
+| 17 February | ![Iran](flags/ir.png) **Marlik08** | 1–0 | opuCI_2D |
+| 17 February | Micro-sina | 0–21 | **OxBlue09** |
+| 17 February | NCL09 | 0–8 | ![Romania](flags/ro.png) **Oxsy** |
+| 17 February | **Nemesis2009** | 24–0 | parmida |
+| 17 February | opuCI_2D | 0–0 | Pasargadae |
+| 17 February | **OxBlue09** | 41–0 | PersianGulf2D |
+| 17 February | ![Romania](flags/ro.png) **Oxsy** | 14–0 | Radian09 |
+| 17 February | parmida | 0–2 | **raic09** |
+| 17 February | **Pasargadae** | 5–1 | RoboSampad |
+| 17 February | PersianGulf2D | 0–18 | **SIMOPER2009** |
+| 17 February | Radian09 | 1–7 | **SpiritBreaker** |
+| 17 February | raic09 | 0–2 | **UnKnown09** |
+| 17 February | **RoboSampad** | 14–0 | YowAI |
+| 17 February | **SIMOPER2009** | 1–0 | Iran |
+| 17 February | **SpiritBreaker** | 6–0 | Apollo |
+| 17 February | UnKnown09 | 0–2 | ![Germany](flags/de.png) **ATH09** |
+| 17 February | YowAI | 4–8 | **Bahia2D_TecnicoOficial** |
+| 17 February | **Iran** | 28–0 | Delta2D |
+| 17 February | Apollo | 0–1 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 17 February | ![Germany](flags/de.png) **ATH09** | 2–1 | Fifty-Storms09 |
+| 17 February | **Bahia2D_TecnicoOficial** | 5–2 | GEAR |
+| 17 February | **DAInamite** | 8–0 | HARA |
+| 17 February | Delta2D | 0–17 | **HelliBASH** |
+| 17 February | ![Portugal](flags/pt.png) **FCPortugal** | 3–0 | LEAKINDROPS |
+| 17 February | Fifty-Storms09 | 1–3 | **lishang** |
+| 17 February | GEAR | 0–9 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 17 February | **HARA** | 4–0 | ![Iran](flags/ir.png) Marlik08 |
+| 17 February | **HelliBASH** | 7–0 | Micro-sina |
+| 17 February | LEAKINDROPS | 0–1 | **NCL09** |
+| 17 February | lishang | 0–2 | **Nemesis2009** |
+| 17 February | ![China](flags/cn.png) **LsuAmoyNQ** | 4–0 | opuCI_2D |
+| 17 February | ![Iran](flags/ir.png) Marlik08 | 0–19 | **OxBlue09** |
+| 17 February | Micro-sina | 0–16 | ![Romania](flags/ro.png) **Oxsy** |
+| 17 February | **NCL09** | 12–0 | parmida |
+| 17 February | **Nemesis2009** | 5–1 | Pasargadae |
+| 17 February | **opuCI_2D** | 16–0 | PersianGulf2D |
+| 17 February | **OxBlue09** | 7–0 | Radian09 |
+| 17 February | ![Romania](flags/ro.png) **Oxsy** | 10–0 | raic09 |
+| 17 February | parmida | 0–5 | **RoboSampad** |
+| 17 February | **Pasargadae** | 2–1 | SIMOPER2009 |
+| 17 February | PersianGulf2D | 0–33 | **SpiritBreaker** |
+| 17 February | Radian09 | 1–1 | UnKnown09 |
+| 17 February | **raic09** | 6–0 | YowAI |
+| 17 February | RoboSampad | 0–0 | Iran |
+| 17 February | SIMOPER2009 | 1–3 | **Apollo** |
+| 17 February | **SpiritBreaker** | 7–0 | ![Germany](flags/de.png) ATH09 |
+| 18 February | **UnKnown09** | 6–0 | Bahia2D_TecnicoOficial |
+| 18 February | YowAI | 0–14 | **DAInamite** |
+| 18 February | Iran | 1–2 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 18 February | **Apollo** | 7–0 | Fifty-Storms09 |
+| 18 February | ![Germany](flags/de.png) **ATH09** | 6–0 | GEAR |
+| 18 February | Bahia2D_TecnicoOficial | 0–1 | **HARA** |
+| 18 February | **DAInamite** | 5–1 | HelliBASH |
+| 18 February | Delta2D | 0–14 | **LEAKINDROPS** |
+| 18 February | ![Portugal](flags/pt.png) FCPortugal | 0–2 | **lishang** |
+| 18 February | Fifty-Storms09 | 0–4 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 18 February | GEAR | 0–0 | ![Iran](flags/ir.png) Marlik08 |
+| 18 February | HARA | 0–0 | Micro-sina |
+| 18 February | HelliBASH | 0–3 | **NCL09** |
+| 18 February | LEAKINDROPS | 0–14 | **Nemesis2009** |
+| 18 February | **lishang** | 2–0 | opuCI_2D |
+| 18 February | ![China](flags/cn.png) **LsuAmoyNQ** | 3–0 | OxBlue09 |
+| 18 February | ![Iran](flags/ir.png) Marlik08 | 0–17 | ![Romania](flags/ro.png) **Oxsy** |
+| 18 February | **Micro-sina** | 11–0 | parmida |
+| 18 February | **NCL09** | 5–1 | Pasargadae |
+| 18 February | **Nemesis2009** | 31–0 | PersianGulf2D |
+| 18 February | opuCI_2D | 0–0 | Radian09 |
+| 18 February | **OxBlue09** | 13–0 | raic09 |
+| 18 February | ![Romania](flags/ro.png) **Oxsy** | 8–0 | RoboSampad |
+| 18 February | parmida | 0–12 | **SIMOPER2009** |
+| 18 February | Pasargadae | 0–4 | **SpiritBreaker** |
+| 18 February | PersianGulf2D | 0–15 | **UnKnown09** |
+| 18 February | **Radian09** | 24–0 | YowAI |
+| 18 February | raic09 | 1–1 | Iran |
+| 18 February | RoboSampad | 1–7 | **Apollo** |
+| 18 February | SIMOPER2009 | 0–0 | ![Germany](flags/de.png) ATH09 |
+| 18 February | **SpiritBreaker** | 26–0 | Bahia2D_TecnicoOficial |
+| 18 February | UnKnown09 | 0–0 | DAInamite |
+| 18 February | **YowAI** | 6–0 | Delta2D |
+| 18 February | **Iran** | 5–1 | Fifty-Storms09 |
+| 18 February | **Apollo** | 22–0 | GEAR |
+| 18 February | ![Germany](flags/de.png) ATH09 | 0–0 | HARA |
+| 18 February | Bahia2D_TecnicoOficial | 1–14 | **HelliBASH** |
+| 18 February | **DAInamite** | 2–0 | LEAKINDROPS |
+| 18 February | Delta2D | 0–23 | **lishang** |
+| 18 February | ![Portugal](flags/pt.png) FCPortugal | 0–1 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 18 February | **Fifty-Storms09** | 3–0 | ![Iran](flags/ir.png) Marlik08 |
+| 18 February | GEAR | 1–5 | **Micro-sina** |
+| 18 February | HARA | 1–2 | **NCL09** |
+| 18 February | HelliBASH | 0–11 | **Nemesis2009** |
+| 18 February | LEAKINDROPS | 0–0 | opuCI_2D |
+| 18 February | lishang | 2–2 | OxBlue09 |
+| 18 February | ![China](flags/cn.png) LsuAmoyNQ | 0–0 | ![Romania](flags/ro.png) Oxsy |
+| 18 February | ![Iran](flags/ir.png) **Marlik08** | 8–0 | parmida |
+| 18 February | Micro-sina | 2–6 | **Pasargadae** |
+| 18 February | **NCL09** | 23–0 | PersianGulf2D |
+| 18 February | **Nemesis2009** | 8–0 | Radian09 |
+| 18 February | opuCI_2D | 0–0 | raic09 |
+| 18 February | **OxBlue09** | 14–0 | RoboSampad |
+| 18 February | ![Romania](flags/ro.png) **Oxsy** | 3–0 | SIMOPER2009 |
+| 18 February | parmida | 0–29 | **SpiritBreaker** |
+| 18 February | **Pasargadae** | 4–0 | UnKnown09 |
+| 18 February | PersianGulf2D | 4–6 | **YowAI** |
+| 18 February | Radian09 | 2–2 | Iran |
+| 18 February | raic09 | 0–2 | **Apollo** |
+| 18 February | RoboSampad | 0–2 | ![Germany](flags/de.png) **ATH09** |
+| 18 February | **SIMOPER2009** | 13–0 | Bahia2D_TecnicoOficial |
+| 18 February | **SpiritBreaker** | 4–0 | DAInamite |
+| 18 February | **UnKnown09** | 15–0 | Delta2D |
+| 18 February | YowAI | 0–8 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 18 February | **Iran** | 6–0 | GEAR |
+| 18 February | **Apollo** | 7–0 | HARA |
+| 18 February | ![Germany](flags/de.png) ATH09 | 1–4 | **HelliBASH** |
+| 18 February | Bahia2D_TecnicoOficial | 0–3 | **LEAKINDROPS** |
+| 18 February | DAInamite | 1–2 | **lishang** |
+| 18 February | Delta2D | 0–36 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 18 February | ![Portugal](flags/pt.png) **FCPortugal** | 3–0 | ![Iran](flags/ir.png) Marlik08 |
+| 18 February | Fifty-Storms09 | 2–3 | **Micro-sina** |
+| 18 February | GEAR | 0–11 | **NCL09** |
+| 18 February | HARA | 0–10 | **Nemesis2009** |
+| 18 February | HelliBASH | 0–1 | **opuCI_2D** |
+| 18 February | LEAKINDROPS | 0–12 | **OxBlue09** |
+| 18 February | lishang | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 18 February | ![China](flags/cn.png) **LsuAmoyNQ** | 24–0 | parmida |
+| 18 February | ![Iran](flags/ir.png) Marlik08 | 0–5 | **Pasargadae** |
+| 18 February | **Micro-sina** | 17–0 | PersianGulf2D |
+| 18 February | NCL09 | 2–2 | Radian09 |
+| 18 February | **Nemesis2009** | 17–0 | raic09 |
+| 18 February | opuCI_2D | 0–1 | **RoboSampad** |
+| 18 February | **OxBlue09** | 10–0 | SIMOPER2009 |
+| 18 February | ![Romania](flags/ro.png) Oxsy | 2–3 | **SpiritBreaker** |
+| 18 February | parmida | 0–10 | **UnKnown09** |
+| 18 February | **Pasargadae** | 7–1 | YowAI |
+| 18 February | PersianGulf2D | 1–20 | **Iran** |
+| 18 February | Radian09 | 2–4 | **Apollo** |
+| 18 February | raic09 | 0–3 | ![Germany](flags/de.png) **ATH09** |
+| 18 February | **RoboSampad** | 3–0 | Bahia2D_TecnicoOficial |
+| 18 February | SIMOPER2009 | 1–3 | **DAInamite** |
+| 18 February | **SpiritBreaker** | 40–0 | Delta2D |
+| 18 February | UnKnown09 | 0–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 18 February | YowAI | 2–8 | **Fifty-Storms09** |
+| 18 February | Iran | 0–0 | HARA |
+| 18 February | **Apollo** | 3–1 | HelliBASH |
+| 18 February | ![Germany](flags/de.png) **ATH09** | 1–0 | LEAKINDROPS |
+| 18 February | Bahia2D_TecnicoOficial | 0–16 | **lishang** |
+| 18 February | DAInamite | 0–2 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 18 February | Delta2D | 0–6 | ![Iran](flags/ir.png) **Marlik08** |
+| 18 February | ![Portugal](flags/pt.png) FCPortugal | 1–2 | **Micro-sina** |
+| 18 February | Fifty-Storms09 | 1–8 | **NCL09** |
+| 19 February | GEAR | 0–28 | **Nemesis2009** |
+| 19 February | HARA | 0–0 | opuCI_2D |
+| 19 February | HelliBASH | 0–9 | **OxBlue09** |
+| 19 February | LEAKINDROPS | 0–12 | ![Romania](flags/ro.png) **Oxsy** |
+| 19 February | **lishang** | 25–0 | parmida |
+| 19 February | ![China](flags/cn.png) **LsuAmoyNQ** | 3–1 | Pasargadae |
+| 19 February | ![Iran](flags/ir.png) **Marlik08** | 7–2 | PersianGulf2D |
+| 19 February | Micro-sina | 1–1 | Radian09 |
+| 19 February | **NCL09** | 1–0 | raic09 |
+| 19 February | **Nemesis2009** | 10–1 | RoboSampad |
+| 19 February | opuCI_2D | 0–0 | SIMOPER2009 |
+| 19 February | OxBlue09 | 3–3 | SpiritBreaker |
+| 19 February | ![Romania](flags/ro.png) **Oxsy** | 11–0 | UnKnown09 |
+| 19 February | parmida | 1–3 | **YowAI** |
+| 19 February | **Pasargadae** | 5–1 | Iran |
+| 19 February | PersianGulf2D | 0–21 | **Apollo** |
+| 19 February | **Radian09** | 3–0 | ![Germany](flags/de.png) ATH09 |
+| 19 February | **raic09** | 7–0 | Bahia2D_TecnicoOficial |
+| 19 February | RoboSampad | 2–3 | **DAInamite** |
+| 19 February | **SIMOPER2009** | 26–0 | Delta2D |
+| 19 February | **SpiritBreaker** | 5–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 19 February | **UnKnown09** | 5–1 | Fifty-Storms09 |
+| 19 February | **YowAI** | 3–0 | GEAR |
+| 19 February | Iran | 0–6 | **HelliBASH** |
+| 19 February | **Apollo** | 4–0 | LEAKINDROPS |
+| 19 February | ![Germany](flags/de.png) ATH09 | 0–3 | **lishang** |
+| 19 February | Bahia2D_TecnicoOficial | 0–29 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 19 February | **DAInamite** | 3–0 | ![Iran](flags/ir.png) Marlik08 |
+| 19 February | Delta2D | 0–15 | **Micro-sina** |
+| 19 February | ![Portugal](flags/pt.png) FCPortugal | 0–1 | **NCL09** |
+| 19 February | Fifty-Storms09 | 0–11 | **Nemesis2009** |
+| 19 February | GEAR | 0–7 | **opuCI_2D** |
+| 19 February | HARA | 0–10 | **OxBlue09** |
+| 19 February | HelliBASH | 1–9 | ![Romania](flags/ro.png) **Oxsy** |
+| 19 February | **LEAKINDROPS** | 13–0 | parmida |
+| 19 February | **lishang** | 3–0 | Pasargadae |
+| 19 February | ![China](flags/cn.png) **LsuAmoyNQ** | 20–0 | PersianGulf2D |
+| 19 February | ![Iran](flags/ir.png) **Marlik08** | 1–0 | Radian09 |
+| 19 February | **Micro-sina** | 1–0 | raic09 |
+| 19 February | NCL09 | 1–1 | RoboSampad |
+| 19 February | **Nemesis2009** | 6–0 | SIMOPER2009 |
+| 19 February | opuCI_2D | 0–2 | **SpiritBreaker** |
+| 19 February | **OxBlue09** | 5–0 | UnKnown09 |
+| 19 February | ![Romania](flags/ro.png) **Oxsy** | 33–0 | YowAI |
+| 19 February | parmida | 0–13 | **Iran** |
+| 19 February | Pasargadae | 1–2 | **Apollo** |
+| 19 February | PersianGulf2D | 1–16 | ![Germany](flags/de.png) **ATH09** |
+| 19 February | **Radian09** | 18–0 | Bahia2D_TecnicoOficial |
+| 19 February | raic09 | 0–2 | **DAInamite** |
+| 19 February | **RoboSampad** | 16–0 | Delta2D |
+| 19 February | **SIMOPER2009** | 2–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 19 February | **SpiritBreaker** | 13–0 | Fifty-Storms09 |
+| 19 February | **UnKnown09** | 1–0 | GEAR |
+| 19 February | YowAI | 0–1 | **HARA** |
+| 19 February | Iran | 0–3 | **LEAKINDROPS** |
+| 19 February | **Apollo** | 4–3 | lishang |
+| 19 February | ![Germany](flags/de.png) ATH09 | 1–7 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 19 February | Bahia2D_TecnicoOficial | 1–3 | ![Iran](flags/ir.png) **Marlik08** |
+| 19 February | **DAInamite** | 3–1 | Micro-sina |
+| 19 February | Delta2D | 0–30 | **NCL09** |
+| 19 February | ![Portugal](flags/pt.png) FCPortugal | 0–10 | **Nemesis2009** |
+| 19 February | Fifty-Storms09 | 0–1 | **opuCI_2D** |
+| 19 February | GEAR | 1–24 | **OxBlue09** |
+| 19 February | HARA | 1–6 | ![Romania](flags/ro.png) **Oxsy** |
+| 19 February | **HelliBASH** | 20–0 | parmida |
+| 19 February | LEAKINDROPS | 1–1 | Pasargadae |
+| 19 February | **lishang** | 24–0 | PersianGulf2D |
+| 19 February | ![China](flags/cn.png) **LsuAmoyNQ** | 8–0 | Radian09 |
+| 19 February | ![Iran](flags/ir.png) **Marlik08** | 1–0 | raic09 |
+| 19 February | Micro-sina | 1–1 | RoboSampad |
+| 19 February | **NCL09** | 1–0 | SIMOPER2009 |
+| 19 February | **Nemesis2009** | 6–3 | SpiritBreaker |
+| 19 February | **opuCI_2D** | 1–0 | UnKnown09 |
+| 19 February | **OxBlue09** | 41–0 | YowAI |
+| 19 February | ![Romania](flags/ro.png) **Oxsy** | 7–0 | Iran |
+| 19 February | parmida | 1–19 | **Apollo** |
+| 19 February | **Pasargadae** | 3–0 | ![Germany](flags/de.png) ATH09 |
+| 19 February | PersianGulf2D | 1–9 | **Bahia2D_TecnicoOficial** |
+| 19 February | Radian09 | 3–5 | **DAInamite** |
+| 19 February | **raic09** | 10–0 | Delta2D |
+| 19 February | **RoboSampad** | 1–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 19 February | **SIMOPER2009** | 7–1 | Fifty-Storms09 |
+| 19 February | **SpiritBreaker** | 22–0 | GEAR |
+| 19 February | **UnKnown09** | 3–0 | HARA |
+| 19 February | YowAI | 0–13 | **HelliBASH** |
+| 19 February | Iran | 0–2 | **lishang** |
+| 19 February | Apollo | 0–5 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 19 February | ![Germany](flags/de.png) **ATH09** | 1–0 | ![Iran](flags/ir.png) Marlik08 |
+| 19 February | Bahia2D_TecnicoOficial | 1–6 | **Micro-sina** |
+| 19 February | DAInamite | 1–1 | NCL09 |
+| 19 February | Delta2D | 0–42 | **Nemesis2009** |
+| 19 February | ![Portugal](flags/pt.png) **FCPortugal** | 6–0 | opuCI_2D |
+| 19 February | Fifty-Storms09 | 0–16 | **OxBlue09** |
+| 19 February | GEAR | 1–25 | ![Romania](flags/ro.png) **Oxsy** |
+| 19 February | **HARA** | 7–0 | parmida |
+| 19 February | HelliBASH | 2–5 | **Pasargadae** |
+| 19 February | **LEAKINDROPS** | 15–0 | PersianGulf2D |
+| 19 February | **lishang** | 7–0 | Radian09 |
+| 19 February | ![China](flags/cn.png) **LsuAmoyNQ** | 2–0 | raic09 |
+| 19 February | ![Iran](flags/ir.png) Marlik08 | 0–3 | **RoboSampad** |
+| 19 February | **Micro-sina** | 1–0 | SIMOPER2009 |
+| 19 February | NCL09 | 0–4 | **SpiritBreaker** |
+| 19 February | **Nemesis2009** | 9–0 | UnKnown09 |
+| 20 February | **opuCI_2D** | 6–0 | YowAI |
+| 20 February | **OxBlue09** | 12–0 | Iran |
+| 20 February | ![Romania](flags/ro.png) **Oxsy** | 7–0 | Apollo |
+| 20 February | parmida | 0–6 | ![Germany](flags/de.png) **ATH09** |
+| 20 February | **Pasargadae** | 18–0 | Bahia2D_TecnicoOficial |
+| 20 February | PersianGulf2D | 0–18 | **DAInamite** |
+| 20 February | **Radian09** | 39–0 | Delta2D |
+| 20 February | raic09 | 0–4 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 20 February | **RoboSampad** | 3–0 | Fifty-Storms09 |
+| 20 February | **SIMOPER2009** | 5–2 | GEAR |
+| 20 February | **SpiritBreaker** | 8–0 | HARA |
+| 20 February | UnKnown09 | 0–5 | **HelliBASH** |
+| 20 February | YowAI | 0–6 | **LEAKINDROPS** |
+| 20 February | Iran | 0–4 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 20 February | **Apollo** | 9–0 | ![Iran](flags/ir.png) Marlik08 |
+| 20 February | ![Germany](flags/de.png) ATH09 | 0–1 | **Micro-sina** |
+| 20 February | Bahia2D_TecnicoOficial | 0–8 | **NCL09** |
+| 20 February | DAInamite | 0–1 | **Nemesis2009** |
+| 20 February | Delta2D | 0–24 | **opuCI_2D** |
+| 20 February | ![Portugal](flags/pt.png) FCPortugal | 1–8 | **OxBlue09** |
+| 20 February | Fifty-Storms09 | 1–10 | ![Romania](flags/ro.png) **Oxsy** |
+| 20 February | **GEAR** | 12–0 | parmida |
+| 20 February | HARA | 2–5 | **Pasargadae** |
+| 20 February | **HelliBASH** | 30–0 | PersianGulf2D |
+| 20 February | LEAKINDROPS | 0–0 | Radian09 |
+| 20 February | **lishang** | 1–0 | raic09 |
+| 20 February | ![China](flags/cn.png) **LsuAmoyNQ** | 9–0 | RoboSampad |
+| 20 February | ![Iran](flags/ir.png) Marlik08 | 0–3 | **SIMOPER2009** |
+| 20 February | Micro-sina | 0–12 | **SpiritBreaker** |
+| 20 February | NCL09 | 1–1 | UnKnown09 |
+| 20 February | **Nemesis2009** | 36–0 | YowAI |
+| 20 February | opuCI_2D | 0–0 | Iran |
+| 20 February | **OxBlue09** | 5–1 | Apollo |
+| 20 February | ![Romania](flags/ro.png) **Oxsy** | 8–0 | ![Germany](flags/de.png) ATH09 |
+| 20 February | parmida | 0–7 | **Bahia2D_TecnicoOficial** |
+| 20 February | **Pasargadae** | 2–1 | DAInamite |
+| 20 February | **PersianGulf2D** | 9–0 | Delta2D |
+| 20 February | Radian09 | 2–4 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 20 February | raic09 | 0–2 | **Fifty-Storms09** |
+| 20 February | **RoboSampad** | 9–0 | GEAR |
+| 20 February | SIMOPER2009 | 0–0 | HARA |
+| 20 February | **SpiritBreaker** | 9–0 | HelliBASH |
+| 20 February | **UnKnown09** | 1–0 | LEAKINDROPS |
+| 20 February | YowAI | 0–31 | **lishang** |
+| 20 February | Iran | 1–1 | ![Iran](flags/ir.png) Marlik08 |
+| 20 February | **Apollo** | 5–2 | Micro-sina |
+| 20 February | ![Germany](flags/de.png) ATH09 | 1–3 | **NCL09** |
+| 20 February | Bahia2D_TecnicoOficial | 0–25 | **Nemesis2009** |
+| 20 February | **DAInamite** | 4–1 | opuCI_2D |
+| 20 February | Delta2D | 0–31 | **OxBlue09** |
+| 20 February | ![Portugal](flags/pt.png) FCPortugal | 0–13 | ![Romania](flags/ro.png) **Oxsy** |
+| 20 February | **Fifty-Storms09** | 18–0 | parmida |
+| 20 February | GEAR | 0–4 | **Pasargadae** |
+| 20 February | **HARA** | 9–0 | PersianGulf2D |
+| 20 February | **HelliBASH** | 2–0 | Radian09 |
+| 20 February | **LEAKINDROPS** | 1–0 | raic09 |
+| 20 February | **lishang** | 5–0 | RoboSampad |
+| 20 February | ![China](flags/cn.png) **LsuAmoyNQ** | 6–0 | SIMOPER2009 |
+| 20 February | ![Iran](flags/ir.png) Marlik08 | 0–23 | **SpiritBreaker** |
+| 20 February | Micro-sina | 0–3 | **UnKnown09** |
+| 20 February | **NCL09** | 13–0 | YowAI |
+| 20 February | **Nemesis2009** | 13–0 | Iran |
+| 20 February | opuCI_2D | 1–2 | **Apollo** |
+| 20 February | **OxBlue09** | 3–0 | ![Germany](flags/de.png) ATH09 |
+| 20 February | ![Romania](flags/ro.png) **Oxsy** | 35–0 | Bahia2D_TecnicoOficial |
+| 20 February | parmida | 0–23 | **DAInamite** |
+| 20 February | **Pasargadae** | 16–0 | Delta2D |
+| 20 February | PersianGulf2D | 0–24 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 20 February | Radian09 | 3–4 | **Fifty-Storms09** |
+| 20 February | **raic09** | 5–0 | GEAR |
+| 20 February | **RoboSampad** | 2–1 | HARA |
+| 20 February | SIMOPER2009 | 0–1 | **HelliBASH** |
+| 20 February | **SpiritBreaker** | 7–0 | LEAKINDROPS |
+| 20 February | UnKnown09 | 0–4 | **lishang** |
+| 20 February | YowAI | 0–15 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 20 February | Iran | 0–1 | **Micro-sina** |
+| 20 February | **Apollo** | 5–0 | NCL09 |
+| 20 February | ![Germany](flags/de.png) ATH09 | 0–3 | **Nemesis2009** |
+| 20 February | Bahia2D_TecnicoOficial | 0–5 | **opuCI_2D** |
+| 20 February | DAInamite | 0–5 | **OxBlue09** |
+| 20 February | Delta2D | 0–53 | ![Romania](flags/ro.png) **Oxsy** |
+| 20 February | ![Portugal](flags/pt.png) **FCPortugal** | 16–0 | parmida |
+| 20 February | Fifty-Storms09 | 1–9 | **Pasargadae** |
+| 20 February | **GEAR** | 4–1 | PersianGulf2D |
+| 20 February | HARA | 1–2 | **Radian09** |
+| 20 February | **HelliBASH** | 4–0 | raic09 |
+| 20 February | LEAKINDROPS | 0–1 | **RoboSampad** |
+| 20 February | **lishang** | 3–0 | SIMOPER2009 |
+| 20 February | ![China](flags/cn.png) **LsuAmoyNQ** | 1–0 | SpiritBreaker |
+| 20 February | ![Iran](flags/ir.png) Marlik08 | 0–2 | **UnKnown09** |
+| 20 February | **Micro-sina** | 11–0 | YowAI |
+| 20 February | NCL09 | 1–1 | Iran |
+| 20 February | **Nemesis2009** | 5–1 | Apollo |
+| 20 February | opuCI_2D | 0–2 | ![Germany](flags/de.png) **ATH09** |
+| 20 February | **OxBlue09** | 35–0 | Bahia2D_TecnicoOficial |
+| 20 February | ![Romania](flags/ro.png) Oxsy | 2–3 | **DAInamite** |
+| 20 February | parmida | 0–0 | Delta2D |
+| 20 February | Pasargadae | 3–3 | ![Portugal](flags/pt.png) FCPortugal |
+| 20 February | PersianGulf2D | 0–20 | **Fifty-Storms09** |
+| 20 February | **Radian09** | 11–0 | GEAR |
+| 20 February | raic09 | 0–0 | HARA |
+| 20 February | RoboSampad | 1–6 | **HelliBASH** |
+| 21 February | SIMOPER2009 | 0–1 | **LEAKINDROPS** |
+| 21 February | SpiritBreaker | 1–2 | **lishang** |
+| 21 February | UnKnown09 | 0–9 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 21 February | YowAI | 0–6 | ![Iran](flags/ir.png) **Marlik08** |
+
 ## Seeding Round
 
 ### Group A
@@ -70,6 +538,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | NCL09 | 4 | 1 | 0 | 3 | 1 | 9 | -8 | 3 |
 | 5 | UnKnown09 | 4 | 0 | 0 | 4 | 0 | 8 | -8 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | UnKnown09 | 0–3 | **RoboSampad** |
+| 1 July | RoboSampad | 0–1 | **DAInamite** |
+| 1 July | **DAInamite** | 3–0 | NCL09 |
+| 1 July | NCL09 | 0–4 | ![Japan](flags/jp.png) **HELIOS2009** |
+| 1 July | ![Japan](flags/jp.png) **HELIOS2009** | 3–0 | UnKnown09 |
+| 1 July | UnKnown09 | 0–1 | **DAInamite** |
+| 1 July | **RoboSampad** | 2–0 | NCL09 |
+| 1 July | DAInamite | 0–5 | ![Japan](flags/jp.png) **HELIOS2009** |
+| 1 July | **NCL09** | 1–0 | UnKnown09 |
+| 1 July | ![Japan](flags/jp.png) **HELIOS2009** | 2–1 | RoboSampad |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -79,6 +560,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | KickOffTUG | 4 | 2 | 0 | 2 | 6 | 7 | -1 | 6 |
 | 4 | Fifty-Storms09 | 4 | 1 | 0 | 3 | 7 | 12 | -5 | 3 |
 | 5 | Bahia2D | 4 | 0 | 0 | 4 | 2 | 54 | -52 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | Bahia2D | 0–7 | **Fifty-Storms09** |
+| 1 July | Fifty-Storms09 | 0–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 1 July | ![Romania](flags/ro.png) **Oxsy** | 10–0 | HelliBASH |
+| 1 July | **HelliBASH** | 3–1 | KickOffTUG |
+| 1 July | **KickOffTUG** | 4–2 | Bahia2D |
+| 1 July | Bahia2D | 0–25 | ![Romania](flags/ro.png) **Oxsy** |
+| 1 July | Fifty-Storms09 | 0–6 | **HelliBASH** |
+| 1 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | KickOffTUG |
+| 1 July | **HelliBASH** | 18–0 | Bahia2D |
+| 1 July | **KickOffTUG** | 1–0 | Fifty-Storms09 |
 
 ### Group C
 
@@ -90,6 +584,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | ![China](flags/cn.png) HfutEngine2D | 4 | 1 | 0 | 3 | 5 | 20 | -15 | 3 |
 | 5 | LEAKINDROPS | 4 | 0 | 0 | 4 | 1 | 26 | -25 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | LEAKINDROPS |
+| 1 July | LEAKINDROPS | 1–4 | ![China](flags/cn.png) **HfutEngine2D** |
+| 1 July | ![China](flags/cn.png) HfutEngine2D | 0–11 | **NemesisRC09** |
+| 1 July | NemesisRC09 | 2–4 | ![China](flags/cn.png) **WrightEagle** |
+| 1 July | ![China](flags/cn.png) **WrightEagle** | 7–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 1 July | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | ![China](flags/cn.png) HfutEngine2D |
+| 1 July | LEAKINDROPS | 0–12 | **NemesisRC09** |
+| 1 July | ![China](flags/cn.png) HfutEngine2D | 1–7 | ![China](flags/cn.png) **WrightEagle** |
+| 1 July | **NemesisRC09** | 4–3 | ![Portugal](flags/pt.png) FCPortugal |
+| 1 July | ![China](flags/cn.png) **WrightEagle** | 9–0 | LEAKINDROPS |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -98,6 +605,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | ![China](flags/cn.png) LsuAmoyNQ | 3 | 2 | 1 | 0 | 10 | 2 | +8 | 7 |
 | 3 | OxBlue09 | 3 | 0 | 1 | 2 | 1 | 9 | -8 | 1 |
 | 4 | opuCI_2D | 3 | 0 | 1 | 2 | 2 | 14 | -12 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 1 July | opuCI_2D | 1–4 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 1 July | ![China](flags/cn.png) **LsuAmoyNQ** | 5–0 | OxBlue09 |
+| 1 July | OxBlue09 | 0–3 | ![Germany](flags/de.png) **Brainstormers09** |
+| 1 July | ![Germany](flags/de.png) **Brainstormers09** | 9–0 | opuCI_2D |
+| 1 July | opuCI_2D | 1–1 | OxBlue09 |
+| 1 July | ![China](flags/cn.png) LsuAmoyNQ | 1–1 | ![Germany](flags/de.png) Brainstormers09 |
 
 ## Main Round
 
@@ -111,6 +627,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | opuCI_2D | 4 | 1 | 0 | 3 | 3 | 7 | -4 | 3 |
 | 5 | UnKnown09 | 4 | 0 | 0 | 4 | 0 | 11 | -11 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 2 July | ![Japan](flags/jp.png) **HELIOS2009** | 4–1 | HelliBASH |
+| 2 July | HelliBASH | 0–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 2 July | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | opuCI_2D |
+| 2 July | **opuCI_2D** | 3–0 | UnKnown09 |
+| 2 July | UnKnown09 | 0–6 | ![Japan](flags/jp.png) **HELIOS2009** |
+| 2 July | ![Japan](flags/jp.png) **HELIOS2009** | 3–0 | ![Portugal](flags/pt.png) FCPortugal |
+| 2 July | **HelliBASH** | 1–0 | opuCI_2D |
+| 2 July | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | UnKnown09 |
+| 2 July | opuCI_2D | 0–5 | ![Japan](flags/jp.png) **HELIOS2009** |
+| 2 July | UnKnown09 | 0–1 | **HelliBASH** |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -120,6 +649,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | NemesisRC09 | 4 | 2 | 1 | 1 | 33 | 5 | +28 | 7 |
 | 4 | NCL09 | 4 | 1 | 0 | 3 | 17 | 26 | -9 | 3 |
 | 5 | Bahia2D | 4 | 0 | 0 | 4 | 1 | 88 | -87 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 2 July | ![Romania](flags/ro.png) **Oxsy** | 3–0 | NemesisRC09 |
+| 2 July | NemesisRC09 | 1–1 | OxBlue09 |
+| 2 July | **OxBlue09** | 5–0 | NCL09 |
+| 2 July | **NCL09** | 16–1 | Bahia2D |
+| 2 July | Bahia2D | 0–19 | ![Romania](flags/ro.png) **Oxsy** |
+| 2 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | OxBlue09 |
+| 2 July | **NemesisRC09** | 9–1 | NCL09 |
+| 2 July | **OxBlue09** | 30–0 | Bahia2D |
+| 2 July | NCL09 | 0–11 | ![Romania](flags/ro.png) **Oxsy** |
+| 2 July | Bahia2D | 0–23 | **NemesisRC09** |
 
 ### Group G
 
@@ -131,6 +673,19 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 4 | LEAKINDROPS | 4 | 1 | 0 | 3 | 1 | 24 | -23 | 3 |
 | 5 | RoboSampad | 4 | 0 | 0 | 4 | 1 | 12 | -11 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 2 July | ![China](flags/cn.png) WrightEagle | 0–1 | ![China](flags/cn.png) **LsuAmoyNQ** |
+| 2 July | ![China](flags/cn.png) **LsuAmoyNQ** | 4–1 | RoboSampad |
+| 2 July | RoboSampad | 0–2 | **Fifty-Storms09** |
+| 2 July | **Fifty-Storms09** | 2–0 | LEAKINDROPS |
+| 2 July | LEAKINDROPS | 0–14 | ![China](flags/cn.png) **WrightEagle** |
+| 2 July | ![China](flags/cn.png) **WrightEagle** | 5–0 | RoboSampad |
+| 2 July | ![China](flags/cn.png) **LsuAmoyNQ** | 9–0 | Fifty-Storms09 |
+| 2 July | RoboSampad | 0–1 | **LEAKINDROPS** |
+| 2 July | Fifty-Storms09 | 0–16 | ![China](flags/cn.png) **WrightEagle** |
+| 2 July | LEAKINDROPS | 0–8 | ![China](flags/cn.png) **LsuAmoyNQ** |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -140,7 +695,42 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | KickOffTUG | 3 | 1 | 0 | 2 | 2 | 3 | -1 | 3 |
 | 4 | ![China](flags/cn.png) HfutEngine2D | 3 | 0 | 0 | 3 | 0 | 14 | -14 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 2 July | ![Germany](flags/de.png) **Brainstormers09** | 5–0 | DAInamite |
+| 2 July | **DAInamite** | 1–0 | KickOffTUG |
+| 2 July | **KickOffTUG** | 2–0 | ![China](flags/cn.png) HfutEngine2D |
+| 2 July | ![China](flags/cn.png) HfutEngine2D | 0–6 | ![Germany](flags/de.png) **Brainstormers09** |
+| 2 July | ![Germany](flags/de.png) **Brainstormers09** | 2–0 | KickOffTUG |
+| 2 July | **DAInamite** | 6–0 | ![China](flags/cn.png) HfutEngine2D |
+
 ## Elimination
+
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| DE-R0 / LR1B |  | WR1 / LPF |  | WF / LF |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![Japan](flags/jp.png) **HELIOS2009** | 2 |  |  |  |  |  |  |
+| OxBlue09 | 0 | ![Japan](flags/jp.png) **HELIOS2009** | 1 |  |  |  |  |
+|  |  | ![China](flags/cn.png) LsuAmoyNQ | 0 |  |  |  |  |
+| ![China](flags/cn.png) **LsuAmoyNQ** | 3 |  |  |  |  |  |  |
+| NemesisRC09 | 0 |  |  | ![Japan](flags/jp.png) HELIOS2009 | 0 |  |  |
+|  |  |  |  | ![China](flags/cn.png) **WrightEagle** | 1 |  |  |
+| ![Romania](flags/ro.png) **Oxsy** | 9 |  |  |  |  |  |  |
+| HelliBASH | 0 | ![Romania](flags/ro.png) Oxsy | 3 |  |  | ![China](flags/cn.png) **WrightEagle** | 1, 2 |
+|  |  | ![China](flags/cn.png) **WrightEagle** | 6 |  |  | ![Japan](flags/jp.png) HELIOS2009 | 4, 1 |
+| ![Germany](flags/de.png) Brainstormers09 | 0 |  |  |  |  |  |  |
+| ![China](flags/cn.png) **WrightEagle** | 4 |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| ![China](flags/cn.png) LsuAmoyNQ | 0 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers09** | 1 | ![Germany](flags/de.png) Brainstormers09 | 0 | ![Japan](flags/jp.png) **HELIOS2009** | 2 |  |  |
+|  |  | ![Romania](flags/ro.png) **Oxsy** | 1 | ![Romania](flags/ro.png) Oxsy | 0 |  |  |
+| ![Romania](flags/ro.png) **Oxsy** | 0 (3) |  |  |  |  |  |  |
+| OxBlue09 | 0 (0) |  |  |  |  |  |  |
+
+### Matches
 
 ### Places 17 to 19
 
@@ -149,6 +739,12 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 1 | RoboSampad | 2 | 2 | 0 | 0 | 21 | 0 | +21 | 6 |
 | 2 | UnKnown09 | 2 | 1 | 0 | 1 | 6 | 5 | +1 | 3 |
 | 3 | Bahia2D | 2 | 0 | 0 | 2 | 1 | 23 | -22 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | **UnKnown09** | 6–1 | Bahia2D |
+| 4 July | Bahia2D | 0–17 | **RoboSampad** |
+| 4 July | **RoboSampad** | 4–0 | UnKnown09 |
 
 ### Places 13 to 16
 
@@ -159,6 +755,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | LEAKINDROPS | 3 | 1 | 0 | 2 | 4 | 3 | +1 | 3 |
 | 4 | ![China](flags/cn.png) HfutEngine2D | 3 | 0 | 1 | 2 | 1 | 7 | -6 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | opuCI_2D | 0–1 | **NCL09** |
+| 4 July | **NCL09** | 2–0 | LEAKINDROPS |
+| 4 July | **LEAKINDROPS** | 4–0 | ![China](flags/cn.png) HfutEngine2D |
+| 4 July | ![China](flags/cn.png) HfutEngine2D | 1–3 | **opuCI_2D** |
+| 4 July | **opuCI_2D** | 1–0 | LEAKINDROPS |
+| 4 July | NCL09 | 0–0 | ![China](flags/cn.png) HfutEngine2D |
+
 ### Places 9 to 12
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -168,30 +773,39 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | DAInamite | 3 | 1 | 0 | 2 | 1 | 4 | -3 | 3 |
 | 4 | Fifty-Storms09 | 3 | 0 | 1 | 2 | 0 | 4 | -4 | 1 |
 
-| Round | Team 1 | Score | Team 2 |
+| Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| Relegation | **HelliBASH** | 3–0 | Fifty-Storms09 |
-| Relegation | **OxBlue09** | 3–0 | KickOffTUG |
-| Relegation | ![China](flags/cn.png) **WrightEagle** | 5–0 | ![Portugal](flags/pt.png) FCPortugal |
-| Relegation | DAInamite | 1–4 | **NemesisRC09** |
-| Relegation | **NemesisRC09** | 9–0 | DAInamite |
-| DE-R0 | ![Japan](flags/jp.png) **HELIOS2009** | 2–0 | OxBlue09 |
-| DE-R0 | ![Romania](flags/ro.png) **Oxsy** | 9–0 | HelliBASH |
-| DE-R0 | ![China](flags/cn.png) **LsuAmoyNQ** | 3–0 | NemesisRC09 |
-| DE-R0 | ![Germany](flags/de.png) Brainstormers09 | 0–4 | ![China](flags/cn.png) **WrightEagle** |
-| LR1A | **OxBlue09** | 2–0 | NemesisRC09 |
-| LR1A | HelliBASH | 0–1 | ![Germany](flags/de.png) **Brainstormers09** |
-| WR1 | ![Japan](flags/jp.png) **HELIOS2009** | 1–0 | ![China](flags/cn.png) LsuAmoyNQ |
-| WR1 | ![Romania](flags/ro.png) Oxsy | 3–6 | ![China](flags/cn.png) **WrightEagle** |
-| LR1B | ![China](flags/cn.png) LsuAmoyNQ | 0–1 | ![Germany](flags/de.png) **Brainstormers09** |
-| LR1B | ![Romania](flags/ro.png) **Oxsy** | 0–0 (3–0 tie-break) | OxBlue09 |
-| LPF | ![Germany](flags/de.png) Brainstormers09 | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
-| 7th Place | NemesisRC09 | 0–1 | **HelliBASH** |
-| 5th Place | ![China](flags/cn.png) **LsuAmoyNQ** | 3–1 | OxBlue09 |
-| WF | ![Japan](flags/jp.png) HELIOS2009 | 0–1 | ![China](flags/cn.png) **WrightEagle** |
-| LF | ![Japan](flags/jp.png) **HELIOS2009** | 2–0 | ![Romania](flags/ro.png) Oxsy |
-| Final | ![China](flags/cn.png) WrightEagle | 1–4 | ![Japan](flags/jp.png) **HELIOS2009** |
-| Final | ![Japan](flags/jp.png) HELIOS2009 | 1–2 | ![China](flags/cn.png) **WrightEagle** |
+| 4 July | Fifty-Storms09 | 0–0 | KickOffTUG |
+| 4 July | KickOffTUG | 0–1 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 4 July | ![Portugal](flags/pt.png) **FCPortugal** | 2–0 | DAInamite |
+| 4 July | **DAInamite** | 1–0 | Fifty-Storms09 |
+| 4 July | Fifty-Storms09 | 0–3 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 4 July | **KickOffTUG** | 2–0 | DAInamite |
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Relegation | 3 July | **HelliBASH** | 3–0 | Fifty-Storms09 |
+| Relegation | 3 July | **OxBlue09** | 3–0 | KickOffTUG |
+| Relegation | 3 July | ![China](flags/cn.png) **WrightEagle** | 5–0 | ![Portugal](flags/pt.png) FCPortugal |
+| Relegation | 3 July | DAInamite | 1–4 | **NemesisRC09** |
+| Relegation | 3 July | **NemesisRC09** | 9–0 | DAInamite |
+| DE-R0 | 3 July | ![Japan](flags/jp.png) **HELIOS2009** | 2–0 | OxBlue09 |
+| DE-R0 | 3 July | ![Romania](flags/ro.png) **Oxsy** | 9–0 | HelliBASH |
+| DE-R0 | 3 July | ![China](flags/cn.png) **LsuAmoyNQ** | 3–0 | NemesisRC09 |
+| DE-R0 | 3 July | ![Germany](flags/de.png) Brainstormers09 | 0–4 | ![China](flags/cn.png) **WrightEagle** |
+| LR1A | 4 July | **OxBlue09** | 2–0 | NemesisRC09 |
+| LR1A | 4 July | HelliBASH | 0–1 | ![Germany](flags/de.png) **Brainstormers09** |
+| WR1 | 4 July | ![Japan](flags/jp.png) **HELIOS2009** | 1–0 | ![China](flags/cn.png) LsuAmoyNQ |
+| WR1 | 4 July | ![Romania](flags/ro.png) Oxsy | 3–6 | ![China](flags/cn.png) **WrightEagle** |
+| LR1B | 4 July | ![China](flags/cn.png) LsuAmoyNQ | 0–1 | ![Germany](flags/de.png) **Brainstormers09** |
+| LR1B | 4 July | ![Romania](flags/ro.png) **Oxsy** | 0–0 (3–0 tie-break) | OxBlue09 |
+| LPF | 4 July | ![Germany](flags/de.png) Brainstormers09 | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
+| 7th Place | 4 July | NemesisRC09 | 0–1 | **HelliBASH** |
+| 5th Place | 4 July | ![China](flags/cn.png) **LsuAmoyNQ** | 3–1 | OxBlue09 |
+| WF | 5 July | ![Japan](flags/jp.png) HELIOS2009 | 0–1 | ![China](flags/cn.png) **WrightEagle** |
+| LF | 5 July | ![Japan](flags/jp.png) **HELIOS2009** | 2–0 | ![Romania](flags/ro.png) Oxsy |
+| Final | 5 July | ![China](flags/cn.png) WrightEagle | 1–4 | ![Japan](flags/jp.png) **HELIOS2009** |
+| Final | 5 July | ![Japan](flags/jp.png) HELIOS2009 | 1–2 | ![China](flags/cn.png) **WrightEagle** |
 
 ## Final standings
 

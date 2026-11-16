@@ -32,6 +32,19 @@ Results are read from the scores in the archived log file names. Some pairings h
 | 4 | ![Japan](flags/jp.png) NITStones | 4 | 1 | 0 | 3 | 3 | 76 | -73 | 3 |
 | 5 | DirtyDozen | 4 | 0 | 0 | 4 | 1 | 46 | -45 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 August | ![United Kingdom](flags/gb.png) **Essex_Wizards** | 15–0 | DirtyDozen |
+| 4 August | **UTUtd** | 23–0 | ![Japan](flags/jp.png) NITStones |
+| 4 August | ![Portugal](flags/pt.png) **FCPortugal2000** | 24–0 | DirtyDozen |
+| 4 August | UTUtd | 2–5 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
+| 4 August | ![Portugal](flags/pt.png) **FCPortugal2000** | 29–0 | ![Japan](flags/jp.png) NITStones |
+| 4 August | **UTUtd** | 4–0 | DirtyDozen |
+| 4 August | ![Portugal](flags/pt.png) **FCPortugal2000** | 12–0 | UTUtd |
+| 4 August | ![Japan](flags/jp.png) NITStones | 0–23 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
+| 4 August | ![United Kingdom](flags/gb.png) Essex_Wizards | 0–17 | ![Portugal](flags/pt.png) **FCPortugal2000** |
+| 4 August | ![Japan](flags/jp.png) **NITStones** | 3–1 | DirtyDozen |
+
 ### Group 2
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -45,6 +58,26 @@ Results are read from the scores in the archived log file names. Some pairings h
 
 Pairings with more than one archived game (all are counted above): Cyberoos2001 v Respina2001; Respina2001 v SimCanuck.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 August | GironaUIE | 0–21 | **YowAI2001** |
+| 4 August | SimCanuck | 0–19 | **Cyberoos2001** |
+| 4 August | **Respina2001** | 8–0 | LuckyLuebeck |
+| 4 August | SimCanuck | 0–21 | **YowAI2001** |
+| 4 August | LuckyLuebeck | 0–3 | **Cyberoos2001** |
+| 4 August | **Cyberoos2001** | 22–0 | GironaUIE |
+| 4 August | GironaUIE | 0–3 | **Respina2001** |
+| 4 August | Respina2001 | 0–3 | **YowAI2001** |
+| 4 August | **LuckyLuebeck** | 14–0 | SimCanuck |
+| 4 August | **YowAI2001** | 5–0 | LuckyLuebeck |
+| 4 August | Respina2001 | 0–7 | **Cyberoos2001** |
+| 4 August | Cyberoos2001 | 0–1 | **Respina2001** |
+| 4 August | **Respina2001** | 12–0 | SimCanuck |
+| 4 August | SimCanuck | 0–11 | **Respina2001** |
+| 4 August | **GironaUIE** | 1–0 | SimCanuck |
+| 4 August | **Cyberoos2001** | 2–1 | YowAI2001 |
+| 4 August | **LuckyLuebeck** | 14–0 | GironaUIE |
+
 ### Group 3
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -55,6 +88,19 @@ Pairings with more than one archived game (all are counted above): Cyberoos2001 
 | 4 | FuzzyFoo-2001 | 4 | 1 | 0 | 3 | 5 | 21 | -16 | 3 |
 | 5 | vW | 4 | 0 | 0 | 4 | 0 | 42 | -42 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 August | ATeam | 0–0 | Arvand |
+| 4 August | FuzzyFoo-2001 | 1–4 | ![Japan](flags/jp.png) **Gemini** |
+| 4 August | FuzzyFoo-2001 | 0–11 | **Arvand** |
+| 4 August | vW | 0–14 | ![Japan](flags/jp.png) **Gemini** |
+| 4 August | ![Japan](flags/jp.png) Gemini | 0–1 | **ATeam** |
+| 4 August | **FuzzyFoo-2001** | 4–0 | vW |
+| 4 August | **Arvand** | 16–0 | vW |
+| 4 August | FuzzyFoo-2001 | 0–6 | **ATeam** |
+| 4 August | **Arvand** | 2–0 | ![Japan](flags/jp.png) Gemini |
+| 4 August | vW | 0–8 | **ATeam** |
+
 ### Group 4
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -64,6 +110,19 @@ Pairings with more than one archived game (all are counted above): Cyberoos2001 
 | 3 | living_systems | 4 | 1 | 1 | 2 | 3 | 13 | -10 | 4 |
 | 4 | rUNSWift | 4 | 0 | 2 | 2 | 1 | 8 | -7 | 2 |
 | 5 | Harmony | 4 | 0 | 1 | 3 | 1 | 22 | -21 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 August | Harmony | 1–1 | rUNSWift |
+| 4 August | ![Netherlands](flags/nl.png) UvA_Trilearn | 0–7 | ![China](flags/cn.png) **Tsinghuaeolus** |
+| 4 August | rUNSWift | 0–0 | living_systems |
+| 4 August | Harmony | 0–15 | ![China](flags/cn.png) **Tsinghuaeolus** |
+| 4 August | living_systems | 0–6 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 4 August | ![China](flags/cn.png) **Tsinghuaeolus** | 5–0 | rUNSWift |
+| 4 August | living_systems | 0–7 | ![China](flags/cn.png) **Tsinghuaeolus** |
+| 4 August | Harmony | 0–3 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 4 August | Harmony | 0–3 | **living_systems** |
+| 4 August | rUNSWift | 0–2 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
 
 ### Group 7
 
@@ -78,6 +137,25 @@ Pairings with more than one archived game (all are counted above): Cyberoos2001 
 
 Pairings with more than one archived game (all are counted above): Brainstormers01 v SBCe.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 5 August | Oulu2001 | 0–12 | ![Germany](flags/de.png) **Brainstormers01** |
+| 5 August | **FCTripletta** | 9–0 | wwfc |
+| 5 August | Lazarus | 1–6 | **SBCe** |
+| 5 August | ![Germany](flags/de.png) **Brainstormers01** | 18–0 | wwfc |
+| 5 August | **FCTripletta** | 4–0 | SBCe |
+| 5 August | Oulu2001 | 0–3 | **Lazarus** |
+| 5 August | ![Germany](flags/de.png) **Brainstormers01** | 14–0 | Lazarus |
+| 5 August | **FCTripletta** | 1–0 | Oulu2001 |
+| 5 August | **SBCe** | 12–0 | wwfc |
+| 5 August | SBCe | 0–3 | ![Germany](flags/de.png) **Brainstormers01** |
+| 5 August | SBCe | 0–8 | ![Germany](flags/de.png) **Brainstormers01** |
+| 5 August | Lazarus | 0–5 | **FCTripletta** |
+| 5 August | wwfc | 0–5 | **Oulu2001** |
+| 5 August | FCTripletta | 2–2 | ![Germany](flags/de.png) Brainstormers01 |
+| 5 August | **Lazarus** | 6–0 | wwfc |
+| 5 August | **SBCe** | 5–2 | Oulu2001 |
+
 ### Group 8
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -89,6 +167,21 @@ Pairings with more than one archived game (all are counted above): Brainstormers
 | 5 | crocaroos | 4 | 0 | 0 | 4 | 0 | 90 | -90 | 0 |
 
 Pairings with more than one archived game (all are counted above): AT_Humboldt v saloo; ChaMeleons v saloo.
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 5 August | ![China](flags/cn.png) **WrightEagle2001** | 47–0 | crocaroos |
+| 5 August | ![Germany](flags/de.png) **AT_Humboldt** | 10–0 | saloo |
+| 5 August | ![Germany](flags/de.png) **AT_Humboldt** | 3–0 | saloo |
+| 5 August | crocaroos | 0–8 | **ChaMeleons** |
+| 5 August | ![China](flags/cn.png) **WrightEagle2001** | 4–0 | ![Germany](flags/de.png) AT_Humboldt |
+| 5 August | **ChaMeleons** | 1–0 | saloo |
+| 5 August | saloo | 0–0 | ChaMeleons |
+| 5 August | ![Germany](flags/de.png) **AT_Humboldt** | 18–0 | crocaroos |
+| 5 August | ![Germany](flags/de.png) **AT_Humboldt** | 3–0 | ChaMeleons |
+| 5 August | ChaMeleons | 0–19 | ![China](flags/cn.png) **WrightEagle2001** |
+| 5 August | ![China](flags/cn.png) **WrightEagle2001** | 27–0 | saloo |
+| 5 August | **saloo** | 17–0 | crocaroos |
 
 ### Group A
 
@@ -104,6 +197,26 @@ Pairings with more than one archived game (all are counted above): AT_Humboldt v
 
 Pairings with more than one archived game (all are counted above): ATeam v Cyberoos2001; ATeam v FCPortugal2000.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 August | TUT-groove | 0–5 | ![Portugal](flags/pt.png) **FCPortugal2000** |
+| 6 August | ![Germany](flags/de.png) MRB | 2–4 | **Cyberoos2001** |
+| 6 August | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 4–0 | ATeam |
+| 6 August | ![Germany](flags/de.png) MRB | 0–5 | ![Portugal](flags/pt.png) **FCPortugal2000** |
+| 6 August | ATeam | 0–5 | **Cyberoos2001** |
+| 6 August | Cyberoos2001 | 0–0 | ATeam |
+| 6 August | TUT-groove | 0–3 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 6 August | ![Portugal](flags/pt.png) FCPortugal2000 | 0–6 | ![Netherlands](flags/nl.png) **UvA_Trilearn** |
+| 6 August | **Cyberoos2001** | 3–0 | TUT-groove |
+| 6 August | ![Germany](flags/de.png) **MRB** | 1–0 | ATeam |
+| 6 August | ![Portugal](flags/pt.png) **FCPortugal2000** | 4–0 | ATeam |
+| 6 August | ATeam | 0–5 | ![Portugal](flags/pt.png) **FCPortugal2000** |
+| 6 August | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 8–0 | Cyberoos2001 |
+| 6 August | TUT-groove | 0–3 | ![Germany](flags/de.png) **MRB** |
+| 6 August | ![Portugal](flags/pt.png) **FCPortugal2000** | 14–0 | Cyberoos2001 |
+| 6 August | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 5–0 | ![Germany](flags/de.png) MRB |
+| 6 August | ATeam | 0–0 | TUT-goove |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -116,6 +229,28 @@ Pairings with more than one archived game (all are counted above): ATeam v Cyber
 | 6 | SBCe | 5 | 0 | 0 | 5 | 0 | 26 | -26 | 0 |
 
 Pairings with more than one archived game (all are counted above): Arvand v ChaMeleons; Arvand v SBCe; Arvand v Tsinghuaeolus; Arvand v YowAI2001; ChaMeleons v Tsinghuaeolus; Essex_Wizards v SBCe.
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 August | SBCe | 0–2 | **Arvand** |
+| 6 August | SBCe | 0–4 | **Arvand** |
+| 6 August | **Arvand** | 13–0 | SBCe |
+| 6 August | ChaMeleons | 0–3 | ![China](flags/cn.png) **Tsinghuaeolus** |
+| 6 August | ChaMeleons | 0–17 | ![China](flags/cn.png) **Tsinghuaeolus** |
+| 6 August | ![United Kingdom](flags/gb.png) Essex_Wizards | 0–2 | **YowAI2001** |
+| 6 August | **ChaMeleons** | 1–0 | Arvand |
+| 6 August | **Arvand** | 5–0 | ChaMeleons |
+| 6 August | ![China](flags/cn.png) **Tsinghuaeolus** | 3–0 | YowAI2001 |
+| 6 August | SBCe | 0–5 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
+| 6 August | ![United Kingdom](flags/gb.png) **Essex_Wizards** | 2–0 | SBCe |
+| 6 August | ![United Kingdom](flags/gb.png) Essex_Wizards | 2–4 | **Arvand** |
+| 6 August | ChaMeleons | 0–8 | **YowAI2001** |
+| 6 August | **YowAI2001** | 1–0 | Arvand |
+| 6 August | Arvand | 0–2 | **YowAI2001** |
+| 6 August | ![China](flags/cn.png) **Tsinghuaeolus** | 9–1 | ![United Kingdom](flags/gb.png) Essex_Wizards |
+| 6 August | Arvand | 0–7 | ![China](flags/cn.png) **Tsinghuaeolus** |
+| 6 August | ![China](flags/cn.png) **Tsinghuaeolus** | 10–0 | Arvand |
+| 6 August | ChaMeleons | 0–5 | ![United Kingdom](flags/gb.png) **Essex_Wizards** |
 
 ### Group C
 
@@ -130,6 +265,27 @@ Pairings with more than one archived game (all are counted above): Arvand v ChaM
 
 Pairings with more than one archived game (all are counted above): AT_Humboldt v FCTripletta; FCPortugal v Respina2001; FCPortugal v UTUtd.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 August | **FCTripletta** | 2–0 | ![Germany](flags/de.png) AT_Humboldt |
+| 6 August | ![Germany](flags/de.png) AT_Humboldt | 0–2 | **FCTripletta** |
+| 6 August | **ATTUnited01** | 2–0 | UTUtd |
+| 6 August | Respina2001 | 0–4 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 6 August | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | Respina2001 |
+| 6 August | ![Portugal](flags/pt.png) **FCPortugal** | 8–0 | UTUtd |
+| 6 August | UTUtd | 0–8 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 6 August | ![Germany](flags/de.png) AT_Humboldt | 0–3 | **ATTUnited01** |
+| 6 August | Respina2001 | 0–1 | **FCTripletta** |
+| 6 August | ![Portugal](flags/pt.png) **FCPortugal** | 4–0 | FCTripletta |
+| 6 August | ATTUnited01 | 0–0 | Respina2001 |
+| 6 August | ![Germany](flags/de.png) AT_Humboldt | 1–3 | **UTUtd** |
+| 6 August | ![Germany](flags/de.png) AT_Humboldt | 0–13 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 6 August | ATTUnited01 | 1–1 | FCTripletta |
+| 6 August | UTUtd | 0–4 | **Respina2001** |
+| 6 August | ATTUnited01 | 0–22 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 6 August | UTUtd | 0–3 | **FCTripletta** |
+| 6 August | Respina2001 | 0–0 | ![Germany](flags/de.png) AT_Humboldt |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -143,34 +299,82 @@ Pairings with more than one archived game (all are counted above): AT_Humboldt v
 
 Pairings with more than one archived game (all are counted above): WrightEagle2001 v living_systems.
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 August | living_systems | 0–0 | ![China](flags/cn.png) WrightEagle2001 |
+| 6 August | living_systems | 1–1 | ![China](flags/cn.png) WrightEagle2001 |
+| 6 August | ![Japan](flags/jp.png) Gemini | 0–12 | ![Germany](flags/de.png) **Brainstormers01** |
+| 6 August | RoboLog2k1 | 0–0 | Zeng01 |
+| 6 August | ![Japan](flags/jp.png) Gemini | 0–2 | ![China](flags/cn.png) **WrightEagle2001** |
+| 6 August | RoboLog2k1 | 0–1 | ![Germany](flags/de.png) **Brainstormers01** |
+| 6 August | **Zeng01** | 2–0 | living_systems |
+| 6 August | ![China](flags/cn.png) WrightEagle2001 | 0–0 | Zeng01 |
+| 6 August | living_systems | 1–2 | ![Germany](flags/de.png) **Brainstormers01** |
+| 6 August | ![Japan](flags/jp.png) Gemini | 0–4 | **RoboLog2k1** |
+| 6 August | ![China](flags/cn.png) **WrightEagle2001** | 6–0 | RoboLog2k1 |
+| 6 August | ![Germany](flags/de.png) **Brainstormers01** | 4–0 | Zeng01 |
+| 6 August | **living_systems** | 6–1 | ![Japan](flags/jp.png) Gemini |
+| 6 August | ![Germany](flags/de.png) **Brainstormers01** | 2–0 | ![China](flags/cn.png) WrightEagle2001 |
+| 6 August | ![Japan](flags/jp.png) Gemini | 0–4 | **Zeng01** |
+| 6 August | **living_systems** | 3–1 | RoboLog2k1 |
+
 ## Winner Round
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Winner Round | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 2–1 | ![China](flags/cn.png) WrightEagle2001 |
-| Winner Round | FCTripletta | 0–5 | ![China](flags/cn.png) **Tsinghuaeolus** |
-| Winner Round | YowAI2001 | 0–8 | ![Portugal](flags/pt.png) **FCPortugal2001** |
-| Winner Round | ![Portugal](flags/pt.png) FCPortugal2000 | 0–1 | ![Germany](flags/de.png) **Brainstormers01** |
-| Winner Round | ![Netherlands](flags/nl.png) UvA_Trilearn | 1–4 | ![Portugal](flags/pt.png) **FCPortugal2001** |
-| Winner Round | ![China](flags/cn.png) **Tsinghuaeolus** | 1–0 | ![Germany](flags/de.png) Brainstormers01 |
-| Winner Round | ![China](flags/cn.png) **Tsinghuaeolus** | 3–0 | ![Portugal](flags/pt.png) FCPortugal2001 |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Winner Round | 9 August | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 2–1 | ![China](flags/cn.png) WrightEagle2001 |
+| Winner Round | 9 August | FCTripletta | 0–5 | ![China](flags/cn.png) **Tsinghuaeolus** |
+| Winner Round | 9 August | YowAI2001 | 0–8 | ![Portugal](flags/pt.png) **FCPortugal2001** |
+| Winner Round | 9 August | ![Portugal](flags/pt.png) FCPortugal2000 | 0–1 | ![Germany](flags/de.png) **Brainstormers01** |
+| Winner Round | 9 August | ![Netherlands](flags/nl.png) UvA_Trilearn | 1–4 | ![Portugal](flags/pt.png) **FCPortugal2001** |
+| Winner Round | 9 August | ![China](flags/cn.png) **Tsinghuaeolus** | 1–0 | ![Germany](flags/de.png) Brainstormers01 |
+| Winner Round | 9 August | ![China](flags/cn.png) **Tsinghuaeolus** | 3–0 | ![Portugal](flags/pt.png) FCPortugal2001 |
 
 ## Loser Round
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Loser Round | YowAI2001 | 0–2 | ![China](flags/cn.png) **WrightEagle2001** |
-| Loser Round | FCTripletta | 0–4 | ![Portugal](flags/pt.png) **FCPortugal2000** |
-| Loser Round | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 6–1 | ![Portugal](flags/pt.png) FCPortugal2000 |
-| Loser Round | ![Germany](flags/de.png) **Brainstormers01** | 1–0 | ![China](flags/cn.png) WrightEagle2001 |
-| Loser Round | ![Netherlands](flags/nl.png) UvA_Trilearn | 0–1 | ![Germany](flags/de.png) **Brainstormers01** |
-| Loser Round | ![Portugal](flags/pt.png) FCPortugal2001 | 0–1 | ![Germany](flags/de.png) **Brainstormers01** |
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Loser Round | 9 August | YowAI2001 | 0–2 | ![China](flags/cn.png) **WrightEagle2001** |
+| Loser Round | 9 August | FCTripletta | 0–4 | ![Portugal](flags/pt.png) **FCPortugal2000** |
+| Loser Round | 9 August | ![Netherlands](flags/nl.png) **UvA_Trilearn** | 6–1 | ![Portugal](flags/pt.png) FCPortugal2000 |
+| Loser Round | 9 August | ![Germany](flags/de.png) **Brainstormers01** | 1–0 | ![China](flags/cn.png) WrightEagle2001 |
+| Loser Round | 9 August | ![Netherlands](flags/nl.png) UvA_Trilearn | 0–1 | ![Germany](flags/de.png) **Brainstormers01** |
+| Loser Round | 9 August | ![Portugal](flags/pt.png) FCPortugal2001 | 0–1 | ![Germany](flags/de.png) **Brainstormers01** |
 
 ## Final
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Final | ![China](flags/cn.png) **Tsinghuaeolus** | 1–0 | ![Germany](flags/de.png) Brainstormers01 |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| Winner Round / Loser Round |  | Winner Round / Loser Round |  | Winner Round / Loser Round |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| FCTripletta | 0 |  |  |  |  |  |  |
+| ![China](flags/cn.png) **Tsinghuaeolus** | 5 | ![China](flags/cn.png) **Tsinghuaeolus** | 1 |  |  |  |  |
+|  |  | ![Germany](flags/de.png) Brainstormers01 | 0 |  |  |  |  |
+| ![Portugal](flags/pt.png) FCPortugal2000 | 0 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers01** | 1 |  |  | ![China](flags/cn.png) **Tsinghuaeolus** | 3 |  |  |
+|  |  |  |  | ![Portugal](flags/pt.png) FCPortugal2001 | 0 |  |  |
+| ![Netherlands](flags/nl.png) **UvA_Trilearn** | 2 |  |  |  |  |  |  |
+| ![China](flags/cn.png) WrightEagle2001 | 1 | ![Netherlands](flags/nl.png) UvA_Trilearn | 1 |  |  |  |  |
+|  |  | ![Portugal](flags/pt.png) **FCPortugal2001** | 4 |  |  |  |  |
+| FCTripletta | 0 |  |  |  |  | ![China](flags/cn.png) **Tsinghuaeolus** | 1 |
+| ![Portugal](flags/pt.png) **FCPortugal2000** | 4 |  |  |  |  | ![Germany](flags/de.png) Brainstormers01 | 0 |
+|  |  |  |  |  |  |  |  |
+|  |  | YowAI2001 | 0 |  |  |  |  |
+|  |  | ![Portugal](flags/pt.png) **FCPortugal2001** | 8 |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| ![Netherlands](flags/nl.png) **UvA_Trilearn** | 6 |  |  | ![Portugal](flags/pt.png) FCPortugal2001 | 0 |  |  |
+| ![Portugal](flags/pt.png) FCPortugal2000 | 1 | ![Netherlands](flags/nl.png) UvA_Trilearn | 0 | ![Germany](flags/de.png) **Brainstormers01** | 1 |  |  |
+|  |  | ![Germany](flags/de.png) **Brainstormers01** | 1 |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers01** | 1 |  |  |  |  |  |  |
+| ![China](flags/cn.png) WrightEagle2001 | 0 |  |  |  |  |  |  |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Final | 10 August | ![China](flags/cn.png) **Tsinghuaeolus** | 1–0 | ![Germany](flags/de.png) Brainstormers01 |
 
 ## Final standings
 

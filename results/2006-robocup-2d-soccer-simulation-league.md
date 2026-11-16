@@ -33,6 +33,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | RoboSina | 3 | 1 | 0 | 2 | 3 | 2 | +1 | 3 |
 | 4 | YowAI2006 | 3 | 0 | 0 | 3 | 0 | 11 | -11 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 June | ![Germany](flags/de.png) Brainstormers06 | 0–1 | **DAINAMITE** |
+| 14 June | **DAINAMITE** | 3–0 | YowAI2006 |
+| 14 June | YowAI2006 | 0–3 | **RoboSina** |
+| 14 June | ![Germany](flags/de.png) **Brainstormers06** | 1–0 | RoboSina |
+| 14 June | ![Germany](flags/de.png) **Brainstormers06** | 5–0 | YowAI2006 |
+| 14 June | RoboSina | 0–1 | **DAINAMITE** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -41,6 +50,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | ![China](flags/cn.png) AmoiensisNQ | 3 | 2 | 1 | 0 | 5 | 1 | +4 | 7 |
 | 3 | Incredibles | 3 | 0 | 1 | 2 | 1 | 3 | -2 | 1 |
 | 4 | SEU-2D | 3 | 0 | 1 | 2 | 0 | 12 | -12 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 June | ![China](flags/cn.png) **AmoiensisNQ** | 2–1 | Incredibles |
+| 14 June | Incredibles | 0–1 | ![Japan](flags/jp.png) **Ri-one_2006** |
+| 14 June | SEU-2D | 0–9 | ![Japan](flags/jp.png) **Ri-one_2006** |
+| 14 June | ![China](flags/cn.png) **AmoiensisNQ** | 3–0 | SEU-2D |
+| 14 June | ![Japan](flags/jp.png) Ri-one_2006 | 0–0 | ![China](flags/cn.png) AmoiensisNQ |
+| 14 June | Incredibles | 0–0 | SEU-2D |
 
 ### Group C
 
@@ -51,6 +69,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![Iran](flags/ir.png) Mersad | 3 | 0 | 2 | 1 | 0 | 5 | -5 | 2 |
 | 4 | ![Germany](flags/de.png) AT-Humboldt | 3 | 0 | 1 | 2 | 0 | 4 | -4 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 June | ![Iran](flags/ir.png) Mersad | 0–5 | ![Japan](flags/jp.png) **TokyoTech2006** |
+| 14 June | ![Germany](flags/de.png) AT-Humboldt | 0–0 | ![Iran](flags/ir.png) Mersad |
+| 14 June | ![Germany](flags/de.png) AT-Humboldt | 0–1 | **CZU** |
+| 14 June | ![Japan](flags/jp.png) **TokyoTech2006** | 10–1 | CZU |
+| 14 June | ![Japan](flags/jp.png) **TokyoTech2006** | 3–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 14 June | ![Iran](flags/ir.png) Mersad | 0–0 | CZU |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -59,6 +86,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | ZJUBase | 3 | 1 | 1 | 1 | 2 | 4 | -2 | 4 |
 | 3 | ![Portugal](flags/pt.png) FCPortugal2006 | 3 | 1 | 0 | 2 | 1 | 3 | -2 | 3 |
 | 4 | ![Romania](flags/ro.png) Oxsy | 3 | 0 | 2 | 1 | 1 | 2 | -1 | 2 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 14 June | ![China](flags/cn.png) WE2006 | 1–1 | ![Romania](flags/ro.png) Oxsy |
+| 14 June | ![Romania](flags/ro.png) Oxsy | 0–0 | ZJUBase |
+| 14 June | **ZJUBase** | 2–0 | ![Portugal](flags/pt.png) FCPortugal2006 |
+| 14 June | ![Portugal](flags/pt.png) FCPortugal2006 | 0–1 | ![China](flags/cn.png) **WE2006** |
+| 14 June | ![China](flags/cn.png) **WE2006** | 4–0 | ZJUBase |
+| 14 June | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Portugal](flags/pt.png) **FCPortugal2006** |
 
 ## Main Round
 
@@ -75,6 +111,37 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 7 | RoboSina | 7 | 2 | 1 | 4 | 9 | 20 | -11 | 7 |
 | 8 | ![Germany](flags/de.png) AT-Humboldt | 7 | 0 | 1 | 6 | 0 | 10 | -10 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 15 June | DAINAMITE | 0–4 | ![Japan](flags/jp.png) **Ri-one_2006** |
+| 15 June | ![Japan](flags/jp.png) **Ri-one_2006** | 6–0 | CZU |
+| 15 June | CZU | 1–1 | ZJUBase |
+| 15 June | RoboSina | 1–2 | **ZJUBase** |
+| 15 June | Incredibles | 0–2 | **RoboSina** |
+| 15 June | **Incredibles** | 1–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 15 June | ![Romania](flags/ro.png) **Oxsy** | 3–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 15 June | ![Romania](flags/ro.png) **Oxsy** | 4–3 | DAINAMITE |
+| 15 June | DAINAMITE | 1–1 | CZU |
+| 15 June | ZJUBase | 0–3 | ![Japan](flags/jp.png) **Ri-one_2006** |
+| 15 June | RoboSina | 1–4 | **CZU** |
+| 15 June | Incredibles | 0–0 | ZJUBase |
+| 15 June | **RoboSina** | 3–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 15 June | Incredibles | 1–1 | ![Romania](flags/ro.png) Oxsy |
+| 15 June | **DAINAMITE** | 1–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 15 June | ![Romania](flags/ro.png) Oxsy | 0–2 | ![Japan](flags/jp.png) **Ri-one_2006** |
+| 15 June | ZJUBase | 0–1 | **DAINAMITE** |
+| 15 June | ![Japan](flags/jp.png) **Ri-one_2006** | 10–1 | RoboSina |
+| 15 June | CZU | 0–2 | **Incredibles** |
+| 15 June | **ZJUBase** | 1–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 15 June | ![Romania](flags/ro.png) **Oxsy** | 3–0 | RoboSina |
+| 15 June | **Incredibles** | 2–1 | DAINAMITE |
+| 15 June | ![Japan](flags/jp.png) Ri-one_2006 | 0–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 15 June | CZU | 2–3 | ![Romania](flags/ro.png) **Oxsy** |
+| 15 June | RoboSina | 1–1 | DAINAMITE |
+| 15 June | ![Japan](flags/jp.png) **Ri-one_2006** | 3–0 | Incredibles |
+| 15 June | **CZU** | 1–0 | ![Germany](flags/de.png) AT-Humboldt |
+| 15 June | ZJUBase | 2–2 | ![Romania](flags/ro.png) Oxsy |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -88,30 +155,87 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 7 | YowAI2006 | 7 | 1 | 0 | 6 | 2 | 24 | -22 | 3 |
 | 8 | ![Iran](flags/ir.png) Mersad | 7 | 0 | 2 | 5 | 0 | 16 | -16 | 2 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 16 June | ![Germany](flags/de.png) **Brainstormers06** | 2–0 | ![China](flags/cn.png) AmoiensisNQ |
+| 16 June | ![Japan](flags/jp.png) **TokyoTech2006** | 5–0 | ![China](flags/cn.png) AmoiensisNQ |
+| 16 June | ![China](flags/cn.png) WE2006 | 0–0 | ![Japan](flags/jp.png) TokyoTech2006 |
+| 16 June | ![China](flags/cn.png) **WE2006** | 10–0 | YowAI2006 |
+| 16 June | **SEU-2D** | 2–1 | YowAI2006 |
+| 16 June | SEU-2D | 0–0 | ![Iran](flags/ir.png) Mersad |
+| 16 June | ![Iran](flags/ir.png) Mersad | 0–1 | ![Portugal](flags/pt.png) **FCPortugal2006** |
+| 16 June | ![Germany](flags/de.png) **Brainstormers06** | 1–0 | ![Portugal](flags/pt.png) FCPortugal2006 |
+| 16 June | ![Japan](flags/jp.png) TokyoTech2006 | 0–0 | ![Germany](flags/de.png) Brainstormers06 |
+| 16 June | ![China](flags/cn.png) AmoiensisNQ | 2–4 | ![China](flags/cn.png) **WE2006** |
+| 16 June | ![Japan](flags/jp.png) **TokyoTech2006** | 7–0 | YowAI2006 |
+| 16 June | ![China](flags/cn.png) **WE2006** | 7–1 | SEU-2D |
+| 16 June | **YowAI2006** | 1–0 | ![Iran](flags/ir.png) Mersad |
+| 16 June | ![Portugal](flags/pt.png) FCPortugal2006 | 0–0 | SEU-2D |
+| 16 June | ![Germany](flags/de.png) Brainstormers06 | 0–0 | ![Iran](flags/ir.png) Mersad |
+| 16 June | ![China](flags/cn.png) AmoiensisNQ | 0–0 | ![Portugal](flags/pt.png) FCPortugal2006 |
+| 16 June | ![China](flags/cn.png) **WE2006** | 1–0 | ![Germany](flags/de.png) Brainstormers06 |
+| 16 June | YowAI2006 | 0–1 | ![China](flags/cn.png) **AmoiensisNQ** |
+| 16 June | SEU-2D | 0–2 | ![Japan](flags/jp.png) **TokyoTech2006** |
+| 16 June | ![Iran](flags/ir.png) Mersad | 0–7 | ![China](flags/cn.png) **WE2006** |
+| 16 June | ![Portugal](flags/pt.png) **FCPortugal2006** | 1–0 | YowAI2006 |
+| 16 June | ![Germany](flags/de.png) **Brainstormers06** | 3–0 | SEU-2D |
+| 16 June | ![China](flags/cn.png) **AmoiensisNQ** | 4–0 | ![Iran](flags/ir.png) Mersad |
+| 16 June | ![Japan](flags/jp.png) **TokyoTech2006** | 2–0 | ![Portugal](flags/pt.png) FCPortugal2006 |
+| 16 June | ![Germany](flags/de.png) **Brainstormers06** | 3–0 | YowAI2006 |
+| 16 June | ![China](flags/cn.png) AmoiensisNQ | 0–1 | **SEU-2D** |
+| 16 June | ![Japan](flags/jp.png) **TokyoTech2006** | 3–0 | ![Iran](flags/ir.png) Mersad |
+| 16 June | ![Portugal](flags/pt.png) FCPortugal2006 | 1–4 | ![China](flags/cn.png) **WE2006** |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| DE-R0 | ![Portugal](flags/pt.png) FCPortugal2006 | 0–0 (0–3 tie-break) | ![Japan](flags/jp.png) **Ri-one_2006** |
-| DE-R0 | Incredibles | 0–4 | ![Japan](flags/jp.png) **TokyoTech2006** |
-| DE-R0 | ![Germany](flags/de.png) **Brainstormers06** | 2–0 | ![Romania](flags/ro.png) Oxsy |
-| DE-R0 | ZJUBase | 0–5 | ![China](flags/cn.png) **WE2006** |
-| WR1 | ![Japan](flags/jp.png) TokyoTech2006 | 0–2 | ![Japan](flags/jp.png) **Ri-one_2006** |
-| WR1 | ![China](flags/cn.png) **WE2006** | 1–0 | ![Germany](flags/de.png) Brainstormers06 |
-| LR1A | ![Portugal](flags/pt.png) **FCPortugal2006** | 1–0 | Incredibles |
-| LR1A | **ZJUBase** | 1–0 | ![Romania](flags/ro.png) Oxsy |
-| LR1B | ![Portugal](flags/pt.png) FCPortugal2006 | 0–1 | ![Germany](flags/de.png) **Brainstormers06** |
-| LR1B | ZJUBase | 0–1 | ![Japan](flags/jp.png) **TokyoTech2006** |
-| LPF | ![Germany](flags/de.png) **Brainstormers06** | 1–0 | ![Japan](flags/jp.png) TokyoTech2006 |
-| WF | ![China](flags/cn.png) **WE2006** | 10–1 | ![Japan](flags/jp.png) Ri-one_2006 |
-| 7th Place | Incredibles | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
-| 5th Place | **ZJUBase** | 0–0 (3–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal2006 |
-| LF | ![Germany](flags/de.png) **Brainstormers06** | 1–0 | ![Japan](flags/jp.png) Ri-one_2006 |
-| 15th Place | ![Iran](flags/ir.png) Mersad | 0–1 | ![Germany](flags/de.png) **AT-Humboldt** |
-| 13th Place | **YowAI2006** | 2–1 | RoboSina |
-| 11th Place | ![China](flags/cn.png) AmoiensisNQ | 0–1 | **CZU** |
-| 9th Place | SEU-2D | 0–1 | **DAINAMITE** |
-| Final | ![Germany](flags/de.png) Brainstormers06 | 1–2 | ![China](flags/cn.png) **WE2006** |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| LR1B / DE-R0 |  | LPF / WR1 |  | LF / WF |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![Portugal](flags/pt.png) FCPortugal2006 | 0 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers06** | 1 | ![Germany](flags/de.png) **Brainstormers06** | 1 |  |  |  |  |
+|  |  | ![Japan](flags/jp.png) TokyoTech2006 | 0 |  |  |  |  |
+| ZJUBase | 0 |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) **TokyoTech2006** | 1 |  |  | ![Germany](flags/de.png) **Brainstormers06** | 1 |  |  |
+|  |  |  |  | ![Japan](flags/jp.png) Ri-one_2006 | 0 |  |  |
+| Incredibles | 0 |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) **TokyoTech2006** | 4 | ![Japan](flags/jp.png) TokyoTech2006 | 0 |  |  | ![Germany](flags/de.png) Brainstormers06 | 1 |
+|  |  | ![Japan](flags/jp.png) **Ri-one_2006** | 2 |  |  | ![China](flags/cn.png) **WE2006** | 2 |
+| ![Portugal](flags/pt.png) FCPortugal2006 | 0 (0) |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) **Ri-one_2006** | 0 (3) |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| ZJUBase | 0 |  |  |  |  |  |  |
+| ![China](flags/cn.png) **WE2006** | 5 | ![China](flags/cn.png) **WE2006** | 1 | ![China](flags/cn.png) **WE2006** | 10 |  |  |
+|  |  | ![Germany](flags/de.png) Brainstormers06 | 0 | ![Japan](flags/jp.png) Ri-one_2006 | 1 |  |  |
+| ![Germany](flags/de.png) **Brainstormers06** | 2 |  |  |  |  |  |  |
+| ![Romania](flags/ro.png) Oxsy | 0 |  |  |  |  |  |  |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| DE-R0 | 17 June | ![Portugal](flags/pt.png) FCPortugal2006 | 0–0 (0–3 tie-break) | ![Japan](flags/jp.png) **Ri-one_2006** |
+| DE-R0 | 17 June | Incredibles | 0–4 | ![Japan](flags/jp.png) **TokyoTech2006** |
+| DE-R0 | 17 June | ![Germany](flags/de.png) **Brainstormers06** | 2–0 | ![Romania](flags/ro.png) Oxsy |
+| DE-R0 | 17 June | ZJUBase | 0–5 | ![China](flags/cn.png) **WE2006** |
+| WR1 | 17 June | ![Japan](flags/jp.png) TokyoTech2006 | 0–2 | ![Japan](flags/jp.png) **Ri-one_2006** |
+| WR1 | 17 June | ![China](flags/cn.png) **WE2006** | 1–0 | ![Germany](flags/de.png) Brainstormers06 |
+| LR1A | 17 June | ![Portugal](flags/pt.png) **FCPortugal2006** | 1–0 | Incredibles |
+| LR1A | 17 June | **ZJUBase** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| LR1B | 17 June | ![Portugal](flags/pt.png) FCPortugal2006 | 0–1 | ![Germany](flags/de.png) **Brainstormers06** |
+| LR1B | 17 June | ZJUBase | 0–1 | ![Japan](flags/jp.png) **TokyoTech2006** |
+| LPF | 17 June | ![Germany](flags/de.png) **Brainstormers06** | 1–0 | ![Japan](flags/jp.png) TokyoTech2006 |
+| WF | 17 June | ![China](flags/cn.png) **WE2006** | 10–1 | ![Japan](flags/jp.png) Ri-one_2006 |
+| 7th Place | 17 June | Incredibles | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 5th Place | 17 June | **ZJUBase** | 0–0 (3–0 tie-break) | ![Portugal](flags/pt.png) FCPortugal2006 |
+| LF | 17 June | ![Germany](flags/de.png) **Brainstormers06** | 1–0 | ![Japan](flags/jp.png) Ri-one_2006 |
+| 15th Place | 18 June | ![Iran](flags/ir.png) Mersad | 0–1 | ![Germany](flags/de.png) **AT-Humboldt** |
+| 13th Place | 18 June | **YowAI2006** | 2–1 | RoboSina |
+| 11th Place | 18 June | ![China](flags/cn.png) AmoiensisNQ | 0–1 | **CZU** |
+| 9th Place | 18 June | SEU-2D | 0–1 | **DAINAMITE** |
+| Final | 18 June | ![Germany](flags/de.png) Brainstormers06 | 1–2 | ![China](flags/cn.png) **WE2006** |
 
 ## Final standings
 

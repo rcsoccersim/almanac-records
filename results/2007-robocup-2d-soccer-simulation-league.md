@@ -45,6 +45,162 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 17 | ![Brazil](flags/br.png) ITANDROIDS-2D | 17 | 1 | 0 | 16 | 6 | 230 | -224 | 3 |
 | 18 | KickOffTUG | 17 | 0 | 0 | 17 | 0 | 443 | -443 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 13 March | ![Japan](flags/jp.png) **HELIOS2007** | 18–0 | Hitro_Jet |
+| 13 March | Hitro_Jet | 0–3 | ![Portugal](flags/pt.png) **FCPortugal07** |
+| 13 March | ![Germany](flags/de.png) ATH | 0–0 | ![Portugal](flags/pt.png) FCPortugal07 |
+| 13 March | ![Germany](flags/de.png) **ATH** | 23–0 | KickOffTUG |
+| 13 March | **Bahia2D** | 22–0 | KickOffTUG |
+| 13 March | Bahia2D | 0–10 | **DAINAMITE** |
+| 13 March | FEI-Team | 0–15 | **DAINAMITE** |
+| 13 March | **Lingdong1214** | 19–0 | FEI-Team |
+| 13 March | ![Japan](flags/jp.png) OPU_hana_2D | 0–0 | Lingdong1214 |
+| 13 March | YowAI07 | 0–1 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 13 March | **YowAI07** | 10–0 | FURGBOL |
+| 13 March | FURGBOL | 0–7 | **Incredibles** |
+| 13 March | Incredibles | 1–2 | **Nemesis** |
+| 13 March | Nemesis | 0–2 | **CZU2007** |
+| 13 March | ![Romania](flags/ro.png) Oxsy | 1–3 | **CZU2007** |
+| 13 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–28 | ![Romania](flags/ro.png) **Oxsy** |
+| 13 March | **NCL07** | 16–0 | ![Brazil](flags/br.png) ITANDROIDS-2D |
+| 13 March | ![Japan](flags/jp.png) HELIOS2007 | 0–0 | NCL07 |
+| 13 March | ![Japan](flags/jp.png) **HELIOS2007** | 3–0 | ![Portugal](flags/pt.png) FCPortugal07 |
+| 13 March | ![Germany](flags/de.png) **ATH** | 1–0 | Hitro_Jet |
+| 13 March | ![Portugal](flags/pt.png) **FCPortugal07** | 34–0 | KickOffTUG |
+| 13 March | Bahia2D | 0–6 | ![Germany](flags/de.png) **ATH** |
+| 13 March | KickOffTUG | 0–31 | **DAINAMITE** |
+| 13 March | **Bahia2D** | 3–2 | FEI-Team |
+| 13 March | DAINAMITE | 0–0 | Lingdong1214 |
+| 13 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 7–0 | FEI-Team |
+| 13 March | **Lingdong1214** | 3–0 | YowAI07 |
+| 13 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 5–0 | FURGBOL |
+| 13 March | **Incredibles** | 1–0 | YowAI07 |
+| 13 March | **Nemesis** | 10–0 | FURGBOL |
+| 13 March | **CZU2007** | 4–0 | Incredibles |
+| 13 March | ![Romania](flags/ro.png) Oxsy | 0–2 | **Nemesis** |
+| 14 March | **CZU2007** | 20–0 | ![Brazil](flags/br.png) ITANDROIDS-2D |
+| 14 March | ![Romania](flags/ro.png) **Oxsy** | 2–1 | NCL07 |
+| 14 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–30 | ![Japan](flags/jp.png) **HELIOS2007** |
+| 14 March | **NCL07** | 4–0 | Hitro_Jet |
+| 14 March | ![Japan](flags/jp.png) **HELIOS2007** | 4–0 | ![Germany](flags/de.png) ATH |
+| 14 March | **Hitro_Jet** | 15–0 | KickOffTUG |
+| 14 March | ![Portugal](flags/pt.png) **FCPortugal07** | 8–0 | Bahia2D |
+| 14 March | DAINAMITE | 0–1 | ![Germany](flags/de.png) **ATH** |
+| 14 March | KickOffTUG | 0–27 | **FEI-Team** |
+| 14 March | **Lingdong1214** | 14–0 | Bahia2D |
+| 14 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 3–0 | DAINAMITE |
+| 14 March | **YowAI07** | 17–1 | FEI-Team |
+| 14 March | **Lingdong1214** | 4–0 | FURGBOL |
+| 14 March | ![Japan](flags/jp.png) OPU_hana_2D | 0–0 | Incredibles |
+| 14 March | YowAI07 | 0–1 | **Nemesis** |
+| 14 March | FURGBOL | 0–12 | **CZU2007** |
+| 14 March | **Incredibles** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| 14 March | **Nemesis** | 15–0 | ![Brazil](flags/br.png) ITANDROIDS-2D |
+| 14 March | **NCL07** | 1–0 | CZU2007 |
+| 14 March | ![Japan](flags/jp.png) **HELIOS2007** | 6–0 | ![Romania](flags/ro.png) Oxsy |
+| 14 March | **Hitro_Jet** | 11–0 | ![Brazil](flags/br.png) ITANDROIDS-2D |
+| 14 March | NCL07 | 0–0 | ![Portugal](flags/pt.png) FCPortugal07 |
+| 14 March | ![Japan](flags/jp.png) **HELIOS2007** | 40–0 | KickOffTUG |
+| 14 March | **Hitro_Jet** | 3–0 | Bahia2D |
+| 14 March | DAINAMITE | 0–1 | ![Portugal](flags/pt.png) **FCPortugal07** |
+| 14 March | ![Germany](flags/de.png) **ATH** | 12–0 | FEI-Team |
+| 14 March | KickOffTUG | 0–29 | **Lingdong1214** |
+| 14 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 7–0 | Bahia2D |
+| 14 March | **DAINAMITE** | 4–1 | YowAI07 |
+| 14 March | FURGBOL | 0–0 | FEI-Team |
+| 14 March | Incredibles | 0–2 | **Lingdong1214** |
+| 14 March | ![Japan](flags/jp.png) OPU_hana_2D | 0–0 | Nemesis |
+| 14 March | **CZU2007** | 4–0 | YowAI07 |
+| 14 March | ![Romania](flags/ro.png) **Oxsy** | 15–0 | FURGBOL |
+| 14 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–8 | **Incredibles** |
+| 14 March | NCL07 | 0–0 | Nemesis |
+| 14 March | CZU2007 | 0–7 | ![Japan](flags/jp.png) **HELIOS2007** |
+| 14 March | Hitro_Jet | 0–8 | ![Romania](flags/ro.png) **Oxsy** |
+| 14 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–19 | ![Portugal](flags/pt.png) **FCPortugal07** |
+| 14 March | ![Germany](flags/de.png) ATH | 0–0 | NCL07 |
+| 14 March | Bahia2D | 0–28 | ![Japan](flags/jp.png) **HELIOS2007** |
+| 14 March | **DAINAMITE** | 4–0 | Hitro_Jet |
+| 14 March | FEI-Team | 0–8 | ![Portugal](flags/pt.png) **FCPortugal07** |
+| 14 March | Lingdong1214 | 2–2 | ![Germany](flags/de.png) ATH |
+| 14 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 32–0 | KickOffTUG |
+| 14 March | **YowAI07** | 6–0 | Bahia2D |
+| 14 March | **DAINAMITE** | 15–0 | FURGBOL |
+| 14 March | **Incredibles** | 9–0 | FEI-Team |
+| 14 March | Nemesis | 0–0 | Lingdong1214 |
+| 14 March | **CZU2007** | 1–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 14 March | YowAI07 | 0–7 | ![Romania](flags/ro.png) **Oxsy** |
+| 14 March | **FURGBOL** | 4–0 | ![Brazil](flags/br.png) ITANDROIDS-2D |
+| 14 March | NCL07 | 0–0 | Incredibles |
+| 14 March | ![Japan](flags/jp.png) **HELIOS2007** | 2–0 | Nemesis |
+| 14 March | Hitro_Jet | 0–7 | **CZU2007** |
+| 14 March | ![Romania](flags/ro.png) Oxsy | 0–0 | ![Portugal](flags/pt.png) FCPortugal07 |
+| 14 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–7 | ![Germany](flags/de.png) **ATH** |
+| 14 March | **NCL07** | 17–0 | KickOffTUG |
+| 14 March | DAINAMITE | 0–2 | ![Japan](flags/jp.png) **HELIOS2007** |
+| 14 March | FEI-Team | 0–5 | **Hitro_Jet** |
+| 14 March | Lingdong1214 | 0–0 | ![Portugal](flags/pt.png) FCPortugal07 |
+| 14 March | ![Japan](flags/jp.png) OPU_hana_2D | 0–0 | ![Germany](flags/de.png) ATH |
+| 14 March | **YowAI07** | 29–0 | KickOffTUG |
+| 14 March | **Bahia2D** | 1–0 | FURGBOL |
+| 14 March | DAINAMITE | 1–1 | Incredibles |
+| 14 March | FEI-Team | 0–10 | **Nemesis** |
+| 14 March | CZU2007 | 0–5 | **Lingdong1214** |
+| 14 March | ![Romania](flags/ro.png) **Oxsy** | 1–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 14 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–15 | **YowAI07** |
+| 14 March | **NCL07** | 17–0 | FURGBOL |
+| 14 March | Incredibles | 0–4 | ![Japan](flags/jp.png) **HELIOS2007** |
+| 14 March | Hitro_Jet | 0–2 | **Nemesis** |
+| 14 March | **CZU2007** | 1–0 | ![Portugal](flags/pt.png) FCPortugal07 |
+| 14 March | ![Romania](flags/ro.png) **Oxsy** | 5–1 | ![Germany](flags/de.png) ATH |
+| 14 March | ![Brazil](flags/br.png) **ITANDROIDS-2D** | 6–0 | KickOffTUG |
+| 14 March | **NCL07** | 14–0 | Bahia2D |
+| 14 March | ![Japan](flags/jp.png) **HELIOS2007** | 49–0 | FEI-Team |
+| 14 March | Hitro_Jet | 0–4 | **Lingdong1214** |
+| 14 March | ![Portugal](flags/pt.png) FCPortugal07 | 0–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 14 March | YowAI07 | 1–1 | ![Germany](flags/de.png) ATH |
+| 14 March | **FURGBOL** | 17–0 | KickOffTUG |
+| 14 March | Bahia2D | 0–5 | **Incredibles** |
+| 14 March | **DAINAMITE** | 3–1 | Nemesis |
+| 14 March | FEI-Team | 0–11 | **CZU2007** |
+| 14 March | ![Romania](flags/ro.png) **Oxsy** | 7–6 | Lingdong1214 |
+| 14 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 8–0 | ![Brazil](flags/br.png) ITANDROIDS-2D |
+| 14 March | **NCL07** | 5–0 | YowAI07 |
+| 14 March | ![Japan](flags/jp.png) **HELIOS2007** | 19–0 | FURGBOL |
+| 14 March | Hitro_Jet | 0–5 | **Incredibles** |
+| 14 March | Nemesis | 0–0 | ![Portugal](flags/pt.png) FCPortugal07 |
+| 14 March | ![Germany](flags/de.png) ATH | 0–1 | **CZU2007** |
+| 14 March | ![Romania](flags/ro.png) **Oxsy** | 35–0 | KickOffTUG |
+| 14 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–2 | **Bahia2D** |
+| 14 March | NCL07 | 0–0 | DAINAMITE |
+| 14 March | Lingdong1214 | 0–3 | ![Japan](flags/jp.png) **HELIOS2007** |
+| 14 March | ![Japan](flags/jp.png) **OPU_hana_2D** | 6–0 | Hitro_Jet |
+| 14 March | YowAI07 | 0–2 | ![Portugal](flags/pt.png) **FCPortugal07** |
+| 14 March | FURGBOL | 0–3 | ![Germany](flags/de.png) **ATH** |
+| 14 March | **Incredibles** | 27–0 | KickOffTUG |
+| 14 March | **Nemesis** | 13–0 | Bahia2D |
+| 14 March | CZU2007 | 1–7 | **DAINAMITE** |
+| 14 March | FEI-Team | 0–12 | ![Romania](flags/ro.png) **Oxsy** |
+| 14 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–21 | **Lingdong1214** |
+| 14 March | **NCL07** | 1–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 14 March | ![Japan](flags/jp.png) **HELIOS2007** | 8–0 | YowAI07 |
+| 14 March | FURGBOL | 0–3 | **Hitro_Jet** |
+| 14 March | ![Portugal](flags/pt.png) FCPortugal07 | 0–0 | Incredibles |
+| 15 March | ![Germany](flags/de.png) ATH | 0–0 | Nemesis |
+| 15 March | **CZU2007** | 32–0 | KickOffTUG |
+| 15 March | ![Romania](flags/ro.png) **Oxsy** | 19–0 | Bahia2D |
+| 15 March | **DAINAMITE** | 22–0 | ![Brazil](flags/br.png) ITANDROIDS-2D |
+| 15 March | **NCL07** | 24–0 | FEI-Team |
+| 15 March | ![Japan](flags/jp.png) OPU_hana_2D | 0–1 | ![Japan](flags/jp.png) **HELIOS2007** |
+| 15 March | Hitro_Jet | 0–3 | **YowAI07** |
+| 15 March | FURGBOL | 0–9 | ![Portugal](flags/pt.png) **FCPortugal07** |
+| 15 March | Incredibles | 0–0 | ![Germany](flags/de.png) ATH |
+| 15 March | KickOffTUG | 0–27 | **Nemesis** |
+| 15 March | Bahia2D | 0–26 | **CZU2007** |
+| 15 March | DAINAMITE | 2–2 | ![Romania](flags/ro.png) Oxsy |
+| 15 March | ![Brazil](flags/br.png) ITANDROIDS-2D | 0–4 | **FEI-Team** |
+| 15 March | Lingdong1214 | 1–2 | **NCL07** |
+
 ## Seeding Round
 
 ### Group A
@@ -56,6 +212,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![Romania](flags/ro.png) Oxsy | 3 | 1 | 0 | 2 | 32 | 16 | +16 | 3 |
 | 4 | Brasil2D | 3 | 0 | 0 | 3 | 0 | 98 | -98 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 3 July | ![China](flags/cn.png) WE2007 | 0–0 | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier |
+| 3 July | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** | 10–1 | ![Romania](flags/ro.png) Oxsy |
+| 3 July | ![Romania](flags/ro.png) **Oxsy** | 31–0 | Brasil2D |
+| 3 July | Brasil2D | 0–49 | ![China](flags/cn.png) **WE2007** |
+| 3 July | ![Romania](flags/ro.png) Oxsy | 0–6 | ![China](flags/cn.png) **WE2007** |
+| 3 July | Brasil2D | 0–18 | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -64,6 +229,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 2 | ![Japan](flags/jp.png) OPU_hana_2D | 3 | 2 | 1 | 0 | 8 | 1 | +7 | 7 |
 | 3 | ![Portugal](flags/pt.png) FCPortugal2007 | 3 | 1 | 0 | 2 | 3 | 6 | -3 | 3 |
 | 4 | Nemesis | 3 | 0 | 0 | 3 | 3 | 19 | -16 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 3 July | ![Japan](flags/jp.png) HELIOS2007 | 0–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 3 July | ![Portugal](flags/pt.png) FCPortugal2007 | 0–2 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 3 July | ![Portugal](flags/pt.png) **FCPortugal2007** | 3–1 | Nemesis |
+| 3 July | ![Japan](flags/jp.png) **HELIOS2007** | 10–1 | Nemesis |
+| 3 July | ![Japan](flags/jp.png) **HELIOS2007** | 3–0 | ![Portugal](flags/pt.png) FCPortugal2007 |
+| 3 July | ![Japan](flags/jp.png) **OPU_hana_2D** | 6–1 | Nemesis |
 
 ### Group C
 
@@ -74,6 +248,15 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 3 | ![Japan](flags/jp.png) Ri-one2007 | 3 | 1 | 1 | 1 | 12 | 2 | +10 | 4 |
 | 4 | KickOffTUG | 3 | 0 | 0 | 3 | 0 | 51 | -51 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | KickOffTUG | 0–11 | ![Japan](flags/jp.png) **Ri-one2007** |
+| 4 July | KickOffTUG | 0–20 | **CZU** |
+| 4 July | CZU | 0–4 | **DAINAMITE** |
+| 4 July | **DAINAMITE** | 2–1 | ![Japan](flags/jp.png) Ri-one2007 |
+| 4 July | ![Japan](flags/jp.png) Ri-one2007 | 0–0 | CZU |
+| 4 July | KickOffTUG | 0–20 | **DAINAMITE** |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -81,6 +264,12 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 1 | ![Germany](flags/de.png) Brainstormers07 | 2 | 2 | 0 | 0 | 10 | 0 | +10 | 6 |
 | 2 | NCL07 | 2 | 1 | 0 | 1 | 7 | 3 | +4 | 3 |
 | 3 | YowAI | 2 | 0 | 0 | 2 | 0 | 14 | -14 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | NCL07 | 0–3 | ![Germany](flags/de.png) **Brainstormers07** |
+| 4 July | **NCL07** | 7–0 | YowAI |
+| 4 July | ![Germany](flags/de.png) **Brainstormers07** | 7–0 | YowAI |
 
 ## Main Round
 
@@ -96,6 +285,30 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 6 | ![Portugal](flags/pt.png) FCPortugal2007 | 6 | 2 | 0 | 4 | 26 | 14 | +12 | 6 |
 | 7 | KickOffTUG | 6 | 0 | 0 | 6 | 0 | 143 | -143 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 5 July | **CZU** | 19–0 | KickOffTUG |
+| 5 July | ![Japan](flags/jp.png) **HELIOS2007** | 4–0 | ![Portugal](flags/pt.png) FCPortugal2007 |
+| 5 July | ![China](flags/cn.png) **WE2007** | 5–1 | ![Romania](flags/ro.png) Oxsy |
+| 5 July | **NCL07** | 12–0 | KickOffTUG |
+| 5 July | **CZU** | 3–1 | ![Portugal](flags/pt.png) FCPortugal2007 |
+| 5 July | ![Japan](flags/jp.png) **HELIOS2007** | 5–0 | ![Romania](flags/ro.png) Oxsy |
+| 5 July | ![China](flags/cn.png) **WE2007** | 6–1 | NCL07 |
+| 5 July | ![Japan](flags/jp.png) **HELIOS2007** | 28–0 | KickOffTUG |
+| 5 July | ![China](flags/cn.png) **WE2007** | 2–0 | ![Portugal](flags/pt.png) FCPortugal2007 |
+| 5 July | ![Romania](flags/ro.png) **Oxsy** | 26–0 | KickOffTUG |
+| 5 July | ![Portugal](flags/pt.png) **FCPortugal2007** | 1–0 | NCL07 |
+| 5 July | ![Romania](flags/ro.png) **Oxsy** | 5–0 | CZU |
+| 5 July | ![Japan](flags/jp.png) HELIOS2007 | 0–0 | NCL07 |
+| 5 July | ![China](flags/cn.png) **WE2007** | 6–0 | CZU |
+| 5 July | ![China](flags/cn.png) **WE2007** | 34–0 | KickOffTUG |
+| 5 July | KickOffTUG | 0–24 | ![Portugal](flags/pt.png) **FCPortugal2007** |
+| 5 July | ![Romania](flags/ro.png) **Oxsy** | 5–0 | ![Portugal](flags/pt.png) FCPortugal2007 |
+| 5 July | NCL07 | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 5 July | CZU | 0–2 | **NCL07** |
+| 5 July | ![Japan](flags/jp.png) HELIOS2007 | 0–0 | CZU |
+| 5 July | ![China](flags/cn.png) **WE2007** | 8–1 | ![Japan](flags/jp.png) HELIOS2007 |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -109,29 +322,86 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | 7 | YowAI | 7 | 1 | 0 | 6 | 1 | 35 | -34 | 3 |
 | 8 | Brasil2D | 7 | 0 | 0 | 7 | 0 | 74 | -74 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | ![Japan](flags/jp.png) **OPU_hana_2D** | 2–0 | Nemesis |
+| 6 July | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** | 7–0 | Brasil2D |
+| 6 July | ![Germany](flags/de.png) **Brainstormers07** | 12–0 | YowAI |
+| 6 July | ![Japan](flags/jp.png) Ri-one2007 | 1–6 | **DAINAMITE** |
+| 6 July | Nemesis | 1–3 | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** |
+| 6 July | ![Germany](flags/de.png) **Brainstormers07** | 20–0 | Brasil2D |
+| 6 July | **DAINAMITE** | 5–0 | YowAI |
+| 6 July | ![Japan](flags/jp.png) Ri-one2007 | 1–6 | **Nemesis** |
+| 6 July | ![Japan](flags/jp.png) **OPU_hana_2D** | 9–0 | Brasil2D |
+| 6 July | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** | 2–0 | YowAI |
+| 6 July | ![Japan](flags/jp.png) Ri-one2007 | 0–5 | ![Germany](flags/de.png) **Brainstormers07** |
+| 6 July | DAINAMITE | 0–3 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 6 July | ![Germany](flags/de.png) **Brainstormers07** | 2–0 | Nemesis |
+| 6 July | **DAINAMITE** | 21–0 | Brasil2D |
+| 6 July | YowAI | 0–9 | **Nemesis** |
+| 6 July | ![Japan](flags/jp.png) **Ri-one2007** | 1–0 | Brasil2D |
+| 6 July | ![Japan](flags/jp.png) **OPU_hana_2D** | 6–0 | YowAI |
+| 6 July | ![Japan](flags/jp.png) Ri-one2007 | 0–0 | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier |
+| 6 July | ![Japan](flags/jp.png) OPU_hana_2D | 0–1 | ![Germany](flags/de.png) **Brainstormers07** |
+| 6 July | DAINAMITE | 0–2 | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** |
+| 6 July | DAINAMITE | 0–1 | **Nemesis** |
+| 6 July | **Nemesis** | 15–0 | Brasil2D |
+| 6 July | **YowAI** | 1–0 | Brasil2D |
+| 6 July | ![Japan](flags/jp.png) **Ri-one2007** | 1–0 | YowAI |
+| 6 July | ![Japan](flags/jp.png) Ri-one2007 | 0–4 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| 6 July | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier | 0–0 | ![Japan](flags/jp.png) OPU_hana_2D |
+| 6 July | ![Germany](flags/de.png) Brainstormers07 | 0–0 | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier |
+| 6 July | DAINAMITE | 0–8 | ![Germany](flags/de.png) **Brainstormers07** |
+
 ## Elimination
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| DE-R0 | ![China](flags/cn.png) **WE2007** | 1–0 | Nemesis |
-| DE-R0 | ![Japan](flags/jp.png) HELIOS2007 | 0–1 | ![Japan](flags/jp.png) **OPU_hana_2D** |
-| DE-R0 | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier |
-| DE-R0 | NCL07 | 0–2 | ![Germany](flags/de.png) **Brainstormers07** |
-| WR1 | ![China](flags/cn.png) **WE2007** | 5–1 | ![Japan](flags/jp.png) OPU_hana_2D |
-| WR1 | ![Romania](flags/ro.png) Oxsy | 1–6 | ![Germany](flags/de.png) **Brainstormers07** |
-| WF | ![China](flags/cn.png) WE2007 | 0–2 | ![Germany](flags/de.png) **Brainstormers07** |
-| LR1A | Nemesis | 2–3 | ![Japan](flags/jp.png) **HELIOS2007** |
-| LR1A | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** | 1–0 | NCL07 |
-| LR1B | ![Japan](flags/jp.png) **HELIOS2007** | 5–1 | ![Romania](flags/ro.png) Oxsy |
-| LR1B | ![Japan](flags/jp.png) **OPU_hana_2D** | 3–0 | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier |
-| LPF | ![Japan](flags/jp.png) **HELIOS2007** | 2–1 | ![Japan](flags/jp.png) OPU_hana_2D |
-| LF | ![Japan](flags/jp.png) HELIOS2007 | 0–3 | ![China](flags/cn.png) **WE2007** |
-| 13th Place | KickOffTUG | 0–10 | **YowAI** |
-| 11th Place | ![Portugal](flags/pt.png) **FCPortugal2007** | 1–0 | ![Japan](flags/jp.png) Ri-one2007 |
-| 9th Place | CZU | 0–1 | **DAINAMITE** |
-| 7th Place | Nemesis | 0–0 (0–3 tie-break) | **NCL07** |
-| 5th Place | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
-| Final | ![Germany](flags/de.png) **Brainstormers07** | 3–0 | ![China](flags/cn.png) WE2007 |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| DE-R0 / LR1B |  | WR1 / LPF |  | WF / LF |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![China](flags/cn.png) **WE2007** | 1 |  |  |  |  |  |  |
+| Nemesis | 0 | ![China](flags/cn.png) **WE2007** | 5 |  |  |  |  |
+|  |  | ![Japan](flags/jp.png) OPU_hana_2D | 1 |  |  |  |  |
+| ![Japan](flags/jp.png) HELIOS2007 | 0 |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) **OPU_hana_2D** | 1 |  |  | ![China](flags/cn.png) WE2007 | 0 |  |  |
+|  |  |  |  | ![Germany](flags/de.png) **Brainstormers07** | 2 |  |  |
+| ![Romania](flags/ro.png) **Oxsy** | 2 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) AT-Humboldt_Hans_Meier | 1 | ![Romania](flags/ro.png) Oxsy | 1 |  |  | ![Germany](flags/de.png) **Brainstormers07** | 3 |
+|  |  | ![Germany](flags/de.png) **Brainstormers07** | 6 |  |  | ![China](flags/cn.png) WE2007 | 0 |
+| NCL07 | 0 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **Brainstormers07** | 2 |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) **HELIOS2007** | 5 |  |  |  |  |  |  |
+| ![Romania](flags/ro.png) Oxsy | 1 | ![Japan](flags/jp.png) **HELIOS2007** | 2 | ![Japan](flags/jp.png) HELIOS2007 | 0 |  |  |
+|  |  | ![Japan](flags/jp.png) OPU_hana_2D | 1 | ![China](flags/cn.png) **WE2007** | 3 |  |  |
+| ![Japan](flags/jp.png) **OPU_hana_2D** | 3 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) AT-Humboldt_Hans_Meier | 0 |  |  |  |  |  |  |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| DE-R0 | 7 July | ![China](flags/cn.png) **WE2007** | 1–0 | Nemesis |
+| DE-R0 | 7 July | ![Japan](flags/jp.png) HELIOS2007 | 0–1 | ![Japan](flags/jp.png) **OPU_hana_2D** |
+| DE-R0 | 7 July | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier |
+| DE-R0 | 7 July | NCL07 | 0–2 | ![Germany](flags/de.png) **Brainstormers07** |
+| WR1 | 7 July | ![China](flags/cn.png) **WE2007** | 5–1 | ![Japan](flags/jp.png) OPU_hana_2D |
+| WR1 | 7 July | ![Romania](flags/ro.png) Oxsy | 1–6 | ![Germany](flags/de.png) **Brainstormers07** |
+| WF | 7 July | ![China](flags/cn.png) WE2007 | 0–2 | ![Germany](flags/de.png) **Brainstormers07** |
+| LR1A | 7 July | Nemesis | 2–3 | ![Japan](flags/jp.png) **HELIOS2007** |
+| LR1A | 7 July | ![Germany](flags/de.png) **AT-Humboldt_Hans_Meier** | 1–0 | NCL07 |
+| LR1B | 7 July | ![Japan](flags/jp.png) **HELIOS2007** | 5–1 | ![Romania](flags/ro.png) Oxsy |
+| LR1B | 7 July | ![Japan](flags/jp.png) **OPU_hana_2D** | 3–0 | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier |
+| LPF | 7 July | ![Japan](flags/jp.png) **HELIOS2007** | 2–1 | ![Japan](flags/jp.png) OPU_hana_2D |
+| LF | 7 July | ![Japan](flags/jp.png) HELIOS2007 | 0–3 | ![China](flags/cn.png) **WE2007** |
+| 13th Place | 8 July | KickOffTUG | 0–10 | **YowAI** |
+| 11th Place | 8 July | ![Portugal](flags/pt.png) **FCPortugal2007** | 1–0 | ![Japan](flags/jp.png) Ri-one2007 |
+| 9th Place | 8 July | CZU | 0–1 | **DAINAMITE** |
+| 7th Place | 8 July | Nemesis | 0–0 (0–3 tie-break) | **NCL07** |
+| 5th Place | 8 July | ![Germany](flags/de.png) AT-Humboldt_Hans_Meier | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| Final | 8 July | ![Germany](flags/de.png) **Brainstormers07** | 3–0 | ![China](flags/cn.png) WE2007 |
 
 ## Final standings
 

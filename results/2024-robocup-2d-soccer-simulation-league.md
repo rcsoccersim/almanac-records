@@ -32,6 +32,19 @@ Results are transcribed from the league's information board.
 | 4 | ![Iran](flags/ir.png) AETeam | 4 | 1 | 1 | 2 | 6 | 9 | -3 | 4 |
 | 5 | ![Brazil](flags/br.png) ITAndroids | 4 | 0 | 1 | 3 | 3 | 8 | -5 | 1 |
 
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![Japan](flags/jp.png) **HELIOS** | 4–0 | ![Iran](flags/ir.png) AETeam |
+| ![Japan](flags/jp.png) **HELIOS** | 4–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![Japan](flags/jp.png) **HELIOS** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Japan](flags/jp.png) **HELIOS** | 2–1 | ![Brazil](flags/br.png) ITAndroids |
+| ![Iran](flags/ir.png) AETeam | 0–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![Iran](flags/ir.png) AETeam | 1–3 | ![Germany](flags/de.png) **FRA-UNIted** |
+| ![Iran](flags/ir.png) **AETeam** | 5–2 | ![Brazil](flags/br.png) ITAndroids |
+| ![Brazil](flags/br.png) RoboCIn | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Brazil](flags/br.png) **RoboCIn** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![Brazil](flags/br.png) ITAndroids |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -41,6 +54,19 @@ Results are transcribed from the league's information board.
 | 3 | ![Romania](flags/ro.png) Oxsy | 4 | 1 | 1 | 2 | 6 | 6 | 0 | 4 |
 | 4 | ![Iran](flags/ir.png) R2D2 | 4 | 1 | 1 | 2 | 3 | 6 | -3 | 4 |
 | 5 | ![Iran](flags/ir.png) Mars | 4 | 0 | 0 | 4 | 0 | 17 | -17 | 0 |
+
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![Canada](flags/ca.png) **CYRUS** | 5–0 | ![Iran](flags/ir.png) Mars |
+| ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Canada](flags/ca.png) CYRUS | 0–2 | ![China](flags/cn.png) **YuShan2024** |
+| ![Canada](flags/ca.png) **CYRUS** | 2–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Iran](flags/ir.png) Mars | 0–4 | ![Romania](flags/ro.png) **Oxsy** |
+| ![Iran](flags/ir.png) Mars | 0–6 | ![China](flags/cn.png) **YuShan2024** |
+| ![Iran](flags/ir.png) Mars | 0–2 | ![Iran](flags/ir.png) **R2D2** |
+| ![Romania](flags/ro.png) Oxsy | 1–2 | ![China](flags/cn.png) **YuShan2024** |
+| ![Romania](flags/ro.png) Oxsy | 1–1 | ![Iran](flags/ir.png) R2D2 |
+| ![China](flags/cn.png) **YuShan2024** | 3–0 | ![Iran](flags/ir.png) R2D2 |
 
 ## First round
 
@@ -54,6 +80,19 @@ Results are transcribed from the league's information board.
 | 4 | ![Iran](flags/ir.png) R2D2 | 4 | 0 | 2 | 2 | 0 | 7 | -7 | 2 |
 | 5 | ![Brazil](flags/br.png) ITAndroids | 4 | 0 | 1 | 3 | 0 | 8 | -8 | 1 |
 
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![Japan](flags/jp.png) HELIOS | 0–0 | ![Canada](flags/ca.png) CYRUS |
+| ![Japan](flags/jp.png) **HELIOS** | 1–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![Japan](flags/jp.png) **HELIOS** | 3–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Japan](flags/jp.png) **HELIOS** | 4–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Canada](flags/ca.png) **CYRUS** | 4–2 | ![Brazil](flags/br.png) RoboCIn |
+| ![Canada](flags/ca.png) CYRUS | 0–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Brazil](flags/br.png) **RoboCIn** | 4–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Brazil](flags/br.png) **RoboCIn** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Iran](flags/ir.png) R2D2 | 0–0 | ![Brazil](flags/br.png) ITAndroids |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -63,6 +102,19 @@ Results are transcribed from the league's information board.
 | 3 | ![Germany](flags/de.png) FRA-UNIted | 4 | 2 | 0 | 2 | 4 | 5 | -1 | 6 |
 | 4 | ![Iran](flags/ir.png) AETeam | 4 | 1 | 0 | 3 | 5 | 9 | -4 | 3 |
 | 5 | ![Iran](flags/ir.png) Mars | 4 | 0 | 0 | 4 | 1 | 22 | -21 | 0 |
+
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![China](flags/cn.png) **YuShan2024** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![China](flags/cn.png) **YuShan2024** | 3–2 | ![Romania](flags/ro.png) Oxsy |
+| ![China](flags/cn.png) **YuShan2024** | 5–0 | ![Iran](flags/ir.png) AETeam |
+| ![China](flags/cn.png) **YuShan2024** | 8–0 | ![Iran](flags/ir.png) Mars |
+| ![Germany](flags/de.png) FRA-UNIted | 0–4 | ![Romania](flags/ro.png) **Oxsy** |
+| ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![Iran](flags/ir.png) AETeam |
+| ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![Iran](flags/ir.png) Mars |
+| ![Romania](flags/ro.png) **Oxsy** | 2–0 | ![Iran](flags/ir.png) AETeam |
+| ![Romania](flags/ro.png) **Oxsy** | 7–1 | ![Iran](flags/ir.png) Mars |
+| ![Iran](flags/ir.png) **AETeam** | 5–0 | ![Iran](flags/ir.png) Mars |
 
 ## Second round
 
@@ -76,6 +128,19 @@ Results are transcribed from the league's information board.
 | 4 | ![Romania](flags/ro.png) Oxsy | 4 | 1 | 1 | 2 | 7 | 13 | -6 | 4 |
 | 5 | ![Iran](flags/ir.png) AETeam | 4 | 0 | 0 | 4 | 4 | 12 | -8 | 0 |
 
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![Japan](flags/jp.png) **HELIOS** | 6–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Japan](flags/jp.png) HELIOS | 0–1 | ![Brazil](flags/br.png) **RoboCIn** |
+| ![Japan](flags/jp.png) **HELIOS** | 1–0 | ![Iran](flags/ir.png) AETeam |
+| ![Japan](flags/jp.png) **HELIOS** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Romania](flags/ro.png) Oxsy | 1–3 | ![Brazil](flags/br.png) **RoboCIn** |
+| ![Romania](flags/ro.png) **Oxsy** | 5–3 | ![Iran](flags/ir.png) AETeam |
+| ![Romania](flags/ro.png) Oxsy | 1–1 | ![Brazil](flags/br.png) ITAndroids |
+| ![Brazil](flags/br.png) **RoboCIn** | 3–0 | ![Iran](flags/ir.png) AETeam |
+| ![Brazil](flags/br.png) **RoboCIn** | 3–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Iran](flags/ir.png) AETeam | 1–3 | ![Brazil](flags/br.png) **ITAndroids** |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -85,6 +150,19 @@ Results are transcribed from the league's information board.
 | 3 | ![Germany](flags/de.png) FRA-UNIted | 4 | 2 | 0 | 2 | 7 | 5 | +2 | 6 |
 | 4 | ![Iran](flags/ir.png) R2D2 | 4 | 1 | 0 | 3 | 1 | 6 | -5 | 3 |
 | 5 | ![Iran](flags/ir.png) Mars | 4 | 0 | 0 | 4 | 0 | 22 | -22 | 0 |
+
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![China](flags/cn.png) YuShan2024 | 1–1 | ![Canada](flags/ca.png) CYRUS |
+| ![China](flags/cn.png) **YuShan2024** | 3–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![China](flags/cn.png) **YuShan2024** | 4–0 | ![Iran](flags/ir.png) R2D2 |
+| ![China](flags/cn.png) **YuShan2024** | 9–0 | ![Iran](flags/ir.png) Mars |
+| ![Canada](flags/ca.png) **CYRUS** | 2–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Canada](flags/ca.png) **CYRUS** | 6–0 | ![Iran](flags/ir.png) Mars |
+| ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Germany](flags/de.png) **FRA-UNIted** | 6–0 | ![Iran](flags/ir.png) Mars |
+| ![Iran](flags/ir.png) **R2D2** | 1–0 | ![Iran](flags/ir.png) Mars |
 
 ## Third round
 
@@ -98,6 +176,19 @@ Results are transcribed from the league's information board.
 | 4 | ![Iran](flags/ir.png) AETeam | 4 | 1 | 1 | 2 | 1 | 2 | -1 | 4 |
 | 5 | ![Brazil](flags/br.png) ITAndroids | 4 | 0 | 0 | 4 | 0 | 7 | -7 | 0 |
 
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![Brazil](flags/br.png) RoboCIn | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
+| ![Brazil](flags/br.png) **RoboCIn** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Brazil](flags/br.png) RoboCIn | 0–1 | ![Iran](flags/ir.png) **R2D2** |
+| ![Brazil](flags/br.png) RoboCIn | 0–0 | ![Iran](flags/ir.png) AETeam |
+| ![Canada](flags/ca.png) **CYRUS** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| ![Canada](flags/ca.png) **CYRUS** | 5–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![Iran](flags/ir.png) AETeam |
+| ![Brazil](flags/br.png) ITAndroids | 0–2 | ![Iran](flags/ir.png) **R2D2** |
+| ![Brazil](flags/br.png) ITAndroids | 0–1 | ![Iran](flags/ir.png) **AETeam** |
+| ![Iran](flags/ir.png) **R2D2** | 1–0 | ![Iran](flags/ir.png) AETeam |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -107,6 +198,19 @@ Results are transcribed from the league's information board.
 | 3 | ![Germany](flags/de.png) FRA-UNIted | 4 | 2 | 1 | 1 | 7 | 5 | +2 | 7 |
 | 4 | ![Romania](flags/ro.png) Oxsy | 4 | 2 | 0 | 2 | 7 | 13 | -6 | 6 |
 | 5 | ![Iran](flags/ir.png) Mars | 4 | 0 | 0 | 4 | 1 | 25 | -24 | 0 |
+
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![China](flags/cn.png) YuShan2024 | 0–0 | ![Japan](flags/jp.png) HELIOS |
+| ![China](flags/cn.png) YuShan2024 | 1–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| ![China](flags/cn.png) **YuShan2024** | 4–0 | ![Romania](flags/ro.png) Oxsy |
+| ![China](flags/cn.png) **YuShan2024** | 7–1 | ![Iran](flags/ir.png) Mars |
+| ![Japan](flags/jp.png) HELIOS | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Japan](flags/jp.png) **HELIOS** | 9–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Japan](flags/jp.png) **HELIOS** | 10–0 | ![Iran](flags/ir.png) Mars |
+| ![Germany](flags/de.png) FRA-UNIted | 0–3 | ![Romania](flags/ro.png) **Oxsy** |
+| ![Germany](flags/de.png) **FRA-UNIted** | 4–0 | ![Iran](flags/ir.png) Mars |
+| ![Romania](flags/ro.png) **Oxsy** | 4–0 | ![Iran](flags/ir.png) Mars |
 
 ## Main round (first leg)
 
@@ -122,6 +226,37 @@ Results are transcribed from the league's information board.
 | 6 | ![Iran](flags/ir.png) R2D2 | 7 | 3 | 0 | 4 | 7 | 16 | -9 | 9 |
 | 7 | ![Romania](flags/ro.png) Oxsy | 7 | 3 | 0 | 4 | 8 | 18 | -10 | 9 |
 | 8 | ![Iran](flags/ir.png) AETeam | 7 | 0 | 0 | 7 | 3 | 22 | -19 | 0 |
+
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![China](flags/cn.png) YuShan2024 |
+| ![Canada](flags/ca.png) CYRUS | 0–0 | ![Japan](flags/jp.png) HELIOS |
+| ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![Canada](flags/ca.png) **CYRUS** | 2–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Canada](flags/ca.png) **CYRUS** | 2–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![Iran](flags/ir.png) AETeam |
+| ![China](flags/cn.png) YuShan2024 | 1–3 | ![Japan](flags/jp.png) **HELIOS** |
+| ![China](flags/cn.png) **YuShan2024** | 2–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![China](flags/cn.png) YuShan2024 | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
+| ![China](flags/cn.png) YuShan2024 | 0–3 | ![Germany](flags/de.png) **FRA-UNIted** |
+| ![China](flags/cn.png) **YuShan2024** | 2–0 | ![Iran](flags/ir.png) R2D2 |
+| ![China](flags/cn.png) **YuShan2024** | 5–1 | ![Iran](flags/ir.png) AETeam |
+| ![Japan](flags/jp.png) **HELIOS** | 5–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![Japan](flags/jp.png) **HELIOS** | 8–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Japan](flags/jp.png) **HELIOS** | 3–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Japan](flags/jp.png) **HELIOS** | 8–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Japan](flags/jp.png) **HELIOS** | 4–0 | ![Iran](flags/ir.png) AETeam |
+| ![Brazil](flags/br.png) **RoboCIn** | 3–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Brazil](flags/br.png) **RoboCIn** | 2–1 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Brazil](flags/br.png) RoboCIn | 2–3 | ![Iran](flags/ir.png) **R2D2** |
+| ![Brazil](flags/br.png) **RoboCIn** | 2–1 | ![Iran](flags/ir.png) AETeam |
+| ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Romania](flags/ro.png) Oxsy | 0–3 | ![Iran](flags/ir.png) **R2D2** |
+| ![Romania](flags/ro.png) **Oxsy** | 5–1 | ![Iran](flags/ir.png) AETeam |
+| ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![Iran](flags/ir.png) AETeam |
+| ![Iran](flags/ir.png) **R2D2** | 1–0 | ![Iran](flags/ir.png) AETeam |
 
 | Round | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
@@ -142,11 +277,53 @@ Results are transcribed from the league's information board.
 | 7 | ![Romania](flags/ro.png) Oxsy | 7 | 1 | 0 | 6 | 10 | 20 | -10 | 3 |
 | 8 | ![Iran](flags/ir.png) AETeam | 7 | 0 | 2 | 5 | 3 | 17 | -14 | 2 |
 
+| Team 1 | Score | Team 2 |
+|---:|:---:|---|
+| ![Canada](flags/ca.png) CYRUS | 1–1 | ![China](flags/cn.png) YuShan2024 |
+| ![Canada](flags/ca.png) CYRUS | 0–1 | ![Japan](flags/jp.png) **HELIOS** |
+| ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Canada](flags/ca.png) CYRUS | 0–0 | ![Iran](flags/ir.png) R2D2 |
+| ![Canada](flags/ca.png) CYRUS | 0–0 | ![Iran](flags/ir.png) AETeam |
+| ![China](flags/cn.png) YuShan2024 | 0–1 | ![Japan](flags/jp.png) **HELIOS** |
+| ![China](flags/cn.png) YuShan2024 | 0–2 | ![Brazil](flags/br.png) **RoboCIn** |
+| ![China](flags/cn.png) **YuShan2024** | 4–3 | ![Romania](flags/ro.png) Oxsy |
+| ![China](flags/cn.png) **YuShan2024** | 2–1 | ![Germany](flags/de.png) FRA-UNIted |
+| ![China](flags/cn.png) **YuShan2024** | 6–0 | ![Iran](flags/ir.png) R2D2 |
+| ![China](flags/cn.png) **YuShan2024** | 3–0 | ![Iran](flags/ir.png) AETeam |
+| ![Japan](flags/jp.png) **HELIOS** | 1–0 | ![Brazil](flags/br.png) RoboCIn |
+| ![Japan](flags/jp.png) **HELIOS** | 4–0 | ![Romania](flags/ro.png) Oxsy |
+| ![Japan](flags/jp.png) **HELIOS** | 3–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Japan](flags/jp.png) **HELIOS** | 5–1 | ![Iran](flags/ir.png) R2D2 |
+| ![Japan](flags/jp.png) **HELIOS** | 5–0 | ![Iran](flags/ir.png) AETeam |
+| ![Brazil](flags/br.png) **RoboCIn** | 3–1 | ![Romania](flags/ro.png) Oxsy |
+| ![Brazil](flags/br.png) **RoboCIn** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| ![Brazil](flags/br.png) RoboCIn | 2–2 | ![Iran](flags/ir.png) R2D2 |
+| ![Brazil](flags/br.png) RoboCIn | 3–3 | ![Iran](flags/ir.png) AETeam |
+| ![Romania](flags/ro.png) Oxsy | 2–4 | ![Germany](flags/de.png) **FRA-UNIted** |
+| ![Romania](flags/ro.png) Oxsy | 1–4 | ![Iran](flags/ir.png) **R2D2** |
+| ![Romania](flags/ro.png) **Oxsy** | 3–0 | ![Iran](flags/ir.png) AETeam |
+| ![Germany](flags/de.png) FRA-UNIted | 0–1 | ![Iran](flags/ir.png) **R2D2** |
+| ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![Iran](flags/ir.png) AETeam |
+| ![Iran](flags/ir.png) **R2D2** | 1–0 | ![Iran](flags/ir.png) AETeam |
+
 | Round | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | Group L | ![Brazil](flags/br.png) **ITAndroids** | 3–0 | ![Iran](flags/ir.png) Mars |
 
 ## Final round (step ladder)
+
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| Semi Final |  | Final |  |
+|---|---:|---|---:|
+| ![Canada](flags/ca.png) **CYRUS** | 0 (4) | ![Japan](flags/jp.png) **HELIOS** | 2 (4) |
+| ![China](flags/cn.png) YuShan2024 | 0 (3) | ![Canada](flags/ca.png) CYRUS | 2 (3) |
+
+### Matches
 
 | Round | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|

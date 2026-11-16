@@ -30,6 +30,12 @@ Results are read from the scores in the archived log file names.
 | 2 | Razi2018 | 2 | 1 | 1 | 0 | 1 | 0 | +1 | 4 |
 | 3 | FCP_GPR_2018 | 2 | 0 | 0 | 2 | 0 | 2 | -2 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | ![Germany](flags/de.png) FRA-UNIted | 0–0 | Razi2018 |
+| 18 June | **Razi2018** | 1–0 | FCP_GPR_2018 |
+| 18 June | FCP_GPR_2018 | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -39,6 +45,15 @@ Results are read from the scores in the archived log file names.
 | 3 | ![China](flags/cn.png) Alice | 3 | 1 | 0 | 2 | 1 | 4 | -3 | 3 |
 | 4 | ![Brazil](flags/br.png) ITAndroids | 3 | 0 | 0 | 3 | 0 | 20 | -20 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | ![Japan](flags/jp.png) **HELIOS2018** | 11–0 | ![Brazil](flags/br.png) ITAndroids |
+| 18 June | ![Brazil](flags/br.png) ITAndroids | 0–1 | ![China](flags/cn.png) **Alice** |
+| 18 June | ![China](flags/cn.png) Alice | 0–2 | ![Japan](flags/jp.png) **Ri-one** |
+| 18 June | ![Japan](flags/jp.png) Ri-one | 0–2 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 18 June | ![Japan](flags/jp.png) **HELIOS2018** | 2–0 | ![China](flags/cn.png) Alice |
+| 18 June | ![Brazil](flags/br.png) ITAndroids | 0–8 | ![Japan](flags/jp.png) **Ri-one** |
+
 ### Group C
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -46,6 +61,12 @@ Results are read from the scores in the archived log file names.
 | 1 | ![China](flags/cn.png) MT2018 | 2 | 2 | 0 | 0 | 7 | 1 | +6 | 6 |
 | 2 | ![Iran](flags/ir.png) CYRUS2018 | 2 | 1 | 0 | 1 | 6 | 4 | +2 | 3 |
 | 3 | Namira | 2 | 0 | 0 | 2 | 2 | 10 | -8 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | ![Iran](flags/ir.png) CYRUS2018 | 0–3 | ![China](flags/cn.png) **MT2018** |
+| 18 June | ![China](flags/cn.png) **MT2018** | 4–1 | Namira |
+| 18 June | Namira | 1–6 | ![Iran](flags/ir.png) **CYRUS2018** |
 
 ### Group D
 
@@ -56,6 +77,13 @@ Results are read from the scores in the archived log file names.
 | 3 | HillStone2018 | 2 | 1 | 0 | 1 | 6 | 10 | -4 | 3 |
 | 4 | Razi2018 | 1 | 0 | 0 | 1 | 0 | 1 | -1 | 0 |
 | 5 | ![China](flags/cn.png) YuShan | 2 | 0 | 0 | 2 | 3 | 6 | -3 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | ![Romania](flags/ro.png) **Oxsy** | 1–0 | ![China](flags/cn.png) YuShan |
+| 18 June | ![China](flags/cn.png) YuShan | 3–5 | **HillStone2018** |
+| 18 June | HillStone2018 | 1–7 | ![Romania](flags/ro.png) **Oxsy** |
+| 18 June | Razi2018 | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
 
 ## Preliminary Round
 
@@ -68,6 +96,15 @@ Results are read from the scores in the archived log file names.
 | 3 | ![Brazil](flags/br.png) ITAndroids | 3 | 1 | 0 | 2 | 8 | 7 | +1 | 3 |
 | 4 | HillStone2018 | 3 | 1 | 0 | 2 | 5 | 12 | -7 | 3 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| 18 June | ![Brazil](flags/br.png) ITAndroids | 1–4 | **Namira** |
+| 18 June | **Namira** | 4–1 | HillStone2018 |
+| 18 June | **HillStone2018** | 2–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 18 June | ![Germany](flags/de.png) **FRA-UNIted** | 7–0 | Namira |
+| 18 June | ![Brazil](flags/br.png) **ITAndroids** | 7–2 | HillStone2018 |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -75,6 +112,12 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Japan](flags/jp.png) HELIOS2018 | 2 | 2 | 0 | 0 | 8 | 1 | +7 | 6 |
 | 2 | ![China](flags/cn.png) YuShan | 2 | 1 | 0 | 1 | 3 | 7 | -4 | 3 |
 | 3 | Razi2018 | 2 | 0 | 0 | 2 | 0 | 3 | -3 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | Razi2018 | 0–1 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 18 June | ![Japan](flags/jp.png) **HELIOS2018** | 7–1 | ![China](flags/cn.png) YuShan |
+| 18 June | ![China](flags/cn.png) **YuShan** | 2–0 | Razi2018 |
 
 ### Group G
 
@@ -84,6 +127,12 @@ Results are read from the scores in the archived log file names.
 | 2 | ![Japan](flags/jp.png) Ri-one | 2 | 1 | 0 | 1 | 3 | 4 | -1 | 3 |
 | 3 | FCP_GPR_2018 | 2 | 0 | 0 | 2 | 1 | 3 | -2 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | FCP_GPR_2018 | 1–2 | ![Japan](flags/jp.png) **Ri-one** |
+| 18 June | ![Japan](flags/jp.png) Ri-one | 1–3 | ![China](flags/cn.png) **MT2018** |
+| 18 June | ![China](flags/cn.png) **MT2018** | 1–0 | FCP_GPR_2018 |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -91,6 +140,12 @@ Results are read from the scores in the archived log file names.
 | 1 | ![China](flags/cn.png) Alice | 2 | 1 | 1 | 0 | 6 | 4 | +2 | 4 |
 | 2 | ![Iran](flags/ir.png) CYRUS2018 | 2 | 1 | 0 | 1 | 7 | 4 | +3 | 3 |
 | 3 | ![Romania](flags/ro.png) Oxsy | 2 | 0 | 1 | 1 | 2 | 7 | -5 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 18 June | ![China](flags/cn.png) **Alice** | 4–2 | ![Iran](flags/ir.png) CYRUS2018 |
+| 18 June | ![Iran](flags/ir.png) **CYRUS2018** | 5–0 | ![Romania](flags/ro.png) Oxsy |
+| 18 June | ![Romania](flags/ro.png) Oxsy | 2–2 | ![China](flags/cn.png) Alice |
 
 ## Qualifying Round
 
@@ -105,6 +160,24 @@ Results are read from the scores in the archived log file names.
 | 5 | ![Brazil](flags/br.png) ITAndroids | 5 | 1 | 0 | 4 | 3 | 16 | -13 | 3 |
 | 6 | FCP_GPR_2018 | 5 | 0 | 0 | 5 | 0 | 17 | -17 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 19 June | FCP_GPR_2018 | 0–2 | ![Brazil](flags/br.png) **ITAndroids** |
+| 19 June | ![Brazil](flags/br.png) ITAndroids | 0–6 | ![Iran](flags/ir.png) **CYRUS2018** |
+| 19 June | ![Iran](flags/ir.png) **CYRUS2018** | 6–0 | ![China](flags/cn.png) YuShan |
+| 19 June | ![China](flags/cn.png) YuShan | 2–2 | ![China](flags/cn.png) MT2018 |
+| 19 June | ![China](flags/cn.png) **MT2018** | 3–2 | ![Germany](flags/de.png) FRA-UNIted |
+| 19 June | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | FCP_GPR_2018 |
+| 19 June | FCP_GPR_2018 | 0–3 | ![Iran](flags/ir.png) **CYRUS2018** |
+| 19 June | ![Brazil](flags/br.png) ITAndroids | 0–2 | ![China](flags/cn.png) **YuShan** |
+| 19 June | ![Iran](flags/ir.png) **CYRUS2018** | 4–0 | ![China](flags/cn.png) MT2018 |
+| 19 June | ![China](flags/cn.png) YuShan | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 19 June | ![China](flags/cn.png) **MT2018** | 5–0 | FCP_GPR_2018 |
+| 19 June | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| 19 June | FCP_GPR_2018 | 0–5 | ![China](flags/cn.png) **YuShan** |
+| 19 June | ![Brazil](flags/br.png) ITAndroids | 1–7 | ![China](flags/cn.png) **MT2018** |
+| 19 June | ![Iran](flags/ir.png) CYRUS2018 | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+
 ### Group J
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -116,6 +189,30 @@ Results are read from the scores in the archived log file names.
 | 5 | HillStone2018 | 6 | 2 | 0 | 4 | 11 | 17 | -6 | 6 |
 | 6 | ![Japan](flags/jp.png) Ri-one | 6 | 2 | 0 | 4 | 10 | 18 | -8 | 6 |
 | 7 | Razi2018 | 6 | 1 | 0 | 5 | 8 | 17 | -9 | 3 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 19 June | HillStone2018 | 2–3 | ![Romania](flags/ro.png) **Oxsy** |
+| 19 June | ![Romania](flags/ro.png) **Oxsy** | 4–2 | Razi2018 |
+| 19 June | Razi2018 | 3–4 | ![Japan](flags/jp.png) **Ri-one** |
+| 19 June | ![Japan](flags/jp.png) Ri-one | 2–3 | **Namira** |
+| 19 June | Namira | 2–3 | ![China](flags/cn.png) **Alice** |
+| 19 June | ![China](flags/cn.png) Alice | 0–10 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 19 June | ![Japan](flags/jp.png) **HELIOS2018** | 4–0 | HillStone2018 |
+| 19 June | **HillStone2018** | 2–0 | Razi2018 |
+| 19 June | ![Romania](flags/ro.png) **Oxsy** | 6–0 | ![Japan](flags/jp.png) Ri-one |
+| 19 June | **Razi2018** | 3–2 | Namira |
+| 19 June | ![Japan](flags/jp.png) **Ri-one** | 3–2 | ![China](flags/cn.png) Alice |
+| 19 June | Namira | 0–0 | ![Japan](flags/jp.png) HELIOS2018 |
+| 19 June | ![China](flags/cn.png) **Alice** | 5–1 | HillStone2018 |
+| 19 June | ![Japan](flags/jp.png) **HELIOS2018** | 5–2 | ![Romania](flags/ro.png) Oxsy |
+| 19 June | **HillStone2018** | 3–1 | ![Japan](flags/jp.png) Ri-one |
+| 19 June | ![Romania](flags/ro.png) Oxsy | 1–1 | Namira |
+| 19 June | Razi2018 | 0–2 | ![China](flags/cn.png) **Alice** |
+| 19 June | ![Japan](flags/jp.png) Ri-one | 0–1 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 19 June | **Namira** | 4–3 | HillStone2018 |
+| 19 June | ![China](flags/cn.png) Alice | 1–7 | ![Romania](flags/ro.png) **Oxsy** |
+| 19 June | ![Japan](flags/jp.png) **HELIOS2018** | 3–0 | Razi2018 |
 
 ## Main Round
 
@@ -132,6 +229,37 @@ Results are read from the scores in the archived log file names.
 | 7 | ![China](flags/cn.png) YuShan | 7 | 1 | 0 | 6 | 5 | 10 | -5 | 3 |
 | 8 | Namira | 7 | 0 | 1 | 6 | 1 | 18 | -17 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 20 June | ![Iran](flags/ir.png) **CYRUS2018** | 3–2 | ![China](flags/cn.png) MT2018 |
+| 20 June | ![China](flags/cn.png) MT2018 | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 20 June | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | ![China](flags/cn.png) YuShan |
+| 20 June | ![China](flags/cn.png) YuShan | 0–1 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 20 June | ![Japan](flags/jp.png) **HELIOS2018** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| 20 June | ![Romania](flags/ro.png) **Oxsy** | 2–0 | ![China](flags/cn.png) Alice |
+| 20 June | ![China](flags/cn.png) Alice | 0–0 | Namira |
+| 20 June | Namira | 0–3 | ![Iran](flags/ir.png) **CYRUS2018** |
+| 20 June | ![Iran](flags/ir.png) **CYRUS2018** | 5–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 20 June | ![China](flags/cn.png) **MT2018** | 2–0 | ![China](flags/cn.png) YuShan |
+| 20 June | ![Germany](flags/de.png) FRA-UNIted | 0–4 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 20 June | ![China](flags/cn.png) YuShan | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 20 June | ![Japan](flags/jp.png) **HELIOS2018** | 3–0 | ![China](flags/cn.png) Alice |
+| 20 June | ![Romania](flags/ro.png) **Oxsy** | 3–0 | Namira |
+| 20 June | ![China](flags/cn.png) Alice | 2–6 | ![Iran](flags/ir.png) **CYRUS2018** |
+| 20 June | Namira | 0–3 | ![China](flags/cn.png) **MT2018** |
+| 20 June | ![Iran](flags/ir.png) **CYRUS2018** | 2–0 | ![China](flags/cn.png) YuShan |
+| 20 June | ![China](flags/cn.png) MT2018 | 0–9 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 20 June | ![Germany](flags/de.png) FRA-UNIted | 0–4 | ![Romania](flags/ro.png) **Oxsy** |
+| 20 June | ![China](flags/cn.png) YuShan | 0–1 | ![China](flags/cn.png) **Alice** |
+| 20 June | ![Japan](flags/jp.png) **HELIOS2018** | 3–0 | Namira |
+| 20 June | ![Romania](flags/ro.png) Oxsy | 2–2 | ![Iran](flags/ir.png) CYRUS2018 |
+| 20 June | ![China](flags/cn.png) Alice | 1–1 | ![China](flags/cn.png) MT2018 |
+| 20 June | Namira | 1–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 20 June | ![Iran](flags/ir.png) **CYRUS2018** | 1–0 | ![Japan](flags/jp.png) HELIOS2018 |
+| 20 June | ![China](flags/cn.png) MT2018 | 0–0 | ![Romania](flags/ro.png) Oxsy |
+| 20 June | ![Germany](flags/de.png) FRA-UNIted | 2–2 | ![China](flags/cn.png) Alice |
+| 20 June | ![China](flags/cn.png) **YuShan** | 4–0 | Namira |
+
 ### Group L
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -142,7 +270,31 @@ Results are read from the scores in the archived log file names.
 | 4 | HillStone2018 | 4 | 1 | 2 | 1 | 6 | 6 | 0 | 5 |
 | 5 | FCP_GPR_2018 | 4 | 0 | 1 | 3 | 2 | 8 | -6 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 20 June | ![Brazil](flags/br.png) **ITAndroids** | 3–1 | FCP_GPR_2018 |
+| 20 June | FCP_GPR_2018 | 0–0 | HillStone2018 |
+| 20 June | HillStone2018 | 3–4 | ![Japan](flags/jp.png) **Ri-one** |
+| 20 June | ![Japan](flags/jp.png) Ri-one | 1–2 | **Razi2018** |
+| 20 June | Razi2018 | 0–2 | ![Brazil](flags/br.png) **ITAndroids** |
+| 20 June | ![Brazil](flags/br.png) ITAndroids | 2–2 | HillStone2018 |
+| 20 June | FCP_GPR_2018 | 1–4 | ![Japan](flags/jp.png) **Ri-one** |
+| 20 June | **HillStone2018** | 1–0 | Razi2018 |
+| 20 June | ![Japan](flags/jp.png) **Ri-one** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| 20 June | **Razi2018** | 1–0 | FCP_GPR_2018 |
+
 ## Elimination
+
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| 5th Place |  | 4th Place |  | 3rd Place |  | Final |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![China](flags/cn.png) **MT2018** | 2 | ![Romania](flags/ro.png) Oxsy | 0 | ![Japan](flags/jp.png) **HELIOS2018** | 7 | ![Iran](flags/ir.png) CYRUS2018 | 0 |
+| ![Germany](flags/de.png) FRA-UNIted | 1 | ![China](flags/cn.png) **MT2018** | 2 | ![China](flags/cn.png) MT2018 | 5 | ![Japan](flags/jp.png) **HELIOS2018** | 1 |
+
+### Matches
 
 ### Places 11 to 13
 
@@ -152,16 +304,22 @@ Results are read from the scores in the archived log file names.
 | 2 | Razi2018 | 2 | 1 | 1 | 0 | 4 | 3 | +1 | 4 |
 | 3 | FCP_GPR_2018 | 2 | 0 | 0 | 2 | 1 | 3 | -2 | 0 |
 
-| Round | Team 1 | Score | Team 2 |
+| Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 8th Place | ![China](flags/cn.png) **YuShan** | 6–2 | Namira |
-| 7th Place | ![China](flags/cn.png) Alice | 1–2 | ![China](flags/cn.png) **YuShan** |
-| 6th Place | ![Germany](flags/de.png) **FRA-UNIted** | 3–0 | ![China](flags/cn.png) YuShan |
-| 5th Place | ![China](flags/cn.png) **MT2018** | 2–1 | ![Germany](flags/de.png) FRA-UNIted |
-| 4th Place | ![Romania](flags/ro.png) Oxsy | 0–2 | ![China](flags/cn.png) **MT2018** |
-| 3rd Place | ![Japan](flags/jp.png) **HELIOS2018** | 7–5 | ![China](flags/cn.png) MT2018 |
-| Final | ![Iran](flags/ir.png) CYRUS2018 | 0–1 | ![Japan](flags/jp.png) **HELIOS2018** |
-| 9th Place | ![Japan](flags/jp.png) Ri-one | 1–1 (4–5 tie-break) | ![Brazil](flags/br.png) **ITAndroids** |
+| 21 June | Razi2018 | 3–3 | HillStone2018 |
+| 21 June | **HillStone2018** | 2–1 | FCP_GPR_2018 |
+| 21 June | FCP_GPR_2018 | 0–1 | **Razi2018** |
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| 8th Place | 21 June | ![China](flags/cn.png) **YuShan** | 6–2 | Namira |
+| 7th Place | 21 June | ![China](flags/cn.png) Alice | 1–2 | ![China](flags/cn.png) **YuShan** |
+| 6th Place | 21 June | ![Germany](flags/de.png) **FRA-UNIted** | 3–0 | ![China](flags/cn.png) YuShan |
+| 5th Place | 21 June | ![China](flags/cn.png) **MT2018** | 2–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 4th Place | 21 June | ![Romania](flags/ro.png) Oxsy | 0–2 | ![China](flags/cn.png) **MT2018** |
+| 3rd Place | 21 June | ![Japan](flags/jp.png) **HELIOS2018** | 7–5 | ![China](flags/cn.png) MT2018 |
+| Final | 21 June | ![Iran](flags/ir.png) CYRUS2018 | 0–1 | ![Japan](flags/jp.png) **HELIOS2018** |
+| 9th Place | 21 June | ![Japan](flags/jp.png) Ri-one | 1–1 (4–5 tie-break) | ![Brazil](flags/br.png) **ITAndroids** |
 
 ## Final standings
 

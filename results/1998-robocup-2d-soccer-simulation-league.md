@@ -32,6 +32,16 @@ Matches were played as two separately logged halves; each score below is the sum
 | 4 | UBU | 3 | 1 | 0 | 2 | 1 | 21 | -20 | 3 |
 | 5 | ![Brazil](flags/br.png) UFSC_Team | 2 | 0 | 0 | 2 | 0 | 8 | -8 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | ![Netherlands](flags/nl.png) **WindmillWanderer** | 9–0 | ![Germany](flags/de.png) delphine |
+| 4 July | UBU | 0–16 | ![Netherlands](flags/nl.png) **WindmillWanderer** |
+| 4 July | ![Brazil](flags/br.png) UFSC_Team | 0–7 | ![Germany](flags/de.png) **delphine** |
+| 5 July | ![Japan](flags/jp.png) Andhill98 | 0–1 | ![Netherlands](flags/nl.png) **WindmillWanderer** |
+| 5 July | UBU | 0–5 | ![Germany](flags/de.png) **delphine** |
+| 5 July | ![Germany](flags/de.png) delphine | 0–21 | ![Japan](flags/jp.png) **Andhill98** |
+| 5 July | ![Brazil](flags/br.png) UFSC_Team | 0–1 | **UBU** |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -40,6 +50,15 @@ Matches were played as two separately logged halves; each score below is the sum
 | 2 | ![France](flags/fr.png) MICROB2 | 3 | 2 | 0 | 1 | 4 | 8 | -4 | 6 |
 | 3 | KulRoT | 3 | 1 | 0 | 2 | 1 | 8 | -7 | 3 |
 | 4 | pippo | 3 | 0 | 0 | 3 | 0 | 7 | -7 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | KulRoT | 0–5 | ![Germany](flags/de.png) **AT_Humboldt97** |
+| 4 July | ![France](flags/fr.png) **MICROB2** | 1–0 | pippo |
+| 4 July | pippo | 0–1 | **KulRoT** |
+| 5 July | ![Germany](flags/de.png) **AT_Humboldt97** | 5–0 | pippo |
+| 5 July | ![France](flags/fr.png) **MICROB2** | 3–0 | KulRoT |
+| 5 July | ![France](flags/fr.png) MICROB2 | 0–8 | ![Germany](flags/de.png) **AT_Humboldt97** |
 
 ### Group C
 
@@ -51,6 +70,19 @@ Matches were played as two separately logged halves; each score below is the sum
 | 4 | ![United States](flags/us.png) Darbotics | 4 | 1 | 0 | 3 | 2 | 30 | -28 | 3 |
 | 5 | ![Japan](flags/jp.png) erika | 4 | 0 | 0 | 4 | 0 | 43 | -43 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | ![Germany](flags/de.png) **AT_Humboldt** | 23–0 | ![Romania](flags/ro.png) TU_Cluj |
+| 4 July | ![Netherlands](flags/nl.png) **AIACS** | 17–0 | ![Japan](flags/jp.png) erika |
+| 4 July | ![United States](flags/us.png) Darbotics | 0–13 | ![Germany](flags/de.png) **AT_Humboldt** |
+| 4 July | ![Romania](flags/ro.png) TU_Cluj | 0–7 | ![Netherlands](flags/nl.png) **AIACS** |
+| 4 July | ![Japan](flags/jp.png) erika | 0–2 | ![United States](flags/us.png) **Darbotics** |
+| 5 July | ![Netherlands](flags/nl.png) AIACS | 0–6 | ![Germany](flags/de.png) **AT_Humboldt** |
+| 5 July | ![Romania](flags/ro.png) **TU_Cluj** | 7–0 | ![Japan](flags/jp.png) erika |
+| 5 July | ![Netherlands](flags/nl.png) **AIACS** | 16–0 | ![United States](flags/us.png) Darbotics |
+| 5 July | ![Japan](flags/jp.png) erika | 0–17 | ![Germany](flags/de.png) **AT_Humboldt** |
+| 5 July | ![United States](flags/us.png) Darbotics | 0–1 | ![Romania](flags/ro.png) **TU_Cluj** |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -59,6 +91,14 @@ Matches were played as two separately logged halves; each score below is the sum
 | 2 | ![Germany](flags/de.png) CosmOz | 3 | 2 | 0 | 1 | 28 | 6 | +22 | 6 |
 | 3 | ![France](flags/fr.png) footux | 3 | 1 | 0 | 2 | 2 | 37 | -35 | 3 |
 | 4 | ![United States](flags/us.png) TeamTexas | 2 | 0 | 0 | 2 | 0 | 14 | -14 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | ![Japan](flags/jp.png) **Gemini** | 6–0 | ![Germany](flags/de.png) CosmOz |
+| 5 July | ![Germany](flags/de.png) **CosmOz** | 16–0 | ![France](flags/fr.png) footux |
+| 5 July | ![France](flags/fr.png) footux | 0–21 | ![Japan](flags/jp.png) **Gemini** |
+| 5 July | ![France](flags/fr.png) **footux** | 2–0 | ![United States](flags/us.png) TeamTexas |
+| 5 July | ![United States](flags/us.png) TeamTexas | 0–12 | ![Germany](flags/de.png) **CosmOz** |
 
 ### Group E
 
@@ -69,6 +109,15 @@ Matches were played as two separately logged halves; each score below is the sum
 | 3 | ![United States](flags/us.png) Darwin_United | 3 | 1 | 1 | 1 | 1 | 5 | -4 | 4 |
 | 4 | ![Germany](flags/de.png) Sparrows | 3 | 0 | 0 | 3 | 2 | 10 | -8 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | ![Germany](flags/de.png) Sparrows | 2–6 | ![Italy](flags/it.png) **PaSoTeam** |
+| 4 July | ![United States](flags/us.png) Darwin_United | 0–0 | ![Japan](flags/jp.png) Miya2 |
+| 4 July | ![Japan](flags/jp.png) **Miya2** | 3–0 | ![Germany](flags/de.png) Sparrows |
+| 5 July | ![Italy](flags/it.png) PaSoTeam | 0–1 | ![Japan](flags/jp.png) **Miya2** |
+| 5 July | ![Germany](flags/de.png) Sparrows | 0–1 | ![United States](flags/us.png) **Darwin_United** |
+| 5 July | ![United States](flags/us.png) Darwin_United | 0–5 | ![Italy](flags/it.png) **PaSoTeam** |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -77,6 +126,15 @@ Matches were played as two separately logged halves; each score below is the sum
 | 2 | ![Finland](flags/fi.png) CAT_Finland | 3 | 2 | 0 | 1 | 8 | 4 | +4 | 6 |
 | 3 | Dynamo98 | 3 | 1 | 1 | 1 | 4 | 2 | +2 | 4 |
 | 4 | ![Japan](flags/jp.png) NITStones | 3 | 0 | 0 | 3 | 2 | 21 | -19 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | ![Germany](flags/de.png) **RollingBrains** | 4–0 | ![Finland](flags/fi.png) CAT_Finland |
+| 4 July | ![Japan](flags/jp.png) NITStones | 1–4 | **Dynamo98** |
+| 4 July | ![Japan](flags/jp.png) NITStones | 1–10 | ![Germany](flags/de.png) **RollingBrains** |
+| 5 July | ![Japan](flags/jp.png) NITStones | 0–7 | ![Finland](flags/fi.png) **CAT_Finland** |
+| 5 July | ![Germany](flags/de.png) RollingBrains | 0–0 | Dynamo98 |
+| 5 July | ![Finland](flags/fi.png) **CAT_Finland** | 1–0 | Dynamo98 |
 
 ### Group G
 
@@ -87,6 +145,15 @@ Matches were played as two separately logged halves; each score below is the sum
 | 3 | ![Japan](flags/jp.png) kappa | 3 | 1 | 0 | 2 | 4 | 13 | -9 | 3 |
 | 4 | ![Germany](flags/de.png) Brainstormers | 3 | 0 | 0 | 3 | 0 | 20 | -20 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | ![Germany](flags/de.png) Brainstormers | 0–12 | ![United States](flags/us.png) **ISIS** |
+| 4 July | **HCII** | 4–0 | ![Japan](flags/jp.png) kappa |
+| 4 July | **HCII** | 4–0 | ![Germany](flags/de.png) Brainstormers |
+| 5 July | HCII | 3–3 | ![United States](flags/us.png) ISIS |
+| 5 July | ![Japan](flags/jp.png) **kappa** | 4–0 | ![Germany](flags/de.png) Brainstormers |
+| 5 July | ![United States](flags/us.png) **ISIS** | 9–0 | ![Japan](flags/jp.png) kappa |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -96,38 +163,79 @@ Matches were played as two separately logged halves; each score below is the sum
 | 3 | ![Japan](flags/jp.png) Kasuga-bitoII | 3 | 1 | 0 | 2 | 9 | 16 | -7 | 3 |
 | 4 | ![Netherlands](flags/nl.png) UU | 3 | 0 | 0 | 3 | 0 | 45 | -45 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 4 July | ![Netherlands](flags/nl.png) UU | 0–22 | ![United States](flags/us.png) **CMUnited** |
+| 4 July | **Tumsa** | 11–1 | ![Japan](flags/jp.png) Kasuga-bitoII |
+| 4 July | **Tumsa** | 15–0 | ![Netherlands](flags/nl.png) UU |
+| 5 July | ![United States](flags/us.png) **CMUnited** | 2–0 | Tumsa |
+| 5 July | ![Netherlands](flags/nl.png) UU | 0–8 | ![Japan](flags/jp.png) **Kasuga-bitoII** |
+| 5 July | ![Japan](flags/jp.png) Kasuga-bitoII | 0–5 | ![United States](flags/us.png) **CMUnited** |
+
 ## Knockout stage
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| E1 | Tumsa | 0–4 | ![Netherlands](flags/nl.png) **WindmillWanderer** |
-| E3 | ![Finland](flags/fi.png) CAT_Finland | 0–8 | ![Germany](flags/de.png) **AT_Humboldt** |
-| E5 | ![Germany](flags/de.png) **CosmOz** | 6–0 | ![Japan](flags/jp.png) Miya2 |
-| E7 | ![United States](flags/us.png) **ISIS** | 6–0 | ![France](flags/fr.png) MICROB2 |
-| P Q1 | **Tumsa** | 7–1 | ![Germany](flags/de.png) AT_Humboldt97 |
-| P Q3 | ![Finland](flags/fi.png) **CAT_Finland** | 6–0 | ![Italy](flags/it.png) PaSoTeam |
-| Q1 | ![Netherlands](flags/nl.png) **WindmillWanderer** | 8–0 | HCII |
-| Q2 | ![Germany](flags/de.png) **AT_Humboldt** | 10–0 | ![Japan](flags/jp.png) Gemini |
-| Q3 | ![Germany](flags/de.png) CosmOz | 0–2 | ![Germany](flags/de.png) **RollingBrains** |
-| Q4 | ![United States](flags/us.png) ISIS | 0–12 | ![United States](flags/us.png) **CMUnited** |
-| L Q1 | Tumsa | 2–5 | ![Japan](flags/jp.png) **Gemini** |
-| L Q2 | ![Japan](flags/jp.png) **Andhill98** | 12–0 | ![Germany](flags/de.png) CosmOz |
-| L Q3 | ![Finland](flags/fi.png) **CAT_Finland** | 2–1 | HCII |
-| P S1 | ![Japan](flags/jp.png) **Andhill98** | 9–8 | ![Japan](flags/jp.png) Gemini |
-| P S2 | ![Finland](flags/fi.png) **CAT_Finland** | 3–2 | ![United States](flags/us.png) ISIS |
-| S1 | ![Netherlands](flags/nl.png) **WindmillWanderer** | 2–0 | ![Germany](flags/de.png) AT_Humboldt |
-| S2 | ![Germany](flags/de.png) RollingBrains | 0–13 | ![United States](flags/us.png) **CMUnited** |
-| P F | ![United States](flags/us.png) ISIS | 0–12 | ![Germany](flags/de.png) **AT_Humboldt** |
-| F | ![Netherlands](flags/nl.png) WindmillWanderer | 0–1 | ![United States](flags/us.png) **CMUnited** |
-| L F | ![Germany](flags/de.png) **AT_Humboldt** | 2–1 | ![Netherlands](flags/nl.png) WindmillWanderer |
-| XF | ![Germany](flags/de.png) AT_Humboldt | 0–3 | ![United States](flags/us.png) **CMUnited** |
-| E2 | **HCII** | 3–1 | ![Germany](flags/de.png) AT_Humboldt97 |
-| E4 | ![Japan](flags/jp.png) **Gemini** | 8–0 | ![Italy](flags/it.png) PaSoTeam |
-| E6 | ![Netherlands](flags/nl.png) AIACS | 2–7 | ![Germany](flags/de.png) **RollingBrains** |
-| E8 | ![United States](flags/us.png) **CMUnited** | 8–0 | ![Japan](flags/jp.png) Andhill98 |
-| P Q2 | ![Japan](flags/jp.png) **Andhill98** | 23–0 | ![France](flags/fr.png) MICROB2 |
-| P Q4 | ![Netherlands](flags/nl.png) **AIACS** | 11–0 | ![Japan](flags/jp.png) Miya2 |
-| L Q4 | ![United States](flags/us.png) **ISIS** | 4–2 | ![Netherlands](flags/nl.png) AIACS |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| E1–E8 |  | Q1–Q4 |  | S1 / S2 |  | F |  |
+|---|---:|---|---:|---|---:|---|---:|
+| Tumsa | 0 |  |  |  |  |  |  |
+| ![Netherlands](flags/nl.png) **WindmillWanderer** | 4 | ![Netherlands](flags/nl.png) **WindmillWanderer** | 8 |  |  |  |  |
+|  |  | HCII | 0 |  |  |  |  |
+| **HCII** | 3 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) AT_Humboldt97 | 1 |  |  | ![Netherlands](flags/nl.png) **WindmillWanderer** | 2 |  |  |
+|  |  |  |  | ![Germany](flags/de.png) AT_Humboldt | 0 |  |  |
+| ![Finland](flags/fi.png) CAT_Finland | 0 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **AT_Humboldt** | 8 | ![Germany](flags/de.png) **AT_Humboldt** | 10 |  |  |  |  |
+|  |  | ![Japan](flags/jp.png) Gemini | 0 |  |  |  |  |
+| ![Japan](flags/jp.png) **Gemini** | 8 |  |  |  |  |  |  |
+| ![Italy](flags/it.png) PaSoTeam | 0 |  |  |  |  | ![Netherlands](flags/nl.png) WindmillWanderer | 0 |
+|  |  |  |  |  |  | ![United States](flags/us.png) **CMUnited** | 1 |
+| ![Germany](flags/de.png) **CosmOz** | 6 |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) Miya2 | 0 | ![Germany](flags/de.png) CosmOz | 0 |  |  |  |  |
+|  |  | ![Germany](flags/de.png) **RollingBrains** | 2 |  |  |  |  |
+| ![Netherlands](flags/nl.png) AIACS | 2 |  |  |  |  |  |  |
+| ![Germany](flags/de.png) **RollingBrains** | 7 |  |  | ![Germany](flags/de.png) RollingBrains | 0 |  |  |
+|  |  |  |  | ![United States](flags/us.png) **CMUnited** | 13 |  |  |
+| ![United States](flags/us.png) **ISIS** | 6 |  |  |  |  |  |  |
+| ![France](flags/fr.png) MICROB2 | 0 | ![United States](flags/us.png) ISIS | 0 |  |  |  |  |
+|  |  | ![United States](flags/us.png) **CMUnited** | 12 |  |  |  |  |
+| ![United States](flags/us.png) **CMUnited** | 8 |  |  |  |  |  |  |
+| ![Japan](flags/jp.png) Andhill98 | 0 |  |  |  |  |  |  |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| E1 | 6 July | Tumsa | 0–4 | ![Netherlands](flags/nl.png) **WindmillWanderer** |
+| E3 | 6 July | ![Finland](flags/fi.png) CAT_Finland | 0–8 | ![Germany](flags/de.png) **AT_Humboldt** |
+| E5 | 6 July | ![Germany](flags/de.png) **CosmOz** | 6–0 | ![Japan](flags/jp.png) Miya2 |
+| E7 | 6 July | ![United States](flags/us.png) **ISIS** | 6–0 | ![France](flags/fr.png) MICROB2 |
+| P Q1 | 6 July | **Tumsa** | 7–1 | ![Germany](flags/de.png) AT_Humboldt97 |
+| P Q3 | 6 July | ![Finland](flags/fi.png) **CAT_Finland** | 6–0 | ![Italy](flags/it.png) PaSoTeam |
+| Q1 | 6 July | ![Netherlands](flags/nl.png) **WindmillWanderer** | 8–0 | HCII |
+| Q2 | 6 July | ![Germany](flags/de.png) **AT_Humboldt** | 10–0 | ![Japan](flags/jp.png) Gemini |
+| Q3 | 6 July | ![Germany](flags/de.png) CosmOz | 0–2 | ![Germany](flags/de.png) **RollingBrains** |
+| Q4 | 6 July | ![United States](flags/us.png) ISIS | 0–12 | ![United States](flags/us.png) **CMUnited** |
+| L Q1 | 6 July | Tumsa | 2–5 | ![Japan](flags/jp.png) **Gemini** |
+| L Q2 | 6 July | ![Japan](flags/jp.png) **Andhill98** | 12–0 | ![Germany](flags/de.png) CosmOz |
+| L Q3 | 6 July | ![Finland](flags/fi.png) **CAT_Finland** | 2–1 | HCII |
+| P S1 | 7 July | ![Japan](flags/jp.png) **Andhill98** | 9–8 | ![Japan](flags/jp.png) Gemini |
+| P S2 | 7 July | ![Finland](flags/fi.png) **CAT_Finland** | 3–2 | ![United States](flags/us.png) ISIS |
+| S1 | 7 July | ![Netherlands](flags/nl.png) **WindmillWanderer** | 2–0 | ![Germany](flags/de.png) AT_Humboldt |
+| S2 | 7 July | ![Germany](flags/de.png) RollingBrains | 0–13 | ![United States](flags/us.png) **CMUnited** |
+| P F | 7 July | ![United States](flags/us.png) ISIS | 0–12 | ![Germany](flags/de.png) **AT_Humboldt** |
+| F | 7 July | ![Netherlands](flags/nl.png) WindmillWanderer | 0–1 | ![United States](flags/us.png) **CMUnited** |
+| L F | 8 July | ![Germany](flags/de.png) **AT_Humboldt** | 2–1 | ![Netherlands](flags/nl.png) WindmillWanderer |
+| XF | 8 July | ![Germany](flags/de.png) AT_Humboldt | 0–3 | ![United States](flags/us.png) **CMUnited** |
+| E2 | 6 July | **HCII** | 3–1 | ![Germany](flags/de.png) AT_Humboldt97 |
+| E4 | 6 July | ![Japan](flags/jp.png) **Gemini** | 8–0 | ![Italy](flags/it.png) PaSoTeam |
+| E6 | 6 July | ![Netherlands](flags/nl.png) AIACS | 2–7 | ![Germany](flags/de.png) **RollingBrains** |
+| E8 | 6 July | ![United States](flags/us.png) **CMUnited** | 8–0 | ![Japan](flags/jp.png) Andhill98 |
+| P Q2 | 6 July | ![Japan](flags/jp.png) **Andhill98** | 23–0 | ![France](flags/fr.png) MICROB2 |
+| P Q4 | 6 July | ![Netherlands](flags/nl.png) **AIACS** | 11–0 | ![Japan](flags/jp.png) Miya2 |
+| L Q4 | 7 July | ![United States](flags/us.png) **ISIS** | 4–2 | ![Netherlands](flags/nl.png) AIACS |
 
 ## Final standings
 

@@ -32,6 +32,15 @@ Results are read from the scores in the archived log file names. The final round
 | 3 | ![Brazil](flags/br.png) ITAndroids | 3 | 1 | 0 | 2 | 2 | 3 | -1 | 3 |
 | 4 | ![Iran](flags/ir.png) Hermes2D | 3 | 0 | 0 | 3 | 1 | 14 | -13 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | **Damavand** | 4–1 | ![Iran](flags/ir.png) Hermes2D |
+| 6 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | **Damavand** |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| 6 July | ![Brazil](flags/br.png) **ITAndroids** | 2–0 | ![Iran](flags/ir.png) Hermes2D |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 1–0 | Damavand |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 8–0 | ![Iran](flags/ir.png) Hermes2D |
+
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -41,6 +50,15 @@ Results are read from the scores in the archived log file names. The final round
 | 3 | Robo2D | 3 | 0 | 2 | 1 | 4 | 5 | -1 | 2 |
 | 4 | R3CESBU | 3 | 0 | 2 | 1 | 3 | 5 | -2 | 2 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | ![Brazil](flags/br.png) RoboCIn | 1–1 | R3CESBU |
+| 6 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | ![Brazil](flags/br.png) RoboCIn |
+| 6 July | Robo2D | 4–4 | ![Romania](flags/ro.png) Oxsy |
+| 6 July | ![Romania](flags/ro.png) **Oxsy** | 4–2 | R3CESBU |
+| 6 July | Robo2D | 0–1 | ![Brazil](flags/br.png) **RoboCIn** |
+| 6 July | Robo2D | 0–0 | R3CESBU |
+
 ### Group C
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -49,6 +67,12 @@ Results are read from the scores in the archived log file names. The final round
 | 2 | EMPEROR | 2 | 0 | 1 | 1 | 3 | 7 | -4 | 1 |
 | 3 | The8 | 2 | 0 | 1 | 1 | 2 | 6 | -4 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | ![China](flags/cn.png) **YuShan2023** | 4–0 | The8 |
+| 6 July | EMPEROR | 1–5 | ![China](flags/cn.png) **YuShan2023** |
+| 6 July | EMPEROR | 2–2 | The8 |
+
 ### Group D
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -56,6 +80,12 @@ Results are read from the scores in the archived log file names. The final round
 | 1 | ![Japan](flags/jp.png) HELIOS2023 | 2 | 2 | 0 | 0 | 13 | 0 | +13 | 6 |
 | 2 | ![Germany](flags/de.png) FRA-UNIted | 2 | 1 | 0 | 1 | 1 | 3 | -2 | 3 |
 | 3 | ![Iran](flags/ir.png) Hades2D | 2 | 0 | 0 | 2 | 0 | 11 | -11 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | ![Germany](flags/de.png) FRA-UNIted | 0–3 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 6 July | ![Iran](flags/ir.png) Hades2D | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 6 July | ![Iran](flags/ir.png) Hades2D | 0–10 | ![Japan](flags/jp.png) **HELIOS2023** |
 
 ## Round 1
 
@@ -71,6 +101,30 @@ Results are read from the scores in the archived log file names. The final round
 | 6 | EMPEROR | 6 | 1 | 2 | 3 | 7 | 16 | -9 | 5 |
 | 7 | ![Iran](flags/ir.png) Hermes2D | 6 | 0 | 1 | 5 | 2 | 30 | -28 | 1 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | ![Japan](flags/jp.png) **HELIOS2023** | 5–0 | ![Brazil](flags/br.png) RoboCIn |
+| 6 July | ![Iran](flags/ir.png) Hades2D | 2–8 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 6 July | ![Iran](flags/ir.png) Hermes2D | 2–3 | ![Iran](flags/ir.png) **Hades2D** |
+| 6 July | EMPEROR | 0–0 | ![Iran](flags/ir.png) Hermes2D |
+| 6 July | ![Brazil](flags/br.png) ITAndroids | 0–0 | EMPEROR |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
+| 6 July | ![Iran](flags/ir.png) Hades2D | 1–9 | ![Brazil](flags/br.png) **RoboCIn** |
+| 6 July | ![Iran](flags/ir.png) Hermes2D | 0–18 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 6 July | **EMPEROR** | 5–0 | ![Iran](flags/ir.png) Hades2D |
+| 6 July | ![Brazil](flags/br.png) **ITAndroids** | 1–0 | ![Iran](flags/ir.png) Hermes2D |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 2–0 | EMPEROR |
+| 6 July | ![Iran](flags/ir.png) Hermes2D | 0–5 | ![Brazil](flags/br.png) **RoboCIn** |
+| 6 July | EMPEROR | 0–5 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 6 July | ![Brazil](flags/br.png) ITAndroids | 1–2 | ![Iran](flags/ir.png) **Hades2D** |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![Iran](flags/ir.png) Hermes2D |
+| 6 July | EMPEROR | 2–9 | ![Brazil](flags/br.png) **RoboCIn** |
+| 6 July | ![Brazil](flags/br.png) ITAndroids | 0–5 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 7–0 | ![Iran](flags/ir.png) Hades2D |
+| 6 July | ![Brazil](flags/br.png) ITAndroids | 1–1 | ![Brazil](flags/br.png) RoboCIn |
+| 6 July | ![Canada](flags/ca.png) CYRUS | 0–1 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 6 July | ![Canada](flags/ca.png) **CYRUS** | 5–1 | ![Brazil](flags/br.png) RoboCIn |
+
 ### Group F
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -82,6 +136,30 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | Damavand | 6 | 3 | 0 | 3 | 9 | 8 | +1 | 9 |
 | 6 | Robo2D | 6 | 1 | 2 | 3 | 4 | 15 | -11 | 5 |
 | 7 | R3CESBU | 6 | 0 | 1 | 5 | 1 | 18 | -17 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 6 July | **The8** | 3–0 | R3CESBU |
+| 6 July | Robo2D | 1–6 | **The8** |
+| 6 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | Robo2D |
+| 6 July | ![China](flags/cn.png) YuShan2023 | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 6 July | Damavand | 0–5 | ![China](flags/cn.png) **YuShan2023** |
+| 6 July | ![Romania](flags/ro.png) Oxsy | 1–2 | **Damavand** |
+| 6 July | Robo2D | 1–1 | R3CESBU |
+| 6 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | The8 |
+| 6 July | ![China](flags/cn.png) **YuShan2023** | 6–0 | Robo2D |
+| 6 July | Damavand | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 6 July | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![China](flags/cn.png) YuShan2023 |
+| 6 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | R3CESBU |
+| 6 July | ![China](flags/cn.png) **YuShan2023** | 4–1 | The8 |
+| 6 July | **Damavand** | 2–0 | Robo2D |
+| 6 July | ![Romania](flags/ro.png) Oxsy | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 6 July | ![China](flags/cn.png) **YuShan2023** | 2–0 | R3CESBU |
+| 6 July | Damavand | 0–1 | **The8** |
+| 6 July | ![Romania](flags/ro.png) Oxsy | 0–2 | **Robo2D** |
+| 6 July | **Damavand** | 5–0 | R3CESBU |
+| 6 July | ![Romania](flags/ro.png) **Oxsy** | 2–1 | The8 |
+| 6 July | ![Romania](flags/ro.png) **Oxsy** | 6–0 | R3CESBU |
 
 ## Round 2
 
@@ -97,6 +175,30 @@ Results are read from the scores in the archived log file names. The final round
 | 6 | Robo2D | 6 | 2 | 0 | 4 | 4 | 23 | -19 | 6 |
 | 7 | ![Iran](flags/ir.png) Hermes2D | 6 | 1 | 0 | 5 | 3 | 37 | -34 | 3 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 7 July | ![Iran](flags/ir.png) Hermes2D | 0–11 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Brazil](flags/br.png) **RoboCIn** | 8–0 | Robo2D |
+| 7 July | ![Germany](flags/de.png) **FRA-UNIted** | 5–0 | ![Iran](flags/ir.png) Hermes2D |
+| 7 July | ![Brazil](flags/br.png) ITAndroids | 0–3 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | **Robo2D** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 7 July | ![Brazil](flags/br.png) ITAndroids | 1–2 | **Robo2D** |
+| 7 July | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Brazil](flags/br.png) **ITAndroids** |
+| 7 July | ![Romania](flags/ro.png) **Oxsy** | 8–2 | ![Iran](flags/ir.png) Hermes2D |
+| 7 July | ![Romania](flags/ro.png) **Oxsy** | 3–1 | Robo2D |
+| 7 July | ![Germany](flags/de.png) FRA-UNIted | 0–5 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Brazil](flags/br.png) RoboCIn | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 7 July | Robo2D | 0–1 | ![Iran](flags/ir.png) **Hermes2D** |
+| 7 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 7 July | ![Romania](flags/ro.png) Oxsy | 1–7 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Brazil](flags/br.png) RoboCIn | 1–1 | ![Brazil](flags/br.png) ITAndroids |
+| 7 July | ![Brazil](flags/br.png) RoboCIn | 0–5 | ![Romania](flags/ro.png) **Oxsy** |
+| 7 July | ![Brazil](flags/br.png) **RoboCIn** | 11–0 | ![Iran](flags/ir.png) Hermes2D |
+| 7 July | Robo2D | 0–10 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Brazil](flags/br.png) **ITAndroids** | 2–0 | ![Iran](flags/ir.png) Hermes2D |
+| 7 July | ![Brazil](flags/br.png) RoboCIn | 0–4 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![Germany](flags/de.png) FRA-UNIted |
+
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -108,6 +210,30 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | R3CESBU | 6 | 1 | 1 | 4 | 6 | 13 | -7 | 4 |
 | 6 | ![Iran](flags/ir.png) Hades2D | 6 | 1 | 1 | 4 | 3 | 19 | -16 | 4 |
 | 7 | Damavand | 6 | 0 | 1 | 5 | 3 | 14 | -11 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 7 July | R3CESBU | 0–1 | **EMPEROR** |
+| 7 July | **EMPEROR** | 1–0 | The8 |
+| 7 July | ![Canada](flags/ca.png) **CYRUS** | 4–0 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | Damavand | 1–2 | **R3CESBU** |
+| 7 July | R3CESBU | 2–3 | **The8** |
+| 7 July | ![Iran](flags/ir.png) Hades2D | 0–2 | **EMPEROR** |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 2–0 | The8 |
+| 7 July | Damavand | 0–1 | ![Iran](flags/ir.png) **Hades2D** |
+| 7 July | R3CESBU | 2–2 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 2–0 | R3CESBU |
+| 7 July | Damavand | 1–1 | EMPEROR |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 4–1 | Damavand |
+| 7 July | ![Canada](flags/ca.png) **CYRUS** | 1–0 | EMPEROR |
+| 7 July | Damavand | 0–2 | **The8** |
+| 7 July | ![Iran](flags/ir.png) Hades2D | 0–2 | **The8** |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 9–0 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | ![Canada](flags/ca.png) **CYRUS** | 4–0 | The8 |
+| 7 July | ![Canada](flags/ca.png) **CYRUS** | 4–0 | R3CESBU |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 2–1 | EMPEROR |
+| 7 July | ![China](flags/cn.png) YuShan2023 | 1–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 7 July | Damavand | 0–4 | ![Canada](flags/ca.png) **CYRUS** |
 
 ## Round 3
 
@@ -123,6 +249,30 @@ Results are read from the scores in the archived log file names. The final round
 | 6 | ![Iran](flags/ir.png) Hermes2D | 6 | 1 | 1 | 4 | 6 | 23 | -17 | 4 |
 | 7 | ![Iran](flags/ir.png) Hades2D | 6 | 0 | 0 | 6 | 3 | 29 | -26 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 5–1 | ![Iran](flags/ir.png) Hermes2D |
+| 7 July | ![Iran](flags/ir.png) Hades2D | 0–1 | **The8** |
+| 7 July | ![Japan](flags/jp.png) **HELIOS2023** | 14–0 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | The8 |
+| 7 July | ![Iran](flags/ir.png) Hermes2D | 0–11 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Germany](flags/de.png) **FRA-UNIted** | 4–0 | ![Iran](flags/ir.png) Hermes2D |
+| 7 July | ![Brazil](flags/br.png) **ITAndroids** | 2–1 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| 7 July | ![Japan](flags/jp.png) **HELIOS2023** | 4–0 | The8 |
+| 7 July | ![China](flags/cn.png) YuShan2023 | 0–1 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Iran](flags/ir.png) **Hermes2D** | 5–2 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | ![Germany](flags/de.png) FRA-UNIted | 0–3 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 7 July | ![Brazil](flags/br.png) **ITAndroids** | 1–0 | The8 |
+| 7 July | ![Brazil](flags/br.png) ITAndroids | 0–0 | ![Iran](flags/ir.png) Hermes2D |
+| 7 July | ![China](flags/cn.png) YuShan2023 | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 4–0 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | ![Iran](flags/ir.png) Hermes2D | 0–1 | **The8** |
+| 7 July | ![Germany](flags/de.png) **FRA-UNIted** | 3–0 | ![Iran](flags/ir.png) Hades2D |
+| 7 July | ![China](flags/cn.png) **YuShan2023** | 6–1 | The8 |
+| 7 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | ![Japan](flags/jp.png) **HELIOS2023** |
+
 ### Group J
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -134,6 +284,30 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | Robo2D | 6 | 1 | 2 | 3 | 5 | 11 | -6 | 5 |
 | 6 | Damavand | 6 | 1 | 1 | 4 | 3 | 8 | -5 | 4 |
 | 7 | R3CESBU | 6 | 0 | 1 | 5 | 0 | 19 | -19 | 1 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 7 July | Damavand | 0–0 | R3CESBU |
+| 7 July | Robo2D | 1–3 | ![Canada](flags/ca.png) **CYRUS** |
+| 7 July | R3CESBU | 0–2 | **EMPEROR** |
+| 7 July | ![Romania](flags/ro.png) **Oxsy** | 2–1 | Damavand |
+| 7 July | ![Canada](flags/ca.png) **CYRUS** | 7–0 | R3CESBU |
+| 7 July | ![Brazil](flags/br.png) **RoboCIn** | 3–0 | Robo2D |
+| 7 July | Damavand | 0–1 | **EMPEROR** |
+| 7 July | Damavand | 0–3 | ![Canada](flags/ca.png) **CYRUS** |
+| 7 July | **Robo2D** | 1–0 | R3CESBU |
+| 7 July | ![Romania](flags/ro.png) Oxsy | 1–4 | ![Canada](flags/ca.png) **CYRUS** |
+| 7 July | Robo2D | 0–2 | **Damavand** |
+| 7 July | ![Brazil](flags/br.png) **RoboCIn** | 2–0 | Damavand |
+| 7 July | Robo2D | 1–1 | EMPEROR |
+| 7 July | ![Romania](flags/ro.png) Oxsy | 2–2 | Robo2D |
+| 7 July | ![Romania](flags/ro.png) **Oxsy** | 6–0 | R3CESBU |
+| 7 July | ![Brazil](flags/br.png) RoboCIn | 1–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 7 July | ![Brazil](flags/br.png) RoboCIn | 2–2 | ![Romania](flags/ro.png) Oxsy |
+| 7 July | ![Romania](flags/ro.png) Oxsy | 0–1 | **EMPEROR** |
+| 7 July | ![Brazil](flags/br.png) **RoboCIn** | 3–0 | R3CESBU |
+| 7 July | ![Canada](flags/ca.png) **CYRUS** | 2–1 | EMPEROR |
+| 7 July | ![Brazil](flags/br.png) RoboCIn | 0–2 | **EMPEROR** |
 
 ## Main Round
 
@@ -150,6 +324,37 @@ Results are read from the scores in the archived log file names. The final round
 | 7 | The8 | 7 | 1 | 1 | 5 | 5 | 13 | -8 | 4 |
 | 8 | EMPEROR | 7 | 0 | 0 | 7 | 1 | 15 | -14 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 8 July | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | EMPEROR |
+| 8 July | ![Canada](flags/ca.png) **CYRUS** | 1–0 | EMPEROR |
+| 8 July | ![Japan](flags/jp.png) **HELIOS2023** | 1–0 | EMPEROR |
+| 8 July | ![Romania](flags/ro.png) Oxsy | 1–2 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![Germany](flags/de.png) FRA-UNIted | 0–4 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![Brazil](flags/br.png) RoboCIn | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 1–3 | ![Canada](flags/ca.png) **CYRUS** |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 1–2 | ![Brazil](flags/br.png) **RoboCIn** |
+| 8 July | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Canada](flags/ca.png) **CYRUS** |
+| 8 July | ![Canada](flags/ca.png) **CYRUS** | 3–0 | The8 |
+| 8 July | ![Brazil](flags/br.png) RoboCIn | 1–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 8 July | ![Romania](flags/ro.png) **Oxsy** | 3–1 | EMPEROR |
+| 8 July | ![Japan](flags/jp.png) **HELIOS2023** | 3–0 | The8 |
+| 8 July | ![Brazil](flags/br.png) RoboCIn | 0–10 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | EMPEROR | 0–2 | **The8** |
+| 8 July | ![China](flags/cn.png) **YuShan2023** | 3–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 8 July | ![Canada](flags/ca.png) CYRUS | 2–4 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 8 July | ![Romania](flags/ro.png) **Oxsy** | 4–2 | The8 |
+| 8 July | ![Brazil](flags/br.png) RoboCIn | 0–4 | ![Canada](flags/ca.png) **CYRUS** |
+| 8 July | ![Brazil](flags/br.png) **RoboCIn** | 2–0 | EMPEROR |
+| 8 July | ![Romania](flags/ro.png) **Oxsy** | 4–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 1–3 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![Canada](flags/ca.png) CYRUS | 0–4 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![Brazil](flags/br.png) **RoboCIn** | 1–0 | The8 |
+| 8 July | ![China](flags/cn.png) **YuShan2023** | 1–0 | ![Romania](flags/ro.png) Oxsy |
+| 8 July | ![China](flags/cn.png) **YuShan2023** | 4–0 | EMPEROR |
+| 8 July | ![Germany](flags/de.png) **FRA-UNIted** | 2–1 | The8 |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 0–0 | The8 |
+
 ### Group KHome
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -163,6 +368,37 @@ Results are read from the scores in the archived log file names. The final round
 | 7 | The8 | 7 | 1 | 1 | 5 | 4 | 15 | -11 | 4 |
 | 8 | EMPEROR | 7 | 0 | 0 | 7 | 2 | 18 | -16 | 0 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 8 July | ![Canada](flags/ca.png) **CYRUS** | 1–0 | EMPEROR |
+| 8 July | ![Germany](flags/de.png) **FRA-UNIted** | 2–0 | EMPEROR |
+| 8 July | ![Romania](flags/ro.png) Oxsy | 1–5 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![Japan](flags/jp.png) **HELIOS2023** | 4–0 | EMPEROR |
+| 8 July | ![Brazil](flags/br.png) RoboCIn | 0–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 8 July | ![Germany](flags/de.png) FRA-UNIted | 0–2 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 1–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 8 July | ![China](flags/cn.png) **YuShan2023** | 5–2 | ![Brazil](flags/br.png) RoboCIn |
+| 8 July | ![Canada](flags/ca.png) **CYRUS** | 5–0 | The8 |
+| 8 July | ![Romania](flags/ro.png) Oxsy | 1–4 | ![Canada](flags/ca.png) **CYRUS** |
+| 8 July | ![Romania](flags/ro.png) **Oxsy** | 2–1 | EMPEROR |
+| 8 July | ![Brazil](flags/br.png) **RoboCIn** | 5–3 | ![Romania](flags/ro.png) Oxsy |
+| 8 July | ![Brazil](flags/br.png) RoboCIn | 1–5 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![Japan](flags/jp.png) **HELIOS2023** | 3–0 | The8 |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 1–1 | ![Germany](flags/de.png) FRA-UNIted |
+| 8 July | EMPEROR | 1–2 | **The8** |
+| 8 July | ![Romania](flags/ro.png) **Oxsy** | 1–0 | The8 |
+| 8 July | ![Canada](flags/ca.png) CYRUS | 1–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 8 July | ![Brazil](flags/br.png) **RoboCIn** | 2–0 | EMPEROR |
+| 8 July | ![Brazil](flags/br.png) RoboCIn | 1–1 | ![Canada](flags/ca.png) CYRUS |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 0–3 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![Romania](flags/ro.png) **Oxsy** | 2–0 | ![Germany](flags/de.png) FRA-UNIted |
+| 8 July | ![Brazil](flags/br.png) **RoboCIn** | 3–2 | The8 |
+| 8 July | ![Canada](flags/ca.png) CYRUS | 1–2 | ![Japan](flags/jp.png) **HELIOS2023** |
+| 8 July | ![China](flags/cn.png) **YuShan2023** | 5–0 | EMPEROR |
+| 8 July | ![China](flags/cn.png) YuShan2023 | 2–2 | ![Romania](flags/ro.png) Oxsy |
+| 8 July | ![China](flags/cn.png) **YuShan2023** | 2–0 | The8 |
+| 8 July | ![Germany](flags/de.png) FRA-UNIted | 0–0 | The8 |
+
 ### Group LAway
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
@@ -173,6 +409,24 @@ Results are read from the scores in the archived log file names. The final round
 | 4 | ![Iran](flags/ir.png) Hades2D | 5 | 2 | 0 | 3 | 8 | 12 | -4 | 6 |
 | 5 | ![Iran](flags/ir.png) Hermes2D | 5 | 1 | 1 | 3 | 10 | 9 | +1 | 4 |
 | 6 | R3CESBU | 5 | 0 | 0 | 5 | 5 | 17 | -12 | 0 |
+
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 8 July | ![Iran](flags/ir.png) Hermes2D | 2–3 | ![Iran](flags/ir.png) **Hades2D** |
+| 8 July | R3CESBU | 2–8 | ![Iran](flags/ir.png) **Hermes2D** |
+| 8 July | **Damavand** | 3–0 | R3CESBU |
+| 8 July | Robo2D | 0–1 | **Damavand** |
+| 8 July | ![Brazil](flags/br.png) ITAndroids | 0–0 | Robo2D |
+| 8 July | R3CESBU | 2–3 | ![Iran](flags/ir.png) **Hades2D** |
+| 8 July | **Damavand** | 2–0 | ![Iran](flags/ir.png) Hermes2D |
+| 8 July | **Robo2D** | 1–0 | R3CESBU |
+| 8 July | ![Brazil](flags/br.png) ITAndroids | 0–2 | **Damavand** |
+| 8 July | **Damavand** | 2–0 | ![Iran](flags/ir.png) Hades2D |
+| 8 July | **Robo2D** | 2–0 | ![Iran](flags/ir.png) Hermes2D |
+| 8 July | ![Brazil](flags/br.png) **ITAndroids** | 2–1 | R3CESBU |
+| 8 July | **Robo2D** | 4–1 | ![Iran](flags/ir.png) Hades2D |
+| 8 July | ![Brazil](flags/br.png) ITAndroids | 0–0 | ![Iran](flags/ir.png) Hermes2D |
+| 8 July | ![Brazil](flags/br.png) **ITAndroids** | 2–1 | ![Iran](flags/ir.png) Hades2D |
 
 ### Group LHome
 
@@ -185,35 +439,64 @@ Results are read from the scores in the archived log file names. The final round
 | 5 | ![Iran](flags/ir.png) Hades2D | 5 | 1 | 1 | 3 | 8 | 10 | -2 | 4 |
 | 6 | Robo2D | 5 | 0 | 3 | 2 | 4 | 6 | -2 | 3 |
 
+| Date | Team 1 | Score | Team 2 |
+|---|---:|:---:|---|
+| 8 July | ![Iran](flags/ir.png) **Hermes2D** | 2–1 | ![Iran](flags/ir.png) Hades2D |
+| 8 July | **R3CESBU** | 6–2 | ![Iran](flags/ir.png) Hermes2D |
+| 8 July | **Damavand** | 1–0 | R3CESBU |
+| 8 July | Robo2D | 1–2 | **Damavand** |
+| 8 July | ![Brazil](flags/br.png) ITAndroids | 1–1 | Robo2D |
+| 8 July | R3CESBU | 2–4 | ![Iran](flags/ir.png) **Hades2D** |
+| 8 July | **Damavand** | 4–0 | ![Iran](flags/ir.png) Hermes2D |
+| 8 July | Robo2D | 0–0 | R3CESBU |
+| 8 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | **Damavand** |
+| 8 July | **Damavand** | 2–1 | ![Iran](flags/ir.png) Hades2D |
+| 8 July | Robo2D | 1–2 | ![Iran](flags/ir.png) **Hermes2D** |
+| 8 July | ![Brazil](flags/br.png) ITAndroids | 0–1 | **R3CESBU** |
+| 8 July | Robo2D | 1–1 | ![Iran](flags/ir.png) Hades2D |
+| 8 July | ![Brazil](flags/br.png) **ITAndroids** | 3–1 | ![Iran](flags/ir.png) Hermes2D |
+| 8 July | ![Brazil](flags/br.png) **ITAndroids** | 3–1 | ![Iran](flags/ir.png) Hades2D |
+
 ## Finals
 
-| Round | Team 1 | Score | Team 2 |
-|---|---:|:---:|---|
-| Finals | ![Iran](flags/ir.png) Hermes2D | 3–3 | R3CESBU |
-| Finals | ![Iran](flags/ir.png) Hermes2D | 2–6 | **R3CESBU** |
-| Finals | ![Iran](flags/ir.png) Hades2D | 2–2 | R3CESBU |
-| Finals | ![Iran](flags/ir.png) Hades2D | 2–3 | **R3CESBU** |
-| Finals | **Robo2D** | 2–0 | R3CESBU |
-| Finals | **Robo2D** | 3–1 | R3CESBU |
-| Finals | ![Brazil](flags/br.png) **ITAndroids** | 2–0 | Robo2D |
-| Finals | ![Brazil](flags/br.png) ITAndroids | 0–0 | Robo2D |
-| Finals | Damavand | 0–0 | ![Brazil](flags/br.png) ITAndroids |
-| Finals | **Damavand** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
-| Finals | EMPEROR | 0–1 | **Damavand** |
-| Finals | EMPEROR | 0–0 | Damavand |
-| Finals | The8 | 0–1 | **Damavand** |
-| Finals | The8 | 0–3 | **Damavand** |
-| Finals | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | Damavand |
-| Finals | ![Germany](flags/de.png) **FRA-UNIted** | 3–0 | Damavand |
-| Finals | ![Brazil](flags/br.png) RoboCIn | 0–3 | ![Germany](flags/de.png) **FRA-UNIted** |
-| Finals | ![Brazil](flags/br.png) RoboCIn | 0–2 | ![Germany](flags/de.png) **FRA-UNIted** |
-| Finals | ![China](flags/cn.png) **YuShan2023** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
-| Finals | ![China](flags/cn.png) **YuShan2023** | 2–0 | ![Germany](flags/de.png) FRA-UNIted |
-| Finals | ![Romania](flags/ro.png) Oxsy | 1–3 | ![China](flags/cn.png) **YuShan2023** |
-| Finals | ![Romania](flags/ro.png) Oxsy | 2–2 | ![China](flags/cn.png) YuShan2023 |
-| Finals | ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![China](flags/cn.png) YuShan2023 |
-| Finals | ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![China](flags/cn.png) YuShan2023 |
-| Finals | ![Japan](flags/jp.png) **HELIOS2023** | 1–0 | ![Canada](flags/ca.png) CYRUS |
+### Bracket
+
+The road to the final, built from the results: each side comes from the last earlier game it won. Winners are in bold; a number in brackets is the tie-break score. Where two teams met more than once in a round, the scores of all their games are given.
+
+| Finals |  | Finals |  | Finals |  | Finals |  |
+|---|---:|---|---:|---|---:|---|---:|
+| ![China](flags/cn.png) **YuShan2023** | 1, 2 | ![Romania](flags/ro.png) Oxsy | 1, 2 | ![Canada](flags/ca.png) **CYRUS** | 3, 3 | ![Japan](flags/jp.png) **HELIOS2023** | 1 |
+| ![Germany](flags/de.png) FRA-UNIted | 0, 0 | ![China](flags/cn.png) **YuShan2023** | 3, 2 | ![China](flags/cn.png) YuShan2023 | 0, 0 | ![Canada](flags/ca.png) CYRUS | 0 |
+
+### Matches
+
+| Round | Date | Team 1 | Score | Team 2 |
+|---|---|---:|:---:|---|
+| Finals | 9 July | ![Iran](flags/ir.png) Hermes2D | 3–3 | R3CESBU |
+| Finals | 9 July | ![Iran](flags/ir.png) Hermes2D | 2–6 | **R3CESBU** |
+| Finals | 9 July | ![Iran](flags/ir.png) Hades2D | 2–2 | R3CESBU |
+| Finals | 9 July | ![Iran](flags/ir.png) Hades2D | 2–3 | **R3CESBU** |
+| Finals | 9 July | **Robo2D** | 2–0 | R3CESBU |
+| Finals | 9 July | **Robo2D** | 3–1 | R3CESBU |
+| Finals | 9 July | ![Brazil](flags/br.png) **ITAndroids** | 2–0 | Robo2D |
+| Finals | 9 July | ![Brazil](flags/br.png) ITAndroids | 0–0 | Robo2D |
+| Finals | 9 July | Damavand | 0–0 | ![Brazil](flags/br.png) ITAndroids |
+| Finals | 9 July | **Damavand** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
+| Finals | 9 July | EMPEROR | 0–1 | **Damavand** |
+| Finals | 9 July | EMPEROR | 0–0 | Damavand |
+| Finals | 9 July | The8 | 0–1 | **Damavand** |
+| Finals | 9 July | The8 | 0–3 | **Damavand** |
+| Finals | 9 July | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | Damavand |
+| Finals | 9 July | ![Germany](flags/de.png) **FRA-UNIted** | 3–0 | Damavand |
+| Finals | 9 July | ![Brazil](flags/br.png) RoboCIn | 0–3 | ![Germany](flags/de.png) **FRA-UNIted** |
+| Finals | 9 July | ![Brazil](flags/br.png) RoboCIn | 0–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| Finals | 9 July | ![China](flags/cn.png) **YuShan2023** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
+| Finals | 9 July | ![China](flags/cn.png) **YuShan2023** | 2–0 | ![Germany](flags/de.png) FRA-UNIted |
+| Finals | 9 July | ![Romania](flags/ro.png) Oxsy | 1–3 | ![China](flags/cn.png) **YuShan2023** |
+| Finals | 9 July | ![Romania](flags/ro.png) Oxsy | 2–2 | ![China](flags/cn.png) YuShan2023 |
+| Finals | 9 July | ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![China](flags/cn.png) YuShan2023 |
+| Finals | 9 July | ![Canada](flags/ca.png) **CYRUS** | 3–0 | ![China](flags/cn.png) YuShan2023 |
+| Finals | 9 July | ![Japan](flags/jp.png) **HELIOS2023** | 1–0 | ![Canada](flags/ca.png) CYRUS |
 
 ## Final standings
 
