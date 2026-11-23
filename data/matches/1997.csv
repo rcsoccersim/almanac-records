@@ -1,56 +1,56 @@
-stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url
-Round stage,Group A,,LAI,1,FC Mellon,9,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group A,,LAI,10,RM Knights,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group A,,LAI,0,Kinki Ichimura,8,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group A,,FC Mellon,16,RM Knights,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group A,,FC Mellon,6,Kinki Ichimura,5,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group A,,RM Knights,0,Kinki Ichimura,12,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group B,,Riekki,3,CMUnited,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group B,,Riekki,1,The Headless Chicken,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group B,,Riekki,7,NIT-Stones,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group B,,CMUnited,13,The Headless Chicken,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group B,,CMUnited,20,NIT-Stones,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group B,,The Headless Chicken,8,NIT-Stones,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group C,,MicRob,7,Balch,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group C,,MicRob,7,Project MAGI,9,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group C,,MicRob,7,Ohta,14,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group C,,Balch,2,Project MAGI,11,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group C,,Balch,0,Ohta,15,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group C,,Project MAGI,1,Ohta,20,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group D,,AT_Humboldt,25,Team Sicily,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group D,,AT_Humboldt,23,Kasugabito,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group D,,AT_Humboldt,7,Andhill,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group D,,Team Sicily,1,Kasugabito,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group D,,Team Sicily,0,Andhill,23,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group D,,Kasugabito,0,Andhill,23,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group E,,Pagello,7,HAARLEM,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group E,,Pagello,4,Orient,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group E,,HAARLEM,4,Orient,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group F,,UBC Dynamo,2,Luke,5,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group F,,UBC Dynamo,1,Ogalets,7,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group F,,UBC Dynamo,9,TUT,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group F,,Luke,1,Ogalets,6,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group F,,Luke,17,TUT,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group F,,Ogalets,18,TUT,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group G,,Chalmers,9,GAMMA,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group G,,Chalmers,2,Kinki Kosue,10,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group G,,GAMMA,0,Kinki Kosue,16,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group H,,ISIS,17,Team-GC,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group H,,ISIS,10,Waseda,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Round stage,Group H,,Team-GC,4,Waseda,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,CMUnited,24,Team-GC,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,FC Mellon,12,Chalmers,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,Ohta,16,Luke,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,AT_Humboldt,7,HAARLEM,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,Pagello,0,Andhill,5,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,Ogalets,3,Project MAGI,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,Kinki Kosue,7,Riekki,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Round of 16,,ISIS,6,Kinki Ichimura,3,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Quarter-finals,,CMUnited,6,FC Mellon,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Quarter-finals,,Ohta,7,AT_Humboldt,14,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Quarter-finals,,Andhill,17,Project MAGI,3,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Quarter-finals,,Kinki Kosue,1,ISIS,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Semi-finals,,CMUnited,0,AT_Humboldt,6,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Semi-finals,,ISIS,0,Andhill,14,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Third place,,ISIS,2,CMUnited,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
-Knockout stage,Final,,AT_Humboldt,11,Andhill,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html
+match_id,stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url,evidence_kind
+1997-19,Round stage,Group A,,LAI,1,FC Mellon,9,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-21,Round stage,Group A,,LAI,10,RM Knights,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-20,Round stage,Group A,,LAI,0,Kinki Ichimura,8,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-18,Round stage,Group A,,FC Mellon,16,RM Knights,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-17,Round stage,Group A,,FC Mellon,6,Kinki Ichimura,5,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-22,Round stage,Group A,,RM Knights,0,Kinki Ichimura,12,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-25,Round stage,Group B,,Riekki,3,CMUnited,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-27,Round stage,Group B,,Riekki,1,The Headless Chicken,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-26,Round stage,Group B,,Riekki,7,NIT-Stones,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-24,Round stage,Group B,,CMUnited,13,The Headless Chicken,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-23,Round stage,Group B,,CMUnited,20,NIT-Stones,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-28,Round stage,Group B,,The Headless Chicken,8,NIT-Stones,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-31,Round stage,Group C,,MicRob,7,Balch,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-33,Round stage,Group C,,MicRob,7,Project MAGI,9,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-32,Round stage,Group C,,MicRob,7,Ohta,14,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-30,Round stage,Group C,,Balch,2,Project MAGI,11,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-29,Round stage,Group C,,Balch,0,Ohta,15,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-34,Round stage,Group C,,Project MAGI,1,Ohta,20,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-37,Round stage,Group D,,AT_Humboldt,25,Team Sicily,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-36,Round stage,Group D,,AT_Humboldt,23,Kasugabito,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-35,Round stage,Group D,,AT_Humboldt,7,Andhill,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-40,Round stage,Group D,,Team Sicily,1,Kasugabito,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-39,Round stage,Group D,,Team Sicily,0,Andhill,23,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-38,Round stage,Group D,,Kasugabito,0,Andhill,23,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-42,Round stage,Group E,,Pagello,7,HAARLEM,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-43,Round stage,Group E,,Pagello,4,Orient,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-41,Round stage,Group E,,HAARLEM,4,Orient,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-47,Round stage,Group F,,UBC Dynamo,2,Luke,5,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-48,Round stage,Group F,,UBC Dynamo,1,Ogalets,7,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-49,Round stage,Group F,,UBC Dynamo,9,TUT,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-44,Round stage,Group F,,Luke,1,Ogalets,6,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-45,Round stage,Group F,,Luke,17,TUT,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-46,Round stage,Group F,,Ogalets,18,TUT,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-50,Round stage,Group G,,Chalmers,9,GAMMA,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-51,Round stage,Group G,,Chalmers,2,Kinki Kosue,10,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-52,Round stage,Group G,,GAMMA,0,Kinki Kosue,16,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-53,Round stage,Group H,,ISIS,17,Team-GC,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-54,Round stage,Group H,,ISIS,10,Waseda,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-55,Round stage,Group H,,Team-GC,4,Waseda,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-7,Knockout stage,Round of 16,,CMUnited,24,Team-GC,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-8,Knockout stage,Round of 16,,FC Mellon,12,Chalmers,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-12,Knockout stage,Round of 16,,Ohta,16,Luke,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-6,Knockout stage,Round of 16,,AT_Humboldt,7,HAARLEM,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-13,Knockout stage,Round of 16,,Pagello,0,Andhill,5,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-11,Knockout stage,Round of 16,,Ogalets,3,Project MAGI,4,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-10,Knockout stage,Round of 16,,Kinki Kosue,7,Riekki,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-9,Knockout stage,Round of 16,,ISIS,6,Kinki Ichimura,3,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-3,Knockout stage,Quarter-finals,,CMUnited,6,FC Mellon,0,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-5,Knockout stage,Quarter-finals,,Ohta,7,AT_Humboldt,14,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-2,Knockout stage,Quarter-finals,,Andhill,17,Project MAGI,3,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-4,Knockout stage,Quarter-finals,,Kinki Kosue,1,ISIS,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-14,Knockout stage,Semi-finals,,CMUnited,0,AT_Humboldt,6,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-15,Knockout stage,Semi-finals,,ISIS,0,Andhill,14,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-16,Knockout stage,Third place,,ISIS,2,CMUnited,1,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board
+1997-1,Knockout stage,Final,,AT_Humboldt,11,Andhill,2,,,https://web.archive.org/web/19980516033317/http://ci.etl.go.jp/~noda/soccer/RoboCup97/result.sim.html,board

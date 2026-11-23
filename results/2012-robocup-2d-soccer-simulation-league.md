@@ -27,18 +27,18 @@ Results are read from the scores in the archived log file names.
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![China](flags/cn.png) WrightEagle | 3 | 3 | 0 | 0 | 37 | 2 | +35 | 9 |
-| 2 | UaiSoccer2D | 3 | 2 | 0 | 1 | 4 | 14 | -10 | 6 |
-| 3 | GDUT_TiJi | 3 | 1 | 0 | 2 | 1 | 11 | -10 | 3 |
+| 2 | ![Brazil](flags/br.png) UaiSoccer2D | 3 | 2 | 0 | 1 | 4 | 14 | -10 | 6 |
+| 3 | ![China](flags/cn.png) GDUT_TiJi | 3 | 1 | 0 | 2 | 1 | 11 | -10 | 3 |
 | 4 | ![Iran](flags/ir.png) Axiom | 3 | 0 | 0 | 3 | 2 | 17 | -15 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 20 June | ![China](flags/cn.png) **WrightEagle** | 10–0 | GDUT_TiJi |
-| 20 June | **GDUT_TiJi** | 1–0 | ![Iran](flags/ir.png) Axiom |
-| 20 June | ![Iran](flags/ir.png) Axiom | 1–2 | **UaiSoccer2D** |
-| 20 June | UaiSoccer2D | 1–13 | ![China](flags/cn.png) **WrightEagle** |
+| 20 June | ![China](flags/cn.png) **WrightEagle** | 10–0 | ![China](flags/cn.png) GDUT_TiJi |
+| 20 June | ![China](flags/cn.png) **GDUT_TiJi** | 1–0 | ![Iran](flags/ir.png) Axiom |
+| 20 June | ![Iran](flags/ir.png) Axiom | 1–2 | ![Brazil](flags/br.png) **UaiSoccer2D** |
+| 20 June | ![Brazil](flags/br.png) UaiSoccer2D | 1–13 | ![China](flags/cn.png) **WrightEagle** |
 | 20 June | ![China](flags/cn.png) **WrightEagle** | 14–1 | ![Iran](flags/ir.png) Axiom |
-| 20 June | GDUT_TiJi | 0–1 | **UaiSoccer2D** |
+| 20 June | ![China](flags/cn.png) GDUT_TiJi | 0–1 | ![Brazil](flags/br.png) **UaiSoccer2D** |
 
 ### Group B
 
@@ -46,22 +46,22 @@ Results are read from the scores in the archived log file names.
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Portugal](flags/pt.png) FCPortugal | 4 | 3 | 1 | 0 | 6 | 3 | +3 | 10 |
 | 2 | ![China](flags/cn.png) YuShan2012 | 4 | 3 | 0 | 1 | 15 | 4 | +11 | 9 |
-| 3 | robOTTO | 4 | 2 | 0 | 2 | 5 | 6 | -1 | 6 |
+| 3 | ![Germany](flags/de.png) robOTTO | 4 | 2 | 0 | 2 | 5 | 6 | -1 | 6 |
 | 4 | ![Romania](flags/ro.png) Oxsy | 4 | 1 | 0 | 3 | 4 | 11 | -7 | 3 |
 | 5 | NADCO-2D | 4 | 0 | 1 | 3 | 4 | 10 | -6 | 1 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 20 June | ![Romania](flags/ro.png) Oxsy | 0–1 | **robOTTO** |
-| 20 June | **robOTTO** | 3–1 | NADCO-2D |
+| 20 June | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Germany](flags/de.png) **robOTTO** |
+| 20 June | ![Germany](flags/de.png) **robOTTO** | 3–1 | NADCO-2D |
 | 20 June | NADCO-2D | 0–2 | ![China](flags/cn.png) **YuShan2012** |
 | 20 June | ![China](flags/cn.png) YuShan2012 | 2–3 | ![Portugal](flags/pt.png) **FCPortugal** |
 | 20 June | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | ![Romania](flags/ro.png) Oxsy |
 | 20 June | ![Romania](flags/ro.png) **Oxsy** | 4–2 | NADCO-2D |
-| 20 June | robOTTO | 1–4 | ![China](flags/cn.png) **YuShan2012** |
+| 20 June | ![Germany](flags/de.png) robOTTO | 1–4 | ![China](flags/cn.png) **YuShan2012** |
 | 20 June | NADCO-2D | 1–1 | ![Portugal](flags/pt.png) FCPortugal |
 | 20 June | ![China](flags/cn.png) **YuShan2012** | 7–0 | ![Romania](flags/ro.png) Oxsy |
-| 20 June | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | robOTTO |
+| 20 June | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | ![Germany](flags/de.png) robOTTO |
 
 ### Group C
 
@@ -70,20 +70,20 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Australia](flags/au.png) Gliders2012 | 4 | 3 | 1 | 0 | 9 | 2 | +7 | 10 |
 | 2 | ![Iran](flags/ir.png) MarIiK | 4 | 2 | 2 | 0 | 4 | 2 | +2 | 8 |
 | 3 | AUT_2D | 4 | 1 | 1 | 2 | 2 | 3 | -1 | 4 |
-| 4 | GPR-2D | 4 | 1 | 1 | 2 | 2 | 3 | -1 | 4 |
+| 4 | ![Brazil](flags/br.png) GPR-2D | 4 | 1 | 1 | 2 | 2 | 3 | -1 | 4 |
 | 5 | Riton | 4 | 0 | 1 | 3 | 0 | 7 | -7 | 1 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | 20 June | ![Iran](flags/ir.png) MarIiK | 1–1 | ![Australia](flags/au.png) Gliders2012 |
 | 20 June | ![Australia](flags/au.png) **Gliders2012** | 2–1 | AUT_2D |
-| 20 June | AUT_2D | 0–1 | **GPR-2D** |
-| 20 June | GPR-2D | 0–0 | Riton |
+| 20 June | AUT_2D | 0–1 | ![Brazil](flags/br.png) **GPR-2D** |
+| 20 June | ![Brazil](flags/br.png) GPR-2D | 0–0 | Riton |
 | 20 June | Riton | 0–1 | ![Iran](flags/ir.png) **MarIiK** |
 | 20 June | ![Iran](flags/ir.png) MarIiK | 0–0 | AUT_2D |
-| 20 June | ![Australia](flags/au.png) **Gliders2012** | 1–0 | GPR-2D |
+| 20 June | ![Australia](flags/au.png) **Gliders2012** | 1–0 | ![Brazil](flags/br.png) GPR-2D |
 | 20 June | **AUT_2D** | 1–0 | Riton |
-| 20 June | GPR-2D | 1–2 | ![Iran](flags/ir.png) **MarIiK** |
+| 20 June | ![Brazil](flags/br.png) GPR-2D | 1–2 | ![Iran](flags/ir.png) **MarIiK** |
 | 20 June | Riton | 0–5 | ![Australia](flags/au.png) **Gliders2012** |
 
 ### Group D
@@ -93,16 +93,16 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Japan](flags/jp.png) HELIOS2012 | 3 | 3 | 0 | 0 | 46 | 1 | +45 | 9 |
 | 2 | ![Brazil](flags/br.png) ITAndroids | 3 | 2 | 0 | 1 | 37 | 8 | +29 | 6 |
 | 3 | ![Japan](flags/jp.png) Ri-one | 3 | 1 | 0 | 2 | 37 | 12 | +25 | 3 |
-| 4 | Borregos | 3 | 0 | 0 | 3 | 0 | 99 | -99 | 0 |
+| 4 | ![Mexico](flags/mx.png) Borregos | 3 | 0 | 0 | 3 | 0 | 99 | -99 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 20 June | ![Japan](flags/jp.png) **HELIOS2012** | 34–0 | Borregos |
+| 20 June | ![Japan](flags/jp.png) **HELIOS2012** | 34–0 | ![Mexico](flags/mx.png) Borregos |
 | 20 June | ![Japan](flags/jp.png) Ri-one | 3–5 | ![Brazil](flags/br.png) **ITAndroids** |
 | 20 June | ![Brazil](flags/br.png) ITAndroids | 0–5 | ![Japan](flags/jp.png) **HELIOS2012** |
-| 20 June | Borregos | 0–33 | ![Japan](flags/jp.png) **Ri-one** |
+| 20 June | ![Mexico](flags/mx.png) Borregos | 0–33 | ![Japan](flags/jp.png) **Ri-one** |
 | 20 June | ![Japan](flags/jp.png) Ri-one | 1–7 | ![Japan](flags/jp.png) **HELIOS2012** |
-| 20 June | ![Brazil](flags/br.png) **ITAndroids** | 32–0 | Borregos |
+| 20 June | ![Brazil](flags/br.png) **ITAndroids** | 32–0 | ![Mexico](flags/mx.png) Borregos |
 
 ## Preliminary Round
 
@@ -115,48 +115,48 @@ Results are read from the scores in the archived log file names.
 | 3 | ![Australia](flags/au.png) Gliders2012 | 8 | 3 | 3 | 2 | 18 | 17 | +1 | 12 |
 | 4 | ![Brazil](flags/br.png) ITAndroids | 8 | 3 | 2 | 3 | 13 | 19 | -6 | 11 |
 | 5 | Riton | 8 | 2 | 4 | 2 | 10 | 10 | 0 | 10 |
-| 6 | GDUT_TiJi | 8 | 3 | 1 | 4 | 18 | 19 | -1 | 10 |
-| 7 | GPR-2D | 8 | 2 | 3 | 3 | 5 | 10 | -5 | 9 |
+| 6 | ![China](flags/cn.png) GDUT_TiJi | 8 | 3 | 1 | 4 | 18 | 19 | -1 | 10 |
+| 7 | ![Brazil](flags/br.png) GPR-2D | 8 | 2 | 3 | 3 | 5 | 10 | -5 | 9 |
 | 8 | ![Romania](flags/ro.png) Oxsy | 8 | 2 | 0 | 6 | 10 | 27 | -17 | 6 |
-| 9 | Warthog | 8 | 0 | 2 | 6 | 4 | 25 | -21 | 2 |
+| 9 | ![Brazil](flags/br.png) Warthog | 8 | 0 | 2 | 6 | 4 | 25 | -21 | 2 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 21 June | ![China](flags/cn.png) **WrightEagle** | 5–4 | GDUT_TiJi |
-| 21 June | GDUT_TiJi | 1–2 | ![China](flags/cn.png) **YuShan2012** |
+| 21 June | ![China](flags/cn.png) **WrightEagle** | 5–4 | ![China](flags/cn.png) GDUT_TiJi |
+| 21 June | ![China](flags/cn.png) GDUT_TiJi | 1–2 | ![China](flags/cn.png) **YuShan2012** |
 | 21 June | ![China](flags/cn.png) **YuShan2012** | 3–2 | ![Romania](flags/ro.png) Oxsy |
 | 21 June | ![Romania](flags/ro.png) Oxsy | 0–3 | ![Australia](flags/au.png) **Gliders2012** |
-| 21 June | ![Australia](flags/au.png) **Gliders2012** | 2–1 | GPR-2D |
-| 21 June | GPR-2D | 0–0 | ![Brazil](flags/br.png) ITAndroids |
-| 21 June | ![Brazil](flags/br.png) **ITAndroids** | 3–0 | Warthog |
-| 21 June | Warthog | 1–1 | Riton |
+| 21 June | ![Australia](flags/au.png) **Gliders2012** | 2–1 | ![Brazil](flags/br.png) GPR-2D |
+| 21 June | ![Brazil](flags/br.png) GPR-2D | 0–0 | ![Brazil](flags/br.png) ITAndroids |
+| 21 June | ![Brazil](flags/br.png) **ITAndroids** | 3–0 | ![Brazil](flags/br.png) Warthog |
+| 21 June | ![Brazil](flags/br.png) Warthog | 1–1 | Riton |
 | 21 June | Riton | 0–4 | ![China](flags/cn.png) **WrightEagle** |
 | 21 June | ![China](flags/cn.png) **WrightEagle** | 6–0 | ![China](flags/cn.png) YuShan2012 |
-| 21 June | **GDUT_TiJi** | 3–1 | ![Romania](flags/ro.png) Oxsy |
+| 21 June | ![China](flags/cn.png) **GDUT_TiJi** | 3–1 | ![Romania](flags/ro.png) Oxsy |
 | 21 June | ![China](flags/cn.png) YuShan2012 | 1–1 | ![Australia](flags/au.png) Gliders2012 |
-| 21 June | ![Romania](flags/ro.png) Oxsy | 0–1 | **GPR-2D** |
+| 21 June | ![Romania](flags/ro.png) Oxsy | 0–1 | ![Brazil](flags/br.png) **GPR-2D** |
 | 21 June | ![Australia](flags/au.png) **Gliders2012** | 3–2 | ![Brazil](flags/br.png) ITAndroids |
-| 21 June | **GPR-2D** | 1–0 | Warthog |
+| 21 June | ![Brazil](flags/br.png) **GPR-2D** | 1–0 | ![Brazil](flags/br.png) Warthog |
 | 21 June | ![Brazil](flags/br.png) **ITAndroids** | 1–0 | Riton |
-| 21 June | Warthog | 0–10 | ![China](flags/cn.png) **WrightEagle** |
-| 21 June | **Riton** | 1–0 | GDUT_TiJi |
+| 21 June | ![Brazil](flags/br.png) Warthog | 0–10 | ![China](flags/cn.png) **WrightEagle** |
+| 21 June | **Riton** | 1–0 | ![China](flags/cn.png) GDUT_TiJi |
 | 21 June | ![China](flags/cn.png) **WrightEagle** | 11–0 | ![Romania](flags/ro.png) Oxsy |
-| 21 June | **GDUT_TiJi** | 5–4 | ![Australia](flags/au.png) Gliders2012 |
-| 21 June | ![China](flags/cn.png) **YuShan2012** | 2–0 | GPR-2D |
+| 21 June | ![China](flags/cn.png) **GDUT_TiJi** | 5–4 | ![Australia](flags/au.png) Gliders2012 |
+| 21 June | ![China](flags/cn.png) **YuShan2012** | 2–0 | ![Brazil](flags/br.png) GPR-2D |
 | 21 June | ![Romania](flags/ro.png) **Oxsy** | 5–1 | ![Brazil](flags/br.png) ITAndroids |
-| 21 June | ![Australia](flags/au.png) Gliders2012 | 1–1 | Warthog |
-| 21 June | GPR-2D | 1–1 | Riton |
+| 21 June | ![Australia](flags/au.png) Gliders2012 | 1–1 | ![Brazil](flags/br.png) Warthog |
+| 21 June | ![Brazil](flags/br.png) GPR-2D | 1–1 | Riton |
 | 21 June | ![Brazil](flags/br.png) ITAndroids | 1–8 | ![China](flags/cn.png) **WrightEagle** |
-| 21 June | Warthog | 1–2 | **GDUT_TiJi** |
+| 21 June | ![Brazil](flags/br.png) Warthog | 1–2 | ![China](flags/cn.png) **GDUT_TiJi** |
 | 21 June | Riton | 1–1 | ![China](flags/cn.png) YuShan2012 |
 | 21 June | ![China](flags/cn.png) **WrightEagle** | 5–2 | ![Australia](flags/au.png) Gliders2012 |
-| 21 June | GDUT_TiJi | 1–1 | GPR-2D |
+| 21 June | ![China](flags/cn.png) GDUT_TiJi | 1–1 | ![Brazil](flags/br.png) GPR-2D |
 | 21 June | ![China](flags/cn.png) YuShan2012 | 1–1 | ![Brazil](flags/br.png) ITAndroids |
-| 21 June | ![Romania](flags/ro.png) **Oxsy** | 2–1 | Warthog |
+| 21 June | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![Brazil](flags/br.png) Warthog |
 | 21 June | ![Australia](flags/au.png) Gliders2012 | 2–2 | Riton |
-| 21 June | GPR-2D | 0–4 | ![China](flags/cn.png) **WrightEagle** |
-| 21 June | ![Brazil](flags/br.png) **ITAndroids** | 4–2 | GDUT_TiJi |
-| 21 June | Warthog | 0–5 | ![China](flags/cn.png) **YuShan2012** |
+| 21 June | ![Brazil](flags/br.png) GPR-2D | 0–4 | ![China](flags/cn.png) **WrightEagle** |
+| 21 June | ![Brazil](flags/br.png) **ITAndroids** | 4–2 | ![China](flags/cn.png) GDUT_TiJi |
+| 21 June | ![Brazil](flags/br.png) Warthog | 0–5 | ![China](flags/cn.png) **YuShan2012** |
 | 21 June | **Riton** | 4–0 | ![Romania](flags/ro.png) Oxsy |
 
 ### Group F
@@ -168,46 +168,46 @@ Results are read from the scores in the archived log file names.
 | 3 | ![Iran](flags/ir.png) Axiom | 8 | 4 | 0 | 4 | 11 | 15 | -4 | 12 |
 | 4 | ![Portugal](flags/pt.png) FCPortugal | 8 | 4 | 0 | 4 | 10 | 17 | -7 | 12 |
 | 5 | AUT_2D | 8 | 3 | 1 | 4 | 11 | 16 | -5 | 10 |
-| 6 | robOTTO | 8 | 3 | 1 | 4 | 11 | 17 | -6 | 10 |
+| 6 | ![Germany](flags/de.png) robOTTO | 8 | 3 | 1 | 4 | 11 | 17 | -6 | 10 |
 | 7 | NADCO-2D | 8 | 3 | 0 | 5 | 14 | 21 | -7 | 9 |
 | 8 | ![Japan](flags/jp.png) Ri-one | 8 | 2 | 0 | 6 | 9 | 17 | -8 | 6 |
-| 9 | UaiSoccer2D | 8 | 1 | 1 | 6 | 5 | 28 | -23 | 4 |
+| 9 | ![Brazil](flags/br.png) UaiSoccer2D | 8 | 1 | 1 | 6 | 5 | 28 | -23 | 4 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 21 June | UaiSoccer2D | 0–2 | ![Iran](flags/ir.png) **Axiom** |
+| 21 June | ![Brazil](flags/br.png) UaiSoccer2D | 0–2 | ![Iran](flags/ir.png) **Axiom** |
 | 21 June | ![Iran](flags/ir.png) **Axiom** | 4–1 | ![Portugal](flags/pt.png) FCPortugal |
-| 21 June | ![Portugal](flags/pt.png) FCPortugal | 0–3 | **robOTTO** |
-| 21 June | robOTTO | 0–5 | ![Iran](flags/ir.png) **MarIiK** |
+| 21 June | ![Portugal](flags/pt.png) FCPortugal | 0–3 | ![Germany](flags/de.png) **robOTTO** |
+| 21 June | ![Germany](flags/de.png) robOTTO | 0–5 | ![Iran](flags/ir.png) **MarIiK** |
 | 21 June | ![Iran](flags/ir.png) MarIiK | 0–0 | AUT_2D |
 | 21 June | AUT_2D | 0–7 | ![Japan](flags/jp.png) **HELIOS2012** |
 | 21 June | ![Japan](flags/jp.png) **HELIOS2012** | 7–1 | ![Japan](flags/jp.png) Ri-one |
-| 21 June | ![Japan](flags/jp.png) Ri-one | 1–2 | **UaiSoccer2D** |
-| 21 June | UaiSoccer2D | 1–2 | ![Portugal](flags/pt.png) **FCPortugal** |
-| 21 June | ![Iran](flags/ir.png) Axiom | 0–1 | **robOTTO** |
+| 21 June | ![Japan](flags/jp.png) Ri-one | 1–2 | ![Brazil](flags/br.png) **UaiSoccer2D** |
+| 21 June | ![Brazil](flags/br.png) UaiSoccer2D | 1–2 | ![Portugal](flags/pt.png) **FCPortugal** |
+| 21 June | ![Iran](flags/ir.png) Axiom | 0–1 | ![Germany](flags/de.png) **robOTTO** |
 | 21 June | ![Portugal](flags/pt.png) FCPortugal | 0–3 | ![Iran](flags/ir.png) **MarIiK** |
-| 21 June | **robOTTO** | 4–1 | AUT_2D |
+| 21 June | ![Germany](flags/de.png) **robOTTO** | 4–1 | AUT_2D |
 | 21 June | ![Iran](flags/ir.png) MarIiK | 0–1 | ![Japan](flags/jp.png) **HELIOS2012** |
 | 21 June | **AUT_2D** | 2–0 | ![Japan](flags/jp.png) Ri-one |
-| 21 June | ![Japan](flags/jp.png) **HELIOS2012** | 13–0 | UaiSoccer2D |
+| 21 June | ![Japan](flags/jp.png) **HELIOS2012** | 13–0 | ![Brazil](flags/br.png) UaiSoccer2D |
 | 21 June | ![Japan](flags/jp.png) Ri-one | 1–2 | ![Iran](flags/ir.png) **Axiom** |
-| 21 June | UaiSoccer2D | 1–1 | robOTTO |
+| 21 June | ![Brazil](flags/br.png) UaiSoccer2D | 1–1 | ![Germany](flags/de.png) robOTTO |
 | 21 June | ![Iran](flags/ir.png) Axiom | 0–2 | ![Iran](flags/ir.png) **MarIiK** |
 | 21 June | ![Portugal](flags/pt.png) **FCPortugal** | 2–1 | AUT_2D |
-| 21 June | robOTTO | 0–4 | ![Japan](flags/jp.png) **HELIOS2012** |
+| 21 June | ![Germany](flags/de.png) robOTTO | 0–4 | ![Japan](flags/jp.png) **HELIOS2012** |
 | 21 June | ![Iran](flags/ir.png) **MarIiK** | 2–0 | ![Japan](flags/jp.png) Ri-one |
-| 21 June | **AUT_2D** | 4–0 | UaiSoccer2D |
+| 21 June | **AUT_2D** | 4–0 | ![Brazil](flags/br.png) UaiSoccer2D |
 | 21 June | ![Japan](flags/jp.png) **HELIOS2012** | 5–0 | ![Iran](flags/ir.png) Axiom |
 | 21 June | ![Japan](flags/jp.png) Ri-one | 1–2 | ![Portugal](flags/pt.png) **FCPortugal** |
-| 21 June | UaiSoccer2D | 0–3 | ![Iran](flags/ir.png) **MarIiK** |
+| 21 June | ![Brazil](flags/br.png) UaiSoccer2D | 0–3 | ![Iran](flags/ir.png) **MarIiK** |
 | 21 June | ![Iran](flags/ir.png) **Axiom** | 2–1 | AUT_2D |
 | 21 June | ![Portugal](flags/pt.png) FCPortugal | 0–3 | ![Japan](flags/jp.png) **HELIOS2012** |
-| 21 June | robOTTO | 0–1 | ![Japan](flags/jp.png) **Ri-one** |
-| 21 June | **NADCO-2D** | 2–1 | UaiSoccer2D |
+| 21 June | ![Germany](flags/de.png) robOTTO | 0–1 | ![Japan](flags/jp.png) **Ri-one** |
+| 21 June | **NADCO-2D** | 2–1 | ![Brazil](flags/br.png) UaiSoccer2D |
 | 21 June | NADCO-2D | 0–4 | ![Japan](flags/jp.png) **Ri-one** |
 | 21 June | NADCO-2D | 1–2 | **AUT_2D** |
 | 21 June | NADCO-2D | 1–3 | ![Portugal](flags/pt.png) **FCPortugal** |
-| 21 June | **NADCO-2D** | 5–2 | robOTTO |
+| 21 June | **NADCO-2D** | 5–2 | ![Germany](flags/de.png) robOTTO |
 | 21 June | **NADCO-2D** | 4–1 | ![Iran](flags/ir.png) Axiom |
 | 21 June | NADCO-2D | 1–3 | ![Iran](flags/ir.png) **MarIiK** |
 | 21 June | NADCO-2D | 0–5 | ![Japan](flags/jp.png) **HELIOS2012** |
@@ -219,7 +219,7 @@ Results are read from the scores in the archived log file names.
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![China](flags/cn.png) WrightEagle | 5 | 5 | 0 | 0 | 19 | 3 | +16 | 15 |
-| 2 | robOTTO | 5 | 3 | 0 | 2 | 9 | 7 | +2 | 9 |
+| 2 | ![Germany](flags/de.png) robOTTO | 5 | 3 | 0 | 2 | 9 | 7 | +2 | 9 |
 | 3 | ![Iran](flags/ir.png) MarIiK | 5 | 3 | 0 | 2 | 7 | 8 | -1 | 9 |
 | 4 | ![Australia](flags/au.png) Gliders2012 | 5 | 3 | 0 | 2 | 9 | 11 | -2 | 9 |
 | 5 | ![Portugal](flags/pt.png) FCPortugal | 5 | 1 | 0 | 4 | 7 | 11 | -4 | 3 |
@@ -231,24 +231,24 @@ Results are read from the scores in the archived log file names.
 | 22 June | ![Iran](flags/ir.png) **MarIiK** | 2–1 | ![Australia](flags/au.png) Gliders2012 |
 | 22 June | ![Australia](flags/au.png) **Gliders2012** | 3–2 | ![Portugal](flags/pt.png) FCPortugal |
 | 22 June | ![Portugal](flags/pt.png) **FCPortugal** | 5–1 | Riton |
-| 22 June | Riton | 3–5 | **robOTTO** |
-| 22 June | robOTTO | 0–2 | ![China](flags/cn.png) **WrightEagle** |
+| 22 June | Riton | 3–5 | ![Germany](flags/de.png) **robOTTO** |
+| 22 June | ![Germany](flags/de.png) robOTTO | 0–2 | ![China](flags/cn.png) **WrightEagle** |
 | 22 June | ![China](flags/cn.png) **WrightEagle** | 5–0 | ![Australia](flags/au.png) Gliders2012 |
 | 22 June | ![Iran](flags/ir.png) **MarIiK** | 2–0 | ![Portugal](flags/pt.png) FCPortugal |
 | 22 June | ![Australia](flags/au.png) **Gliders2012** | 3–1 | Riton |
-| 22 June | ![Portugal](flags/pt.png) FCPortugal | 0–2 | **robOTTO** |
+| 22 June | ![Portugal](flags/pt.png) FCPortugal | 0–2 | ![Germany](flags/de.png) **robOTTO** |
 | 22 June | Riton | 2–4 | ![China](flags/cn.png) **WrightEagle** |
-| 22 June | **robOTTO** | 1–0 | ![Iran](flags/ir.png) MarIiK |
+| 22 June | ![Germany](flags/de.png) **robOTTO** | 1–0 | ![Iran](flags/ir.png) MarIiK |
 | 22 June | ![China](flags/cn.png) **WrightEagle** | 3–0 | ![Portugal](flags/pt.png) FCPortugal |
 | 22 June | ![Iran](flags/ir.png) **MarIiK** | 2–1 | Riton |
-| 22 June | ![Australia](flags/au.png) **Gliders2012** | 2–1 | robOTTO |
+| 22 June | ![Australia](flags/au.png) **Gliders2012** | 2–1 | ![Germany](flags/de.png) robOTTO |
 
 ### Group H
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Japan](flags/jp.png) HELIOS2012 | 5 | 5 | 0 | 0 | 14 | 0 | +14 | 15 |
-| 2 | GDUT_TiJi | 5 | 3 | 1 | 1 | 12 | 9 | +3 | 10 |
+| 2 | ![China](flags/cn.png) GDUT_TiJi | 5 | 3 | 1 | 1 | 12 | 9 | +3 | 10 |
 | 3 | AUT_2D | 5 | 2 | 2 | 1 | 9 | 6 | +3 | 8 |
 | 4 | ![China](flags/cn.png) YuShan2012 | 5 | 2 | 1 | 2 | 10 | 13 | -3 | 7 |
 | 5 | ![Brazil](flags/br.png) ITAndroids | 5 | 1 | 0 | 4 | 5 | 13 | -8 | 3 |
@@ -260,17 +260,17 @@ Results are read from the scores in the archived log file names.
 | 22 June | ![China](flags/cn.png) **YuShan2012** | 3–2 | ![Iran](flags/ir.png) Axiom |
 | 22 June | ![Iran](flags/ir.png) Axiom | 1–3 | ![Brazil](flags/br.png) **ITAndroids** |
 | 22 June | ![Brazil](flags/br.png) ITAndroids | 1–5 | **AUT_2D** |
-| 22 June | AUT_2D | 0–0 | GDUT_TiJi |
-| 22 June | GDUT_TiJi | 0–5 | ![Japan](flags/jp.png) **HELIOS2012** |
+| 22 June | AUT_2D | 0–0 | ![China](flags/cn.png) GDUT_TiJi |
+| 22 June | ![China](flags/cn.png) GDUT_TiJi | 0–5 | ![Japan](flags/jp.png) **HELIOS2012** |
 | 22 June | ![Japan](flags/jp.png) **HELIOS2012** | 3–0 | ![Iran](flags/ir.png) Axiom |
 | 22 June | ![China](flags/cn.png) **YuShan2012** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
 | 22 June | ![Iran](flags/ir.png) Axiom | 1–2 | **AUT_2D** |
-| 22 June | ![Brazil](flags/br.png) ITAndroids | 1–4 | **GDUT_TiJi** |
+| 22 June | ![Brazil](flags/br.png) ITAndroids | 1–4 | ![China](flags/cn.png) **GDUT_TiJi** |
 | 22 June | AUT_2D | 0–2 | ![Japan](flags/jp.png) **HELIOS2012** |
-| 22 June | **GDUT_TiJi** | 6–3 | ![China](flags/cn.png) YuShan2012 |
+| 22 June | ![China](flags/cn.png) **GDUT_TiJi** | 6–3 | ![China](flags/cn.png) YuShan2012 |
 | 22 June | ![Japan](flags/jp.png) **HELIOS2012** | 1–0 | ![Brazil](flags/br.png) ITAndroids |
 | 22 June | ![China](flags/cn.png) YuShan2012 | 2–2 | AUT_2D |
-| 22 June | ![Iran](flags/ir.png) Axiom | 0–2 | **GDUT_TiJi** |
+| 22 June | ![Iran](flags/ir.png) Axiom | 0–2 | ![China](flags/cn.png) **GDUT_TiJi** |
 
 ## Main Round
 
@@ -281,16 +281,16 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Japan](flags/jp.png) HELIOS2012 | 3 | 3 | 0 | 0 | 4 | 0 | +4 | 9 |
 | 2 | ![Australia](flags/au.png) Gliders2012 | 3 | 2 | 0 | 1 | 5 | 1 | +4 | 6 |
 | 3 | AUT_2D | 3 | 1 | 0 | 2 | 1 | 3 | -2 | 3 |
-| 4 | robOTTO | 3 | 0 | 0 | 3 | 0 | 6 | -6 | 0 |
+| 4 | ![Germany](flags/de.png) robOTTO | 3 | 0 | 0 | 3 | 0 | 6 | -6 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 22 June | ![Japan](flags/jp.png) **HELIOS2012** | 2–0 | robOTTO |
-| 22 June | robOTTO | 0–1 | **AUT_2D** |
+| 22 June | ![Japan](flags/jp.png) **HELIOS2012** | 2–0 | ![Germany](flags/de.png) robOTTO |
+| 22 June | ![Germany](flags/de.png) robOTTO | 0–1 | **AUT_2D** |
 | 22 June | AUT_2D | 0–2 | ![Australia](flags/au.png) **Gliders2012** |
 | 22 June | ![Australia](flags/au.png) Gliders2012 | 0–1 | ![Japan](flags/jp.png) **HELIOS2012** |
 | 22 June | ![Japan](flags/jp.png) **HELIOS2012** | 1–0 | AUT_2D |
-| 22 June | robOTTO | 0–3 | ![Australia](flags/au.png) **Gliders2012** |
+| 22 June | ![Germany](flags/de.png) robOTTO | 0–3 | ![Australia](flags/au.png) **Gliders2012** |
 
 ### Group J
 
@@ -298,17 +298,17 @@ Results are read from the scores in the archived log file names.
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![China](flags/cn.png) WrightEagle | 3 | 3 | 0 | 0 | 13 | 3 | +10 | 9 |
 | 2 | ![Iran](flags/ir.png) MarIiK | 3 | 1 | 1 | 1 | 3 | 3 | 0 | 4 |
-| 3 | GDUT_TiJi | 3 | 1 | 0 | 2 | 4 | 8 | -4 | 3 |
+| 3 | ![China](flags/cn.png) GDUT_TiJi | 3 | 1 | 0 | 2 | 4 | 8 | -4 | 3 |
 | 4 | ![China](flags/cn.png) YuShan2012 | 3 | 0 | 1 | 2 | 4 | 10 | -6 | 1 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 22 June | ![China](flags/cn.png) **WrightEagle** | 5–1 | GDUT_TiJi |
-| 22 June | GDUT_TiJi | 0–1 | ![Iran](flags/ir.png) **MarIiK** |
+| 22 June | ![China](flags/cn.png) **WrightEagle** | 5–1 | ![China](flags/cn.png) GDUT_TiJi |
+| 22 June | ![China](flags/cn.png) GDUT_TiJi | 0–1 | ![Iran](flags/ir.png) **MarIiK** |
 | 22 June | ![Iran](flags/ir.png) MarIiK | 1–1 | ![China](flags/cn.png) YuShan2012 |
 | 22 June | ![China](flags/cn.png) YuShan2012 | 1–6 | ![China](flags/cn.png) **WrightEagle** |
 | 22 June | ![China](flags/cn.png) **WrightEagle** | 2–1 | ![Iran](flags/ir.png) MarIiK |
-| 22 June | **GDUT_TiJi** | 3–2 | ![China](flags/cn.png) YuShan2012 |
+| 22 June | ![China](flags/cn.png) **GDUT_TiJi** | 3–2 | ![China](flags/cn.png) YuShan2012 |
 
 ## Elimination
 
@@ -336,21 +336,21 @@ Third place:
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | UaiSoccer2D | 2 | 2 | 0 | 0 | 37 | 0 | +37 | 6 |
-| 2 | Warthog | 2 | 1 | 0 | 1 | 32 | 2 | +30 | 3 |
-| 3 | Borregos | 2 | 0 | 0 | 2 | 0 | 67 | -67 | 0 |
+| 1 | ![Brazil](flags/br.png) UaiSoccer2D | 2 | 2 | 0 | 0 | 37 | 0 | +37 | 6 |
+| 2 | ![Brazil](flags/br.png) Warthog | 2 | 1 | 0 | 1 | 32 | 2 | +30 | 3 |
+| 3 | ![Mexico](flags/mx.png) Borregos | 2 | 0 | 0 | 2 | 0 | 67 | -67 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 22 June | Warthog | 0–2 | **UaiSoccer2D** |
-| 22 June | **UaiSoccer2D** | 35–0 | Borregos |
-| 22 June | Borregos | 0–32 | **Warthog** |
+| 22 June | ![Brazil](flags/br.png) Warthog | 0–2 | ![Brazil](flags/br.png) **UaiSoccer2D** |
+| 22 June | ![Brazil](flags/br.png) **UaiSoccer2D** | 35–0 | ![Mexico](flags/mx.png) Borregos |
+| 22 June | ![Mexico](flags/mx.png) Borregos | 0–32 | ![Brazil](flags/br.png) **Warthog** |
 
 | Round | Date | Team 1 | Score | Team 2 |
 |---|---|---:|:---:|---|
 | 9th Place | 22 June | ![Portugal](flags/pt.png) **FCPortugal** | 4–3 | ![Brazil](flags/br.png) ITAndroids |
 | 11th Place | 22 June | Riton | 2–3 | ![Iran](flags/ir.png) **Axiom** |
-| 13th Place | 22 June | **GPR-2D** | 2–1 | NADCO-2D |
+| 13th Place | 22 June | ![Brazil](flags/br.png) **GPR-2D** | 2–1 | NADCO-2D |
 | 15th Place | 22 June | ![Romania](flags/ro.png) Oxsy | 1–4 | ![Japan](flags/jp.png) **Ri-one** |
 | Semi Finals | 23 June | ![Japan](flags/jp.png) **HELIOS2012** | 4–0 | ![Iran](flags/ir.png) MarIiK |
 | Semi Finals | 23 June | ![Iran](flags/ir.png) MarIiK | 0–1 | ![Japan](flags/jp.png) **HELIOS2012** |
@@ -358,8 +358,8 @@ Third place:
 | Semi Finals | 23 June | ![Australia](flags/au.png) Gliders2012 | 0–2 | ![China](flags/cn.png) **WrightEagle** |
 | Final | 23 June | ![Japan](flags/jp.png) **HELIOS2012** | 4–1 | ![China](flags/cn.png) WrightEagle |
 | 3rd Place | 23 June | ![Australia](flags/au.png) Gliders2012 | 0–1 | ![Iran](flags/ir.png) **MarIiK** |
-| 5th Place | 23 June | AUT_2D | 0–1 | **GDUT_TiJi** |
-| 7th Place | 23 June | robOTTO | 1–3 | ![China](flags/cn.png) **YuShan2012** |
+| 5th Place | 23 June | AUT_2D | 0–1 | ![China](flags/cn.png) **GDUT_TiJi** |
+| 7th Place | 23 June | ![Germany](flags/de.png) robOTTO | 1–3 | ![China](flags/cn.png) **YuShan2012** |
 
 ## Final standings
 
@@ -380,20 +380,20 @@ All recorded matches of the tournament added together; matches decided after a d
 | 3 | ![Iran](flags/ir.png) MarIiK | 23 | 13 | 4 | 6 | 33 | 20 | +13 | 43 |
 | 4 | ![Australia](flags/au.png) Gliders2012 | 23 | 11 | 4 | 8 | 41 | 36 | +5 | 37 |
 | 5 | ![China](flags/cn.png) YuShan2012 | 21 | 10 | 5 | 6 | 47 | 40 | +7 | 35 |
-| 6 | GDUT_TiJi | 20 | 9 | 2 | 9 | 36 | 47 | -11 | 29 |
+| 6 | ![China](flags/cn.png) GDUT_TiJi | 20 | 9 | 2 | 9 | 36 | 47 | -11 | 29 |
 | 7 | ![Portugal](flags/pt.png) FCPortugal | 18 | 9 | 1 | 8 | 27 | 34 | -7 | 28 |
 | 8 | AUT_2D | 21 | 7 | 4 | 10 | 23 | 29 | -6 | 25 |
-| 9 | robOTTO | 21 | 8 | 1 | 12 | 26 | 39 | -13 | 25 |
+| 9 | ![Germany](flags/de.png) robOTTO | 21 | 8 | 1 | 12 | 26 | 39 | -13 | 25 |
 | 10 | ![Brazil](flags/br.png) ITAndroids | 17 | 6 | 2 | 9 | 58 | 44 | +14 | 20 |
-| 11 | UaiSoccer2D | 13 | 5 | 1 | 7 | 46 | 42 | +4 | 16 |
-| 12 | GPR-2D | 13 | 4 | 4 | 5 | 9 | 14 | -5 | 16 |
+| 11 | ![Brazil](flags/br.png) UaiSoccer2D | 13 | 5 | 1 | 7 | 46 | 42 | +4 | 16 |
+| 12 | ![Brazil](flags/br.png) GPR-2D | 13 | 4 | 4 | 5 | 9 | 14 | -5 | 16 |
 | 13 | ![Iran](flags/ir.png) Axiom | 17 | 5 | 0 | 12 | 20 | 47 | -27 | 15 |
 | 14 | ![Japan](flags/jp.png) Ri-one | 12 | 4 | 0 | 8 | 50 | 30 | +20 | 12 |
 | 15 | Riton | 18 | 2 | 5 | 11 | 20 | 39 | -19 | 11 |
 | 16 | NADCO-2D | 13 | 3 | 1 | 9 | 19 | 33 | -14 | 10 |
 | 17 | ![Romania](flags/ro.png) Oxsy | 13 | 3 | 0 | 10 | 15 | 42 | -27 | 9 |
-| 18 | Warthog | 10 | 1 | 2 | 7 | 36 | 27 | +9 | 5 |
-| 19 | Borregos | 5 | 0 | 0 | 5 | 0 | 166 | -166 | 0 |
+| 18 | ![Brazil](flags/br.png) Warthog | 10 | 1 | 2 | 7 | 36 | 27 | +9 | 5 |
+| 19 | ![Mexico](flags/mx.png) Borregos | 5 | 0 | 0 | 5 | 0 | 166 | -166 | 0 |
 
 ## References
 

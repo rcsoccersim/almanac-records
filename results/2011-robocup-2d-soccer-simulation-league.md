@@ -30,40 +30,40 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Japan](flags/jp.png) HELIOS2011 | 3 | 3 | 0 | 0 | 20 | 0 | +20 | 9 |
 | 2 | ![Japan](flags/jp.png) Ri-one | 3 | 1 | 1 | 1 | 2 | 8 | -6 | 4 |
-| 3 | RaiC2011 | 3 | 1 | 0 | 2 | 2 | 7 | -5 | 3 |
+| 3 | ![Japan](flags/jp.png) RaiC2011 | 3 | 1 | 0 | 2 | 2 | 7 | -5 | 3 |
 | 4 | aua2d | 3 | 0 | 1 | 2 | 0 | 9 | -9 | 1 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | 7 July | ![Japan](flags/jp.png) **HELIOS2011** | 7–0 | aua2d |
 | 7 July | aua2d | 0–0 | ![Japan](flags/jp.png) Ri-one |
-| 7 July | ![Japan](flags/jp.png) **Ri-one** | 2–0 | RaiC2011 |
-| 7 July | RaiC2011 | 0–5 | ![Japan](flags/jp.png) **HELIOS2011** |
+| 7 July | ![Japan](flags/jp.png) **Ri-one** | 2–0 | ![Japan](flags/jp.png) RaiC2011 |
+| 7 July | ![Japan](flags/jp.png) RaiC2011 | 0–5 | ![Japan](flags/jp.png) **HELIOS2011** |
 | 7 July | ![Japan](flags/jp.png) **HELIOS2011** | 8–0 | ![Japan](flags/jp.png) Ri-one |
-| 7 July | aua2d | 0–2 | **RaiC2011** |
+| 7 July | aua2d | 0–2 | ![Japan](flags/jp.png) **RaiC2011** |
 
 ### Group B
 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![China](flags/cn.png) WrightEagle | 4 | 4 | 0 | 0 | 70 | 0 | +70 | 12 |
-| 2 | Apollo | 4 | 3 | 0 | 1 | 22 | 11 | +11 | 9 |
+| 2 | ![China](flags/cn.png) Apollo | 4 | 3 | 0 | 1 | 22 | 11 | +11 | 9 |
 | 3 | Edinferno.2D | 4 | 1 | 1 | 2 | 3 | 23 | -20 | 4 |
 | 4 | Photon | 4 | 1 | 1 | 2 | 1 | 34 | -33 | 4 |
-| 5 | AbouAliSina | 4 | 0 | 0 | 4 | 0 | 28 | -28 | 0 |
+| 5 | ![Iran](flags/ir.png) AbouAliSina | 4 | 0 | 0 | 4 | 0 | 28 | -28 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 7 July | ![China](flags/cn.png) **WrightEagle** | 17–0 | AbouAliSina |
-| 7 July | AbouAliSina | 0–7 | **Apollo** |
-| 7 July | **Apollo** | 3–0 | Edinferno.2D |
+| 7 July | ![China](flags/cn.png) **WrightEagle** | 17–0 | ![Iran](flags/ir.png) AbouAliSina |
+| 7 July | ![Iran](flags/ir.png) AbouAliSina | 0–7 | ![China](flags/cn.png) **Apollo** |
+| 7 July | ![China](flags/cn.png) **Apollo** | 3–0 | Edinferno.2D |
 | 7 July | Edinferno.2D | 0–0 | Photon |
 | 7 July | Photon | 0–22 | ![China](flags/cn.png) **WrightEagle** |
-| 7 July | ![China](flags/cn.png) **WrightEagle** | 11–0 | Apollo |
-| 7 July | AbouAliSina | 0–3 | **Edinferno.2D** |
-| 7 July | **Apollo** | 12–0 | Photon |
+| 7 July | ![China](flags/cn.png) **WrightEagle** | 11–0 | ![China](flags/cn.png) Apollo |
+| 7 July | ![Iran](flags/ir.png) AbouAliSina | 0–3 | **Edinferno.2D** |
+| 7 July | ![China](flags/cn.png) **Apollo** | 12–0 | Photon |
 | 7 July | Edinferno.2D | 0–20 | ![China](flags/cn.png) **WrightEagle** |
-| 7 July | **Photon** | 1–0 | AbouAliSina |
+| 7 July | **Photon** | 1–0 | ![Iran](flags/ir.png) AbouAliSina |
 
 ### Group C
 
@@ -108,17 +108,17 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Japan](flags/jp.png) HELIOS2011 | 3 | 3 | 0 | 0 | 51 | 0 | +51 | 9 |
-| 2 | Apollo | 3 | 2 | 0 | 1 | 21 | 11 | +10 | 6 |
+| 2 | ![China](flags/cn.png) Apollo | 3 | 2 | 0 | 1 | 21 | 11 | +10 | 6 |
 | 3 | ![China](flags/cn.png) HfutEngine2011 | 3 | 1 | 0 | 2 | 15 | 20 | -5 | 3 |
 | 4 | Dainamite | 3 | 0 | 0 | 3 | 0 | 56 | -56 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | 8 July | Dainamite | 0–14 | ![China](flags/cn.png) **HfutEngine2011** |
-| 8 July | ![China](flags/cn.png) HfutEngine2011 | 1–6 | **Apollo** |
-| 8 July | Apollo | 0–10 | ![Japan](flags/jp.png) **HELIOS2011** |
+| 8 July | ![China](flags/cn.png) HfutEngine2011 | 1–6 | ![China](flags/cn.png) **Apollo** |
+| 8 July | ![China](flags/cn.png) Apollo | 0–10 | ![Japan](flags/jp.png) **HELIOS2011** |
 | 8 July | ![Japan](flags/jp.png) **HELIOS2011** | 27–0 | Dainamite |
-| 8 July | Dainamite | 0–15 | **Apollo** |
+| 8 July | Dainamite | 0–15 | ![China](flags/cn.png) **Apollo** |
 | 8 July | ![China](flags/cn.png) HfutEngine2011 | 0–14 | ![Japan](flags/jp.png) **HELIOS2011** |
 
 ### Group F
@@ -145,21 +145,21 @@ The elimination stage was a double-elimination bracket. Its rounds are labelled 
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Romania](flags/ro.png) Oxsy | 4 | 4 | 0 | 0 | 44 | 0 | +44 | 12 |
 | 2 | ![Iran](flags/ir.png) MarliK | 4 | 3 | 0 | 1 | 27 | 1 | +26 | 9 |
-| 3 | RaiC2011 | 4 | 2 | 0 | 2 | 23 | 5 | +18 | 6 |
+| 3 | ![Japan](flags/jp.png) RaiC2011 | 4 | 2 | 0 | 2 | 23 | 5 | +18 | 6 |
 | 4 | Photon | 4 | 1 | 0 | 3 | 2 | 60 | -58 | 3 |
-| 5 | AbouAliSina | 4 | 0 | 0 | 4 | 1 | 31 | -30 | 0 |
+| 5 | ![Iran](flags/ir.png) AbouAliSina | 4 | 0 | 0 | 4 | 1 | 31 | -30 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 8 July | AbouAliSina | 1–2 | **Photon** |
-| 8 July | Photon | 0–16 | **RaiC2011** |
-| 8 July | RaiC2011 | 0–3 | ![Iran](flags/ir.png) **MarliK** |
+| 8 July | ![Iran](flags/ir.png) AbouAliSina | 1–2 | **Photon** |
+| 8 July | Photon | 0–16 | ![Japan](flags/jp.png) **RaiC2011** |
+| 8 July | ![Japan](flags/jp.png) RaiC2011 | 0–3 | ![Iran](flags/ir.png) **MarliK** |
 | 8 July | ![Iran](flags/ir.png) MarliK | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
-| 8 July | ![Romania](flags/ro.png) **Oxsy** | 13–0 | AbouAliSina |
-| 8 July | AbouAliSina | 0–7 | **RaiC2011** |
+| 8 July | ![Romania](flags/ro.png) **Oxsy** | 13–0 | ![Iran](flags/ir.png) AbouAliSina |
+| 8 July | ![Iran](flags/ir.png) AbouAliSina | 0–7 | ![Japan](flags/jp.png) **RaiC2011** |
 | 8 July | Photon | 0–15 | ![Iran](flags/ir.png) **MarliK** |
-| 8 July | RaiC2011 | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
-| 8 July | ![Iran](flags/ir.png) **MarliK** | 9–0 | AbouAliSina |
+| 8 July | ![Japan](flags/jp.png) RaiC2011 | 0–2 | ![Romania](flags/ro.png) **Oxsy** |
+| 8 July | ![Iran](flags/ir.png) **MarliK** | 9–0 | ![Iran](flags/ir.png) AbouAliSina |
 | 8 July | ![Romania](flags/ro.png) **Oxsy** | 28–0 | Photon |
 
 ### Group H
@@ -197,7 +197,7 @@ The road to the final, built from the results: each side comes from the last ear
 | ![Romania](flags/ro.png) **Oxsy** | 15 |  |  |  |  |  |  |
 | ![China](flags/cn.png) HfutEngine2011 | 0 | ![Romania](flags/ro.png) Oxsy | 0 |  |  |  |  |
 |  |  | ![China](flags/cn.png) **WrightEagle** | 4 |  |  |  |  |
-| Apollo | 0 |  |  |  |  | ![China](flags/cn.png) **WrightEagle** | 3 |
+| ![China](flags/cn.png) Apollo | 0 |  |  |  |  | ![China](flags/cn.png) **WrightEagle** | 3 |
 | ![China](flags/cn.png) **WrightEagle** | 15 |  |  |  |  | ![Japan](flags/jp.png) HELIOS2011 | 2 |
 |  |  |  |  |  |  |  |  |
 |  |  | ![Japan](flags/jp.png) **HELIOS2011** | 10 |  |  |  |  |
@@ -216,7 +216,7 @@ The road to the final, built from the results: each side comes from the last ear
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![China](flags/cn.png) HfutEngine2011 | 3 | 3 | 0 | 0 | 10 | 3 | +7 | 9 |
-| 2 | Apollo | 3 | 2 | 0 | 1 | 10 | 5 | +5 | 6 |
+| 2 | ![China](flags/cn.png) Apollo | 3 | 2 | 0 | 1 | 10 | 5 | +5 | 6 |
 | 3 | aua2d | 3 | 1 | 0 | 2 | 9 | 5 | +4 | 3 |
 | 4 | Edinferno.2D | 3 | 0 | 0 | 3 | 0 | 16 | -16 | 0 |
 
@@ -224,10 +224,10 @@ The road to the final, built from the results: each side comes from the last ear
 |---|---:|:---:|---|
 | 10 July | Edinferno.2D | 0–6 | **aua2d** |
 | 10 July | aua2d | 1–2 | ![China](flags/cn.png) **HfutEngine2011** |
-| 10 July | ![China](flags/cn.png) **HfutEngine2011** | 3–2 | Apollo |
-| 10 July | **Apollo** | 5–0 | Edinferno.2D |
+| 10 July | ![China](flags/cn.png) **HfutEngine2011** | 3–2 | ![China](flags/cn.png) Apollo |
+| 10 July | ![China](flags/cn.png) **Apollo** | 5–0 | Edinferno.2D |
 | 10 July | Edinferno.2D | 0–5 | ![China](flags/cn.png) **HfutEngine2011** |
-| 10 July | aua2d | 2–3 | **Apollo** |
+| 10 July | aua2d | 2–3 | ![China](flags/cn.png) **Apollo** |
 
 ### Places 13 to 17
 
@@ -235,7 +235,7 @@ The road to the final, built from the results: each side comes from the last ear
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Japan](flags/jp.png) Ri-one | 4 | 4 | 0 | 0 | 16 | 0 | +16 | 12 |
 | 2 | Dainamite | 4 | 2 | 0 | 2 | 3 | 7 | -4 | 6 |
-| 3 | AbouAliSina | 4 | 1 | 2 | 1 | 2 | 1 | +1 | 5 |
+| 3 | ![Iran](flags/ir.png) AbouAliSina | 4 | 1 | 2 | 1 | 2 | 1 | +1 | 5 |
 | 4 | ArtSapience | 4 | 1 | 1 | 2 | 2 | 7 | -5 | 4 |
 | 5 | Photon | 4 | 0 | 1 | 3 | 1 | 9 | -8 | 1 |
 
@@ -244,40 +244,40 @@ The road to the final, built from the results: each side comes from the last ear
 | 10 July | ArtSapience | 0–1 | **Dainamite** |
 | 10 July | Dainamite | 0–5 | ![Japan](flags/jp.png) **Ri-one** |
 | 10 July | ![Japan](flags/jp.png) **Ri-one** | 5–0 | Photon |
-| 10 July | Photon | 0–0 | AbouAliSina |
-| 10 July | AbouAliSina | 0–0 | ArtSapience |
+| 10 July | Photon | 0–0 | ![Iran](flags/ir.png) AbouAliSina |
+| 10 July | ![Iran](flags/ir.png) AbouAliSina | 0–0 | ArtSapience |
 | 10 July | ArtSapience | 0–5 | ![Japan](flags/jp.png) **Ri-one** |
 | 10 July | **Dainamite** | 2–0 | Photon |
-| 10 July | ![Japan](flags/jp.png) **Ri-one** | 1–0 | AbouAliSina |
+| 10 July | ![Japan](flags/jp.png) **Ri-one** | 1–0 | ![Iran](flags/ir.png) AbouAliSina |
 | 10 July | Photon | 1–2 | **ArtSapience** |
-| 10 July | **AbouAliSina** | 2–0 | Dainamite |
+| 10 July | ![Iran](flags/ir.png) **AbouAliSina** | 2–0 | Dainamite |
 
 | Round | Date | Team 1 | Score | Team 2 |
 |---|---|---:|:---:|---|
 | DE-R0 | 9 July | ![Japan](flags/jp.png) **HELIOS2011** | 10–0 | ArtSapience |
-| DE-R0 | 9 July | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | RaiC2011 |
+| DE-R0 | 9 July | ![Portugal](flags/pt.png) **FCPortugal** | 1–0 | ![Japan](flags/jp.png) RaiC2011 |
 | DE-R0 | 9 July | NADCO-2D | 0–2 | ![Iran](flags/ir.png) **MarliK** |
 | DE-R0 | 9 July | Dainamite | 0–8 | ![Iran](flags/ir.png) **ESKILAS** |
 | DE-R0 | 9 July | ![Romania](flags/ro.png) **Oxsy** | 7–0 | aua2d |
 | DE-R0 | 9 July | ![Japan](flags/jp.png) Ri-one | 0–4 | ![China](flags/cn.png) **HfutEngine2011** |
-| DE-R0 | 9 July | Edinferno.2D | 0–5 | **Apollo** |
+| DE-R0 | 9 July | Edinferno.2D | 0–5 | ![China](flags/cn.png) **Apollo** |
 | DE-R0 | 9 July | Photon | 0–19 | ![China](flags/cn.png) **WrightEagle** |
 | WR1 | 9 July | ![Japan](flags/jp.png) **HELIOS2011** | 2–0 | ![Portugal](flags/pt.png) FCPortugal |
 | WR1 | 9 July | ![Iran](flags/ir.png) **MarliK** | 2–0 | ![Iran](flags/ir.png) ESKILAS |
 | WR1 | 9 July | ![Romania](flags/ro.png) **Oxsy** | 15–0 | ![China](flags/cn.png) HfutEngine2011 |
-| WR1 | 9 July | Apollo | 0–15 | ![China](flags/cn.png) **WrightEagle** |
+| WR1 | 9 July | ![China](flags/cn.png) Apollo | 0–15 | ![China](flags/cn.png) **WrightEagle** |
 | WR2 | 9 July | ![Japan](flags/jp.png) **HELIOS2011** | 3–1 | ![Iran](flags/ir.png) MarliK |
 | WR2 | 9 July | ![Romania](flags/ro.png) Oxsy | 0–4 | ![China](flags/cn.png) **WrightEagle** |
-| LR1A | 9 July | ArtSapience | 0–2 | **RaiC2011** |
+| LR1A | 9 July | ArtSapience | 0–2 | ![Japan](flags/jp.png) **RaiC2011** |
 | LR1A | 9 July | **NADCO-2D** | 12–0 | Dainamite |
 | LR1A | 9 July | **aua2d** | 2–1 | ![Japan](flags/jp.png) Ri-one |
 | LR1A | 9 July | **Edinferno.2D** | 0–0 (4–1 tie-break) | Photon |
 | LR1B | 9 July | ![Portugal](flags/pt.png) **FCPortugal** | 4–0 | Edinferno.2D |
 | LR1B | 9 July | ![Iran](flags/ir.png) **ESKILAS** | 3–1 | aua2d |
 | LR1B | 9 July | ![China](flags/cn.png) HfutEngine2011 | 0–9 | **NADCO-2D** |
-| LR1B | 9 July | Apollo | 1–3 | **RaiC2011** |
+| LR1B | 9 July | ![China](flags/cn.png) Apollo | 1–3 | ![Japan](flags/jp.png) **RaiC2011** |
 | LR2A | 9 July | ![Portugal](flags/pt.png) FCPortugal | 0–2 | ![Iran](flags/ir.png) **ESKILAS** |
-| LR2A | 9 July | **NADCO-2D** | 2–0 | RaiC2011 |
+| LR2A | 9 July | **NADCO-2D** | 2–0 | ![Japan](flags/jp.png) RaiC2011 |
 | LR2B | 9 July | ![Iran](flags/ir.png) **MarliK** | 3–0 | NADCO-2D |
 | LR2B | 9 July | ![Romania](flags/ro.png) **Oxsy** | 5–0 | ![Iran](flags/ir.png) ESKILAS |
 | WF | 10 July | ![Japan](flags/jp.png) HELIOS2011 | 1–2 | ![China](flags/cn.png) **WrightEagle** |
@@ -285,7 +285,7 @@ The road to the final, built from the results: each side comes from the last ear
 | LF | 10 July | ![Japan](flags/jp.png) **HELIOS2011** | 5–0 | ![Iran](flags/ir.png) MarliK |
 | Final | 10 July | ![China](flags/cn.png) **WrightEagle** | 3–2 | ![Japan](flags/jp.png) HELIOS2011 |
 | 5th Place | 10 July | NADCO-2D | 1–3 | ![Iran](flags/ir.png) **ESKILAS** |
-| 7th Place | 10 July | ![Portugal](flags/pt.png) **FCPortugal** | 2–0 | RaiC2011 |
+| 7th Place | 10 July | ![Portugal](flags/pt.png) **FCPortugal** | 2–0 | ![Japan](flags/jp.png) RaiC2011 |
 
 ## Final standings
 
@@ -306,17 +306,17 @@ All recorded matches of the tournament added together; matches decided after a d
 | 3 | ![Japan](flags/jp.png) HELIOS2011 | 12 | 10 | 0 | 2 | 94 | 6 | +88 | 30 |
 | 4 | ![Iran](flags/ir.png) ESKILAS | 12 | 9 | 1 | 2 | 73 | 9 | +64 | 28 |
 | 5 | ![Iran](flags/ir.png) MarliK | 13 | 8 | 2 | 3 | 51 | 9 | +42 | 26 |
-| 6 | Apollo | 13 | 8 | 0 | 5 | 59 | 45 | +14 | 24 |
+| 6 | ![China](flags/cn.png) Apollo | 13 | 8 | 0 | 5 | 59 | 45 | +14 | 24 |
 | 7 | ![Japan](flags/jp.png) Ri-one | 12 | 7 | 1 | 4 | 28 | 22 | +6 | 22 |
 | 8 | ![China](flags/cn.png) HfutEngine2011 | 12 | 6 | 0 | 6 | 33 | 61 | -28 | 18 |
 | 9 | NADCO-2D | 12 | 5 | 2 | 5 | 39 | 32 | +7 | 17 |
 | 10 | ![Portugal](flags/pt.png) FCPortugal | 11 | 5 | 1 | 5 | 29 | 14 | +15 | 16 |
-| 11 | RaiC2011 | 12 | 5 | 0 | 7 | 30 | 18 | +12 | 15 |
+| 11 | ![Japan](flags/jp.png) RaiC2011 | 12 | 5 | 0 | 7 | 30 | 18 | +12 | 15 |
 | 12 | Photon | 14 | 2 | 3 | 9 | 4 | 122 | -118 | 9 |
 | 13 | aua2d | 12 | 2 | 2 | 8 | 12 | 41 | -29 | 8 |
 | 14 | Edinferno.2D | 13 | 2 | 2 | 9 | 5 | 69 | -64 | 8 |
 | 15 | Dainamite | 12 | 2 | 0 | 10 | 3 | 142 | -139 | 6 |
-| 16 | AbouAliSina | 12 | 1 | 2 | 9 | 3 | 60 | -57 | 5 |
+| 16 | ![Iran](flags/ir.png) AbouAliSina | 12 | 1 | 2 | 9 | 3 | 60 | -57 | 5 |
 | 17 | ArtSapience | 12 | 1 | 1 | 10 | 2 | 60 | -58 | 4 |
 
 ## References

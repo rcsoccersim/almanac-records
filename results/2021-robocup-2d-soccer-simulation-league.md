@@ -30,16 +30,16 @@ Results are read from the scores in the archived log file names.
 | 1 | ![China](flags/cn.png) YuShan2021 | 3 | 2 | 1 | 0 | 38 | 2 | +36 | 7 |
 | 2 | ![Romania](flags/ro.png) Oxsy | 3 | 2 | 1 | 0 | 34 | 2 | +32 | 7 |
 | 3 | ![Iran](flags/ir.png) Persepolis | 3 | 1 | 0 | 2 | 15 | 5 | +10 | 3 |
-| 4 | Austras2D | 3 | 0 | 0 | 3 | 0 | 78 | -78 | 0 |
+| 4 | ![Iran](flags/ir.png) Austras2D | 3 | 0 | 0 | 3 | 0 | 78 | -78 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 24 June | ![China](flags/cn.png) **YuShan2021** | 33–0 | Austras2D |
-| 24 June | Austras2D | 0–30 | ![Romania](flags/ro.png) **Oxsy** |
+| 24 June | ![China](flags/cn.png) **YuShan2021** | 33–0 | ![Iran](flags/ir.png) Austras2D |
+| 24 June | ![Iran](flags/ir.png) Austras2D | 0–30 | ![Romania](flags/ro.png) **Oxsy** |
 | 24 June | ![Romania](flags/ro.png) **Oxsy** | 2–0 | ![Iran](flags/ir.png) Persepolis |
 | 24 June | ![Iran](flags/ir.png) Persepolis | 0–3 | ![China](flags/cn.png) **YuShan2021** |
 | 24 June | ![China](flags/cn.png) YuShan2021 | 2–2 | ![Romania](flags/ro.png) Oxsy |
-| 24 June | Austras2D | 0–15 | ![Iran](flags/ir.png) **Persepolis** |
+| 24 June | ![Iran](flags/ir.png) Austras2D | 0–15 | ![Iran](flags/ir.png) **Persepolis** |
 
 ### Group B
 
@@ -82,18 +82,18 @@ Results are read from the scores in the archived log file names.
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Brazil](flags/br.png) RoboCIn | 3 | 2 | 1 | 0 | 6 | 2 | +4 | 7 |
-| 2 | Jyo_sen2021 | 3 | 1 | 1 | 1 | 2 | 3 | -1 | 4 |
+| 2 | ![Japan](flags/jp.png) Jyo_sen2021 | 3 | 1 | 1 | 1 | 2 | 3 | -1 | 4 |
 | 3 | ![China](flags/cn.png) MT2021 | 3 | 1 | 0 | 2 | 4 | 4 | 0 | 3 |
-| 4 | ARAS | 3 | 1 | 0 | 2 | 3 | 6 | -3 | 3 |
+| 4 | ![Iran](flags/ir.png) ARAS | 3 | 1 | 0 | 2 | 3 | 6 | -3 | 3 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 24 June | ![China](flags/cn.png) **MT2021** | 2–0 | ARAS |
-| 24 June | **ARAS** | 2–0 | Jyo_sen2021 |
-| 24 June | Jyo_sen2021 | 0–0 | ![Brazil](flags/br.png) RoboCIn |
+| 24 June | ![China](flags/cn.png) **MT2021** | 2–0 | ![Iran](flags/ir.png) ARAS |
+| 24 June | ![Iran](flags/ir.png) **ARAS** | 2–0 | ![Japan](flags/jp.png) Jyo_sen2021 |
+| 24 June | ![Japan](flags/jp.png) Jyo_sen2021 | 0–0 | ![Brazil](flags/br.png) RoboCIn |
 | 24 June | ![Brazil](flags/br.png) **RoboCIn** | 2–1 | ![China](flags/cn.png) MT2021 |
-| 24 June | ![China](flags/cn.png) MT2021 | 1–2 | **Jyo_sen2021** |
-| 24 June | ARAS | 1–4 | ![Brazil](flags/br.png) **RoboCIn** |
+| 24 June | ![China](flags/cn.png) MT2021 | 1–2 | ![Japan](flags/jp.png) **Jyo_sen2021** |
+| 24 June | ![Iran](flags/ir.png) ARAS | 1–4 | ![Brazil](flags/br.png) **RoboCIn** |
 
 ## Round 1
 
@@ -102,7 +102,7 @@ Results are read from the scores in the archived log file names.
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![China](flags/cn.png) YuShan2021 | 3 | 3 | 0 | 0 | 33 | 2 | +31 | 9 |
-| 2 | Jyo_sen2021 | 3 | 1 | 1 | 1 | 26 | 1 | +25 | 4 |
+| 2 | ![Japan](flags/jp.png) Jyo_sen2021 | 3 | 1 | 1 | 1 | 26 | 1 | +25 | 4 |
 | 3 | ![Germany](flags/de.png) FRA-UNIted | 3 | 1 | 1 | 1 | 24 | 3 | +21 | 4 |
 | 4 | ![Iran](flags/ir.png) Hades2D | 3 | 0 | 0 | 3 | 0 | 77 | -77 | 0 |
 
@@ -110,10 +110,10 @@ Results are read from the scores in the archived log file names.
 |---|---:|:---:|---|
 | 24 June | ![China](flags/cn.png) **YuShan2021** | 29–0 | ![Iran](flags/ir.png) Hades2D |
 | 24 June | ![Iran](flags/ir.png) Hades2D | 0–22 | ![Germany](flags/de.png) **FRA-UNIted** |
-| 24 June | ![Germany](flags/de.png) FRA-UNIted | 0–0 | Jyo_sen2021 |
-| 24 June | Jyo_sen2021 | 0–1 | ![China](flags/cn.png) **YuShan2021** |
+| 24 June | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![Japan](flags/jp.png) Jyo_sen2021 |
+| 24 June | ![Japan](flags/jp.png) Jyo_sen2021 | 0–1 | ![China](flags/cn.png) **YuShan2021** |
 | 24 June | ![China](flags/cn.png) **YuShan2021** | 3–2 | ![Germany](flags/de.png) FRA-UNIted |
-| 24 June | ![Iran](flags/ir.png) Hades2D | 0–26 | **Jyo_sen2021** |
+| 24 June | ![Iran](flags/ir.png) Hades2D | 0–26 | ![Japan](flags/jp.png) **Jyo_sen2021** |
 
 ### Group F
 
@@ -139,17 +139,17 @@ Results are read from the scores in the archived log file names.
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![China](flags/cn.png) Alice2021 | 3 | 2 | 1 | 0 | 7 | 4 | +3 | 7 |
 | 2 | ![China](flags/cn.png) HfutEngine2021 | 3 | 2 | 0 | 1 | 8 | 4 | +4 | 6 |
-| 3 | ARAS | 3 | 1 | 0 | 2 | 3 | 7 | -4 | 3 |
+| 3 | ![Iran](flags/ir.png) ARAS | 3 | 1 | 0 | 2 | 3 | 7 | -4 | 3 |
 | 4 | ![Iran](flags/ir.png) Persepolis | 3 | 0 | 1 | 2 | 4 | 7 | -3 | 1 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | 24 June | ![Iran](flags/ir.png) Persepolis | 2–3 | ![China](flags/cn.png) **HfutEngine2021** |
 | 24 June | ![China](flags/cn.png) HfutEngine2021 | 1–2 | ![China](flags/cn.png) **Alice2021** |
-| 24 June | ![China](flags/cn.png) **Alice2021** | 3–1 | ARAS |
-| 24 June | **ARAS** | 2–0 | ![Iran](flags/ir.png) Persepolis |
+| 24 June | ![China](flags/cn.png) **Alice2021** | 3–1 | ![Iran](flags/ir.png) ARAS |
+| 24 June | ![Iran](flags/ir.png) **ARAS** | 2–0 | ![Iran](flags/ir.png) Persepolis |
 | 24 June | ![Iran](flags/ir.png) Persepolis | 2–2 | ![China](flags/cn.png) Alice2021 |
-| 24 June | ![China](flags/cn.png) **HfutEngine2021** | 4–0 | ARAS |
+| 24 June | ![China](flags/cn.png) **HfutEngine2021** | 4–0 | ![Iran](flags/ir.png) ARAS |
 
 ### Group H
 
@@ -158,15 +158,15 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Japan](flags/jp.png) HELIOS2021 | 3 | 3 | 0 | 0 | 39 | 0 | +39 | 9 |
 | 2 | ![Brazil](flags/br.png) RoboCIn | 3 | 2 | 0 | 1 | 35 | 5 | +30 | 6 |
 | 3 | ![Brazil](flags/br.png) ITAndroids | 3 | 1 | 0 | 2 | 31 | 6 | +25 | 3 |
-| 4 | Austras2D | 3 | 0 | 0 | 3 | 0 | 94 | -94 | 0 |
+| 4 | ![Iran](flags/ir.png) Austras2D | 3 | 0 | 0 | 3 | 0 | 94 | -94 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 24 June | Austras2D | 0–31 | ![Brazil](flags/br.png) **ITAndroids** |
+| 24 June | ![Iran](flags/ir.png) Austras2D | 0–31 | ![Brazil](flags/br.png) **ITAndroids** |
 | 24 June | ![Brazil](flags/br.png) ITAndroids | 0–3 | ![Japan](flags/jp.png) **HELIOS2021** |
 | 24 June | ![Japan](flags/jp.png) **HELIOS2021** | 5–0 | ![Brazil](flags/br.png) RoboCIn |
-| 24 June | ![Brazil](flags/br.png) **RoboCIn** | 32–0 | Austras2D |
-| 24 June | Austras2D | 0–31 | ![Japan](flags/jp.png) **HELIOS2021** |
+| 24 June | ![Brazil](flags/br.png) **RoboCIn** | 32–0 | ![Iran](flags/ir.png) Austras2D |
+| 24 June | ![Iran](flags/ir.png) Austras2D | 0–31 | ![Japan](flags/jp.png) **HELIOS2021** |
 | 24 June | ![Brazil](flags/br.png) ITAndroids | 0–3 | ![Brazil](flags/br.png) **RoboCIn** |
 
 ## Round 2
@@ -178,15 +178,15 @@ Results are read from the scores in the archived log file names.
 | 1 | ![China](flags/cn.png) YuShan2021 | 3 | 2 | 1 | 0 | 10 | 2 | +8 | 7 |
 | 2 | ![Brazil](flags/br.png) RoboCIn | 3 | 2 | 1 | 0 | 4 | 1 | +3 | 7 |
 | 3 | ![Brazil](flags/br.png) ThunderLeague | 3 | 1 | 0 | 2 | 1 | 5 | -4 | 3 |
-| 4 | ARAS | 3 | 0 | 0 | 3 | 1 | 8 | -7 | 0 |
+| 4 | ![Iran](flags/ir.png) ARAS | 3 | 0 | 0 | 3 | 1 | 8 | -7 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | 25 June | ![China](flags/cn.png) **YuShan2021** | 4–0 | ![Brazil](flags/br.png) ThunderLeague |
-| 25 June | ![Brazil](flags/br.png) **ThunderLeague** | 1–0 | ARAS |
-| 25 June | ARAS | 0–2 | ![Brazil](flags/br.png) **RoboCIn** |
+| 25 June | ![Brazil](flags/br.png) **ThunderLeague** | 1–0 | ![Iran](flags/ir.png) ARAS |
+| 25 June | ![Iran](flags/ir.png) ARAS | 0–2 | ![Brazil](flags/br.png) **RoboCIn** |
 | 25 June | ![Brazil](flags/br.png) RoboCIn | 1–1 | ![China](flags/cn.png) YuShan2021 |
-| 25 June | ![China](flags/cn.png) **YuShan2021** | 5–1 | ARAS |
+| 25 June | ![China](flags/cn.png) **YuShan2021** | 5–1 | ![Iran](flags/ir.png) ARAS |
 | 25 June | ![Brazil](flags/br.png) ThunderLeague | 0–1 | ![Brazil](flags/br.png) **RoboCIn** |
 
 ### Group J
@@ -194,17 +194,17 @@ Results are read from the scores in the archived log file names.
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Canada](flags/ca.png) CYRUS | 3 | 3 | 0 | 0 | 12 | 1 | +11 | 9 |
-| 2 | Jyo_sen2021 | 3 | 1 | 1 | 1 | 5 | 5 | 0 | 4 |
+| 2 | ![Japan](flags/jp.png) Jyo_sen2021 | 3 | 1 | 1 | 1 | 5 | 5 | 0 | 4 |
 | 3 | ![Iran](flags/ir.png) Persepolis | 3 | 1 | 1 | 1 | 3 | 6 | -3 | 4 |
 | 4 | ![Brazil](flags/br.png) ITAndroids | 3 | 0 | 0 | 3 | 2 | 10 | -8 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 25 June | Jyo_sen2021 | 1–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 25 June | ![Japan](flags/jp.png) Jyo_sen2021 | 1–2 | ![Canada](flags/ca.png) **CYRUS** |
 | 25 June | ![Canada](flags/ca.png) **CYRUS** | 5–0 | ![Iran](flags/ir.png) Persepolis |
 | 25 June | ![Iran](flags/ir.png) **Persepolis** | 2–0 | ![Brazil](flags/br.png) ITAndroids |
-| 25 June | ![Brazil](flags/br.png) ITAndroids | 2–3 | **Jyo_sen2021** |
-| 25 June | Jyo_sen2021 | 1–1 | ![Iran](flags/ir.png) Persepolis |
+| 25 June | ![Brazil](flags/br.png) ITAndroids | 2–3 | ![Japan](flags/jp.png) **Jyo_sen2021** |
+| 25 June | ![Japan](flags/jp.png) Jyo_sen2021 | 1–1 | ![Iran](flags/ir.png) Persepolis |
 | 25 June | ![Canada](flags/ca.png) **CYRUS** | 5–0 | ![Brazil](flags/br.png) ITAndroids |
 
 ### Group K
@@ -214,16 +214,16 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Romania](flags/ro.png) Oxsy | 3 | 2 | 1 | 0 | 25 | 1 | +24 | 7 |
 | 2 | ![China](flags/cn.png) Alice2021 | 3 | 1 | 2 | 0 | 24 | 1 | +23 | 5 |
 | 3 | ![Germany](flags/de.png) FRA-UNIted | 3 | 1 | 1 | 1 | 20 | 1 | +19 | 4 |
-| 4 | Austras2D | 3 | 0 | 0 | 3 | 0 | 66 | -66 | 0 |
+| 4 | ![Iran](flags/ir.png) Austras2D | 3 | 0 | 0 | 3 | 0 | 66 | -66 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | 25 June | ![Germany](flags/de.png) FRA-UNIted | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
 | 25 June | ![Romania](flags/ro.png) Oxsy | 1–1 | ![China](flags/cn.png) Alice2021 |
-| 25 June | ![China](flags/cn.png) **Alice2021** | 23–0 | Austras2D |
-| 25 June | Austras2D | 0–20 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 25 June | ![China](flags/cn.png) **Alice2021** | 23–0 | ![Iran](flags/ir.png) Austras2D |
+| 25 June | ![Iran](flags/ir.png) Austras2D | 0–20 | ![Germany](flags/de.png) **FRA-UNIted** |
 | 25 June | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![China](flags/cn.png) Alice2021 |
-| 25 June | ![Romania](flags/ro.png) **Oxsy** | 23–0 | Austras2D |
+| 25 June | ![Romania](flags/ro.png) **Oxsy** | 23–0 | ![Iran](flags/ir.png) Austras2D |
 
 ### Group L
 
@@ -270,15 +270,15 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Canada](flags/ca.png) CYRUS | 3 | 3 | 0 | 0 | 30 | 0 | +30 | 9 |
 | 2 | ![China](flags/cn.png) HfutEngine2021 | 3 | 1 | 1 | 1 | 30 | 4 | +26 | 4 |
 | 3 | ![Brazil](flags/br.png) RoboCIn | 3 | 1 | 1 | 1 | 26 | 2 | +24 | 4 |
-| 4 | Austras2D | 3 | 0 | 0 | 3 | 0 | 80 | -80 | 0 |
+| 4 | ![Iran](flags/ir.png) Austras2D | 3 | 0 | 0 | 3 | 0 | 80 | -80 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
 | 25 June | ![Brazil](flags/br.png) RoboCIn | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
-| 25 June | ![Canada](flags/ca.png) **CYRUS** | 24–0 | Austras2D |
-| 25 June | Austras2D | 0–30 | ![China](flags/cn.png) **HfutEngine2021** |
+| 25 June | ![Canada](flags/ca.png) **CYRUS** | 24–0 | ![Iran](flags/ir.png) Austras2D |
+| 25 June | ![Iran](flags/ir.png) Austras2D | 0–30 | ![China](flags/cn.png) **HfutEngine2021** |
 | 25 June | ![China](flags/cn.png) HfutEngine2021 | 0–0 | ![Brazil](flags/br.png) RoboCIn |
-| 25 June | ![Brazil](flags/br.png) **RoboCIn** | 26–0 | Austras2D |
+| 25 June | ![Brazil](flags/br.png) **RoboCIn** | 26–0 | ![Iran](flags/ir.png) Austras2D |
 | 25 June | ![Canada](flags/ca.png) **CYRUS** | 4–0 | ![China](flags/cn.png) HfutEngine2021 |
 
 ### Group O
@@ -286,18 +286,18 @@ Results are read from the scores in the archived log file names.
 | Pos | Team | Pld | W | D | L | GF | GA | GD | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 1 | ![Romania](flags/ro.png) Oxsy | 3 | 3 | 0 | 0 | 37 | 1 | +36 | 9 |
-| 2 | Jyo_sen2021 | 3 | 2 | 0 | 1 | 31 | 6 | +25 | 6 |
+| 2 | ![Japan](flags/jp.png) Jyo_sen2021 | 3 | 2 | 0 | 1 | 31 | 6 | +25 | 6 |
 | 3 | ![Brazil](flags/br.png) ThunderLeague | 3 | 1 | 0 | 2 | 25 | 3 | +22 | 3 |
 | 4 | ![Iran](flags/ir.png) Hades2D | 3 | 0 | 0 | 3 | 0 | 83 | -83 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 25 June | ![Brazil](flags/br.png) ThunderLeague | 0–2 | **Jyo_sen2021** |
-| 25 June | Jyo_sen2021 | 1–6 | ![Romania](flags/ro.png) **Oxsy** |
+| 25 June | ![Brazil](flags/br.png) ThunderLeague | 0–2 | ![Japan](flags/jp.png) **Jyo_sen2021** |
+| 25 June | ![Japan](flags/jp.png) Jyo_sen2021 | 1–6 | ![Romania](flags/ro.png) **Oxsy** |
 | 25 June | ![Romania](flags/ro.png) **Oxsy** | 30–0 | ![Iran](flags/ir.png) Hades2D |
 | 25 June | ![Iran](flags/ir.png) Hades2D | 0–25 | ![Brazil](flags/br.png) **ThunderLeague** |
 | 25 June | ![Brazil](flags/br.png) ThunderLeague | 0–1 | ![Romania](flags/ro.png) **Oxsy** |
-| 25 June | **Jyo_sen2021** | 28–0 | ![Iran](flags/ir.png) Hades2D |
+| 25 June | ![Japan](flags/jp.png) **Jyo_sen2021** | 28–0 | ![Iran](flags/ir.png) Hades2D |
 
 ### Group P
 
@@ -306,15 +306,15 @@ Results are read from the scores in the archived log file names.
 | 1 | ![Japan](flags/jp.png) HELIOS2021 | 3 | 3 | 0 | 0 | 10 | 0 | +10 | 9 |
 | 2 | ![Iran](flags/ir.png) Persepolis | 3 | 2 | 0 | 1 | 6 | 8 | -2 | 6 |
 | 3 | ![China](flags/cn.png) Alice2021 | 3 | 1 | 0 | 2 | 2 | 2 | 0 | 3 |
-| 4 | ARAS | 3 | 0 | 0 | 3 | 3 | 11 | -8 | 0 |
+| 4 | ![Iran](flags/ir.png) ARAS | 3 | 0 | 0 | 3 | 3 | 11 | -8 | 0 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
-| 25 June | ARAS | 3–5 | ![Iran](flags/ir.png) **Persepolis** |
+| 25 June | ![Iran](flags/ir.png) ARAS | 3–5 | ![Iran](flags/ir.png) **Persepolis** |
 | 25 June | ![Iran](flags/ir.png) **Persepolis** | 1–0 | ![China](flags/cn.png) Alice2021 |
 | 25 June | ![China](flags/cn.png) Alice2021 | 0–1 | ![Japan](flags/jp.png) **HELIOS2021** |
-| 25 June | ![Japan](flags/jp.png) **HELIOS2021** | 4–0 | ARAS |
-| 25 June | ARAS | 0–2 | ![China](flags/cn.png) **Alice2021** |
+| 25 June | ![Japan](flags/jp.png) **HELIOS2021** | 4–0 | ![Iran](flags/ir.png) ARAS |
+| 25 June | ![Iran](flags/ir.png) ARAS | 0–2 | ![China](flags/cn.png) **Alice2021** |
 | 25 June | ![Iran](flags/ir.png) Persepolis | 0–5 | ![Japan](flags/jp.png) **HELIOS2021** |
 
 ## Main Round
@@ -330,7 +330,7 @@ Results are read from the scores in the archived log file names.
 | 5 | ![Romania](flags/ro.png) Oxsy | 7 | 2 | 2 | 3 | 11 | 17 | -6 | 8 |
 | 6 | ![China](flags/cn.png) HfutEngine2021 | 7 | 2 | 0 | 5 | 8 | 9 | -1 | 6 |
 | 7 | ![Brazil](flags/br.png) RoboCIn | 7 | 1 | 0 | 6 | 4 | 20 | -16 | 3 |
-| 8 | Jyo_sen2021 | 7 | 0 | 1 | 6 | 2 | 13 | -11 | 1 |
+| 8 | ![Japan](flags/jp.png) Jyo_sen2021 | 7 | 0 | 1 | 6 | 2 | 13 | -11 | 1 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
@@ -339,28 +339,28 @@ Results are read from the scores in the archived log file names.
 | 26 June | ![China](flags/cn.png) YuShan2021 | 3–3 | ![Romania](flags/ro.png) Oxsy |
 | 26 June | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![Brazil](flags/br.png) RoboCIn |
 | 26 June | ![Brazil](flags/br.png) RoboCIn | 1–3 | ![China](flags/cn.png) **Alice2021** |
-| 26 June | ![China](flags/cn.png) **Alice2021** | 1–0 | Jyo_sen2021 |
-| 26 June | Jyo_sen2021 | 0–2 | ![China](flags/cn.png) **HfutEngine2021** |
+| 26 June | ![China](flags/cn.png) **Alice2021** | 1–0 | ![Japan](flags/jp.png) Jyo_sen2021 |
+| 26 June | ![Japan](flags/jp.png) Jyo_sen2021 | 0–2 | ![China](flags/cn.png) **HfutEngine2021** |
 | 26 June | ![China](flags/cn.png) HfutEngine2021 | 0–1 | ![Canada](flags/ca.png) **CYRUS** |
 | 26 June | ![Canada](flags/ca.png) **CYRUS** | 1–0 | ![China](flags/cn.png) YuShan2021 |
 | 26 June | ![Japan](flags/jp.png) **HELIOS2021** | 4–0 | ![Romania](flags/ro.png) Oxsy |
 | 26 June | ![China](flags/cn.png) **YuShan2021** | 4–0 | ![Brazil](flags/br.png) RoboCIn |
 | 26 June | ![Romania](flags/ro.png) Oxsy | 1–2 | ![China](flags/cn.png) **Alice2021** |
-| 26 June | ![Brazil](flags/br.png) **RoboCIn** | 2–0 | Jyo_sen2021 |
+| 26 June | ![Brazil](flags/br.png) **RoboCIn** | 2–0 | ![Japan](flags/jp.png) Jyo_sen2021 |
 | 26 June | ![China](flags/cn.png) **Alice2021** | 3–1 | ![China](flags/cn.png) HfutEngine2021 |
-| 26 June | Jyo_sen2021 | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
+| 26 June | ![Japan](flags/jp.png) Jyo_sen2021 | 0–2 | ![Canada](flags/ca.png) **CYRUS** |
 | 26 June | ![China](flags/cn.png) HfutEngine2021 | 0–1 | ![Japan](flags/jp.png) **HELIOS2021** |
 | 26 June | ![Canada](flags/ca.png) **CYRUS** | 4–1 | ![Romania](flags/ro.png) Oxsy |
 | 26 June | ![Japan](flags/jp.png) **HELIOS2021** | 6–0 | ![Brazil](flags/br.png) RoboCIn |
 | 26 June | ![China](flags/cn.png) **YuShan2021** | 3–1 | ![China](flags/cn.png) Alice2021 |
-| 26 June | ![Romania](flags/ro.png) Oxsy | 2–2 | Jyo_sen2021 |
+| 26 June | ![Romania](flags/ro.png) Oxsy | 2–2 | ![Japan](flags/jp.png) Jyo_sen2021 |
 | 26 June | ![Brazil](flags/br.png) RoboCIn | 0–3 | ![China](flags/cn.png) **HfutEngine2021** |
 | 26 June | ![China](flags/cn.png) Alice2021 | 0–0 | ![Canada](flags/ca.png) CYRUS |
-| 26 June | Jyo_sen2021 | 0–1 | ![Japan](flags/jp.png) **HELIOS2021** |
+| 26 June | ![Japan](flags/jp.png) Jyo_sen2021 | 0–1 | ![Japan](flags/jp.png) **HELIOS2021** |
 | 26 June | ![China](flags/cn.png) HfutEngine2021 | 1–2 | ![China](flags/cn.png) **YuShan2021** |
 | 26 June | ![Canada](flags/ca.png) **CYRUS** | 2–0 | ![Brazil](flags/br.png) RoboCIn |
 | 26 June | ![Japan](flags/jp.png) **HELIOS2021** | 2–0 | ![China](flags/cn.png) Alice2021 |
-| 26 June | ![China](flags/cn.png) **YuShan2021** | 3–0 | Jyo_sen2021 |
+| 26 June | ![China](flags/cn.png) **YuShan2021** | 3–0 | ![Japan](flags/jp.png) Jyo_sen2021 |
 | 26 June | ![Romania](flags/ro.png) **Oxsy** | 2–1 | ![China](flags/cn.png) HfutEngine2021 |
 
 ### Group R
@@ -370,11 +370,11 @@ Results are read from the scores in the archived log file names.
 | 1 | ![China](flags/cn.png) MT2021 | 7 | 5 | 1 | 1 | 56 | 3 | +53 | 16 |
 | 2 | ![Germany](flags/de.png) FRA-UNIted | 7 | 5 | 1 | 1 | 49 | 2 | +47 | 16 |
 | 3 | ![Iran](flags/ir.png) Persepolis | 7 | 5 | 0 | 2 | 50 | 6 | +44 | 15 |
-| 4 | ARAS | 7 | 4 | 0 | 3 | 66 | 7 | +59 | 12 |
+| 4 | ![Iran](flags/ir.png) ARAS | 7 | 4 | 0 | 3 | 66 | 7 | +59 | 12 |
 | 5 | ![Brazil](flags/br.png) ITAndroids | 7 | 3 | 2 | 2 | 58 | 9 | +49 | 11 |
 | 6 | ![Brazil](flags/br.png) ThunderLeague | 7 | 3 | 0 | 4 | 45 | 7 | +38 | 9 |
 | 7 | ![Iran](flags/ir.png) Hades2D | 7 | 0 | 1 | 6 | 1 | 144 | -143 | 1 |
-| 8 | Austras2D | 7 | 0 | 1 | 6 | 1 | 148 | -147 | 1 |
+| 8 | ![Iran](flags/ir.png) Austras2D | 7 | 0 | 1 | 6 | 1 | 148 | -147 | 1 |
 
 | Date | Team 1 | Score | Team 2 |
 |---|---:|:---:|---|
@@ -382,29 +382,29 @@ Results are read from the scores in the archived log file names.
 | 26 June | ![China](flags/cn.png) **MT2021** | 1–0 | ![Iran](flags/ir.png) Persepolis |
 | 26 June | ![Iran](flags/ir.png) **Persepolis** | 3–0 | ![Brazil](flags/br.png) ThunderLeague |
 | 26 June | ![Brazil](flags/br.png) **ThunderLeague** | 4–1 | ![Brazil](flags/br.png) ITAndroids |
-| 26 June | ![Brazil](flags/br.png) **ITAndroids** | 3–2 | ARAS |
-| 26 June | **ARAS** | 30–0 | Austras2D |
-| 26 June | Austras2D | 1–1 | ![Iran](flags/ir.png) Hades2D |
+| 26 June | ![Brazil](flags/br.png) **ITAndroids** | 3–2 | ![Iran](flags/ir.png) ARAS |
+| 26 June | ![Iran](flags/ir.png) **ARAS** | 30–0 | ![Iran](flags/ir.png) Austras2D |
+| 26 June | ![Iran](flags/ir.png) Austras2D | 1–1 | ![Iran](flags/ir.png) Hades2D |
 | 26 June | ![Iran](flags/ir.png) Hades2D | 0–22 | ![Germany](flags/de.png) **FRA-UNIted** |
 | 26 June | ![Germany](flags/de.png) FRA-UNIted | 0–1 | ![Iran](flags/ir.png) **Persepolis** |
 | 26 June | ![China](flags/cn.png) **MT2021** | 1–0 | ![Brazil](flags/br.png) ThunderLeague |
 | 26 June | ![Iran](flags/ir.png) **Persepolis** | 3–2 | ![Brazil](flags/br.png) ITAndroids |
-| 26 June | ![Brazil](flags/br.png) ThunderLeague | 0–1 | **ARAS** |
-| 26 June | ![Brazil](flags/br.png) **ITAndroids** | 24–0 | Austras2D |
-| 26 June | **ARAS** | 28–0 | ![Iran](flags/ir.png) Hades2D |
-| 26 June | Austras2D | 0–22 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 26 June | ![Brazil](flags/br.png) ThunderLeague | 0–1 | ![Iran](flags/ir.png) **ARAS** |
+| 26 June | ![Brazil](flags/br.png) **ITAndroids** | 24–0 | ![Iran](flags/ir.png) Austras2D |
+| 26 June | ![Iran](flags/ir.png) **ARAS** | 28–0 | ![Iran](flags/ir.png) Hades2D |
+| 26 June | ![Iran](flags/ir.png) Austras2D | 0–22 | ![Germany](flags/de.png) **FRA-UNIted** |
 | 26 June | ![Iran](flags/ir.png) Hades2D | 0–24 | ![China](flags/cn.png) **MT2021** |
 | 26 June | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![Brazil](flags/br.png) ThunderLeague |
 | 26 June | ![China](flags/cn.png) MT2021 | 0–0 | ![Brazil](flags/br.png) ITAndroids |
-| 26 June | ![Iran](flags/ir.png) Persepolis | 0–3 | **ARAS** |
-| 26 June | ![Brazil](flags/br.png) **ThunderLeague** | 20–0 | Austras2D |
+| 26 June | ![Iran](flags/ir.png) Persepolis | 0–3 | ![Iran](flags/ir.png) **ARAS** |
+| 26 June | ![Brazil](flags/br.png) **ThunderLeague** | 20–0 | ![Iran](flags/ir.png) Austras2D |
 | 26 June | ![Brazil](flags/br.png) **ITAndroids** | 28–0 | ![Iran](flags/ir.png) Hades2D |
-| 26 June | ARAS | 1–2 | ![Germany](flags/de.png) **FRA-UNIted** |
-| 26 June | Austras2D | 0–28 | ![China](flags/cn.png) **MT2021** |
+| 26 June | ![Iran](flags/ir.png) ARAS | 1–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 26 June | ![Iran](flags/ir.png) Austras2D | 0–28 | ![China](flags/cn.png) **MT2021** |
 | 26 June | ![Iran](flags/ir.png) Hades2D | 0–20 | ![Iran](flags/ir.png) **Persepolis** |
 | 26 June | ![Germany](flags/de.png) FRA-UNIted | 0–0 | ![Brazil](flags/br.png) ITAndroids |
-| 26 June | ![China](flags/cn.png) **MT2021** | 2–1 | ARAS |
-| 26 June | ![Iran](flags/ir.png) **Persepolis** | 23–0 | Austras2D |
+| 26 June | ![China](flags/cn.png) **MT2021** | 2–1 | ![Iran](flags/ir.png) ARAS |
+| 26 June | ![Iran](flags/ir.png) **Persepolis** | 23–0 | ![Iran](flags/ir.png) Austras2D |
 | 26 June | ![Brazil](flags/br.png) **ThunderLeague** | 21–0 | ![Iran](flags/ir.png) Hades2D |
 
 ## Elimination
@@ -422,14 +422,14 @@ The road to the final, built from the results: each side comes from the last ear
 
 | Round | Date | Team 1 | Score | Team 2 |
 |---|---|---:|:---:|---|
-| 16th Place | 27 June | ![Iran](flags/ir.png) **Hades2D** | 1–0 | Austras2D |
+| 16th Place | 27 June | ![Iran](flags/ir.png) **Hades2D** | 1–0 | ![Iran](flags/ir.png) Austras2D |
 | 15th Place | 27 June | ![Brazil](flags/br.png) **ThunderLeague** | 18–0 | ![Iran](flags/ir.png) Hades2D |
 | 14th Place | 27 June | ![Brazil](flags/br.png) **ITAndroids** | 2–1 | ![Brazil](flags/br.png) ThunderLeague |
-| 13th Place | 27 June | ARAS | 0–2 | ![Brazil](flags/br.png) **ITAndroids** |
+| 13th Place | 27 June | ![Iran](flags/ir.png) ARAS | 0–2 | ![Brazil](flags/br.png) **ITAndroids** |
 | 12th Place | 27 June | ![Iran](flags/ir.png) Persepolis | 0–1 | ![Brazil](flags/br.png) **ITAndroids** |
 | 11th Place | 27 June | ![China](flags/cn.png) **MT2021** | 5–1 | ![Brazil](flags/br.png) ITAndroids |
 | 10th Place | 27 June | ![Germany](flags/de.png) **FRA-UNIted** | 1–0 | ![China](flags/cn.png) MT2021 |
-| 9th Place | 27 June | Jyo_sen2021 | 0–2 | ![Germany](flags/de.png) **FRA-UNIted** |
+| 9th Place | 27 June | ![Japan](flags/jp.png) Jyo_sen2021 | 0–2 | ![Germany](flags/de.png) **FRA-UNIted** |
 | 8th Place | 27 June | ![Brazil](flags/br.png) **RoboCIn** | 1–0 | ![Germany](flags/de.png) FRA-UNIted |
 | 7th Place | 27 June | ![China](flags/cn.png) **HfutEngine2021** | 1–1 (2–1 tie-break) | ![Brazil](flags/br.png) RoboCIn |
 | 6th Place | 27 June | ![Romania](flags/ro.png) Oxsy | 1–2 | ![China](flags/cn.png) **HfutEngine2021** |
@@ -450,14 +450,14 @@ The road to the final, built from the results: each side comes from the last ear
 | 6 | ![Romania](flags/ro.png) Oxsy |
 | 7 | ![Brazil](flags/br.png) RoboCIn |
 | 8 | ![Germany](flags/de.png) FRA-UNIted |
-| 9 | Jyo_sen2021 |
+| 9 | ![Japan](flags/jp.png) Jyo_sen2021 |
 | 10 | ![China](flags/cn.png) MT2021 |
 | 11 | ![Brazil](flags/br.png) ITAndroids |
 | 12 | ![Iran](flags/ir.png) Persepolis |
-| 13 | ARAS |
+| 13 | ![Iran](flags/ir.png) ARAS |
 | 14 | ![Brazil](flags/br.png) ThunderLeague |
 | 15 | ![Iran](flags/ir.png) Hades2D |
-| 16 | Austras2D |
+| 16 | ![Iran](flags/ir.png) Austras2D |
 
 ### Overall record
 
@@ -476,11 +476,11 @@ All recorded matches of the tournament added together; matches decided after a d
 | 9 | ![Brazil](flags/br.png) RoboCIn | 21 | 9 | 4 | 8 | 77 | 31 | +46 | 31 |
 | 10 | ![Iran](flags/ir.png) Persepolis | 20 | 9 | 2 | 9 | 78 | 33 | +45 | 29 |
 | 11 | ![Brazil](flags/br.png) ITAndroids | 23 | 8 | 3 | 12 | 122 | 46 | +76 | 27 |
-| 12 | Jyo_sen2021 | 20 | 5 | 4 | 11 | 66 | 30 | +36 | 19 |
+| 12 | ![Japan](flags/jp.png) Jyo_sen2021 | 20 | 5 | 4 | 11 | 66 | 30 | +36 | 19 |
 | 13 | ![Brazil](flags/br.png) ThunderLeague | 21 | 6 | 0 | 15 | 92 | 41 | +51 | 18 |
-| 14 | ARAS | 20 | 6 | 0 | 14 | 76 | 41 | +35 | 18 |
+| 14 | ![Iran](flags/ir.png) ARAS | 20 | 6 | 0 | 14 | 76 | 41 | +35 | 18 |
 | 15 | ![Iran](flags/ir.png) Hades2D | 21 | 1 | 1 | 19 | 2 | 469 | -467 | 4 |
-| 16 | Austras2D | 20 | 0 | 1 | 19 | 1 | 467 | -466 | 1 |
+| 16 | ![Iran](flags/ir.png) Austras2D | 20 | 0 | 1 | 19 | 1 | 467 | -466 | 1 |
 
 ## References
 

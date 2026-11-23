@@ -31,26 +31,26 @@ The archived 1999 logs are named after the two teams only, so no scores are avai
 | Consolation | ![Germany](flags/de.png) Brainstormer | v | ![Japan](flags/jp.png) NITStones99 |
 | Consolation | ![Germany](flags/de.png) Brainstormers | v | ![Netherlands](flags/nl.png) AIACS |
 | Consolation | ![Germany](flags/de.png) Brainstormers | v | Smackers99 |
-| Consolation | Cyberoos | v | ![Japan](flags/jp.png) 11Monkeys |
-| Consolation | Cyberoos | v | Polytech |
-| Consolation | Cyberoos | v | Robolog |
-| Consolation | Cyberoos | v | Ulm |
-| Consolation | Cyberoos | v | Zeng |
+| Consolation | ![Australia](flags/au.png) Cyberoos | v | ![Japan](flags/jp.png) 11Monkeys |
+| Consolation | ![Australia](flags/au.png) Cyberoos | v | Polytech |
+| Consolation | ![Australia](flags/au.png) Cyberoos | v | ![Germany](flags/de.png) Robolog |
+| Consolation | ![Australia](flags/au.png) Cyberoos | v | Ulm |
+| Consolation | ![Australia](flags/au.png) Cyberoos | v | Zeng |
 | Consolation | ![Japan](flags/jp.png) NITStones99 | v | Smackers99 |
 | Consolation | Polytech | v | Zeng |
-| Consolation | Polytech | v | Robolog |
-| Consolation | Polytech | v | Robolog |
-| Consolation | Robolog | v | Zeng |
+| Consolation | Polytech | v | ![Germany](flags/de.png) Robolog |
+| Consolation | Polytech | v | ![Germany](flags/de.png) Robolog |
+| Consolation | ![Germany](flags/de.png) Robolog | v | Zeng |
 | Consolation | Ulm | v | Polytech |
-| Consolation | ![France](flags/fr.png) footux-99 | v | Cyberoos |
-| Consolation | ![France](flags/fr.png) footux-99 | v | Cyberoos |
+| Consolation | ![France](flags/fr.png) footux-99 | v | ![Australia](flags/au.png) Cyberoos |
+| Consolation | ![France](flags/fr.png) footux-99 | v | ![Australia](flags/au.png) Cyberoos |
 | Consolation | ![France](flags/fr.png) footux-99 | v | Polytech |
-| Consolation | ![France](flags/fr.png) footux-99 | v | Robolog |
-| Consolation | ![France](flags/fr.png) footux-99 | v | Robolog |
+| Consolation | ![France](flags/fr.png) footux-99 | v | ![Germany](flags/de.png) Robolog |
+| Consolation | ![France](flags/fr.png) footux-99 | v | ![Germany](flags/de.png) Robolog |
 | Consolation | ![France](flags/fr.png) footux-99 | v | Ulm |
 | Consolation | Smackers | v | Zeng |
 | Consolation | ![Germany](flags/de.png) sparrows | v | Zeng |
-| Consolation | Ulm | v | Robolog |
+| Consolation | Ulm | v | ![Germany](flags/de.png) Robolog |
 | Consolation | Zeng | v | Karlsruhe |
 
 ## Finals
@@ -61,7 +61,7 @@ The archived 1999 logs are named after the two teams only, so no scores are avai
 | Finals | ![Japan](flags/jp.png) 11Monkeys | v | ![United Kingdom](flags/gb.png) EssexWizards |
 | Finals | ![Japan](flags/jp.png) 11Monkeys | v | HCIII |
 | Finals | ![Japan](flags/jp.png) 11Monkeys | v | UvA |
-| Finals | ![Japan](flags/jp.png) 11Monkeys | v | YowAI |
+| Finals | ![Japan](flags/jp.png) 11Monkeys | v | ![Japan](flags/jp.png) YowAI |
 | Finals | ![Germany](flags/de.png) ATH99 | v | ![Japan](flags/jp.png) gemini |
 | Finals | ![Germany](flags/de.png) ATHumboldt99 | v | ![Germany](flags/de.png) RollingBrains |
 | Finals | ![Germany](flags/de.png) ATHumboldt | v | UvA |
@@ -74,10 +74,10 @@ The archived 1999 logs are named after the two teams only, so no scores are avai
 | Finals | ![United Kingdom](flags/gb.png) EssexWizards | v | Gongeroos99 |
 | Finals | ![United Kingdom](flags/gb.png) EssexWizards | v | ![Germany](flags/de.png) MagmaFreiburg |
 | Finals | Gongeroos | v | ![Japan](flags/jp.png) KappaII |
-| Finals | Gongoroos | v | YowAI |
-| Finals | HCIII | v | YowAI |
+| Finals | Gongoroos | v | ![Japan](flags/jp.png) YowAI |
+| Finals | HCIII | v | ![Japan](flags/jp.png) YowAI |
 | Finals | ![Germany](flags/de.png) Humboldt | v | ![United Kingdom](flags/gb.png) Essex |
-| Finals | KU_Sakura | v | YowAI |
+| Finals | KU_Sakura | v | ![Japan](flags/jp.png) YowAI |
 | Finals | KU_Sakura | v | ![Japan](flags/jp.png) Erika |
 | Finals | KU_Sakura | v | ![Germany](flags/de.png) magmaFreiberg |
 | Finals | ![Japan](flags/jp.png) KappaII | v | HCIII |
@@ -114,13 +114,13 @@ The archived 1999 logs are named after the two teams only, so no scores are avai
 | Group C | ![Japan](flags/jp.png) Erika | v | IALP |
 | Group C | IALP | v | ![Japan](flags/jp.png) Erika |
 | Group C | IALP | v | Polytech |
-| Group C | IALP | v | Robolog |
+| Group C | IALP | v | ![Germany](flags/de.png) Robolog |
 | Group C | Polytech | v | ![Japan](flags/jp.png) Erika |
 | Group C | Polytech | v | IALP |
-| Group C | Robolog | v | Polytech |
-| Group C | Robolog | v | Polytech |
-| Group C | Robolog | v | ![Japan](flags/jp.png) Erika |
-| Group C | Robolog | v | IALP |
+| Group C | ![Germany](flags/de.png) Robolog | v | Polytech |
+| Group C | ![Germany](flags/de.png) Robolog | v | Polytech |
+| Group C | ![Germany](flags/de.png) Robolog | v | ![Japan](flags/jp.png) Erika |
+| Group C | ![Germany](flags/de.png) Robolog | v | IALP |
 | Group C | ![Germany](flags/de.png) RollingBrains | v | ![Japan](flags/jp.png) Erika |
 | Group C | ![Germany](flags/de.png) RollingBrains | v | IALP |
 | Group C | ![Germany](flags/de.png) RollingBrains | v | IALP |
@@ -147,24 +147,24 @@ The archived 1999 logs are named after the two teams only, so no scores are avai
 | Group E | ![Japan](flags/jp.png) NITStones | v | ![Netherlands](flags/nl.png) AIACS |
 | Group E | ![Italy](flags/it.png) PASO | v | ![Netherlands](flags/nl.png) AIACS |
 | Group F | ![Germany](flags/de.png) Brainstorers | v | ![Japan](flags/jp.png) Kasugabito |
-| Group F | ![Germany](flags/de.png) Brainstormers | v | Cyberoos |
+| Group F | ![Germany](flags/de.png) Brainstormers | v | ![Australia](flags/au.png) Cyberoos |
 | Group F | ![United States](flags/us.png) CMU98 | v | ![Germany](flags/de.png) Brainstormers |
-| Group F | ![United States](flags/us.png) CMU98 | v | Cyberoos |
+| Group F | ![United States](flags/us.png) CMU98 | v | ![Australia](flags/au.png) Cyberoos |
 | Group F | ![United States](flags/us.png) CMU98 | v | ![United Kingdom](flags/gb.png) EssexWizards |
 | Group F | ![United States](flags/us.png) CMU98 | v | ![United Kingdom](flags/gb.png) EssexWizards |
 | Group F | ![United States](flags/us.png) CMU98 | v | ![Japan](flags/jp.png) Kasuga |
-| Group F | Cyberoos | v | ![Japan](flags/jp.png) Kasuga |
+| Group F | ![Australia](flags/au.png) Cyberoos | v | ![Japan](flags/jp.png) Kasuga |
 | Group F | ![United Kingdom](flags/gb.png) EssexWizards | v | ![United States](flags/us.png) CMU98 |
-| Group F | ![United Kingdom](flags/gb.png) EssexWizards | v | Cyberoos |
-| Group F | ![Japan](flags/jp.png) Kasugabito | v | Cyberoos |
+| Group F | ![United Kingdom](flags/gb.png) EssexWizards | v | ![Australia](flags/au.png) Cyberoos |
+| Group F | ![Japan](flags/jp.png) Kasugabito | v | ![Australia](flags/au.png) Cyberoos |
 | Group F | Wizards | v | ![Germany](flags/de.png) Brainstormers |
 | Group F | Wizards | v | ![Japan](flags/jp.png) Kasugabito |
-| Group G | KULRot | v | YowAI |
+| Group G | KULRot | v | ![Japan](flags/jp.png) YowAI |
 | Group G | Smackers99 | v | KULRot |
 | Group G | UvA | v | KULRot |
 | Group G | UvA | v | Smackers99 |
-| Group G | YowAI | v | Smackers99 |
-| Group G | YowAI | v | UvA |
+| Group G | ![Japan](flags/jp.png) YowAI | v | Smackers99 |
+| Group G | ![Japan](flags/jp.png) YowAI | v | UvA |
 | Group H | ![Japan](flags/jp.png) Kappa2 | v | ROGI2 |
 | Group H | PSI | v | ![Japan](flags/jp.png) Kappa2 |
 | Group H | PSI | v | ![Japan](flags/jp.png) Kappa2 |

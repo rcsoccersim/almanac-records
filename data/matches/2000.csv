@@ -1,99 +1,99 @@
-stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url
-Group stage,group7,2000Aug28-051151,LuckyLuebeck,0,YowAI2000,9,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-052200,YowAI2000,9,LuckyLuebeck,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-054718,Cyberoos2000,27,gsp,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-060631,gsp,0,YowAI2000,28,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-062440,Polytech100,0,Cyberoos2000,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-064306,Cyberoos2000,0,YowAI2000,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-070412,LuckyLuebeck,1,Polytech100,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-072122,Polytech100,0,YowAI2000,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-073828,LuckyLuebeck,0,Cyberoos2000,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-074605,LuckyLuebeck,0,Cyberoos2000,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group7,2000Aug28-080654,Polytech100,16,gsp,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group8,2000Aug28-112347,11monkeys2,10,PSI,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/
-Group stage,group8,2000Aug28-114832,Harmony,0,AT_Humboldt,9,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/
-Group stage,group8,2000Aug28-120725,Harmony,0,11monkeys2,13,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/
-Group stage,group8,2000Aug28-122449,11monkeys2,4,AT_Humboldt,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/
-Group stage,group8,2000Aug28-124501,Harmony,0,PSI,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/
-Group stage,group8,2000Aug28-130350,AT_Humboldt,5,PSI,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/
-Group stage,group7,2000Aug28-132701,LuckyLuebeck,12,gsp,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/
-Group stage,group4,2000Aug29-032214,Essex_Wizards,7,SpatialTimer,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group5,2000Aug29-034034,FCPortugal,33,Oulu2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/
-Group stage,group6,2000Aug29-035835,Wright_Eagle,0,Brainstormers_2K,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/
-Group stage,group4,2000Aug29-042038,Arvand,18,HCIV,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group5,2000Aug29-044453,RoboLog2K,0,Zeng00,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/
-Group stage,group6,2000Aug29-050518,Kakitsubata,0,MRB,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/
-Group stage,group4,2000Aug29-052430,Arvand,0,Essex_Wizards,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group5,2000Aug29-054546,FCPortugal,18,Zeng00,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/
-Group stage,group6,2000Aug29-060421,Brainstormers_2K,18,Kakitsubata,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/
-Group stage,group4,2000Aug29-083544,HCIV,1,KU-Yam2000,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group5,2000Aug29-085404,FCPortugal,20,RoboLog2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/
-Group stage,group6,2000Aug29-091134,MRB,0,Brainstormers_2K,10,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/
-Group stage,group4,2000Aug29-092914,HCIV,0,Essex_Wizards,10,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group5,2000Aug29-094725,Oulu2000,0,Zeng00,21,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/
-Group stage,group6,2000Aug29-101217,Wright_Eagle,8,Kakitsubata,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/
-Group stage,group4,2000Aug29-103000,SpatialTimer,3,KU-Yam2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group5,2000Aug29-104845,RoboLog2K,39,Oulu2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/
-Group stage,group6,2000Aug29-122246,MRB,0,Wright_Eagle,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/
-Group stage,group4,2000Aug29-124743,KU-Yam2000,0,Essex_Wizards,16,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group4,2000Aug29-130420,Arvand,3,SpatialTimer,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group4,2000Aug29-132300,HCIV,0,SpatialTimer,11,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group4,2000Aug29-134648,Arvand,18,KU-Yam2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/
-Group stage,group3,2000Aug30-034104,magmaFreiburg,14,gnez,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/
-Group stage,group1,2000Aug30-035733,ATeam,0,ATTCMUnited2000,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/
-Group stage,group1,2000Aug30-040440,ATeam,0,ATTCMUnited2000,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/
-Group stage,group2,2000Aug30-044027,CMUnited99,8,SharifII,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/
-Group stage,group2,2000Aug30-044254,SharifII,0,Gemini,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/
-Group stage,group2,2000Aug30-045917,CMUnited99,2,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/
-Group stage,group3,2000Aug30-051234,TakAI,21,pasoTeam_2kbugs,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/
-Group stage,group1,2000Aug30-053819,OZ,4,VirtualWerder,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/
-Group stage,group3,2000Aug30-060732,TakAI,0,magmaFreiburg,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/
-Group stage,group1,2000Aug30-082353,OZ,0,ATTCMUnited2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/
-Group stage,group1,2000Aug30-084342,OZ,0,ATTCMUnited2000,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/
-Group stage,group3,2000Aug30-085840,pasoTeam_2kbugs,0,gnez,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/
-Group stage,group3,2000Aug30-091632,magmaFreiburg,25,pasoTeam_2kbugs,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/
-Group stage,group1,2000Aug30-093357,ATTCMUnited2000,6,VirtualWerder,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/
-Group stage,group3,2000Aug30-095247,gnez,0,TakAI,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/
-Group stage,group1,2000Aug30-101051,ATeam,0,VirtualWerder,16,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/
-Group stage,group2,2000Aug30-104142,sbc,0,CMUnited99,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/
-Group stage,group2,2000Aug30-105731,Gemini,1,sbc,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/
-Group stage,group2,2000Aug30-111830,SharifII,1,sbc,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/
-round1A,,2000Sep02-032911,AT_Humboldt,0,ATTCMUnited2000,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-034658,CMUnited99,0,Cyberoos2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-035412,CMUnited99,0,Cyberoos2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-035702,Cyberoos2000,0,CMUnited99,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-041928,Wright_Eagle,0,magmaFreiburg,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-043650,magmaFreiburg,0,Wright_Eagle,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-054254,Arvand,5,RoboLog2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-055027,RoboLog2K,0,Arvand,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-060145,Essex_Wizards,0,FCPortugal,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-072146,TakAI,0,Brainstormers_2K,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1B,,2000Sep02-072740,Cyberoos2000,0,AT_Humboldt,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/
-round1A,,2000Sep02-075011,YowAI2000,2,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1A,,2000Sep02-080639,11monkeys2,0,OZ,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/
-round1B,,2000Sep02-081524,RoboLog2K,0,Wright_Eagle,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/
-round2A,,2000Sep02-083350,ATTCMUnited2000,0,CMUnited99,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/
-round1B,,2000Sep02-084928,11monkeys2,0,Gemini,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/
-round1B,,2000Sep02-091507,TakAI,0,Essex_Wizards,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/
-round2A,,2000Sep02-092828,Brainstormers_2K,0,FCPortugal,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/
-round2A,,2000Sep02-095136,magmaFreiburg,0,Arvand,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/
-round2B,,2000Sep02-100407,Cyberoos2000,0,Arvand,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/
-round2A,,2000Sep02-101123,magmaFreiburg,0,Arvand,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/
-round2B,,2000Sep02-103936,CMUnited99,0,Wright_Eagle,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/
-round2B,,2000Sep02-104243,Wright_Eagle,0,CMUnited99,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/
-round2A,,2000Sep02-104649,YowAI2000,0,OZ,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/
-round2A,,2000Sep02-105010,YowAI2000,1,OZ,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/
-round2C,,2000Sep02-110827,Brainstormers_2K,2,Arvand,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/
-round2C,,2000Sep02-111627,Arvand,0,Brainstormers_2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/
-round2B,,2000Sep02-112027,Brainstormers_2K,7,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/
-round2C,,2000Sep02-114741,CMUnited99,1,Essex_Wizards,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/
-round2B,,2000Sep02-120012,OZ,0,Essex_Wizards,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/
-round2C,,2000Sep02-120256,Essex_Wizards,0,CMUnited99,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/
-round3A,,2000Sep02-122839,FCPortugal,6,YowAI2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3A/
-round3B,,2000Sep02-123037,CMUnited99,1,YowAI2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3B/
-round4A,,2000Sep02-125910,FCPortugal,6,ATTCMUnited2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round4A/
-round3A,,2000Sep02-131839,magmaFreiburg,0,ATTCMUnited2000,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3A/
-round4C,,2000Sep02-133434,ATTCMUnited2000,0,Brainstormers_2K,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round4C/
-round3B,,2000Sep02-134323,Brainstormers_2K,2,magmaFreiburg,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3B/
-round4B,,2000Sep02-141221,CMUnited99,0,Brainstormers_2K,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round4B/
-final,,2000Sep03-045001,FCPortugal,1,Brainstormers_2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/final/
+match_id,stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url,evidence_kind
+2000-42,Group stage,group7,2000Aug28-051151,LuckyLuebeck,0,YowAI2000,9,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-43,Group stage,group7,2000Aug28-052200,YowAI2000,9,LuckyLuebeck,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-44,Group stage,group7,2000Aug28-054718,Cyberoos2000,27,gsp,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-45,Group stage,group7,2000Aug28-060631,gsp,0,YowAI2000,28,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-46,Group stage,group7,2000Aug28-062440,Polytech100,0,Cyberoos2000,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-47,Group stage,group7,2000Aug28-064306,Cyberoos2000,0,YowAI2000,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-48,Group stage,group7,2000Aug28-070412,LuckyLuebeck,1,Polytech100,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-49,Group stage,group7,2000Aug28-072122,Polytech100,0,YowAI2000,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-50,Group stage,group7,2000Aug28-073828,LuckyLuebeck,0,Cyberoos2000,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-51,Group stage,group7,2000Aug28-074605,LuckyLuebeck,0,Cyberoos2000,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-52,Group stage,group7,2000Aug28-080654,Polytech100,16,gsp,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-54,Group stage,group8,2000Aug28-112347,11monkeys2,10,PSI,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/,log
+2000-55,Group stage,group8,2000Aug28-114832,Harmony,0,AT_Humboldt,9,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/,log
+2000-56,Group stage,group8,2000Aug28-120725,Harmony,0,11monkeys2,13,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/,log
+2000-57,Group stage,group8,2000Aug28-122449,11monkeys2,4,AT_Humboldt,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/,log
+2000-58,Group stage,group8,2000Aug28-124501,Harmony,0,PSI,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/,log
+2000-59,Group stage,group8,2000Aug28-130350,AT_Humboldt,5,PSI,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group8/,log
+2000-53,Group stage,group7,2000Aug28-132701,LuckyLuebeck,12,gsp,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group7/,log
+2000-20,Group stage,group4,2000Aug29-032214,Essex_Wizards,7,SpatialTimer,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-30,Group stage,group5,2000Aug29-034034,FCPortugal,33,Oulu2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/,log
+2000-36,Group stage,group6,2000Aug29-035835,Wright_Eagle,0,Brainstormers_2K,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/,log
+2000-21,Group stage,group4,2000Aug29-042038,Arvand,18,HCIV,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-31,Group stage,group5,2000Aug29-044453,RoboLog2K,0,Zeng00,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/,log
+2000-37,Group stage,group6,2000Aug29-050518,Kakitsubata,0,MRB,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/,log
+2000-22,Group stage,group4,2000Aug29-052430,Arvand,0,Essex_Wizards,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-32,Group stage,group5,2000Aug29-054546,FCPortugal,18,Zeng00,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/,log
+2000-38,Group stage,group6,2000Aug29-060421,Brainstormers_2K,18,Kakitsubata,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/,log
+2000-23,Group stage,group4,2000Aug29-083544,HCIV,1,KU-Yam2000,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-33,Group stage,group5,2000Aug29-085404,FCPortugal,20,RoboLog2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/,log
+2000-39,Group stage,group6,2000Aug29-091134,MRB,0,Brainstormers_2K,10,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/,log
+2000-24,Group stage,group4,2000Aug29-092914,HCIV,0,Essex_Wizards,10,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-34,Group stage,group5,2000Aug29-094725,Oulu2000,0,Zeng00,21,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/,log
+2000-40,Group stage,group6,2000Aug29-101217,Wright_Eagle,8,Kakitsubata,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/,log
+2000-25,Group stage,group4,2000Aug29-103000,SpatialTimer,3,KU-Yam2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-35,Group stage,group5,2000Aug29-104845,RoboLog2K,39,Oulu2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group5/,log
+2000-41,Group stage,group6,2000Aug29-122246,MRB,0,Wright_Eagle,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group6/,log
+2000-26,Group stage,group4,2000Aug29-124743,KU-Yam2000,0,Essex_Wizards,16,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-27,Group stage,group4,2000Aug29-130420,Arvand,3,SpatialTimer,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-28,Group stage,group4,2000Aug29-132300,HCIV,0,SpatialTimer,11,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-29,Group stage,group4,2000Aug29-134648,Arvand,18,KU-Yam2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group4/,log
+2000-14,Group stage,group3,2000Aug30-034104,magmaFreiburg,14,gnez,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/,log
+2000-1,Group stage,group1,2000Aug30-035733,ATeam,0,ATTCMUnited2000,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/,log
+2000-2,Group stage,group1,2000Aug30-040440,ATeam,0,ATTCMUnited2000,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/,log
+2000-8,Group stage,group2,2000Aug30-044027,CMUnited99,8,SharifII,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/,log
+2000-9,Group stage,group2,2000Aug30-044254,SharifII,0,Gemini,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/,log
+2000-10,Group stage,group2,2000Aug30-045917,CMUnited99,2,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/,log
+2000-15,Group stage,group3,2000Aug30-051234,TakAI,21,pasoTeam_2kbugs,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/,log
+2000-3,Group stage,group1,2000Aug30-053819,OZ,4,VirtualWerder,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/,log
+2000-16,Group stage,group3,2000Aug30-060732,TakAI,0,magmaFreiburg,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/,log
+2000-4,Group stage,group1,2000Aug30-082353,OZ,0,ATTCMUnited2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/,log
+2000-5,Group stage,group1,2000Aug30-084342,OZ,0,ATTCMUnited2000,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/,log
+2000-17,Group stage,group3,2000Aug30-085840,pasoTeam_2kbugs,0,gnez,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/,log
+2000-18,Group stage,group3,2000Aug30-091632,magmaFreiburg,25,pasoTeam_2kbugs,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/,log
+2000-6,Group stage,group1,2000Aug30-093357,ATTCMUnited2000,6,VirtualWerder,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/,log
+2000-19,Group stage,group3,2000Aug30-095247,gnez,0,TakAI,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group3/,log
+2000-7,Group stage,group1,2000Aug30-101051,ATeam,0,VirtualWerder,16,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group1/,log
+2000-11,Group stage,group2,2000Aug30-104142,sbc,0,CMUnited99,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/,log
+2000-12,Group stage,group2,2000Aug30-105731,Gemini,1,sbc,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/,log
+2000-13,Group stage,group2,2000Aug30-111830,SharifII,1,sbc,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/group2/,log
+2000-61,round1A,,2000Sep02-032911,AT_Humboldt,0,ATTCMUnited2000,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-62,round1A,,2000Sep02-034658,CMUnited99,0,Cyberoos2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-63,round1A,,2000Sep02-035412,CMUnited99,0,Cyberoos2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-64,round1A,,2000Sep02-035702,Cyberoos2000,0,CMUnited99,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-65,round1A,,2000Sep02-041928,Wright_Eagle,0,magmaFreiburg,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-66,round1A,,2000Sep02-043650,magmaFreiburg,0,Wright_Eagle,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-67,round1A,,2000Sep02-054254,Arvand,5,RoboLog2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-68,round1A,,2000Sep02-055027,RoboLog2K,0,Arvand,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-69,round1A,,2000Sep02-060145,Essex_Wizards,0,FCPortugal,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-70,round1A,,2000Sep02-072146,TakAI,0,Brainstormers_2K,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-73,round1B,,2000Sep02-072740,Cyberoos2000,0,AT_Humboldt,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/,log
+2000-71,round1A,,2000Sep02-075011,YowAI2000,2,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-72,round1A,,2000Sep02-080639,11monkeys2,0,OZ,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1A/,log
+2000-74,round1B,,2000Sep02-081524,RoboLog2K,0,Wright_Eagle,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/,log
+2000-77,round2A,,2000Sep02-083350,ATTCMUnited2000,0,CMUnited99,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/,log
+2000-75,round1B,,2000Sep02-084928,11monkeys2,0,Gemini,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/,log
+2000-76,round1B,,2000Sep02-091507,TakAI,0,Essex_Wizards,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round1B/,log
+2000-78,round2A,,2000Sep02-092828,Brainstormers_2K,0,FCPortugal,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/,log
+2000-79,round2A,,2000Sep02-095136,magmaFreiburg,0,Arvand,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/,log
+2000-83,round2B,,2000Sep02-100407,Cyberoos2000,0,Arvand,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/,log
+2000-80,round2A,,2000Sep02-101123,magmaFreiburg,0,Arvand,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/,log
+2000-84,round2B,,2000Sep02-103936,CMUnited99,0,Wright_Eagle,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/,log
+2000-85,round2B,,2000Sep02-104243,Wright_Eagle,0,CMUnited99,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/,log
+2000-81,round2A,,2000Sep02-104649,YowAI2000,0,OZ,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/,log
+2000-82,round2A,,2000Sep02-105010,YowAI2000,1,OZ,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2A/,log
+2000-88,round2C,,2000Sep02-110827,Brainstormers_2K,2,Arvand,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/,log
+2000-89,round2C,,2000Sep02-111627,Arvand,0,Brainstormers_2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/,log
+2000-86,round2B,,2000Sep02-112027,Brainstormers_2K,7,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/,log
+2000-90,round2C,,2000Sep02-114741,CMUnited99,1,Essex_Wizards,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/,log
+2000-87,round2B,,2000Sep02-120012,OZ,0,Essex_Wizards,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2B/,log
+2000-91,round2C,,2000Sep02-120256,Essex_Wizards,0,CMUnited99,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round2C/,log
+2000-92,round3A,,2000Sep02-122839,FCPortugal,6,YowAI2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3A/,log
+2000-94,round3B,,2000Sep02-123037,CMUnited99,1,YowAI2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3B/,log
+2000-96,round4A,,2000Sep02-125910,FCPortugal,6,ATTCMUnited2000,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round4A/,log
+2000-93,round3A,,2000Sep02-131839,magmaFreiburg,0,ATTCMUnited2000,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3A/,log
+2000-98,round4C,,2000Sep02-133434,ATTCMUnited2000,0,Brainstormers_2K,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round4C/,log
+2000-95,round3B,,2000Sep02-134323,Brainstormers_2K,2,magmaFreiburg,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round3B/,log
+2000-97,round4B,,2000Sep02-141221,CMUnited99,0,Brainstormers_2K,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/round4B/,log
+2000-60,final,,2000Sep03-045001,FCPortugal,1,Brainstormers_2K,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/2000/final/,log

@@ -17,19 +17,19 @@ Python 3 standard library only; no dependencies, no build, no test suite.
 
 ```bash
 python3 scripts/crawl_listings.py       # network: save archive directory listings to data/listings/ (skips years already saved)
-python3 scripts/build_pages.py parse      # data/listings + data/raw + data/manual -> data/matches/<year>.csv
+python3 scripts/build_pages.py parse      # data/listings + data/raw + data/manual -> data/matches/<year>.csv, match_logs.csv, team_names.csv
 python3 scripts/build_pages.py countries  # data/raw + data/manual -> data/teams.csv (overwrites it)
 python3 scripts/build_pages.py render     # data/matches + data/*.csv -> results/*.md, unresolved-teams.md; downloads missing flags
 python3 scripts/build_pages.py check      # self-check; exit code = number of mismatches
 ```
 
-`check` is the only verification: for each year it compares the winner of the archived final with the champion on the official awards page (`data/raw/ssim-awards.html`), and asserts that every page has its flag files and a references section. Run it after any change to parsing or rendering. Years without a final or without scores print a notice and are not counted as mismatches.
+`check` is the only verification: for each year it compares the winner of the archived final with the champion on the official awards page (`data/raw/ssim-awards.html`), and asserts that every page has its flag files and a references section. `check_data` adds the data rules the website relies on (unique `match_id`, evidence on every match, no game twice in a year, sources on every `institutions`/`team_info` row, no conflicting institutions at the same `source_kind`); each problem counts. `team_info` keys missing from `team_names.csv` print a notice and do not count. Run it after any change to parsing or rendering. Years without a final or without scores print a notice and are not counted as mismatches.
 
 ## Pipeline
 
 `scripts/build_pages.py` is the whole pipeline; each stage reads files written by the one before, so stages can be rerun alone.
 
-**Sources → `data/matches/<year>.csv`** (`parse`). One row per match, columns in `FIELDS`. The source differs by year, and `parse()` dispatches:
+**Sources → `data/matches/<year>.csv`** (`parse`). One row per match, columns in `FIELDS`. `match_id` is `<year>-<n>`, `n` being the row's position after sorting on (stage, group, when, left, right); the file itself keeps the parser's order, which `render` relies on. `evidence_kind` is `log`, `board` or `table`; `log` rows keep their folder in `evidence_url` (the References section lists folders) and their files go to `data/match_logs.csv` (`match_id, kind, part, url`). `parse` also writes `data/team_names.csv` (every raw spelling per `key(name, True)`, with first and last year), so rerun `parse` after editing `aliases.csv`. The source differs by year, and `parse()` dispatches:
 
 | Years | Parser | Source |
 |---|---|---|
@@ -41,9 +41,9 @@ python3 scripts/build_pages.py check      # self-check; exit code = number of mi
 
 `parse_listing` reads `data/listings/todo-<year>.txt` before 2004 and `main-<year>.txt` from 2004 (the archive keeps 1996-2003 in an unsorted `TODO` tree). It has year-specific branches for 2000, 2001 and 2002, and `SKIP_DIR` drops non-tournament folders (coach, tests, challenges, friendlies).
 
-**Team identity** (`key`, `data/aliases.csv`). Log names spell teams inconsistently and often append the year. `key(name, True)` lowercases, strips punctuation and a trailing year, then applies `aliases.csv`. Countries, the podium check and `unresolved-teams.md` all match on this key, so a team that fails to resolve usually needs an alias row, not a code change.
+**Team identity** (`key`, `data/aliases.csv`). Log names spell teams inconsistently and often append the year. `key(name, True)` lowercases, strips punctuation and a trailing year (not when the name is all digits, like `051`), then applies `aliases.csv`. Countries, the podium check and `unresolved-teams.md` all match on this key, so a team that fails to resolve usually needs an alias row, not a code change.
 
-**Countries** (`data/teams.csv`). `countries` regenerates the file from the saved sources, so hand-added rows are lost on the next run of that command; `render` only reads it. `country_of` takes the statement for that year or the nearest earlier one, else the earliest later one. A new country also needs an entry in `COUNTRIES` (ISO code for the flag file name) and, if the Commons file is not `Flag_of_<Country>.svg`, in `COMMONS`.
+**Countries** (`data/teams.csv`). `countries` regenerates the file from the saved sources, so hand-added rows are lost on the next run of that command; `render` only reads it. `load_countries` adds, for years `teams.csv` does not state, the country of the team's institution from `team_info.csv` (skipped when a joint team's institutions are in two countries). `country_of` takes the statement for that year or the nearest earlier one, else the earliest later one. A new country also needs an entry in `COUNTRIES` (ISO code for the flag file name) and, if the Commons file is not `Flag_of_<Country>.svg`, in `COMMONS`.
 
 **Rendering** (`render`, `render_all`). Per-year prose and overrides live in `data/competitions.csv`, not in code: host, dates, `format` (replaces the generated round list), `note`, `ranking` (`;`-separated final ranking), `sources` (space-separated extra reference URLs) and `decider` (the label printed after a penalty/tie-break score). The podium comes from `ssim-awards.html`. Group tables are computed from the match rows by `standings`. Each group table is followed by its matches. The stage holding the final (`final_of`) opens with a bracket: `bracket` derives it from results alone (a side's feeder is the latest earlier tie that team won, at most `ROUNDS` columns deep), merging all games of a round between the same teams into one tie whose winner is that of the last decisive game; a third-place game outside the tree is listed under the bracket; `bracket_grid` lays it out as a pipe table. Years with no labelled final, no scores, or a final with no feeders (1999, 2002, 2014, 2015) get no bracket.
 
@@ -52,11 +52,12 @@ python3 scripts/build_pages.py check      # self-check; exit code = number of mi
 - `data/listings/`: crawler output, one path per line. Only directory listings are fetched, never logs.
 - `data/raw/`: saved copies of external sources. PDFs are git-ignored; their text extracts (`rcss-*-board.txt`) are versioned and are what the code reads.
 - `data/manual/`: hand transcriptions (`1997-board.txt`). Lines starting with `#` are comments.
-- `data/matches/`, `data/teams.csv`, `unresolved-teams.md`, `results/*.md` except 2020: generated. Change the source or the code and regenerate, do not edit them.
+- `data/institutions.csv`, `data/team_info.csv`: hand-curated from the team description papers (TDPs) at `archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/`. No command writes them; `load_countries` reads them for countries and `check` validates them. One `team_info` row per paper and institution; `key` is `key(name_in_source, True)` before aliases (`load_team_info` applies `aliases.csv` when reading, so a TDP spelling is linked by an alias row, not by editing the key); `source` is the paper URL; `source_kind` is `robocup_site`. An institution is listed only if a paper header names it, and has a country only if a header states that country beside it. `base_code` is filled only where the paper states what its own team is built on. Edit them by hand; keep a source on every row.
+- `data/matches/`, `data/match_logs.csv`, `data/team_names.csv`, `data/teams.csv`, `unresolved-teams.md`, `results/*.md` except 2020: generated. Change the source or the code and regenerate, do not edit them.
 
 ## Documentation
 
-- `README.md` is the description for people. Its *Repository layout* tree, *Usage* table, *Sources* table and *Known issues* list restate facts from the code and data, so update them in the same change that alters a command, a top-level folder, a source or a limitation. It quotes two counts, about 5,500 matches and about 240 teams without a country; refresh them when they move noticeably.
+- `README.md` is the description for people. Its *Repository layout* tree, *Usage* table, *Sources* table and *Known issues* list restate facts from the code and data, so update them in the same change that alters a command, a top-level folder, a source or a limitation. It quotes two counts, about 5,500 matches and about 150 teams without a country; refresh them when they move noticeably.
 - `CLAUDE.md` is a local symbolic link to this file, ignored through `.git/info/exclude` and not versioned. All agent guidance goes in `AGENTS.md`; never commit `CLAUDE.md` or any other agent-specific instruction file. A fresh clone has no link: create it with `ln -s AGENTS.md CLAUDE.md` and add `CLAUDE.md` to `.git/info/exclude`.
 
 ## Gotchas

@@ -1,0 +1,570 @@
+key,name_in_source,year_from,year_to,institution_id,website,base_code,architecture,source,source_kind,retrieved
+athumboldt,AT-Humboldt,2002,2002,humboldt-berlin,http://www.ki.informatik.hu-berlin.de/RoboCup/index.shtml,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/AT-Humboldt_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+avan,AVAN,2002,2002,iau-qazvin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/AVAN_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+bugs,BUGS,2002,2002,bremen,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/BUGS_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+balticluebeck,BalticLuebeck,2002,2002,luebeck,http://www.inb.mu-luebeck.de/robocup/robocup-e.html,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/BalticLuebeck_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+brainstormers,Brainstormers,2002,2002,dortmund,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Brainstormers_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+chagamma,ChaGamma,2002,2002,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/ChaGamma_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+chagamma,ChaGamma,2002,2002,jaist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/ChaGamma_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+chagamma,ChaGamma,2002,2002,jst,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/ChaGamma_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+cownaction2,Cow_n_Action2,2002,2002,ulb,,CMUnited-98 (low-level functions),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Cow_n_Action2_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+cyberoos,Cyberoos,2002,2002,csiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Cyberoos_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+dirtydozen,DirtyDozen,2002,2002,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/DirtyDozen_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+erapolytech,ERA-Polytech,2002,2002,new-era,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/ERA-Polytech_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+erapolytech,ERA-Polytech,2002,2002,spbstu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/ERA-Polytech_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+essexwizards,EssexWizards,2002,2002,essex,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/EssexWizards_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+everest,Everest,2002,2002,bit,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Everest_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2002,2002,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/FCPortugal_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+fcportugal,FCPortugal,2002,2002,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/FCPortugal_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+gemini,Gemini,2002,2002,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Gemini_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+harmony,Harmony,2002,2002,hokkaido,http://ses3.complex.eng.hokudai.ac.jp/RoboCup.htm,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Harmony_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+hellirespina,Helli-Respina,2002,2002,allameh-helli,http://www.schoolnet.ir/~helli/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Helli-Respina_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+iitkanpurtigers,IITKanpurTigers,2002,2002,iit-kanpur,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/IITKanpurTigers_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+iranians,Iranians,2002,2002,iust,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Iranians_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+mainzrollingbrains,MainzRollingBrains,2002,2002,mainz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/MainzRollingBrains_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+persepolis,Persepolis,2002,2002,javan-roboclub,http://www.javanroboclub.com,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Persepolis_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+polytecs,PolyteCS,2002,2002,aut,http://www.aku.ac.ir/polytecs,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/PolyteCS_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+puppets,Puppets,2002,2002,fukui,http://bishop.fuis.fukui-u.ac.jp/~shimora/RoboCup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Puppets_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+raic,RaiC,2002,2002,fukui,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/RaiC_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+robolog,RoboLog,2002,2002,koblenz-landau,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/RoboLog_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+shu,SHU,2002,2002,shanghai,,FCPAgent (FC Portugal release),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/SHU_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+sharifarvand,Sharif_Arvand,2002,2002,sharif,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Sharif_Arvand_SS2D_RC2002_TDP.PS,robocup_site,2026-11-21
+soccerteam3,SoccerTeam35-5,2002,2002,dokuz-eylul,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/SoccerTeam35-5_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+tithelios,TIT-HELIOS,2002,2002,titech,http://www.ntt.dis.titech.ac.jp/home/akiyama/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/TIT-HELIOS_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+tutchonaso,TUT-ChoNaSo,2002,2002,toyohashi,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/TUT-ChoNaSo_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+thunder,Thunder,2002,2002,tiece,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/Thunder_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+toricolordiamonds,ToricolorDiamonds,2002,2002,kanazawa-it,,CMUnited-99 (low-level parts),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/ToricolorDiamonds_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+tsinghuaeolus,TsinghuAeolus,2002,2002,tsinghua,http://www.lits.tsinghua.edu.cn/RoboCup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/TsinghuAeolus_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+ubcdynamo,UBCDynamo,2002,2002,ubc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/UBCDynamo_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+uqcrocaroos,UQ_CrocaRoos,2002,2002,queensland,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/UQ_CrocaRoos_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+ututd,UTUtd,2002,2002,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/UTUtd_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+united,United,2002,2002,,,CMUnited-99,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/United_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+uvatrilearn,UvATrilearn,2002,2002,amsterdam,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/UvATrilearn_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+virtualwerder,VirtualWerder,2002,2002,bremen,http://www.virtualwerder.org,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/VirtualWerder_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+wroclaw,WROCLAW,2002,2002,wroclaw,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/WROCLAW_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+wwfc,WWFC,2002,2002,virginia,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/WWFC_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2002,2002,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/WrightEagle_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+yamakasa,YAMAKASA,2002,2002,kyushu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/YAMAKASA_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+yowai,YowAI,2002,2002,uec,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/YowAI_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+dirtydozen,DirtyDozen,2002,2002,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/DirtyDozen_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+fcportugal,FCPortugal,2002,2002,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/FCPortugal_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+fcportugal,FCPortugal,2002,2002,aveiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/FCPortugal_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+hellirespina,Helli-Respina,2002,2002,allameh-helli,http://www.schoolnet.ir/~helli/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/Helli-Respina_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+mainzrollingbrains,MainzRollingBrains,2002,2002,mainz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/MainzRollingBrains_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+pasargad,Pasargad,2002,2002,aut,http://www.aku.ac.ir/robocup/pasargad,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/Pasargad_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+robolog,RoboLog,2002,2002,koblenz-landau,http://www.robolog.org,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/RoboLog_SS2D-Coach_RC2002_TDP.pdf,robocup_site,2026-11-21
+sharifarvand,Sharif-Arvand,2002,2002,sharif,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/Sharif-Arvand_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+united,United,2002,2002,,,CMUnited-99,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/United_SS2D-Coach_RC2002_TDP.ps,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2002,2002,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/coach/WrightEagle_SS2D-Coach_RC2002_TDP.pdf,robocup_site,2026-11-21
+hana,hana,2002,2002,osaka-prefecture,,YowAI,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/hana_SS2D_RC2002_TDP.pdf,robocup_site,2026-11-21
+nthcom,n-th.com,2002,2002,nth-com,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/n-th.com_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+nthcom,n-th.com,2002,2002,dnepropetrovsk,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/n-th.com_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+runswiftii,rUNSWiftII,2002,2002,unsw,,CMUnited-99,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2002/rUNSWiftII_SS2D_RC2002_TDP.ps,robocup_site,2026-11-21
+arian,Arian,2003,2003,iau-central-tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/Arian_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+avan,Avan,2003,2003,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/Avan_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2003,2003,dortmund,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/Brainstormers_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+caspian,Caspian,2003,2003,,http://www.robocup-persepolis.com/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/Caspian_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+iranians,Iranians,2003,2003,iust,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/Iranians_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+kimia,Kimia,2003,2003,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/Kimia_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+robolog,RoboLog,2003,2003,koblenz-landau,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/RoboLog_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+sbcpp,SBCpp,2003,2003,sbu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/SBCpp_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+sirimfc,SIRIM_FC,2003,2003,sirim,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/SIRIM_FC_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+uvatrilearn,UvATrilearn,2003,2003,amsterdam,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/UvATrilearn_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+a4ty,a4ty,2003,2003,riga-tu,http://dssg.cs.rtu.lv,UvA Trilearn basic agent,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/a4ty_SS2D_RC2003_TDP.pdf,robocup_site,2026-11-21
+avan,Avan,2003,2003,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/coach/Avan_SS2D-Coach_RC2003_TDP.pdf,robocup_site,2026-11-21
+caspian,Caspian,2003,2003,,http://www.robocup-persepolis.com/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/coach/Caspian_SS2D-Coach_RC2003_TDP.pdf,robocup_site,2026-11-21
+iranians,Iranians,2003,2003,iust,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2003/coach/Iranians_SS2D-Coach_RC2003_TDP.pdf,robocup_site,2026-11-21
+athumboldt,AT-Humboldt,2004,2004,humboldt-berlin,http://www.ki.informatik.hu-berlin.de/RoboCup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/AT-Humboldt_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+amoynq,AmoiensisNQ,2004,2004,xiamen,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/AmoiensisNQ_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+aria,Aria,2004,2004,aut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/Aria_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+boldhearts,BoldHearts,2004,2004,hertfordshire,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/BoldHearts_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2004,2004,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/Brainstormers_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+cmloki,CM(Loki),2004,2004,cmu,,TsinghuAeolus 2002 and 2003,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/CM(Loki)_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+chagamma,ChaGamma,2004,2004,aist,,UvA Trilearn 2004 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/ChaGamma_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+chagamma,ChaGamma,2004,2004,jaist,,UvA Trilearn 2004 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/ChaGamma_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+everest,Everest,2004,2004,bit,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/Everest_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2004,2004,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/FCPortugal_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2004,2004,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/FCPortugal_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+gemini,Gemini,2004,2004,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/Gemini_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+isocrob,ISocRob,2004,2004,ist-lisbon,http://socrob.isr.ist.utl.pt/indexSim.php,UvA Trilearn release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/ISocRob_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+kshitij,Kshitij,2004,2004,iiit-hyderabad,http://www.students.iiit.net/~robosoccer,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/Kshitij_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+mainzrollingbrains,MainzRollingBrains,2004,2004,mainz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/MainzRollingBrains_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+mersadhelli,Mersad(Helli),2004,2004,allameh-helli,http://www.nodet.net,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/Mersad(Helli)_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2004,2004,oxsy-lab,http://oxygen.systems.go.ro,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/Oxsy_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+raic,RaiC,2004,2004,fukui,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/RaiC_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+robolog,RoboLog,2004,2004,koblenz-landau,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/RoboLog_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+robosina,RoboSina,2004,2004,bu-ali-sina,http://basu.ac.ir/~robosina,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/RoboSina_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+sbcsalborz,SBCS_Alborz,2004,2004,sbu,http://www.sbcee.net,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/SBCS_Alborz_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+sfunleashed,SFUnleashed,2004,2004,sfu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/SFUnleashed_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+step,STEP,2004,2004,new-era,,CMUnited-99 (world model),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/STEP_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+sharifimpossibles,SharifImpossibles,2004,2004,sharif,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/SharifImpossibles_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+tsinghuaeolus,TsinghuAeolus,2004,2004,tsinghua,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/TsinghuAeolus_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+uiai,UI-AI,2004,2004,isfahan,http://eng.ui.ac.ir/uisim,UvA Trilearn 2003 (low level),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/UI-AI_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+ututd,UTUtd,2004,2004,tehran,http://www.fos.ut.ac.ir/~robocup,TsinghuAeolus 2002 (low level),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/UTUtd_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+uvatrilearn,UvATrilearn,2004,2004,amsterdam,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/UvATrilearn_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+virtualwerder,VirtualWerder,2004,2004,bremen,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/VirtualWerder_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+vitoriarc,VitoriaRC,2004,2004,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/VitoriaRC_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2004,2004,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/WrightEagle_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+yowai,YowAI,2004,2004,uec,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/YowAI_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+zjubase,ZJUBase,2004,2004,zhejiang,,UvA Trilearn 2002,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/ZJUBase_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+a4ty,a4ty,2004,2004,riga-tu,http://dssg.cs.rtu.lv,UvA Trilearn 2003 (low level),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/a4ty_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+cmowl,CMOwl,2004,2004,cmu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/CMOwl_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+caspian,Caspian,2004,2004,iust,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/Caspian_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2004,2004,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/FCPortugal_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2004,2004,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/FCPortugal_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+isocrob,ISocRob,2004,2004,ist-lisbon,http://socrob.isr.ist.utl.pt/indexSim.php,UvA Trilearn release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/ISocRob_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+itsi,ItSi,2004,2004,uncc,http://www.itsi.ws,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/ItSi_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+itsi,ItSi,2004,2004,aut,http://www.itsi.ws,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/ItSi_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+itsi,ItSi,2004,2004,chista,http://www.itsi.ws,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/ItSi_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+mrl,MRL,2004,2004,iau-qazvin,http://www.mechatronics.ws,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/MRL_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+sepanta,Sepanta,2004,2004,sepanta,http://www.srrf.net/projects/robocup/coach-sim,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/Sepanta_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+tsinghuaeolus,TsinghuAeolus,2004,2004,tsinghua,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/TsinghuAeolus_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+uiai,UI-AI,2004,2004,isfahan,http://eng.ui.ac.ir/uisim,UvA Trilearn 2003 (low level),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/UI-AI_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+utaustinvilla,UTAustinVilla,2004,2004,ut-austin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/UTAustinVilla_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2004,2004,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/coach/WrightEagle_SS2D-Coach_RC2004_TDP.pdf,robocup_site,2026-11-21
+hana,hana,2004,2004,osaka-prefecture,,UvA Trilearn basic,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2004/hana_SS2D_RC2004_TDP.pdf,robocup_site,2026-11-21
+athumboldt,AT-Humboldt,2005,2005,humboldt-berlin,http://www.robocup.de/AT-Humboldt/index.shtml,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/AT-Humboldt_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+amoynq,AmoiensisNQ,2005,2005,xiamen,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/AmoiensisNQ_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+apollo,Apollo,2005,2005,njupt,,TsinghuAeolus 2002,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/Apollo_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+aria,Aria,2005,2005,aut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/Aria_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2005,2005,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/Brainstormers_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2005,2005,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/FCPortugal_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2005,2005,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/FCPortugal_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+hellimersad,Helli-Mersad,2005,2005,allameh-helli,http://www.allamehelli.ir,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/Helli-Mersad_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+nubot,NuBot,2005,2005,nudt,,TsinghuAeolus 2002,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/NuBot_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2005,2005,oxsy-lab,http://oxygen.systems.go.ro,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/Oxsy_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+robosina,RoboSina,2005,2005,bu-ali-sina,http://basu.ac.ir/~robosina,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/RoboSina_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+seut,SEU_T,2005,2005,seu,,UvA Trilearn 2003,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/SEU_T_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+step,STEP,2005,2005,roselectroprom,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/STEP_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+step,STEP,2005,2005,spiiras,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/STEP_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+step,STEP,2005,2005,drweb,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/STEP_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+tokyotechsfc,TokyoTechSFC,2005,2005,titech,http://www.ntt.dis.titech.ac.jp/~akiyama/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/TokyoTechSFC_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+tsinghuaeolus,TsinghuAeolus,2005,2005,tsinghua,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/TsinghuAeolus_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+uvatrilearn,UvATrilearn,2005,2005,amsterdam,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/UvATrilearn_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2005,2005,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/WrightEagle_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+yowai,YowAI,2005,2005,uec,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/YowAI_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+zjubase,ZJUBase,2005,2005,zhejiang,,UvA Trilearn 2002,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/ZJUBase_SS2D_RC2005_TDP.pdf,robocup_site,2026-11-21
+aria,Aria,2005,2005,aut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/Aria_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+caspian,Caspian,2005,2005,iust,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/Caspian_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2005,2005,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/FCPortugal_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2005,2005,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/FCPortugal_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+kasra,Kasra,2005,2005,,http://coach.ghafarpour.com/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/Kasra_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+mrl,MRL,2005,2005,iau-qazvin,http://robocup.mechatronics.ws/coach.htm,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/MRL_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+pasargard,Pasargard,2005,2005,iau-south-tehran,http://www.azad.ac.ir/robocup/index.html,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/Pasargard_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+sepanta,Sepanta,2005,2005,sepanta,http://www.srrf.net/projects/robocup/coach-sim,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/Sepanta_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+susa,Susa,2005,2005,farda,http://susa.farda.ir,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/Susa_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+uiai,UI-AI,2005,2005,isfahan,http://eng.ui.ac.ir/uisim,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/UI-AI_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+utaustinvilla,UTAustinVilla,2005,2005,ut-austin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2005/coach/UTAustinVilla_SS2D-Coach_RC2005_TDP.pdf,robocup_site,2026-11-21
+athumboldt,AT-Humboldt,2006,2006,humboldt-berlin,http://www.robocup.de/AT-Humboldt/index.shtml,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/AT-Humboldt_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+amoynq,AmoiensisNQ,2006,2006,xiamen,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/AmoiensisNQ_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2006,2006,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/Brainstormers_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+czu,CZU,2006,2006,changzhou-it,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/CZU_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+dainamite,Dainamite,2006,2006,tu-berlin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/Dainamite_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2006,2006,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/FCPortugal_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2006,2006,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/FCPortugal_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+incredibles,Incredibles,2006,2006,,,Mersad,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/Incredibles_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+mersad,Mersad,2006,2006,allameh-helli,http://www.nodet.net,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/Mersad_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2006,2006,oxsy-lab,http://oxygen.systems.go.ro,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/Oxsy_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2006,2006,ritsumeikan,http://www.spice.ci.ritsumei.ac.jp/~robocup/,UvA Trilearn 2003 (part),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/Ri-one_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+robosina,RoboSina,2006,2006,bu-ali-sina,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/RoboSina_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+seu,SEU,2006,2006,seu,,UvA Trilearn 2003,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/SEU_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+tokyotechsfc,TokyoTechSFC,2006,2006,titech,http://www.ntt.dis.titech.ac.jp/~akiyama/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/TokyoTechSFC_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2006,2006,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/WrightEagle_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+yowai,YowAI,2006,2006,uec,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/YowAI_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+zjubase,ZJUBase,2006,2006,zhejiang,,UvA Trilearn 2002,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2006/ZJUBase_SS2D_RC2006_TDP.pdf,robocup_site,2026-11-21
+athumboldt,AT-Humboldt,2007,2007,humboldt-berlin,http://www.robocup.de/AT-Humboldt,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/AT-Humboldt_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+amoynq,AmoiensisNQ,2007,2007,xiamen,,TsinghuAeolus 2002,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/AmoiensisNQ_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+bahia,Bahia,2007,2007,uneb,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/Bahia_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+bahia,Bahia,2007,2007,fib,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/Bahia_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2007,2007,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/Brainstormers_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+czu,CZU,2007,2007,changzhou-it,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/CZU_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+dainamite,Dainamite,2007,2007,tu-berlin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/Dainamite_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2007,2007,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/FCPortugal_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2007,2007,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/FCPortugal_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2007,2007,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/HELIOS_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+kickofftug,KickOffTUG,2007,2007,tu-graz,http://kickofftug.tugraz.at,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/KickOffTUG_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+ncl,NCL,2007,2007,toyo,,HELIOS source code,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/NCL_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+nemesis,Nemesis,2007,2007,hannan-hs,,Mersad (with TsinghuAeolus and UvA Trilearn code),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/Nemesis_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+opuhana,OPU_hana,2007,2007,osaka-prefecture,,UvA Trilearn basic,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/OPU_hana_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2007,2007,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/Oxsy_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2007,2007,ritsumeikan,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/Ri-one_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2007,2007,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/WrightEagle_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+yowai,YowAI,2007,2007,uec,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/YowAI_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+yowai,YowAI,2007,2007,tokyo,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2007/YowAI_SS2D_RC2007_TDP.pdf,robocup_site,2026-11-21
+athumboldt,AT-Humboldt,2008,2008,humboldt-berlin,http://www.robocup.de/AT-Humboldt,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/AT-Humboldt_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+amoynq,AmoiensisNQ,2008,2008,xiamen,,TsinghuAeolus 2002,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/AmoiensisNQ_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2008,2008,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/Brainstormers_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2008,2008,gymnasium-carolinum,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/Brainstormers_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+dainamite,Dainamite,2008,2008,tu-berlin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/Dainamite_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2008,2008,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/HELIOS_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2008,2008,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/HfutEngine_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+leakindrops,LeakinDrops,2008,2008,mirza-koochak-khan,http://www.nodet.net/,Mersad 2005 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/LeakinDrops_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+leakindrops,LeakinDrops,2008,2008,tehran,http://www.nodet.net/,Mersad 2005 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/LeakinDrops_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+ncl,NCL,2008,2008,toyo,,HELIOS source code,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/NCL_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+nemesis,Nemesis,2008,2008,,,Mersad,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/Nemesis_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+opuhana,OPU_hana,2008,2008,osaka-prefecture,,UvA Trilearn basic,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/OPU_hana_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+oxblue,OxBlue,2008,2008,oxford,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/OxBlue_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2008,2008,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/Oxsy_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2008,2008,ritsumeikan,http://spice.ci.ritsumei.ac.jp/~robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/Ri-one_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+strive,Strive,2008,2008,shanghai,,Mersad 5.9.5 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/Strive_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2008,2008,ustc,http://wrighteagle.org,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2008/WrightEagle_SS2D_RC2008_TDP.pdf,robocup_site,2026-11-21
+bahia,Bahia,2009,2009,uneb,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Bahia_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+bahia,Bahia,2009,2009,fib,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Bahia_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+brainstormers,Brainstormers,2009,2009,osnabrueck,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Brainstormers_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+dainamite,Dainamite,2009,2009,tu-berlin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Dainamite_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2009,2009,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/FCPortugal_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2009,2009,aveiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/FCPortugal_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+fiftystorms,Fifty-Storms,2009,2009,shibaura-it,,agent2d 1.0.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Fifty-Storms_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2009,2009,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/HELIOS_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+hellibash,HelliBASH,2009,2009,allameh-helli,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/HelliBASH_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2009,2009,hfut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/HfutEngine_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+kickofftug,KickOffTUG,2009,2009,tu-graz,http://kickofftug.tugraz.at,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/KickOffTUG_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+leakindrops,LeakinDrops,2009,2009,mirza-koochak-khan,,Mersad 2005 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/LeakinDrops_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+leakindrops,LeakinDrops,2009,2009,tehran,,Mersad 2005 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/LeakinDrops_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+amoynq,LsuAmoyNQ,2009,2009,lsu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/LsuAmoyNQ_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+amoynq,LsuAmoyNQ,2009,2009,xiamen,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/LsuAmoyNQ_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+ncl,NCL,2009,2009,toyo,,HELIOS source code,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/NCL_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+nemesis,Nemesis,2009,2009,sharif,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Nemesis_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+nemesis,Nemesis,2009,2009,aut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Nemesis_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+nemesis,Nemesis,2009,2009,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Nemesis_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+oxblue,OxBlue,2009,2009,oxford,,HELIOS 2008 release (librcsc),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/OxBlue_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2009,2009,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/Oxsy_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+robosampad,RoboSampad,2009,2009,shahid-beheshti-hs,http://2dss.blogfa.com,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/RoboSampad_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+robosampad,RoboSampad,2009,2009,farhikhtegane-montazer,http://2dss.blogfa.com,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/RoboSampad_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+unknown,UnKnown,2009,2009,iau-lahijan,http://www.unknown2d.ir,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/UnKnown_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2009,2009,ustc,http://wrighteagle.org/2D/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/WrightEagle_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+opuci,opuCI,2009,2009,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2009/opuCI_SS2D_RC2009_TDP.pdf,robocup_site,2026-11-21
+aua,AUA,2010,2010,anhui-architecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/AUA_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+apollo,Apollo,2010,2010,njupt,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Apollo_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+bahia,Bahia,2010,2010,uneb,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Bahia_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+eskilas,ESKILAS,2010,2010,allameh-helli,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/ESKILAS_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2010,2010,porto,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/FCPortugal_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2010,2010,aveiro,http://www.ieeta.pt/robocup,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/FCPortugal_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+fcpars,FC_PARS,2010,2010,kowsar-university,,HELIOS 2008 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/FC_PARS_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+fcpars,FC_PARS,2010,2010,sbu,,HELIOS 2008 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/FC_PARS_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+fcpars,FC_PARS,2010,2010,tehran,,HELIOS 2008 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/FC_PARS_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+fiftystorms,Fifty-Storms,2010,2010,shibaura-it,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Fifty-Storms_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2010,2010,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/HELIOS_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2010,2010,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/HfutEngine_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+iran,Iran,2010,2010,pnu-hashtgerd,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Iran_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+kickofftug,KickOffTUG,2010,2010,tu-graz,http://kickofftug.tugraz.at,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/KickOffTUG_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+ncl,NCL,2010,2010,toyo,,HELIOS source code,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/NCL_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+nemesis,Nemesis,2010,2010,aut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Nemesis_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2010,2010,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Oxsy_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+raic,RaiC,2010,2010,fukui-nct,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/RaiC_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2010,2010,ritsumeikan,http://spice.ci.ritsumei.ac.jp/~robocup/public/index.php,UvA Trilearn,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Ri-one_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+unique,Unique,2010,2010,hazrate-zahra-hs,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Unique_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+unique,Unique,2010,2010,noavar-hs,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Unique_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+unique,Unique,2010,2010,bou-ali-sina-hs,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/Unique_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2010,2010,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/WrightEagle_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+opuci2d,opuCI_2D,2010,2010,osaka-prefecture,,agent2d 2.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2010/opuCI_2D_SS2D_RC2010_TDP.pdf,robocup_site,2026-11-21
+aua,AUA,2011,2011,anhui-architecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/AUA_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+aboualisina,AbouAliSina,2011,2011,abou-ali-sina-hs,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/AbouAliSina_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+apollo,Apollo,2011,2011,njupt,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/Apollo_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+dainamite,DAInamite,2011,2011,tu-berlin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/DAInamite_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+eskilas,ESKILAS,2011,2011,allameh-helli,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/ESKILAS_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+edinferno2d,EdInferno.2D,2011,2011,edinburgh,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/EdInferno.2D_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2011,2011,porto,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/FCPortugal_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2011,2011,aveiro,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/FCPortugal_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2011,2011,aist,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/HELIOS_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2011,2011,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/HELIOS_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2011,2011,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/HELIOS_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2011,2011,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/HfutEngine_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+kickofftug,KickOffTUG,2011,2011,tu-graz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/KickOffTUG_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+marlik,MarliK,2011,2011,guilan,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/MarliK_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+nadco,NADCO,2011,2011,iau-north-tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/NADCO_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2011,2011,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/Oxsy_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+photon,Photon,2011,2011,,https://sites.google.com/site/ahjavadi/photon2drcss,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/Photon_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+rmasartsapience,RMAS_ArtSapience,2011,2011,guc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/RMAS_ArtSapience_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+rosemary,ROSEMARY,2011,2011,itb,,UvA Trilearn base,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/ROSEMARY_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+raic,RaiC,2011,2011,fukui,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/RaiC_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+raic,RaiC,2011,2011,fukui-nct,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/RaiC_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2011,2011,ritsumeikan,,UvA Trilearn,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/Ri-one_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+warthog,Warthog,2011,2011,usp,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/Warthog_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2011,2011,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2011/WrightEagle_SS2D_RC2011_TDP.pdf,robocup_site,2026-11-21
+aua,AUA,2012,2012,anhui-architecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/AUA_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+aut,AUT,2012,2012,aut,,agent2d 3.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/AUT_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+axiom,Axiom,2012,2012,iust,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Axiom_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+borregos,Borregos,2012,2012,tec-monterrey,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Borregos_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+csuyunlu,CSU_Yunlu,2012,2012,csu,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/CSU_Yunlu_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+dreamwing,Dreamwing,2012,2012,anhui,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Dreamwing_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2012,2012,porto,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/FCPortugal_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2012,2012,aveiro,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/FCPortugal_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2012,2012,minho,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/FCPortugal_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+gduttiji,GDUT_TiJi,2012,2012,gdut,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/GDUT_TiJi_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+gpr,GPR,2012,2012,ufsc,,HELIOS 2011 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/GPR_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+gpr,GPR,2012,2012,unioeste,,HELIOS 2011 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/GPR_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+gpr,GPR,2012,2012,utfpr,,HELIOS 2011 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/GPR_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+gliders,Gliders,2012,2012,csiro,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Gliders_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+gliders,Gliders,2012,2012,saber-astronautics,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Gliders_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2012,2012,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/HELIOS_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2012,2012,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/HELIOS_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2012,2012,hfut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/HfutEngine_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2012,2012,ita,http://www.itandroids.com/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/ITAndroids_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+legendary,LegenDary,2012,2012,iau-lahijan,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/LegenDary_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+marlik,MarliK,2012,2012,guilan,,HELIOS base (agent2d),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/MarliK_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+nadco2d,NADCO-2D,2012,2012,iau-north-tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/NADCO-2D_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2012,2012,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Oxsy_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2012,2012,ritsumeikan,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Ri-one_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+riton,Riton,2012,2012,srttu,http://srttu.edu/robotics,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Riton_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+uaisoccer2d,UaiSoccer2D,2012,2012,ufsj,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/UaiSoccer2D_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+warthogrobotics,Warthog_Robotics,2012,2012,usp,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/Warthog_Robotics_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2012,2012,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/WrightEagle_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2012,2012,ahut,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/YuShan_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+robotto,robOTTO,2012,2012,magdeburg,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2012/robOTTO_SS2D_RC2012_TDP.pdf,robocup_site,2026-11-21
+aua,AUA,2013,2013,anhui-architecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/AUA_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+autmasterminds,AUT_Masterminds,2013,2013,aut,,agent2d 3.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/AUT_Masterminds_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+axiom,Axiom,2013,2013,iust,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Axiom_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+csuyunlu,CSU_Yunlu,2013,2013,csu,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/CSU_Yunlu_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2013,2013,sutech,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Cyrus_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+damash,Damash,2013,2013,guilan,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Damash_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+daredevils,Daredevils,2013,2013,cairo,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Daredevils_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+fcperspolis,FC-Perspolis,2013,2013,fc-perspolis-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/FC-Perspolis_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2013,2013,porto,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/FCPortugal_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2013,2013,aveiro,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/FCPortugal_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+fcportugal,FCPortugal,2013,2013,minho,http://www.ieeta.pt/robocup/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/FCPortugal_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+gduttiji,GDUT_TiJi,2013,2013,gdut,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/GDUT_TiJi_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+gpr,GPR,2013,2013,ufsc,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/GPR_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+gpr,GPR,2013,2013,utfpr,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/GPR_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+gliders,Gliders,2013,2013,csiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Gliders_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2013,2013,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/HELIOS_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2013,2013,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/HELIOS_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2013,2013,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/HfutEngine_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2013,2013,ita,http://www.itandroids.com/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/ITAndroids_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+legendary,LegenDary,2013,2013,guilan,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/LegenDary_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+nexus,Nexus,2013,2013,ferdowsi,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Nexus_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2013,2013,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Oxsy_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2013,2013,ritsumeikan,http://rione.org/hp/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Ri-one_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+ubcthunderbots,UBC_Thunderbots,2013,2013,ubc,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/UBC_Thunderbots_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+utaustinvilla,UTAustinVilla,2013,2013,ut-austin,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/UTAustinVilla_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+warthogrobotics,Warthog_Robotics,2013,2013,usp,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/Warthog_Robotics_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2013,2013,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/WrightEagle_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2013,2013,ahut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2013/YuShan_SS2D_RC2013_TDP.pdf,robocup_site,2026-11-21
+autparsian,AUT-Parsian,2014,2014,aut,,agent2d 3.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/AUT-Parsian_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2014,2014,sutech,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/CYRUS_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2014,2014,shiraz,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/CYRUS_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2014,2014,kntu,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/CYRUS_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+enigma,Enigma,2014,2014,iust,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/Enigma_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+enigma,Enigma,2014,2014,salam-sadeghie-hs,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/Enigma_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2014,2014,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/FCP_GPR_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2014,2014,aveiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/FCP_GPR_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2014,2014,minho,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/FCP_GPR_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2014,2014,utfpr,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/FCP_GPR_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+gliders,Gliders,2014,2014,csiro,,"agent2d, with fragments of MarliK",,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/Gliders_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2014,2014,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/HELIOS_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2014,2014,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/HELIOS_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+hermes,HERMES,2014,2014,allameh-helli,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/HERMES_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+hermes,HERMES,2014,2014,sharif,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/HERMES_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+hermes,HERMES,2014,2014,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/HERMES_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2014,2014,hfut,http://robot.hfut.edu.cn/site/,HELIOS base (agent2d),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/HfutEngine_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+infographics,Infographics,2014,2014,iit-kharagpur-alumni,,agent2d and Gliders,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/Infographics_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2014,2014,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/Oxsy_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2014,2014,ritsumeikan,http://rione.org/hp/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/Ri-one_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+ufsj2d,UFSJ2D,2014,2014,ufsj,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/UFSJ2D_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2014,2014,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/WrightEagle_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2014,2014,ahut,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/YuShan_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+toka1,tokA1,2014,2014,tokai,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/tokA1_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+toka1,tokA1,2014,2014,toshiba-solutions,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2014/tokA1_SS2D_RC2014_TDP.pdf,robocup_site,2026-11-21
+051,051,2015,2015,,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/051_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+csuyunlu,CSU_Yunlu,2015,2015,csu,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/CSU_Yunlu_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2015,2015,tehran,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Cyrus_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2015,2015,sutech,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Cyrus_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2015,2015,shiraz,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Cyrus_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2015,2015,urmia-ut,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Cyrus_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+expertinossimulation,Expertinos_Simulation,2015,2015,unifei,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Expertinos_Simulation_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2015,2015,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/FCP_GPR_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2015,2015,aveiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/FCP_GPR_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2015,2015,minho,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/FCP_GPR_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2015,2015,utfpr,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/FCP_GPR_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+gduttiji,GDUT_TiJi,2015,2015,gdut,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/GDUT_TiJi_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+gliders,Gliders,2015,2015,sydney,,"agent2d, with fragments of MarliK",,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Gliders_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2015,2015,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/HELIOS_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2015,2015,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/HELIOS_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+hermes,HERMES,2015,2015,allameh-helli,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/HERMES_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+hermes,HERMES,2015,2015,sharif,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/HERMES_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+hermes,HERMES,2015,2015,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/HERMES_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HFutEngine,2015,2015,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/HFutEngine_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2015,2015,ita,http://www.itandroids.com/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/ITAndroids_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+mt,MT,2015,2015,hefei-university,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/MT_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2015,2015,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Oxsy_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+phoenix,Phoenix,2015,2015,atomic-energy-hs,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Phoenix_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+rhobanfootballclub,Rhoban_Football_Club,2015,2015,bordeaux,,WrightEagle WEBase,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Rhoban_Football_Club_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2015,2015,ritsumeikan,http://rione.org/hp/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Ri-one_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+wrighteagle,WrightEagle,2015,2015,ustc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/WrightEagle_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2015,2015,ahut,,agent2d 3.1.0 (YuShan-Base),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/YuShan_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+ziziphus,Ziziphus,2015,2015,iau-south-tehran,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2015/Ziziphus_SS2D_RC2015_TDP.pdf,robocup_site,2026-11-21
+csuyunlu,CSU_Yunlu,2016,2016,csu,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/CSU_Yunlu_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2016,2016,tehran,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Cyrus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2016,2016,sutech,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Cyrus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2016,2016,kntu,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Cyrus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+cyrus,Cyrus,2016,2016,atomic-energy-hs,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Cyrus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2016,2016,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/FCP_GPR_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2016,2016,aveiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/FCP_GPR_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2016,2016,minho,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/FCP_GPR_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2016,2016,utfpr,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/FCP_GPR_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+fraunited,FRA-UNIted,2016,2016,frankfurt-uas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/FRA-UNIted_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+fury,FURY,2016,2016,atomic-energy-hs,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/FURY_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+gliders,Gliders,2016,2016,sydney,,"agent2d, with fragments of MarliK",,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Gliders_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2016,2016,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/HELIOS_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2016,2016,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/HELIOS_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+hermes,HERMES,2016,2016,allameh-helli,http://www.helli.ir,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/HERMES_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2016,2016,hfut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/HfutEngine_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+hillstone,HillStone,2016,2016,tamagawa,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/HillStone_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+hillstone,HillStone,2016,2016,tokyo-tech-univ,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/HillStone_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2016,2016,ita,http://www.itandroids.com/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/ITAndroids_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+lefteagle,LeftEagle,2016,2016,aast,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/LeftEagle_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+mt,MT,2016,2016,hefei-university,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/MT_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+marlik,MarliK,2016,2016,hormozgan,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/MarliK_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2016,2016,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Oxsy_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2016,2016,ritsumeikan,http://rione.org/hp/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Ri-one_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+shiraz,Shiraz,2016,2016,shiraz,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Shiraz_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+shiraz,Shiraz,2016,2016,shiraz-sco,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Shiraz_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+shiraz,Shiraz,2016,2016,ghazal-hs,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Shiraz_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+soccereus,Soccereus,2016,2016,sharif,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Soccereus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+soccereus,Soccereus,2016,2016,ucla,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Soccereus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+ziziphus,Ziziphus,2016,2016,iau-south-tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Ziziphus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+ziziphus,Ziziphus,2016,2016,sbu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2016/Ziziphus_SS2D_RC2016_TDP.pdf,robocup_site,2026-11-21
+alice,Alice,2017,2017,hefei-normal,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Alice_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+csuyunlu,CSU_Yunlu,2017,2017,csu,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/CSU_Yunlu_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2017,2017,sharif,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/CYRUS_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2017,2017,kntu,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/CYRUS_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2017,2017,atomic-energy-hs,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/CYRUS_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2017,2017,bellerbys,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/CYRUS_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+fraunited,FRA-UNIted,2017,2017,frankfurt-uas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/FRA-UNIted_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+fiftystorms,Fifty-Storms,2017,2017,shibaura-it,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Fifty-Storms_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2017,2017,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/HELIOS_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2017,2017,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/HELIOS_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2017,2017,hfut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/HfutEngine_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+hillstone,HillStone,2017,2017,tamagawa,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/HillStone_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+hillstone,HillStone,2017,2017,aiit,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/HillStone_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2017,2017,ita,http://www.itandroids.com/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/ITAndroids_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+jaeger,Jaeger,2017,2017,huainan-normal,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Jaeger_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+mt,MT,2017,2017,hefei-university,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/MT_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+nexus,Nexus,2017,2017,ferdowsi,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Nexus_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2017,2017,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Oxsy_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+persiangulf,PersianGulf,2017,2017,iau-bushehr,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/PersianGulf_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+persiangulf,PersianGulf,2017,2017,shiraz,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/PersianGulf_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+persiangulf,PersianGulf,2017,2017,shiraz-sco,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/PersianGulf_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2017,2017,ritsumeikan,http://rione.org/hp/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Ri-one_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+wit,WIT,2017,2017,tokyo-city,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/WIT_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+ziziphus,Ziziphus,2017,2017,iau-south-tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Ziziphus_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+ziziphus,Ziziphus,2017,2017,iau-science-research,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Ziziphus_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+ziziphus,Ziziphus,2017,2017,sbu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2017/Ziziphus_SS2D_RC2017_TDP.pdf,robocup_site,2026-11-21
+alice,Alice,2018,2018,hefei-normal,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Alice_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2018,2018,iau-qazvin,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/CYRUS_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2018,2018,tehran,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/CYRUS_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2018,2018,kntu,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/CYRUS_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2018,2018,atomic-energy-hs,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/CYRUS_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2018,2018,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/FCP_GPR_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2018,2018,aveiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/FCP_GPR_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2018,2018,minho,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/FCP_GPR_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2018,2018,utfpr,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/FCP_GPR_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+fraunited,FRA-UNIted,2018,2018,frankfurt-uas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/FRA-UNIted_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2018,2018,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/HELIOS_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2018,2018,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/HELIOS_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+hillstone,HIllStone,2018,2018,tamagawa,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/HIllStone_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+hillstone,HIllStone,2018,2018,aiit,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/HIllStone_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2018,2018,ita,http://www.itandroids.com.br/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/ITAndroids_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+mt,MT,2018,2018,hefei-university,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/MT_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+namira,Namira,2018,2018,iau-qazvin,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Namira_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+namira,Namira,2018,2018,shiraz,,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Namira_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2018,2018,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Oxsy_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+razi,Razi,2018,2018,shiraz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Razi_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+razi,Razi,2018,2018,tohid-hs,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Razi_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+razi,Razi,2018,2018,ehsan-hs,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Razi_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+razi,Razi,2018,2018,tafazzoli2-hs,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Razi_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2018,2018,ritsumeikan,http://rione.org/hp/,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/Ri-one_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2018,2018,ahut,,agent2d 3.1.0 (YuShan-Base),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2018/YuShan_SS2D_RC2018_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2019,2019,kntu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/CYRUS_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2019,2019,ottawa,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/CYRUS_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2019,2019,porto,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/FCP_GPR_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2019,2019,aveiro,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/FCP_GPR_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+fcpgpr,FCP_GPR,2019,2019,utfpr,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/FCP_GPR_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+fraunited,FRA-UNIted,2019,2019,frankfurt-uas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/FRA-UNIted_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+fractals,Fractals,2019,2019,csiro,,Gliders2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/Fractals_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+fractals,Fractals,2019,2019,sydney,,Gliders2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/Fractals_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2019,2019,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/HELIOS_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2019,2019,fukuoka,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/HELIOS_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2019,2019,hfut,http://robot.hfut.edu.cn/shiyanshi/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/HfutEngine_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+hillstone,HillStone,2019,2019,tamagawa,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/HillStone_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+hillstone,HillStone,2019,2019,aiit,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/HillStone_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2019,2019,ita,http://www.itandroids.com.br/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/ITAndroids_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+mt,MT,2019,2019,hefei-university,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/MT_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+razi,Razi,2019,2019,shiraz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/Razi_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+razi,Razi,2019,2019,tohid-hs,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/Razi_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+receptivity,Receptivity,2019,2019,sydney,,agent2d 3.1.1 and Gliders2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/Receptivity_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+rione,Ri-one,2019,2019,ritsumeikan,http://rione.org/hp/,agent2d 3.1.1,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/Ri-one_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+robocin,RoboCIn,2019,2019,ufpe,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/RoboCIn_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+titansofrobotics,Titans_of_Robotics,2019,2019,ifes,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/Titans_of_Robotics_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2019,2019,ahut,,agent2d 3.1.0 (YuShan-Base),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2019/YuShan_SS2D_RC2019_TDP.pdf,robocup_site,2026-11-21
+aras,ARAS,2021,2021,kntu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/ARAS_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+alice,Alice,2021,2021,hefei-normal,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Alice_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+austras,Austras,2021,2021,farzanegan-7,http://farzanegan7.sch.ir,agent2d 3.1.1 (simplified starter version),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Austras_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2021,2021,shiraz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/CYRUS_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2021,2021,dalhousie,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/CYRUS_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2021,2021,pas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/CYRUS_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2021,2021,qom-ut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/CYRUS_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+fraunited,FRA-UNIted,2021,2021,frankfurt-uas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/FRA-UNIted_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2021,2021,osaka-prefecture,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/HELIOS_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2021,2021,okayama-us,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/HELIOS_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+hades,Hades,2021,2021,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Hades_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+hades,Hades,2021,2021,farzanegan-5,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Hades_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2021,2021,hfut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/HfutEngine_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2021,2021,ita,http://www.itandroids.com.br/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/ITAndroids_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+jyosen,Jyo_sen,2021,2021,akihabara-ps,,Gliders2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Jyo_sen_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+mt,MT,2021,2021,hefei-university,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/MT_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2021,2021,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Oxsy_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+persepolis,Persepolis,2021,2021,shiraz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Persepolis_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+persepolis,Persepolis,2021,2021,stfx,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Persepolis_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+persepolis,Persepolis,2021,2021,kazeroon,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Persepolis_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+persepolis,Persepolis,2021,2021,zand,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/Persepolis_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+robocin,RoboCIn,2021,2021,ufpe,https://www.robocin.com.br/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/RoboCIn_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+thunderleague,ThunderLeague,2021,2021,usp,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/ThunderLeague_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2021,2021,ahut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2021/YuShan_SS2D_RC2021_TDP.pdf,robocup_site,2026-11-21
+alice,Alice,2022,2022,hefei-normal,,agent2d 3.1.0,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Alice_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+apollo,Apollo,2022,2022,njupt,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Apollo_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2022,2022,aut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/CYRUS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2022,2022,shiraz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/CYRUS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2022,2022,dalhousie,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/CYRUS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2022,2022,pas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/CYRUS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2022,2022,qom-ut,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/CYRUS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2022,2022,mun,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/CYRUS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+fraunited,FRA-UNIted,2022,2022,frankfurt-uas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/FRA-UNIted_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2022,2022,osaka-metropolitan,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/HELIOS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2022,2022,okayama-us,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/HELIOS_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+hades,Hades,2022,2022,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Hades_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+hades,Hades,2022,2022,farzanegan-7,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Hades_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+hades,Hades,2022,2022,farzanegan-1,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Hades_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+hfutengine,HfutEngine,2022,2022,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/HfutEngine_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2022,2022,ita,http://www.itandroids.com.br/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/ITAndroids_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+iranad,IraNad,2022,2022,,,CYRUS 2014 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/IraNad_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+mt,MT,2022,2022,hefei-university,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/MT_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2022,2022,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Oxsy_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+persepolis,Persepolis,2022,2022,shiraz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Persepolis_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+persepolis,Persepolis,2022,2022,stfx,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Persepolis_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+persepolis,Persepolis,2022,2022,kashan,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Persepolis_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+robocin,RoboCIn,2022,2022,ufpe,https://www.robocin.com.br/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/RoboCIn_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+tehran,Tehran,2022,2022,sharif,,CYRUS 2014 release,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/Tehran_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+thunderleague,ThunderLeague,2022,2022,usp,,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/ThunderLeague_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2022,2022,ahut,,YuShan-Base (agent2d),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2022/YuShan_SS2D_RC2022_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2023,2023,aut,,Cyrus2D base,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/CYRUS_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2023,2023,dalhousie,,Cyrus2D base,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/CYRUS_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2023,2023,pas,,Cyrus2D base,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/CYRUS_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+cyrus,CYRUS,2023,2023,mun,,Cyrus2D base,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/CYRUS_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+damavand,Damavand,2023,2023,,,Cyrus2D base,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/Damavand_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+emperor,EMPEROR,2023,2023,,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/EMPEROR_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+fraunited,FRA-UNIted,2023,2023,frankfurt-uas,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/FRA-UNIted_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2023,2023,osaka-metropolitan,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/HELIOS_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+helios,HELIOS,2023,2023,okayama-us,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/HELIOS_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+hades,Hades,2023,2023,farzanegan-7,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/Hades_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+hades,Hades,2023,2023,farzanegan-5,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/Hades_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+hermes,Hermes,2023,2023,tehran,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/Hermes_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+hermes,Hermes,2023,2023,farzanegan-5,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/Hermes_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+itandroids,ITAndroids,2023,2023,ita,http://www.itandroids.com.br/,agent2d,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/ITAndroids_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+oxsy,Oxsy,2023,2023,oxsy-lab,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/Oxsy_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+r3cesbu,R3CESBU,2023,2023,sbu,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/R3CESBU_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+robocin,RoboCIn,2023,2023,ufpe,https://www.robocin.com.br/,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/RoboCIn_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+robo,Robo,2023,2023,rsq-lc,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/Robo_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+the8,The8,2023,2023,sutech,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/The8_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+the8,The8,2023,2023,shiraz,,,,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/The8_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21
+yushan,YuShan,2023,2023,ahut,,YuShan-Base (agent2d 3.1.0),,https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/2023/YuShan_SS2D_RC2023_TDP.pdf,robocup_site,2026-11-21

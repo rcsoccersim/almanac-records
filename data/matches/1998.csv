@@ -1,81 +1,81 @@
-stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url
-Round stage,Group C,1998-07-04 09:46:46,AT_Humboldt,23,TU_Cluj,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group E,1998-07-04 10:14:28,Sparrows,2,PaSoTeam,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group G,1998-07-04 11:11:07,Brainstormers,0,ISIS,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group A,1998-07-04 11:50:53,WindmillWanderer,9,delphine,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-04 12:17:31,AIACS,17,erika,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group E,1998-07-04 12:49:25,Darwin_United,0,Miya2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group G,1998-07-04 13:21:24,HCII,4,kappa,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-04 14:15:14,Darbotics,0,AT_Humboldt,13,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group A,1998-07-04 14:49:43,UBU,0,WindmillWanderer,16,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-04 15:13:50,TU_Cluj,0,AIACS,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group E,1998-07-04 15:39:59,Miya2,3,Sparrows,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group G,1998-07-04 16:09:43,HCII,4,Brainstormers,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group A,1998-07-04 17:02:17,UFSC_Team,0,delphine,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-04 17:37:22,erika,0,Darbotics,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group A,1998-07-05 09:21:58,Andhill98,0,WindmillWanderer,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-05 09:55:13,AIACS,0,AT_Humboldt,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group E,1998-07-05 10:37:32,PaSoTeam,0,Miya2,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group G,1998-07-05 11:19:17,HCII,3,ISIS,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group A,1998-07-05 12:01:28,UBU,0,delphine,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-05 12:24:17,TU_Cluj,7,erika,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group E,1998-07-05 12:51:48,Sparrows,0,Darwin_United,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group G,1998-07-05 13:18:33,kappa,4,Brainstormers,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-05 14:16:53,AIACS,16,Darbotics,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group A,1998-07-05 14:44:54,delphine,0,Andhill98,21,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-05 15:11:22,erika,0,AT_Humboldt,17,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group E,1998-07-05 15:41:09,Darwin_United,0,PaSoTeam,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group G,1998-07-05 16:22:22,ISIS,9,kappa,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group A,1998-07-05 16:48:44,UFSC_Team,0,UBU,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group C,1998-07-05 17:16:01,Darbotics,0,TU_Cluj,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E1,1998-07-06 09:12:34,Tumsa,0,WindmillWanderer,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E3,1998-07-06 09:41:19,CAT_Finland,0,AT_Humboldt,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E5,1998-07-06 10:17:28,CosmOz,6,Miya2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E7,1998-07-06 10:48:30,ISIS,6,MICROB2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,pQ1,1998-07-06 11:14:12,Tumsa,7,AT_Humboldt97,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,pQ3,1998-07-06 11:40:20,CAT_Finland,6,PaSoTeam,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,Q1,1998-07-06 12:10:57,WindmillWanderer,8,HCII,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,Q2,1998-07-06 12:35:13,AT_Humboldt,10,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,Q3,1998-07-06 13:21:17,CosmOz,0,RollingBrains,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,Q4,1998-07-06 14:37:04,ISIS,0,CMUnited,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,lQ1,1998-07-06 15:05:31,Tumsa,2,Gemini,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,lQ2,1998-07-06 15:33:19,Andhill98,12,CosmOz,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,lQ3,1998-07-06 16:04:25,CAT_Finland,2,HCII,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,pS1,1998-07-07 09:42:10,Andhill98,9,Gemini,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,pS2,1998-07-07 10:53:32,CAT_Finland,3,ISIS,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,S1,1998-07-07 11:23:23,WindmillWanderer,2,AT_Humboldt,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,S2,1998-07-07 12:08:09,RollingBrains,0,CMunited,13,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,pF,1998-07-07 13:44:45,ISIS,0,AT_Humboldt,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,F,1998-07-07 14:19:42,WindmillWanderer,0,CMUnited,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,lF,1998-07-08 12:07:52,AT_Humboldt,2,WindmillWanderer,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,XF,1998-07-08 13:19:36,AT_Humboldt,0,CMUnited,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group B,1998-07-04 09:53:25,KulRoT,0,AT_Humboldt97,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group D,1998-07-04 10:11:38,Gemini,6,CosmOz,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group F,1998-07-04 10:39:32,RollingBrains,4,CAT_Finland,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group H,1998-07-04 11:10:51,UU,0,CMUnited,22,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group B,1998-07-04 11:53:43,MICROB2,1,pippo,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group F,1998-07-04 12:40:55,NIT-Stones,1,Dynamo98,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group H,1998-07-04 13:00:21,Tumsa,11,Kasuga-bitoII,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group B,1998-07-04 14:59:09,pippo,0,KulRoT,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group H,1998-07-04 15:33:24,Tumsa,15,UU,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group F,1998-07-04 16:02:07,NITStones,1,RollingBrains,10,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group B,1998-07-05 09:18:34,AT_Humboldt97,5,pippo,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group F,1998-07-05 10:17:58,NITStones,0,CAT_Finland,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group H,1998-07-05 10:40:57,CMUnited,2,Tumsa,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group B,1998-07-05 11:14:24,MICROB2,3,KulRoT,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group D,1998-07-05 11:41:31,CosmOz,16,footux,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group F,1998-07-05 12:12:11,RollingBrains,0,Dynamo98,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group H,1998-07-05 12:35:58,UU,0,Kasuga-bitoII,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group B,1998-07-05 14:10:05,MICROB2,0,AT_Humboldt97,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group D,1998-07-05 14:38:49,footux,0,Gemini,21,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group F,1998-07-05 15:21:17,CAT_Finland,1,Dynamo98,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group H,1998-07-05 15:46:42,Kasuga-bitoII,0,CMUnited,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group D,1998-07-05 16:39:21,footux,2,TeamTexas,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Round stage,Group D,1998-07-05 16:49:57,TeamTexas,0,CosmOz,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E2,1998-07-06 09:17:43,HCII,3,AT_Humboldt97,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E4,1998-07-06 09:48:48,Gemini,8,PaSoTeam,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E6,1998-07-06 10:23:07,AIACS,2,RollingBrains,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,E8,1998-07-06 10:45:23,CMUnited,8,Andhill98,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,pQ2,1998-07-06 11:16:43,Andhill98,23,MICROB2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,pQ4,1998-07-06 11:50:12,AIACS,11,Miya2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
-Knockout stage,lQ4,1998-07-07 10:23:59,ISIS,4,AIACS,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/
+match_id,stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url,evidence_kind
+1998-42,Round stage,Group C,1998-07-04 09:46:46,AT_Humboldt,23,TU_Cluj,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-57,Round stage,Group E,1998-07-04 10:14:28,Sparrows,2,PaSoTeam,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-69,Round stage,Group G,1998-07-04 11:11:07,Brainstormers,0,ISIS,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-29,Round stage,Group A,1998-07-04 11:50:53,WindmillWanderer,9,delphine,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-43,Round stage,Group C,1998-07-04 12:17:31,AIACS,17,erika,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-58,Round stage,Group E,1998-07-04 12:49:25,Darwin_United,0,Miya2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-70,Round stage,Group G,1998-07-04 13:21:24,HCII,4,kappa,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-44,Round stage,Group C,1998-07-04 14:15:14,Darbotics,0,AT_Humboldt,13,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-30,Round stage,Group A,1998-07-04 14:49:43,UBU,0,WindmillWanderer,16,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-45,Round stage,Group C,1998-07-04 15:13:50,TU_Cluj,0,AIACS,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-59,Round stage,Group E,1998-07-04 15:39:59,Miya2,3,Sparrows,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-71,Round stage,Group G,1998-07-04 16:09:43,HCII,4,Brainstormers,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-31,Round stage,Group A,1998-07-04 17:02:17,UFSC_Team,0,delphine,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-46,Round stage,Group C,1998-07-04 17:37:22,erika,0,Darbotics,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-32,Round stage,Group A,1998-07-05 09:21:58,Andhill98,0,WindmillWanderer,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-47,Round stage,Group C,1998-07-05 09:55:13,AIACS,0,AT_Humboldt,6,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-60,Round stage,Group E,1998-07-05 10:37:32,PaSoTeam,0,Miya2,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-72,Round stage,Group G,1998-07-05 11:19:17,HCII,3,ISIS,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-33,Round stage,Group A,1998-07-05 12:01:28,UBU,0,delphine,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-48,Round stage,Group C,1998-07-05 12:24:17,TU_Cluj,7,erika,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-61,Round stage,Group E,1998-07-05 12:51:48,Sparrows,0,Darwin_United,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-73,Round stage,Group G,1998-07-05 13:18:33,kappa,4,Brainstormers,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-49,Round stage,Group C,1998-07-05 14:16:53,AIACS,16,Darbotics,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-34,Round stage,Group A,1998-07-05 14:44:54,delphine,0,Andhill98,21,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-50,Round stage,Group C,1998-07-05 15:11:22,erika,0,AT_Humboldt,17,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-62,Round stage,Group E,1998-07-05 15:41:09,Darwin_United,0,PaSoTeam,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-74,Round stage,Group G,1998-07-05 16:22:22,ISIS,9,kappa,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-35,Round stage,Group A,1998-07-05 16:48:44,UFSC_Team,0,UBU,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-51,Round stage,Group C,1998-07-05 17:16:01,Darbotics,0,TU_Cluj,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-1,Knockout stage,E1,1998-07-06 09:12:34,Tumsa,0,WindmillWanderer,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-3,Knockout stage,E3,1998-07-06 09:41:19,CAT_Finland,0,AT_Humboldt,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-5,Knockout stage,E5,1998-07-06 10:17:28,CosmOz,6,Miya2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-7,Knockout stage,E7,1998-07-06 10:48:30,ISIS,6,MICROB2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-23,Knockout stage,pQ1,1998-07-06 11:14:12,Tumsa,7,AT_Humboldt97,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-25,Knockout stage,pQ3,1998-07-06 11:40:20,CAT_Finland,6,PaSoTeam,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-10,Knockout stage,Q1,1998-07-06 12:10:57,WindmillWanderer,8,HCII,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-11,Knockout stage,Q2,1998-07-06 12:35:13,AT_Humboldt,10,Gemini,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-12,Knockout stage,Q3,1998-07-06 13:21:17,CosmOz,0,RollingBrains,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-13,Knockout stage,Q4,1998-07-06 14:37:04,ISIS,0,CMUnited,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-18,Knockout stage,lQ1,1998-07-06 15:05:31,Tumsa,2,Gemini,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-19,Knockout stage,lQ2,1998-07-06 15:33:19,Andhill98,12,CosmOz,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-20,Knockout stage,lQ3,1998-07-06 16:04:25,CAT_Finland,2,HCII,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-27,Knockout stage,pS1,1998-07-07 09:42:10,Andhill98,9,Gemini,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-28,Knockout stage,pS2,1998-07-07 10:53:32,CAT_Finland,3,ISIS,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-14,Knockout stage,S1,1998-07-07 11:23:23,WindmillWanderer,2,AT_Humboldt,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-15,Knockout stage,S2,1998-07-07 12:08:09,RollingBrains,0,CMunited,13,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-22,Knockout stage,pF,1998-07-07 13:44:45,ISIS,0,AT_Humboldt,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-9,Knockout stage,F,1998-07-07 14:19:42,WindmillWanderer,0,CMUnited,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-17,Knockout stage,lF,1998-07-08 12:07:52,AT_Humboldt,2,WindmillWanderer,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-16,Knockout stage,XF,1998-07-08 13:19:36,AT_Humboldt,0,CMUnited,3,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-36,Round stage,Group B,1998-07-04 09:53:25,KulRoT,0,AT_Humboldt97,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-52,Round stage,Group D,1998-07-04 10:11:38,Gemini,6,CosmOz,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-63,Round stage,Group F,1998-07-04 10:39:32,RollingBrains,4,CAT_Finland,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-75,Round stage,Group H,1998-07-04 11:10:51,UU,0,CMUnited,22,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-37,Round stage,Group B,1998-07-04 11:53:43,MICROB2,1,pippo,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-64,Round stage,Group F,1998-07-04 12:40:55,NIT-Stones,1,Dynamo98,4,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-76,Round stage,Group H,1998-07-04 13:00:21,Tumsa,11,Kasuga-bitoII,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-38,Round stage,Group B,1998-07-04 14:59:09,pippo,0,KulRoT,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-77,Round stage,Group H,1998-07-04 15:33:24,Tumsa,15,UU,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-65,Round stage,Group F,1998-07-04 16:02:07,NITStones,1,RollingBrains,10,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-39,Round stage,Group B,1998-07-05 09:18:34,AT_Humboldt97,5,pippo,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-66,Round stage,Group F,1998-07-05 10:17:58,NITStones,0,CAT_Finland,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-78,Round stage,Group H,1998-07-05 10:40:57,CMUnited,2,Tumsa,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-40,Round stage,Group B,1998-07-05 11:14:24,MICROB2,3,KulRoT,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-53,Round stage,Group D,1998-07-05 11:41:31,CosmOz,16,footux,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-67,Round stage,Group F,1998-07-05 12:12:11,RollingBrains,0,Dynamo98,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-79,Round stage,Group H,1998-07-05 12:35:58,UU,0,Kasuga-bitoII,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-41,Round stage,Group B,1998-07-05 14:10:05,MICROB2,0,AT_Humboldt97,8,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-54,Round stage,Group D,1998-07-05 14:38:49,footux,0,Gemini,21,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-68,Round stage,Group F,1998-07-05 15:21:17,CAT_Finland,1,Dynamo98,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-80,Round stage,Group H,1998-07-05 15:46:42,Kasuga-bitoII,0,CMUnited,5,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-55,Round stage,Group D,1998-07-05 16:39:21,footux,2,TeamTexas,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-56,Round stage,Group D,1998-07-05 16:49:57,TeamTexas,0,CosmOz,12,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-2,Knockout stage,E2,1998-07-06 09:17:43,HCII,3,AT_Humboldt97,1,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-4,Knockout stage,E4,1998-07-06 09:48:48,Gemini,8,PaSoTeam,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-6,Knockout stage,E6,1998-07-06 10:23:07,AIACS,2,RollingBrains,7,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-8,Knockout stage,E8,1998-07-06 10:45:23,CMUnited,8,Andhill98,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-24,Knockout stage,pQ2,1998-07-06 11:16:43,Andhill98,23,MICROB2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-26,Knockout stage,pQ4,1998-07-06 11:50:12,AIACS,11,Miya2,0,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table
+1998-21,Knockout stage,lQ4,1998-07-07 10:23:59,ISIS,4,AIACS,2,,,https://archive.robocup.info/TODO/Soccer/Simulation/2D/logs/RoboCup/1998/logs/,table

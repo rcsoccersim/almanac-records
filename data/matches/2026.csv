@@ -1,145 +1,145 @@
-stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url
-Seeding round,Group A,,HELIOS2026,11,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group A,,HELIOS2026,8,Robotech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group A,,HELIOS2026,1,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group A,,KETE,2,Robotech,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group A,,KETE,0,ITAndroids,4,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group A,,Robotech,0,ITAndroids,7,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group B,,YuShan2026,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group B,,YuShan2026,12,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group B,,Rinobot,5,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group C,,FRA-UNIted,1,Easter,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group C,,FRA-UNIted,4,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group C,,Easter,7,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group D,,RobôCIn,1,Titãs da Robotica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group D,,RobôCIn,7,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Seeding round,Group D,,Titãs da Robotica,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group E,,HELIOS2026,2,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group E,,HELIOS2026,20,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group E,,Rinobot,6,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group F,,YuShan2026,0,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group F,,YuShan2026,2,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group F,,YuShan2026,11,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group F,,FRA-UNIted,0,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group F,,FRA-UNIted,5,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group F,,Oxsy,5,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group G,,Easter,1,Titãs da Robotica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group G,,Easter,8,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group G,,Titãs da Robotica,2,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group H,,RobôCIn,4,ITAndroids,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group H,,RobôCIn,9,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-First round,Group H,,ITAndroids,6,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group I,,HELIOS2026,7,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group I,,HELIOS2026,5,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group I,,Oxsy,5,RoboTech,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group J,,YuShan2026,1,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group J,,YuShan2026,1,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group J,,Titãs da Robótica,0,NexusPrime,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group K,,Easter,0,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group K,,Easter,2,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group K,,Easter,4,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group K,,ITAndroids,7,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group K,,ITAndroids,8,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group K,,FC-AIT,0,KETE,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group L,,RobôCIn,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group L,,RobôCIn,2,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Second round,Group L,,Rinobot,0,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group M,,HELIOS2026,2,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group M,,HELIOS2026,11,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group M,,NexusPrime,6,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group N,,YuShan2026,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group N,,YuShan2026,1,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group N,,Easter,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group O,,ITAndroids,3,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group O,,ITAndroids,6,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group O,,FRA-UNIted,1,RoboTech,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group P,,RobôCIn,7,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group P,,RobôCIn,0,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group P,,RobôCIn,1,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group P,,Oxsy,1,Titãs da Robótica,6,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group P,,Oxsy,4,FC-AIT,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Third round,Group P,,Titãs da Robótica,1,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,HELIOS2026,0,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,HELIOS2026,1,RobôCIn,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,HELIOS2026,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,HELIOS2026,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,HELIOS2026,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,HELIOS2026,9,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,ITAndroids,0,RobôCIn,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,ITAndroids,1,YuShan2026,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,ITAndroids,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,ITAndroids,0,Easter,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,ITAndroids,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,RobôCIn,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,RobôCIn,0,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,RobôCIn,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,RobôCIn,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,YuShan2026,1,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,YuShan2026,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,YuShan2026,2,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,Titãs da Robótica,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,Titãs da Robótica,2,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group Q,,Easter,0,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,FRA-UNIted,0,NexusPrime,3,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,FRA-UNIted,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,FRA-UNIted,6,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,FRA-UNIted,1,RoboTech,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,FRA-UNIted,4,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,NexusPrime,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,NexusPrime,6,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,NexusPrime,9,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,NexusPrime,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,Rinobot,3,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,Rinobot,1,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,Rinobot,2,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,KETE,0,RoboTech,7,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,KETE,1,FC-AIT,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (first leg),Group R,,RoboTech,1,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,HELIOS2026,1,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,HELIOS2026,3,RobôCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,HELIOS2026,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,HELIOS2026,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,HELIOS2026,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,HELIOS2026,3,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,ITAndroids,0,RobôCIn,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,ITAndroids,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,ITAndroids,0,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,ITAndroids,2,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,ITAndroids,8,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,RobôCIn,0,YuShan2026,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,RobôCIn,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,RobôCIn,2,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,RobôCIn,1,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,YuShan2026,1,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,YuShan2026,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,YuShan2026,8,Oxsy,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,Titãs da Robótica,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,Titãs da Robótica,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group S,,Easter,2,Oxsy,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,FRA-UNIted,1,NexusPrime,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,FRA-UNIted,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,FRA-UNIted,4,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,FRA-UNIted,4,RoboTech,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,FRA-UNIted,1,FC-AIT,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,NexusPrime,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,NexusPrime,5,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,NexusPrime,6,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,NexusPrime,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,Rinobot,2,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,Rinobot,0,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,Rinobot,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,KETE,1,RoboTech,3,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,KETE,1,FC-AIT,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Main round (second leg),Group T,,RoboTech,1,FC-AIT,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),12th,,FC-AIT,2,KETE,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),11th,,RoboTech,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),10th,,FRA-UNIted,3,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),9th,,Rinobot,0,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),8th,,NexusPrime,0,FRA-UNIted,0,2,4,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),7th,,Oxsy,0,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),6th,,Easter,4,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),5th,,ITAndroids,1,Easter,1,3,2,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),4th,,RobôCIn,0,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),3rd,,Titãs da Robótica,1,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),2nd,,HELIOS2026,0,Titãs da Robótica,0,3,2,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
-Final round (step ladder),1st,,YuShan2026,1,HELIOS2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf
+match_id,stage,group,when,left,left_score,right,right_score,left_pen,right_pen,evidence_url,evidence_kind
+2026-116,Seeding round,Group A,,HELIOS2026,11,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-117,Seeding round,Group A,,HELIOS2026,8,Robotech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-115,Seeding round,Group A,,HELIOS2026,1,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-119,Seeding round,Group A,,KETE,2,Robotech,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-118,Seeding round,Group A,,KETE,0,ITAndroids,4,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-120,Seeding round,Group A,,Robotech,0,ITAndroids,7,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-123,Seeding round,Group B,,YuShan2026,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-122,Seeding round,Group B,,YuShan2026,12,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-121,Seeding round,Group B,,Rinobot,5,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-125,Seeding round,Group C,,FRA-UNIted,1,Easter,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-126,Seeding round,Group C,,FRA-UNIted,4,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-124,Seeding round,Group C,,Easter,7,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-128,Seeding round,Group D,,RobôCIn,1,Titãs da Robotica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-127,Seeding round,Group D,,RobôCIn,7,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-129,Seeding round,Group D,,Titãs da Robotica,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-14,First round,Group E,,HELIOS2026,2,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-13,First round,Group E,,HELIOS2026,20,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-15,First round,Group E,,Rinobot,6,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-19,First round,Group F,,YuShan2026,0,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-21,First round,Group F,,YuShan2026,2,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-20,First round,Group F,,YuShan2026,11,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-17,First round,Group F,,FRA-UNIted,0,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-16,First round,Group F,,FRA-UNIted,5,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-18,First round,Group F,,Oxsy,5,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-23,First round,Group G,,Easter,1,Titãs da Robotica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-22,First round,Group G,,Easter,8,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-24,First round,Group G,,Titãs da Robotica,2,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-26,First round,Group H,,RobôCIn,4,ITAndroids,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-27,First round,Group H,,RobôCIn,9,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-25,First round,Group H,,ITAndroids,6,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-100,Second round,Group I,,HELIOS2026,7,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-101,Second round,Group I,,HELIOS2026,5,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-102,Second round,Group I,,Oxsy,5,RoboTech,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-105,Second round,Group J,,YuShan2026,1,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-104,Second round,Group J,,YuShan2026,1,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-103,Second round,Group J,,Titãs da Robótica,0,NexusPrime,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-107,Second round,Group K,,Easter,0,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-106,Second round,Group K,,Easter,2,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-108,Second round,Group K,,Easter,4,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-110,Second round,Group K,,ITAndroids,7,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-111,Second round,Group K,,ITAndroids,8,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-109,Second round,Group K,,FC-AIT,0,KETE,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-114,Second round,Group L,,RobôCIn,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-113,Second round,Group L,,RobôCIn,2,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-112,Second round,Group L,,Rinobot,0,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-131,Third round,Group M,,HELIOS2026,2,NexusPrime,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-130,Third round,Group M,,HELIOS2026,11,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-132,Third round,Group M,,NexusPrime,6,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-134,Third round,Group N,,YuShan2026,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-135,Third round,Group N,,YuShan2026,1,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-133,Third round,Group N,,Easter,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-137,Third round,Group O,,ITAndroids,3,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-138,Third round,Group O,,ITAndroids,6,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-136,Third round,Group O,,FRA-UNIted,1,RoboTech,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-142,Third round,Group P,,RobôCIn,7,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-143,Third round,Group P,,RobôCIn,0,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-141,Third round,Group P,,RobôCIn,1,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-140,Third round,Group P,,Oxsy,1,Titãs da Robótica,6,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-139,Third round,Group P,,Oxsy,4,FC-AIT,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-144,Third round,Group P,,Titãs da Robótica,1,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-30,Main round (first leg),Group Q,,HELIOS2026,0,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-32,Main round (first leg),Group Q,,HELIOS2026,1,RobôCIn,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-34,Main round (first leg),Group Q,,HELIOS2026,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-33,Main round (first leg),Group Q,,HELIOS2026,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-29,Main round (first leg),Group Q,,HELIOS2026,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-31,Main round (first leg),Group Q,,HELIOS2026,9,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-37,Main round (first leg),Group Q,,ITAndroids,0,RobôCIn,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-39,Main round (first leg),Group Q,,ITAndroids,1,YuShan2026,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-38,Main round (first leg),Group Q,,ITAndroids,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-35,Main round (first leg),Group Q,,ITAndroids,0,Easter,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-36,Main round (first leg),Group Q,,ITAndroids,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-43,Main round (first leg),Group Q,,RobôCIn,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-42,Main round (first leg),Group Q,,RobôCIn,0,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-40,Main round (first leg),Group Q,,RobôCIn,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-41,Main round (first leg),Group Q,,RobôCIn,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-48,Main round (first leg),Group Q,,YuShan2026,1,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-46,Main round (first leg),Group Q,,YuShan2026,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-47,Main round (first leg),Group Q,,YuShan2026,2,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-44,Main round (first leg),Group Q,,Titãs da Robótica,0,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-45,Main round (first leg),Group Q,,Titãs da Robótica,2,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-28,Main round (first leg),Group Q,,Easter,0,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-51,Main round (first leg),Group R,,FRA-UNIted,0,NexusPrime,3,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-52,Main round (first leg),Group R,,FRA-UNIted,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-50,Main round (first leg),Group R,,FRA-UNIted,6,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-53,Main round (first leg),Group R,,FRA-UNIted,1,RoboTech,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-49,Main round (first leg),Group R,,FRA-UNIted,4,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-58,Main round (first leg),Group R,,NexusPrime,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-57,Main round (first leg),Group R,,NexusPrime,6,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-59,Main round (first leg),Group R,,NexusPrime,9,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-56,Main round (first leg),Group R,,NexusPrime,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-61,Main round (first leg),Group R,,Rinobot,3,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-62,Main round (first leg),Group R,,Rinobot,1,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-60,Main round (first leg),Group R,,Rinobot,2,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-55,Main round (first leg),Group R,,KETE,0,RoboTech,7,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-54,Main round (first leg),Group R,,KETE,1,FC-AIT,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-63,Main round (first leg),Group R,,RoboTech,1,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-66,Main round (second leg),Group S,,HELIOS2026,1,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-68,Main round (second leg),Group S,,HELIOS2026,3,RobôCIn,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-70,Main round (second leg),Group S,,HELIOS2026,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-69,Main round (second leg),Group S,,HELIOS2026,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-65,Main round (second leg),Group S,,HELIOS2026,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-67,Main round (second leg),Group S,,HELIOS2026,3,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-73,Main round (second leg),Group S,,ITAndroids,0,RobôCIn,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-75,Main round (second leg),Group S,,ITAndroids,0,YuShan2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-74,Main round (second leg),Group S,,ITAndroids,0,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-71,Main round (second leg),Group S,,ITAndroids,2,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-72,Main round (second leg),Group S,,ITAndroids,8,Oxsy,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-79,Main round (second leg),Group S,,RobôCIn,0,YuShan2026,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-78,Main round (second leg),Group S,,RobôCIn,0,Titãs da Robótica,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-76,Main round (second leg),Group S,,RobôCIn,2,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-77,Main round (second leg),Group S,,RobôCIn,1,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-84,Main round (second leg),Group S,,YuShan2026,1,Titãs da Robótica,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-82,Main round (second leg),Group S,,YuShan2026,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-83,Main round (second leg),Group S,,YuShan2026,8,Oxsy,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-80,Main round (second leg),Group S,,Titãs da Robótica,1,Easter,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-81,Main round (second leg),Group S,,Titãs da Robótica,4,Oxsy,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-64,Main round (second leg),Group S,,Easter,2,Oxsy,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-87,Main round (second leg),Group T,,FRA-UNIted,1,NexusPrime,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-88,Main round (second leg),Group T,,FRA-UNIted,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-86,Main round (second leg),Group T,,FRA-UNIted,4,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-89,Main round (second leg),Group T,,FRA-UNIted,4,RoboTech,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-85,Main round (second leg),Group T,,FRA-UNIted,1,FC-AIT,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-94,Main round (second leg),Group T,,NexusPrime,0,Rinobot,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-93,Main round (second leg),Group T,,NexusPrime,5,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-95,Main round (second leg),Group T,,NexusPrime,6,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-92,Main round (second leg),Group T,,NexusPrime,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-97,Main round (second leg),Group T,,Rinobot,2,KETE,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-98,Main round (second leg),Group T,,Rinobot,0,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-96,Main round (second leg),Group T,,Rinobot,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-91,Main round (second leg),Group T,,KETE,1,RoboTech,3,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-90,Main round (second leg),Group T,,KETE,1,FC-AIT,2,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-99,Main round (second leg),Group T,,RoboTech,1,FC-AIT,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-3,Final round (step ladder),12th,,FC-AIT,2,KETE,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-2,Final round (step ladder),11th,,RoboTech,3,FC-AIT,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-1,Final round (step ladder),10th,,FRA-UNIted,3,RoboTech,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-12,Final round (step ladder),9th,,Rinobot,0,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-11,Final round (step ladder),8th,,NexusPrime,0,FRA-UNIted,0,2,4,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-10,Final round (step ladder),7th,,Oxsy,0,FRA-UNIted,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-9,Final round (step ladder),6th,,Easter,4,FRA-UNIted,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-8,Final round (step ladder),5th,,ITAndroids,1,Easter,1,3,2,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-7,Final round (step ladder),4th,,RobôCIn,0,ITAndroids,1,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-6,Final round (step ladder),3rd,,Titãs da Robótica,1,ITAndroids,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-5,Final round (step ladder),2nd,,HELIOS2026,0,Titãs da Robótica,0,3,2,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board
+2026-4,Final round (step ladder),1st,,YuShan2026,1,HELIOS2026,0,,,https://rcsoccersim.github.io/pdfs/information-board-2026.pdf,board

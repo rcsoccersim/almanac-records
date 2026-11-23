@@ -17,8 +17,9 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 HOST = "https://archive.robocup.info"
-FIELDS = ["stage", "group", "when", "left", "left_score", "right", "right_score",
-          "left_pen", "right_pen", "evidence_url"]
+FIELDS = ["match_id", "stage", "group", "when", "left", "left_score", "right", "right_score",
+          "left_pen", "right_pen", "evidence_url", "evidence_kind"]
+KINDS = {"log", "board", "table"}  # evidence_kind values; a log row's files are in data/match_logs.csv
 MANUAL = {1999}
 
 # <Left>_<goals>[_<penalties>]-vs-<Right>_<goals>[_<penalties>]
@@ -41,7 +42,7 @@ def split_dir(parts):
 
 def parse_listing(year, tree):
     """Files named <timestamp>-<sides>.rcg.gz; 2001 has a date-time pair, 2000 its own form."""
-    rows, seen = [], set()
+    rows, seen = [], {}
     for path in (DATA / "listings" / f"{tree}-{year}.txt").read_text().splitlines():
         rel = path.split(f"/RoboCup/{year}/", 1)[1]
         if SKIP_DIR.search("/" + rel) or not re.search(r"\.(rcg|rcl)(\.gz)?$", rel):
@@ -69,12 +70,15 @@ def parse_listing(year, tree):
             stage, group = split_dir(dirs)
             if year in (2000, 2001):
                 stage, group = ("Group stage", stage) if stage.lower().startswith("group") else (stage, "")
-        key = (stage, group, when, sides)
+        key = (when, sides) if year == 2002 else (stage, group, when, sides)  # 2002: one game, two server folders
+        log = (re.search(r"\.(rcg|rcl)", name).group(1), "full", HOST + path)
         if key in seen:  # .rcg and .rcl of the same game
+            if seen[key]:
+                seen[key]["logs"].append(log)
             continue
-        seen.add(key)
-        r = row(stage, group, when, m, path.rsplit("/", 1)[0] + "/")
+        r = seen[key] = row(stage, group, when, m, path.rsplit("/", 1)[0] + "/")
         if r:
+            r.update(evidence_kind="log", logs=[log])
             rows.append(r)
     return sorted(rows, key=lambda r: (r["when"]))
 
@@ -98,7 +102,7 @@ def parse_1998():
     for mid, g in games.items():
         stage, group = ("Round stage", "Group " + mid[1]) if mid[0] == "1" else ("Knockout stage", mid[1:])
         rows.append(dict(stage=stage, group=group, when=g["when"], left=g["left"], left_score=g["l"],
-                         right=g["right"], right_score=g["r"], left_pen="", right_pen="", evidence_url=url))
+                         right=g["right"], right_score=g["r"], left_pen="", right_pen="", evidence_url=url, evidence_kind="table"))
     return rows
 
 
@@ -170,11 +174,12 @@ def parse_board(year):
             for j in range(i + 1, n):
                 assert cells[i, j] == cells[j, i][::-1], f"{year} group {g}: {teams[i]} v {teams[j]} {cells[i, j]} != {cells[j, i]}"
                 rows.append(dict(stage=stages[g], group="Group " + g, when="", left=teams[i], left_score=cells[i, j][0],
-                                 right=teams[j], right_score=cells[i, j][1], left_pen="", right_pen="", evidence_url=url))
+                                 right=teams[j], right_score=cells[i, j][1], left_pen="", right_pen="", evidence_url=url,
+                                 evidence_kind="board"))
     for label, left, score, right in ladder:
         ls, rs, lp, rp = split_score(score)
         rows.append(dict(stage=ladder_stage, group=label, when="", left=left, left_score=ls, right=right,
-                         right_score=rs, left_pen=lp, right_pen=rp, evidence_url=url))
+                         right_score=rs, left_pen=lp, right_pen=rp, evidence_url=url, evidence_kind="board"))
     return rows
 
 
@@ -189,14 +194,18 @@ def parse_1999():
         folder, left, right = m.groups()
         right, _, part = right.partition("-")  # "-a", "-2", "-B-Final": replays/parts of one fixture
         stage, group = ("Group stage", "Group " + folder[-1]) if folder.startswith("group") else (folder.capitalize(), "")
+        half = "first_half" if re.search(r"1sthalf|firsthalf", part, re.I) else \
+            "second_half" if re.search(r"2ndhalf|secondhalf", part, re.I) else "full"  # halves are not paired: names don't say which go together
         rows.append(dict(stage=stage, group=group, when=part, left=left, left_score="", right=right, right_score="",
-                         left_pen="", right_pen="", evidence_url=HOST + path.rsplit("/", 1)[0] + "/"))
+                         left_pen="", right_pen="", evidence_url=HOST + path.rsplit("/", 1)[0] + "/",
+                         evidence_kind="log", logs=[("rcg", half, HOST + path)]))
     return rows
 
 
 def parse():
     out = DATA / "matches"
     out.mkdir(exist_ok=True)
+    logs, names = [], collections.defaultdict(set)
     for year in range(1997, 2027):
         if year == 2020:
             continue
@@ -208,11 +217,26 @@ def parse():
             rows = parse_1999()
         else:
             rows = parse_listing(year, "todo" if year < 2004 else "main")
+        # the id is the position in a fixed sort; the file keeps the parser's order, which render relies on
+        for n, r in enumerate(sorted(rows, key=lambda r: tuple(str(r[f]) for f in ("stage", "group", "when", "left", "right"))), 1):
+            r["match_id"] = f"{year}-{n}"
+            logs += [(r["match_id"], *log) for log in r.get("logs", [])]
+            for side in ("left", "right"):
+                names[key(r[side], True), r[side]].add(year)
         with open(out / f"{year}.csv", "w", newline="") as fh:
-            w = csv.DictWriter(fh, FIELDS)
+            w = csv.DictWriter(fh, FIELDS, extrasaction="ignore")
             w.writeheader()
             w.writerows(rows)
         print(f"{year}: {len(rows)} matches, {len({(r['stage'], r['group']) for r in rows})} groups/rounds")
+    with open(DATA / "match_logs.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["match_id", "kind", "part", "url"])
+        w.writerows(logs)
+    with open(DATA / "team_names.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["key", "name", "first_year", "last_year"])
+        w.writerows(sorted((k, n, min(ys), max(ys)) for (k, n), ys in names.items()))
+    print(f"match_logs.csv: {len(logs)} logs; team_names.csv: {len(names)} spellings")
 
 
 
@@ -223,7 +247,8 @@ COUNTRIES = {  # name -> (ISO code used for the file name, Wikimedia Commons fil
     "Finland": "fi", "France": "fr", "Germany": "de", "Iran": "ir", "Italy": "it", "Japan": "jp",
     "Mexico": "mx", "Netherlands": "nl", "Portugal": "pt", "Romania": "ro", "Russia": "ru", "Singapore": "sg",
     "South Korea": "kr", "Spain": "es", "Sweden": "se", "Thailand": "th", "Turkey": "tr",
-    "United Kingdom": "gb", "United States": "us",
+    "United Kingdom": "gb", "United States": "us", "Egypt": "eg", "India": "in", "Latvia": "lv",
+    "Malaysia": "my", "Poland": "pl", "Ukraine": "ua",
 }
 COMMONS = {"China": "Flag_of_the_People's_Republic_of_China.svg", "Netherlands": "Flag_of_the_Netherlands.svg",
            "United Kingdom": "Flag_of_the_United_Kingdom.svg", "United States": "Flag_of_the_United_States.svg"}
@@ -238,7 +263,7 @@ def key(name, strip_year=False):
     k = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     k = re.sub(r"[^a-z0-9]", "", k)
     if strip_year:
-        k = re.sub(r"(19|20)?\d\d$", "", k) or k
+        k = k if k.isdigit() else re.sub(r"(19|20)?\d\d$", "", k) or k  # "051" is a name, not a year
         k = ALIASES().get(k, k)
     return k
 
@@ -306,7 +331,26 @@ def load_countries():
     with open(DATA / "teams.csv") as fh:
         for r in csv.DictReader(fh):
             by_key[r["key"]].append((int(r["year"]), r["country"]))
+    # team description papers: the country of the team's institution, for years teams.csv does not cover
+    with open(DATA / "institutions.csv") as fh:
+        inst = {r["id"]: r["country"] for r in csv.DictReader(fh)}
+    tdp = collections.defaultdict(set)
+    for r in load_team_info():
+        for y in range(int(r["year_from"]), int(r["year_to"]) + 1):
+            tdp[r["key"], y].add(inst.get(r["institution_id"], ""))
+    for (k, y), cs in tdp.items():
+        if len(cs) == 1 and "" not in cs and y not in {yy for yy, _ in by_key[k]}:  # joint teams from two countries: no flag
+            by_key[k].append((y, cs.pop()))
     return by_key
+
+
+def load_team_info():
+    """data/team_info.csv, with each key resolved through aliases.csv (the file keeps the paper's spelling)."""
+    with open(DATA / "team_info.csv") as fh:
+        rows = list(csv.DictReader(fh))
+    for r in rows:
+        r["key"] = ALIASES().get(r["key"], r["key"])
+    return rows
 
 
 def country_of(team, year, table):
@@ -719,8 +763,75 @@ def check():
         for flag in set(re.findall(r"\]\((flags/[a-z]+\.png)\)", text)):
             assert (ROOT / "results" / flag).exists(), f"{f.name}: missing {flag}"
         assert "## References" in text and "<http" in text.split("## References")[1], f"{f.name}: no references"
+    bad += check_data()
     print("mismatches:", bad)
     return bad
+
+
+def check_data():
+    """Evidence and identity rules of the CSVs the website imports; returns the number of problems."""
+    problems = []
+    with open(DATA / "match_logs.csv") as fh:
+        logs = list(csv.DictReader(fh))
+    ids, games = collections.Counter(), collections.Counter()
+    for path in sorted((DATA / "matches").glob("*.csv")):
+        with open(path) as fh:
+            for r in csv.DictReader(fh):
+                ids[r["match_id"]] += 1
+                if r["when"]:
+                    games[path.stem, r["when"], r["left"], r["left_score"], r["right"], r["right_score"]] += 1
+                if r["evidence_kind"] not in KINDS:
+                    problems.append(f"{r['match_id']}: evidence_kind {r['evidence_kind']!r}")
+                elif r["evidence_kind"] != "log" and not r["evidence_url"]:
+                    problems.append(f"{r['match_id']}: no evidence_url")
+    logged = {l["match_id"] for l in logs}
+    for path in sorted((DATA / "matches").glob("*.csv")):
+        with open(path) as fh:
+            problems += [f"{r['match_id']}: log row with no file in match_logs.csv" for r in csv.DictReader(fh)
+                         if r["evidence_kind"] == "log" and r["match_id"] not in logged]
+    problems += [f"match_id {i} used {n} times" for i, n in ids.items() if n > 1]
+    problems += [f"{g[0]}: game {' '.join(g[1:])} listed {n} times" for g, n in games.items() if n > 1]
+    problems += [f"match_logs.csv: {u} listed {n} times" for u, n in collections.Counter(l["url"] for l in logs).items() if n > 1]
+    problems += [f"match_logs.csv: unknown match {i}" for i in logged - set(ids)]
+    parts = {(l["match_id"], l["kind"], l["part"]) for l in logs}
+    problems += [f"{i}: first half with no second half" for i, k, p in parts if p == "first_half" and (i, k, "second_half") not in parts]
+    problems += [f"match_logs.csv: {l['match_id']} kind {l['kind']!r} part {l['part']!r}" for l in logs
+                 if l["kind"] not in ("rcg", "rcl") or l["part"] not in ("full", "first_half", "second_half")]
+
+    import datetime
+    sources = ("team_site", "rcss_site", "robocup_site", "personal_communication", "other")
+    with open(DATA / "institutions.csv") as fh:
+        inst = list(csv.DictReader(fh))
+    info = load_team_info()
+    for name, rows in (("institutions.csv", inst), ("team_info.csv", info)):
+        for r in rows:
+            label = f"{name}: {r.get('id') or r['key'] + ' ' + r['year_from']}"
+            try:
+                datetime.date.fromisoformat(r["retrieved"])
+            except ValueError:
+                problems.append(f"{label}: retrieved {r['retrieved']!r} is not an ISO date")
+            if not r["source"].strip() or r["source_kind"] not in sources:
+                problems.append(f"{label}: source {r['source']!r}, source_kind {r['source_kind']!r}")
+    ids_inst = {r["id"] for r in inst}
+    problems += [f"institutions.csv: id {i} used {n} times" for i, n in collections.Counter(r["id"] for r in inst).items() if n > 1]
+    problems += [f"team_info.csv: {r['key']} {r['year_from']}: unknown institution {r['institution_id']!r}"
+                 for r in info if r["institution_id"] and r["institution_id"] not in ids_inst]
+    claims = collections.defaultdict(set)  # one source's institutions for a team (a joint team names several)
+    for r in info:
+        if r["institution_id"]:
+            claims[r["key"], r["source_kind"], r["source"], int(r["year_from"]), int(r["year_to"])].add(r["institution_id"])
+    for (k, kind, src, y0, y1), a in claims.items():  # two sources of the same rank that disagree for the same years
+        for (k2, kind2, src2, z0, z1), b in claims.items():
+            if (k, kind) == (k2, kind2) and src < src2 and a != b and y0 <= z1 and z0 <= y1:
+                problems.append(f"team_info.csv: {k} {y0}-{y1}: {sorted(a)} ({src}) v {sorted(b)} ({src2})")
+    with open(DATA / "team_names.csv") as fh:
+        known = {r["key"] for r in csv.DictReader(fh)}
+    unlinked = sorted({r["key"] for r in info} - known)
+    if unlinked:  # a research gap, not a pipeline error: not counted
+        print(f"notice: {len(unlinked)} team_info keys match no team in the results: {', '.join(unlinked)}")
+    for p in problems:
+        print(p)
+    return len(problems)
 
 
 if __name__ == "__main__":
