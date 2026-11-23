@@ -444,6 +444,13 @@ def pretty(name):
     return name[:1].upper() + name[1:]
 
 
+def is_table(g, stage, rs):
+    """Whether a group's games get a standings table (a round robin), not a plain list of matches."""
+    n = len({t for r in rs for t in (r["left"], r["right"])})
+    return n >= 3 and rs[0]["left_score"] != "" and re.search(
+        r"group|places|qualification|^mainround$|^consolationround$", g or stage, re.I)
+
+
 def final_of(rows):
     """The match that decided the title, or None when the data does not label one."""
     finals = [r for r in rows if (r["group"] or r["stage"]).lower() in ("final", "f", "1st")]
@@ -567,11 +574,6 @@ def render(year, comp, podium, countries, used):
                        + (f"{d:%-d %B} | " if d else " | ") * dated
                        + f"{team(r['left'], w == 'left')} | {score} | {team(r['right'], w == 'right')} |")
         return out
-
-    def is_table(g, stage, rs):
-        n = len({t for r in rs for t in (r["left"], r["right"])})
-        return n >= 3 and rs[0]["left_score"] != "" and re.search(
-            r"group|places|qualification|^mainround$|^consolationround$", g or stage, re.I)
 
     def bracket_table(tree):
         height, cols, grid = bracket_grid(tree)

@@ -62,6 +62,8 @@ python3 scripts/build_pages.py check      # self-check; exit code = number of mi
 
 ## Gotchas
 
+- The sibling repository `../almanac-web` imports `build_pages.py` and calls `key`, `load_matches`, `load_competitions`, `load_countries`, `load_team_info`, `load_podium`, `country_of`, `winner`, `standings`, `is_table`, `final_of`, `bracket` and `tie_winner`, and reads every CSV in `data/`. After changing one of them, run `uv run pytest -q` in `../almanac-web/backend`.
+
 - The module docstring says years in `MANUAL` are never overwritten by `parse`, but `MANUAL` is unused: `parse` rewrites `1999.csv` from the listing like every other year.
 - `render` needs network access the first time a new country appears (flag download from Wikimedia Commons).
 - `.obsidian/` is git-ignored; the folder doubles as an Obsidian vault, so page links are relative Markdown links.
