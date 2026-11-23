@@ -62,9 +62,9 @@ python3 scripts/build_pages.py check      # self-check; exit code = number of mi
 
 ## Gotchas
 
-- The sibling repository `../almanac-web` imports `build_pages.py` and calls `key`, `load_matches`, `load_competitions`, `load_countries`, `load_team_info`, `load_podium`, `country_of`, `winner`, `standings`, `is_table`, `final_of`, `bracket` and `tie_winner`, and reads every CSV in `data/`. After changing one of them, run `uv run pytest -q` in `../almanac-web/backend`.
-
+- The sibling repository `../almanac-web` imports `build_pages.py` and calls `key`, `load_matches`, `load_competitions`, `load_countries`, `load_team_info`, `load_podium`, `country_of`, `winner`, `standings`, `is_table`, `final_of`, `bracket` and `tie_winner`, and reads every CSV in `data/`. After changing one of them, run `ALMANAC_DIR=../../almanac-data uv run pytest -q` in `../almanac-web/backend` (without `ALMANAC_DIR` it tests the pinned release, not your change).
+- **Data releases.** almanac-web pins this repository as a submodule at an annotated tag (`data-v1` is the first). A release is: `check` exits 0, the change is on `master`, `git tag -a data-vN`, `git push origin master data-vN`; then move almanac-web's submodule to the new tag (see its `AGENTS.md`). Never move or delete a pushed tag: deploys are traced to it.
 - The module docstring says years in `MANUAL` are never overwritten by `parse`, but `MANUAL` is unused: `parse` rewrites `1999.csv` from the listing like every other year.
 - `render` needs network access the first time a new country appears (flag download from Wikimedia Commons).
 - `.obsidian/` is git-ignored; the folder doubles as an Obsidian vault, so page links are relative Markdown links.
-- The repository is named *Almanac*; `origin` is `git@gitlab.com:robocup-simulation-league/almanac.git`, default branch `master`.
+- The repository is named *Almanac*; `origin` is `git@gitlab.com:robocup-simulation-league/almanac.git` (public), default branch `master`. The local working copy is `RoboCup2DSimulationLeague/Almanac/almanac-data/`, next to `almanac-web/`; `Almanac/` itself is a plain folder, not a repository.
