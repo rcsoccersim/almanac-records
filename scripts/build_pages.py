@@ -10,6 +10,7 @@ never overwritten by `parse`.
 """
 import collections
 import csv
+import itertools
 import pathlib
 import re
 import sys
@@ -525,6 +526,65 @@ def bracket(final, pool):
     return tree if any(tree[1]) else None
 
 
+# Adapted from FIFA's men's ranking "SUM" (P = Pbefore + I * (W - We)):
+# https://digitalhub.fifa.com/m/f99da4f73212220/original/edbm045h0udbwkqew35a-pdf.pdf
+RATING_START, RATING_SCALE = 1200, 600
+IMPORTANCE, IMPORTANCE_QUALIFICATION = 50, 25  # no friendlies, and no quarter-finals in a double elimination or step ladder
+UPSET = 0.25  # an upset: the winner's expected result was below this (about 286 points behind)
+
+
+def expected(a, b):
+    """Expected result (0..1) of a team rated `a` against one rated `b`."""
+    return 1 / (10 ** (-(a - b) / RATING_SCALE) + 1)
+
+
+def is_knockout(r):
+    """Whether a match belongs to a knockout round, where no team loses rating points. 2002 labels no rounds: none."""
+    if re.search("places|relegation", r["group"], re.I):
+        return False
+    return bool(re.search(r"^(knockout stage|finals?|elimination|winnerround|loserround|round\d[a-c])$|step ladder", r["stage"], re.I))
+
+
+def ratings():
+    """match_id -> (left rating, right rating, left's expected result, upset) before each scored match, in playing order.
+
+    `upset` is None where it is not judged: a match with no winner, a qualification match, or a team in its first
+    tournament (its rating is still the starting one). Undated years are in playing order by stage, but not within
+    it: a round robin's matches all use the ratings from before the stage.
+    """
+    rating, first, out = {}, {}, {}
+
+    def play(year, rows):
+        change = collections.Counter()
+        for r in rows:
+            a, b = key(r["left"], True), key(r["right"], True)
+            for k in (a, b):
+                rating.setdefault(k, RATING_START)
+                first.setdefault(k, year)
+            we = expected(rating[a], rating[b])
+            diff = int(r["left_score"]) - int(r["right_score"])
+            wa = 1 if diff > 0 else 0 if diff < 0 else 0.5
+            wb, won = 1 - wa, winner(r)
+            if not diff and won:  # shoot-out: half a win for the winner, a draw for the loser
+                wa, wb = (0.75, 0.5) if won == "left" else (0.5, 0.75)
+            qualification = r["stage"] == "Qualification"
+            judged = won and not qualification and year not in (first[a], first[b])
+            out[r["match_id"]] = (rating[a], rating[b], we, (we if won == "left" else 1 - we) < UPSET if judged else None)
+            i = IMPORTANCE_QUALIFICATION if qualification else IMPORTANCE
+            for k, d in ((a, i * (wa - we)), (b, i * (wb - (1 - we)))):
+                change[k] += max(d, 0) if is_knockout(r) else d
+        for k, d in change.items():
+            rating[k] += d
+
+    for path in sorted((DATA / "matches").glob("*.csv")):
+        rows = [r for r in load_matches(path.stem) if r["left_score"] != "" and key(r["left"], True) != key(r["right"], True)]
+        rows.sort(key=lambda r: r["when"])  # stable: undated sources keep their own order
+        step = lambda r: r["stage"] if not r["when"] and not is_knockout(r) else r["match_id"]  # noqa: E731
+        for _, group in itertools.groupby(rows, key=step):
+            play(int(path.stem), list(group))
+    return out
+
+
 def bracket_grid(tree):
     """Lay the tree out as rows x rounds: {(row, column): (match, side)}, final in the last column."""
     def depth(n):
@@ -773,6 +833,8 @@ def check():
     rows = load_matches(1997)  # a plain 16-team knockout: 8 + 4 + 2 + 1 games, the third-place game left out
     height, cols, grid = bracket_grid(bracket(final_of(rows), [r for r in rows if r["stage"] == "Knockout stage"]))
     assert (cols, len(grid)) == (4, 30) and sum(c == 0 for _, c in grid) == 16, "1997 bracket"
+    # the worked example in FIFA's document: 1300 beats 1500 in a qualifier and wins 17 points
+    assert round(IMPORTANCE_QUALIFICATION * (1 - expected(1300, 1500))) == 17, "rating formula"
     for f in sorted((ROOT / "results").glob("*.md")):
         text = f.read_text()
         for flag in set(re.findall(r"\]\((flags/[a-z]+\.png)\)", text)):
