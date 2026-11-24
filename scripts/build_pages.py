@@ -275,14 +275,20 @@ def ALIASES(cache={}):
     return cache
 
 
+SOURCE_KINDS = (  # strongest evidence first
+    "team_site", "rcss_site",  # rcss_site: the official 2D league site
+    "robocup_site",  # official RoboCup pages, team description papers and information PDFs
+    "wikipedia", "personal_communication", "other")
+
+
 def harvest_countries():
     """data/teams.csv: every team->country statement found in the saved sources (nothing is guessed)."""
     raw, found = DATA / "raw", []
 
-    def add(year, team, country, source):
+    def add(year, team, country, source, kind):
         country = CODES.get(country.strip(), country.strip())
         if country in COUNTRIES and team.strip():
-            found.append((key(team, True), year, country, team.strip(), source))
+            found.append((key(team, True), year, country, team.strip(), source, kind))
 
     wiki = "https://en.wikipedia.org/wiki/RoboCup_2D_Soccer_Simulation_League"
     year = None
@@ -292,26 +298,26 @@ def harvest_countries():
             year = int(m.group(1))
         m = re.search(r"\{\{flagicon\|([^|}]+)[^}]*\}\}'*<br />\s*(.+)", line)
         if m and year:
-            add(year, m.group(2), m.group(1), wiki)
+            add(year, m.group(2), m.group(1), wiki, "wikipedia")
     for m in re.finditer(r"\{\{flagicon\|([^|}]+)\}\}\s*([^|}<\n]+)", (raw / "wiki-1998.txt").read_text()):
-        add(1998, m.group(2), m.group(1), "https://en.wikipedia.org/wiki/1998_Robocup_2D_Soccer_Simulation_League")
+        add(1998, m.group(2), m.group(1), "https://en.wikipedia.org/wiki/1998_Robocup_2D_Soccer_Simulation_League", "wikipedia")
     for m in re.finditer(r"([^;=#\n]+?) = ([A-Za-z ]+)", (DATA / "manual" / "1997-board.txt").read_text().split("\n\n")[0]):
-        add(1997, m.group(1), m.group(2), BOARDS[1997][1])
+        add(1997, m.group(1), m.group(2), BOARDS[1997][1], "robocup_site")
     for m in re.finditer(r"^-(.+?) \((.+?)\)", _text(raw / "ssim-2022-qualified.html"), re.M):
-        add(2022, m.group(1), m.group(2), "https://ssim.robocup.org/2022/04/05/qualified-teams-robocup-2022-soccer-simulation-2d/")
+        add(2022, m.group(1), m.group(2), "https://ssim.robocup.org/2022/04/05/qualified-teams-robocup-2022-soccer-simulation-2d/", "rcss_site")
     for m in re.finditer(r"^\s*(.+?) \| .*? \| ([A-Za-z ]+?) \|", _text(raw / "ssim-2025-qualified.html"), re.M):
-        add(2025, m.group(1), m.group(2), "https://ssim.robocup.org/2025/04/14/robocup2025-2d-qualified-teams/")
+        add(2025, m.group(1), m.group(2), "https://ssim.robocup.org/2025/04/14/robocup2025-2d-qualified-teams/", "rcss_site")
     for m in re.finditer(r"●\s+(.+?)\(.*?\s+([A-Z][a-z]+)\)", (raw / "rcss-2024-board.txt").read_text()):
-        add(2024, m.group(1), m.group(2), BOARDS[2024][1])
+        add(2024, m.group(1), m.group(2), BOARDS[2024][1], "robocup_site")
     part = (raw / "rcss-2025-board.txt").read_text().split("Participating Teams")[1].split("Before the tournament")[0]
     for line in part.splitlines():
         f = re.split(r"\s{2,}", line.strip())
         if len(f) == 3:
-            add(2025, f[0], f[2], BOARDS[2025][1])
+            add(2025, f[0], f[2], BOARDS[2025][1], "robocup_site")
     rows = sorted(set(found))
     with open(DATA / "teams.csv", "w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["key", "year", "country", "name_in_source", "source"])
+        w.writerow(["key", "year", "country", "name_in_source", "source", "source_kind"])
         w.writerows(rows)
     print(f"teams.csv: {len(rows)} statements, {len({r[0] for r in rows})} teams")
 
@@ -327,22 +333,22 @@ def _text(path):
 
 
 def load_countries():
-    """key -> [(year, country, source)]: the statements country_of chooses from, each with its evidence."""
+    """key -> [(year, country, source, source_kind)]: the statements country_of chooses from, each with its evidence."""
     by_key = collections.defaultdict(list)
     with open(DATA / "teams.csv") as fh:
         for r in csv.DictReader(fh):
-            by_key[r["key"]].append((int(r["year"]), r["country"], r["source"]))
-    # team description papers: the country of the team's institution, for years teams.csv does not cover
+            by_key[r["key"]].append((int(r["year"]), r["country"], r["source"], r["source_kind"]))
+    # team description papers: the country of the team's institution
     with open(DATA / "institutions.csv") as fh:
         inst = {r["id"]: r["country"] for r in csv.DictReader(fh)}
     tdp, papers = collections.defaultdict(set), collections.defaultdict(set)
     for r in load_team_info():
         for y in range(int(r["year_from"]), int(r["year_to"]) + 1):
-            tdp[r["key"], y].add(inst.get(r["institution_id"], ""))
-            papers[r["key"], y].add(r["source"])
-    for (k, y), cs in tdp.items():
-        if len(cs) == 1 and "" not in cs and y not in {e[0] for e in by_key[k]}:  # joint teams from two countries: no flag
-            by_key[k].append((y, cs.pop(), min(papers[k, y])))
+            tdp[r["key"], y, r["source_kind"]].add(inst.get(r["institution_id"], ""))
+            papers[r["key"], y, r["source_kind"]].add(r["source"])
+    for (k, y, kind), cs in tdp.items():
+        if len(cs) == 1 and "" not in cs:  # joint teams from two countries: no flag
+            by_key[k].append((y, cs.pop(), min(papers[k, y, kind]), kind))
     return by_key
 
 
@@ -358,14 +364,15 @@ def load_team_info():
 def country_of(team, year, table, with_source=False):
     """Statement for that year or the nearest earlier one, else the earliest later one.
 
-    Returns the country, or (country, source) with `with_source`; None when no statement exists.
+    Of several statements for that year, the strongest source (SOURCE_KINDS) wins.
+    Returns the country, or (country, source, source_kind) with `with_source`; None when no statement exists.
     """
-    ev = sorted(table.get(key(team, True), []))
+    ev = table.get(key(team, True), [])
     if not ev:
         return None
-    before = [e for e in ev if e[0] <= year]
-    _, country, source = before[-1] if before else ev[0]
-    return (country, source) if with_source else country
+    nearest = max((e[0] for e in ev if e[0] <= year), default=min(e[0] for e in ev))
+    _, country, source, kind = min((e for e in ev if e[0] == nearest), key=lambda e: (SOURCE_KINDS.index(e[3]), e))
+    return (country, source, kind) if with_source else country
 
 
 def fetch_flags(countries):
@@ -733,7 +740,7 @@ def render_all():
     fetch_flags(used["countries"])
     lines = ["# Teams without a verified country", "",
              "No flag is shown for these teams because none of the saved sources states their country. "
-             "Add a row to `data/teams.csv` (key, year, country, name, source) and run "
+             "Add a row to `data/teams.csv` (key, year, country, name, source, source_kind) and run "
              "`python3 scripts/build_pages.py render` to fill one in.", "", "| Key | Appears as | Years |", "|---|---|---|"]
     for k in sorted(used["unresolved"]):
         seen = used["unresolved"][k]
@@ -807,7 +814,6 @@ def check_data():
                  if l["kind"] not in ("rcg", "rcl") or l["part"] not in ("full", "first_half", "second_half")]
 
     import datetime
-    sources = ("team_site", "rcss_site", "robocup_site", "personal_communication", "other")
     with open(DATA / "institutions.csv") as fh:
         inst = list(csv.DictReader(fh))
     info = load_team_info()
@@ -818,8 +824,16 @@ def check_data():
                 datetime.date.fromisoformat(r["retrieved"])
             except ValueError:
                 problems.append(f"{label}: retrieved {r['retrieved']!r} is not an ISO date")
-            if not r["source"].strip() or r["source_kind"] not in sources:
+            if not r["source"].strip() or r["source_kind"] not in SOURCE_KINDS:
                 problems.append(f"{label}: source {r['source']!r}, source_kind {r['source_kind']!r}")
+    with open(DATA / "teams.csv") as fh:
+        problems += [f"teams.csv: {r['key']} {r['year']}: source {r['source']!r}, source_kind {r['source_kind']!r}"
+                     for r in csv.DictReader(fh) if not r["source"].strip() or r["source_kind"] not in SOURCE_KINDS]
+    stated = collections.defaultdict(set)
+    for k, ev in load_countries().items():
+        for y, country, _, kind in ev:
+            stated[k, y, kind].add(country)
+    problems += [f"{k} {y}: {kind} sources state {sorted(cs)}" for (k, y, kind), cs in stated.items() if len(cs) > 1]
     ids_inst = {r["id"] for r in inst}
     problems += [f"institutions.csv: id {i} used {n} times" for i, n in collections.Counter(r["id"] for r in inst).items() if n > 1]
     problems += [f"team_info.csv: {r['key']} {r['year_from']}: unknown institution {r['institution_id']!r}"

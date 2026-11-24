@@ -23,7 +23,7 @@ The plan has two stages. The first, now complete, is the set of Markdown pages i
 - **Listings, not logs.** [`scripts/crawl_listings.py`](scripts/crawl_listings.py) walks the [RoboCup log archive](https://archive.robocup.info/Soccer/Simulation/2D/) and saves the list of file names for each year. It never downloads a log. For most years that is enough, because the archive names each log after the game: `<time>-<Left>_<goals>-vs-<Right>_<goals>.rcg.gz`, inside a folder named after the round and the group.
 - **One parser per kind of source.** Where the file names are not enough, the results come from somewhere else: the organisers' results page for 1997, the archive's `TABLE` file for 1998 (one line per half), and the league's information boards for 2024–2026. `build_pages.py parse` turns all of them into the same table, one CSV per year with one row per match.
 - **Team names.** The same team is spelled several ways across games and usually carries the year (`HELIOS2019`, `Helios_2019`). Names are compared by a key that ignores case, punctuation and the trailing year. The few cases that still differ, such as abbreviations and typos, are listed in [`data/aliases.csv`](data/aliases.csv).
-- **Countries and flags.** A team gets a flag only when a saved source states its country. Those statements are collected in [`data/teams.csv`](data/teams.csv), each with its source. For a year that file does not cover, the country of the team's institution in its team description paper ([`data/team_info.csv`](data/team_info.csv), [`data/institutions.csv`](data/institutions.csv)) is used, unless the team was a joint team from two countries. Flags are downloaded from Wikimedia Commons.
+- **Countries and flags.** A team gets a flag only when a saved source states its country. Those statements are collected in [`data/teams.csv`](data/teams.csv), each with its source. The country of the team's institution in its team description paper ([`data/team_info.csv`](data/team_info.csv), [`data/institutions.csv`](data/institutions.csv)) counts as a statement too, unless the team was a joint team from two countries. When several sources cover the same year, the strongest one is used: team site, official 2D league site, official RoboCup site (including team description papers and other information PDFs), Wikipedia, personal communication, other web sources. Flags are downloaded from Wikimedia Commons.
 - **Pages.** `build_pages.py render` computes the group tables from the match rows and writes the pages. Each group table is followed by its matches, and the knockout stage opens with a bracket showing the road to the final, built from the results. The text that cannot be computed, such as the host city, the dates and notes about a particular year, is in [`data/competitions.csv`](data/competitions.csv). The podium comes from the league's awards page.
 
 ---
@@ -53,7 +53,7 @@ manual transcripts┘                                     ├─► render ─�
 │   ├── match_logs.csv          generated: the log files (.rcg, .rcl) of each match
 │   ├── team_names.csv          generated: every spelling of each team and the years it played
 │   ├── competitions.csv        host, dates and notes for each year
-│   ├── teams.csv               generated: team, year, country, source
+│   ├── teams.csv               generated: team, year, country, source, source kind
 │   ├── aliases.csv             alternative spellings of team names
 │   ├── institutions.csv        universities, schools and labs named in team papers, with country
 │   └── team_info.csv           per team paper: institution, website, base code, source
@@ -103,7 +103,7 @@ There is no test suite. `check` does two things instead:
 
 - For each year, it takes the final found in the archive and compares its winner with the champion on the league's [awards page](https://ssim.robocup.org/). Its exit code is the number of years that disagree, currently none.
 - It confirms that every page has a `References` section with links, and that every flag a page uses exists in `results/flags/`.
-- It checks the data rules: every match has a unique `match_id` and evidence (a log row has its files in `match_logs.csv`, the others an `evidence_url`), no game is listed twice in a year, and every row of `institutions.csv` and `team_info.csv` has a source, a known `source_kind` and a retrieval date, with no two sources of the same rank naming different institutions for one team and year. Each problem adds one to the exit code.
+- It checks the data rules: every match has a unique `match_id` and evidence (a log row has its files in `match_logs.csv`, the others an `evidence_url`), no game is listed twice in a year, and every row of `institutions.csv` and `team_info.csv` has a source, a known `source_kind` and a retrieval date, with no two sources of the same rank naming different institutions for one team and year. Every row of `teams.csv` has a source and a known `source_kind`, and no two sources of the same rank state different countries for one team and year. Each problem adds one to the exit code.
 
 Years with no final or no scores in the data are reported but not counted as disagreements.
 

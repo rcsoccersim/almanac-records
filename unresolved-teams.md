@@ -1,6 +1,6 @@
 # Teams without a verified country
 
-No flag is shown for these teams because none of the saved sources states their country. Add a row to `data/teams.csv` (key, year, country, name, source) and run `python3 scripts/build_pages.py render` to fill one in.
+No flag is shown for these teams because none of the saved sources states their country. Add a row to `data/teams.csv` (key, year, country, name, source, source_kind) and run `python3 scripts/build_pages.py render` to fill one in.
 
 | Key | Appears as | Years |
 |---|---|---|
