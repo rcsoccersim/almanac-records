@@ -327,20 +327,22 @@ def _text(path):
 
 
 def load_countries():
+    """key -> [(year, country, source)]: the statements country_of chooses from, each with its evidence."""
     by_key = collections.defaultdict(list)
     with open(DATA / "teams.csv") as fh:
         for r in csv.DictReader(fh):
-            by_key[r["key"]].append((int(r["year"]), r["country"]))
+            by_key[r["key"]].append((int(r["year"]), r["country"], r["source"]))
     # team description papers: the country of the team's institution, for years teams.csv does not cover
     with open(DATA / "institutions.csv") as fh:
         inst = {r["id"]: r["country"] for r in csv.DictReader(fh)}
-    tdp = collections.defaultdict(set)
+    tdp, papers = collections.defaultdict(set), collections.defaultdict(set)
     for r in load_team_info():
         for y in range(int(r["year_from"]), int(r["year_to"]) + 1):
             tdp[r["key"], y].add(inst.get(r["institution_id"], ""))
+            papers[r["key"], y].add(r["source"])
     for (k, y), cs in tdp.items():
-        if len(cs) == 1 and "" not in cs and y not in {yy for yy, _ in by_key[k]}:  # joint teams from two countries: no flag
-            by_key[k].append((y, cs.pop()))
+        if len(cs) == 1 and "" not in cs and y not in {e[0] for e in by_key[k]}:  # joint teams from two countries: no flag
+            by_key[k].append((y, cs.pop(), min(papers[k, y])))
     return by_key
 
 
@@ -353,13 +355,17 @@ def load_team_info():
     return rows
 
 
-def country_of(team, year, table):
-    """Statement for that year or the nearest earlier one, else the earliest later one."""
+def country_of(team, year, table, with_source=False):
+    """Statement for that year or the nearest earlier one, else the earliest later one.
+
+    Returns the country, or (country, source) with `with_source`; None when no statement exists.
+    """
     ev = sorted(table.get(key(team, True), []))
     if not ev:
         return None
-    before = [c for y, c in ev if y <= year]
-    return before[-1] if before else ev[0][1]
+    before = [e for e in ev if e[0] <= year]
+    _, country, source = before[-1] if before else ev[0]
+    return (country, source) if with_source else country
 
 
 def fetch_flags(countries):
