@@ -1,0 +1,850 @@
+match_id,cycle,kind,side,unum,detail
+2018-113,5501,type_change,right,9,7 to 11
+2018-113,5575,goal,left,,1-0
+2018-113,5980,type_change,right,7,1 to 5
+2018-113,5981,type_change,right,8,16 to 17
+2018-114,1382,goal,right,,0-1
+2018-114,1719,goal,right,,0-2
+2018-114,2203,goal,left,,1-2
+2018-114,2551,goal,right,,1-3
+2018-114,2629,goal,left,,2-3
+2018-114,2947,goal,right,,2-4
+2018-114,3511,goal,left,,3-4
+2018-114,4347,goal,right,,3-5
+2018-114,5501,type_change,left,9,9 to 1
+2018-114,5501,type_change,right,9,9 to 1
+2018-114,5859,type_change,right,7,13 to 16
+2018-115,1386,goal,left,,1-0
+2018-115,1824,goal,right,,1-1
+2018-115,2377,goal,right,,1-2
+2018-115,3081,goal,right,,1-3
+2018-115,3550,goal,right,,1-4
+2018-115,4318,goal,right,,1-5
+2018-115,4579,goal,right,,1-6
+2018-115,5313,goal,right,,1-7
+2018-115,5648,type_change,left,5,2 to 16
+2018-115,5741,type_change,left,10,6 to 17
+2018-115,5867,type_change,left,8,5 to 9
+2018-110,1055,goal,right,,0-1
+2018-110,1711,type_change,left,5,13 to 15
+2018-110,1711,type_change,left,7,5 to 16
+2018-110,1824,goal,right,,0-2
+2018-110,3128,goal,right,,0-3
+2018-110,4583,type_change,left,5,15 to 6
+2018-111,2188,goal,right,,0-1
+2018-111,3853,goal,left,,1-1
+2018-111,4348,goal,left,,2-1
+2018-111,4741,goal,left,,3-1
+2018-111,4940,goal,left,,4-1
+2018-111,5615,type_change,right,7,12 to 1
+2018-111,5615,type_change,left,8,14 to 1
+2018-111,5615,type_change,right,8,14 to 4
+2018-111,5615,type_change,left,6,3 to 4
+2018-111,5749,type_change,left,7,12 to 6
+2018-112,1502,type_change,right,5,10 to 3
+2018-112,1502,type_change,right,7,17 to 14
+2018-112,1660,goal,right,,0-1
+2018-112,2499,goal,right,,0-2
+2018-112,3243,goal,right,,0-3
+2018-112,3925,goal,right,,0-4
+2018-112,4490,goal,left,,1-4
+2018-112,4502,type_change,right,5,3 to 8
+2018-112,4901,goal,right,,1-5
+2018-112,5440,goal,right,,1-6
+2018-112,5501,type_change,left,6,16 to 3
+2018-104,195,goal,left,,1-0
+2018-104,1244,goal,left,,2-0
+2018-104,1554,goal,left,,3-0
+2018-104,2149,goal,left,,4-0
+2018-104,2362,goal,left,,5-0
+2018-104,2682,goal,left,,6-0
+2018-104,3978,goal,left,,7-0
+2018-104,4496,goal,left,,8-0
+2018-104,4781,goal,left,,9-0
+2018-104,5447,goal,left,,10-0
+2018-104,5694,type_change,left,7,16 to 12
+2018-104,5695,type_change,right,6,12 to 6
+2018-104,5696,type_change,right,7,16 to 1
+2018-104,5805,goal,left,,11-0
+2018-104,5805,type_change,left,11,13 to 1
+2018-104,5805,type_change,right,5,2 to 10
+2018-105,4654,goal,right,,0-1
+2018-105,5595,type_change,right,7,14 to 15
+2018-105,5596,type_change,left,8,14 to 15
+2018-105,5903,type_change,left,7,1 to 13
+2018-105,5904,type_change,right,8,9 to 13
+2018-105,5913,type_change,left,6,9 to 4
+2018-106,2335,goal,right,,0-1
+2018-106,5373,goal,right,,0-2
+2018-106,5503,type_change,right,9,8 to 7
+2018-106,5836,type_change,right,6,2 to 13
+2018-107,4295,goal,right,,0-1
+2018-107,5338,goal,right,,0-2
+2018-108,2106,goal,left,,1-0
+2018-108,2569,goal,left,,2-0
+2018-109,344,goal,right,,0-1
+2018-109,1563,goal,right,,0-2
+2018-109,1959,goal,right,,0-3
+2018-109,2532,goal,right,,0-4
+2018-109,3318,goal,right,,0-5
+2018-109,4009,goal,right,,0-6
+2018-109,4246,goal,right,,0-7
+2018-109,5071,goal,right,,0-8
+2018-109,5721,type_change,right,9,0 to 8
+2018-109,5726,type_change,left,6,7 to 8
+2018-109,5726,type_change,left,7,3 to 14
+2018-109,5726,type_change,right,6,3 to 14
+2018-109,5728,type_change,right,8,7 to 9
+2018-109,5912,type_change,left,5,1 to 9
+2018-101,5372,type_change,left,7,17 to 7
+2018-101,5451,type_change,left,8,8 to 2
+2018-102,148,goal,left,,1-0
+2018-102,5632,type_change,left,9,2 to 1
+2018-102,5632,type_change,right,9,2 to 1
+2018-102,5638,type_change,right,6,8 to 11
+2018-102,5640,type_change,left,8,7 to 11
+2018-102,5640,type_change,right,8,7 to 3
+2018-102,5924,type_change,left,6,8 to 3
+2018-103,4418,goal,right,,0-1
+2018-103,5460,type_change,right,8,1 to 13
+2018-103,5675,type_change,right,6,9 to 11
+2018-103,5675,type_change,right,7,14 to 4
+2018-116,3969,goal,right,,0-1
+2018-50,4516,goal,left,,1-0
+2018-50,5534,type_change,left,6,12 to 2
+2018-50,5534,type_change,left,7,4 to 10
+2018-50,5534,type_change,left,8,3 to 16
+2018-50,5836,type_change,right,6,3 to 16
+2018-51,422,goal,right,,0-1
+2018-51,2222,goal,right,,0-2
+2018-51,3472,goal,right,,0-3
+2018-51,4772,goal,right,,0-4
+2018-51,5529,type_change,right,7,1 to 17
+2018-51,5530,type_change,right,8,10 to 7
+2018-51,5675,goal,left,,1-4
+2018-51,5675,type_change,left,6,10 to 17
+2018-51,5937,type_change,left,8,1 to 7
+2018-51,5938,type_change,left,9,6 to 5
+2018-51,5946,type_change,right,6,3 to 5
+2018-52,797,goal,left,,1-0
+2018-52,1370,goal,right,,1-1
+2018-52,2261,goal,left,,2-1
+2018-52,2626,goal,left,,3-1
+2018-52,5263,goal,left,,4-1
+2018-52,5598,type_change,right,9,16 to 9
+2018-52,5598,type_change,left,8,2 to 9
+2018-52,5607,type_change,right,8,2 to 17
+2018-52,5749,type_change,left,7,4 to 17
+2018-52,5752,type_change,right,10,13 to 11
+2018-53,132,goal,left,,1-0
+2018-53,909,goal,right,,1-1
+2018-53,1196,goal,left,,2-1
+2018-53,5841,type_change,right,8,12 to 10
+2018-54,0,crash,right,1,last command
+2018-54,344,goal,left,,1-0
+2018-54,1716,goal,left,,2-0
+2018-54,2279,goal,left,,3-0
+2018-54,4806,goal,left,,4-0
+2018-54,5069,goal,left,,5-0
+2018-54,5388,type_change,left,8,12 to 16
+2018-54,5468,goal,left,,6-0
+2018-54,5746,goal,left,,7-0
+2018-54,5748,type_change,left,6,11 to 8
+2018-54,5748,type_change,left,7,14 to 17
+2018-55,207,goal,right,,0-1
+2018-55,708,goal,left,,1-1
+2018-55,1206,goal,left,,2-1
+2018-55,2276,goal,right,,2-2
+2018-55,2526,goal,left,,3-2
+2018-55,3871,goal,left,,4-2
+2018-55,4258,goal,left,,5-2
+2018-55,4622,goal,left,,6-2
+2018-55,5582,goal,left,,7-2
+2018-55,5582,type_change,left,9,2 to 3
+2018-55,5582,type_change,right,9,16 to 3
+2018-55,5582,type_change,right,8,13 to 17
+2018-55,5582,type_change,right,10,2 to 12
+2018-55,5929,type_change,left,11,16 to 17
+2018-55,5935,type_change,left,6,13 to 12
+2018-56,4029,goal,right,,0-1
+2018-56,5925,type_change,left,7,13 to 7
+2018-56,5948,type_change,left,8,1 to 5
+2018-57,692,goal,left,,1-0
+2018-57,1245,goal,left,,2-0
+2018-57,2965,goal,left,,3-0
+2018-57,3513,goal,left,,4-0
+2018-57,3661,goal,right,,4-1
+2018-57,4093,goal,left,,5-1
+2018-57,4605,goal,left,,6-1
+2018-57,5627,goal,left,,7-1
+2018-58,327,goal,left,,1-0
+2018-58,3759,goal,left,,2-0
+2018-58,5672,type_change,right,8,5 to 2
+2018-58,5672,type_change,right,10,9 to 12
+2018-58,5858,type_change,right,6,1 to 15
+2018-58,5871,type_change,left,8,1 to 2
+2018-59,3947,goal,right,,0-1
+2018-59,4374,goal,left,,1-1
+2018-59,4484,goal,right,,1-2
+2018-59,5702,type_change,right,9,5 to 9
+2018-59,5702,type_change,right,6,4 to 14
+2018-59,5702,type_change,left,8,16 to 9
+2018-59,5702,type_change,right,8,16 to 2
+2018-59,5915,type_change,left,11,13 to 14
+2018-59,5915,type_change,left,6,8 to 2
+2018-60,1431,goal,right,,0-1
+2018-60,2809,goal,right,,0-2
+2018-60,3848,goal,right,,0-3
+2018-60,4979,goal,left,,1-3
+2018-60,5769,type_change,right,8,9 to 5
+2018-60,5769,type_change,left,6,10 to 5
+2018-61,179,goal,left,,1-0
+2018-62,1042,goal,left,,1-0
+2018-62,1566,type_change,right,5,7 to 17
+2018-62,1566,type_change,right,7,3 to 9
+2018-62,1781,goal,left,,2-0
+2018-62,2654,goal,right,,2-1
+2018-62,2999,goal,left,,3-1
+2018-62,4199,goal,left,,4-1
+2018-62,4590,type_change,right,5,17 to 5
+2018-62,4891,goal,right,,4-2
+2018-62,5826,type_change,left,7,10 to 17
+2018-62,5827,type_change,left,8,7 to 9
+2018-63,1644,goal,left,,1-0
+2018-63,1644,type_change,left,5,8 to 9
+2018-63,1644,type_change,left,7,1 to 14
+2018-63,2531,goal,left,,2-0
+2018-63,2772,goal,left,,3-0
+2018-63,3405,goal,left,,4-0
+2018-63,4565,goal,left,,5-0
+2018-63,4565,type_change,left,5,9 to 15
+2018-64,1021,goal,right,,0-1
+2018-64,2387,goal,left,,1-1
+2018-64,3602,goal,left,,2-1
+2018-64,5704,type_change,right,6,12 to 14
+2018-64,5925,goal,right,,2-2
+2018-65,392,goal,right,,0-1
+2018-65,3727,goal,right,,0-2
+2018-65,5973,type_change,right,11,8 to 6
+2018-65,5979,type_change,left,6,3 to 6
+2018-65,5979,type_change,right,6,9 to 14
+2018-65,5980,type_change,right,7,17 to 5
+2018-65,5981,type_change,left,8,9 to 14
+2018-66,929,goal,right,,0-1
+2018-66,1199,goal,right,,0-2
+2018-66,1696,type_change,right,5,14 to 7
+2018-66,1696,type_change,right,7,17 to 15
+2018-66,2118,goal,right,,0-3
+2018-66,3255,goal,right,,0-4
+2018-66,4232,goal,right,,0-5
+2018-66,4704,type_change,right,5,7 to 6
+2018-66,4901,goal,right,,0-6
+2018-66,5844,type_change,left,6,14 to 7
+2018-66,5844,type_change,left,7,4 to 15
+2018-66,5844,type_change,left,8,10 to 6
+2018-67,664,goal,left,,1-0
+2018-67,1576,type_change,left,5,17 to 1
+2018-67,1576,type_change,left,7,10 to 5
+2018-67,1698,goal,left,,2-0
+2018-67,2157,goal,left,,3-0
+2018-67,2360,goal,left,,4-0
+2018-67,2791,goal,left,,5-0
+2018-67,4581,type_change,left,5,1 to 12
+2018-67,5145,goal,left,,6-0
+2018-67,5654,type_change,right,8,17 to 1
+2018-68,1231,goal,left,,1-0
+2018-68,3335,goal,right,,1-1
+2018-68,3924,goal,left,,2-1
+2018-68,5337,goal,right,,2-2
+2018-68,5664,type_change,left,7,17 to 12
+2018-68,5664,type_change,right,7,17 to 12
+2018-68,5664,type_change,right,8,10 to 7
+2018-69,121,goal,left,,1-0
+2018-69,542,goal,right,,1-1
+2018-69,2455,goal,left,,2-1
+2018-69,5073,goal,right,,2-2
+2018-69,5743,goal,left,,3-2
+2018-69,5743,type_change,left,7,2 to 13
+2018-69,5745,type_change,right,6,2 to 17
+2018-69,5745,type_change,right,7,8 to 4
+2018-69,5745,type_change,right,8,13 to 14
+2018-69,5953,type_change,left,9,11 to 8
+2018-70,3366,goal,left,,1-0
+2018-70,5465,type_change,left,7,6 to 15
+2018-70,5869,goal,left,,2-0
+2018-70,5871,type_change,left,8,17 to 3
+2018-71,597,goal,right,,0-1
+2018-71,1865,type_change,right,5,17 to 13
+2018-71,1865,type_change,right,7,1 to 4
+2018-71,3589,goal,right,,0-2
+2018-71,4524,type_change,right,5,13 to 10
+2018-71,5541,goal,right,,0-3
+2018-71,5541,type_change,left,9,5 to 13
+2018-71,5813,type_change,left,7,15 to 4
+2018-71,5813,type_change,left,8,17 to 10
+2018-72,4214,goal,right,,0-1
+2018-72,5549,goal,right,,0-2
+2018-72,5549,type_change,right,9,16 to 6
+2018-72,5660,type_change,left,6,13 to 6
+2018-72,5660,type_change,right,6,9 to 2
+2018-72,5661,type_change,right,7,8 to 7
+2018-72,5662,type_change,left,8,8 to 2
+2018-72,5778,type_change,left,11,16 to 7
+2018-73,2035,goal,left,,1-0
+2018-73,2035,type_change,left,5,6 to 16
+2018-73,2035,type_change,left,7,12 to 5
+2018-73,2905,goal,left,,2-0
+2018-73,3550,goal,left,,3-0
+2018-73,4881,type_change,left,5,16 to 8
+2018-73,5580,goal,left,,4-0
+2018-73,5671,type_change,right,6,4 to 16
+2018-74,3907,goal,right,,0-1
+2018-74,5335,type_change,right,6,13 to 4
+2018-74,5335,type_change,right,7,5 to 12
+2018-74,5823,type_change,left,8,13 to 11
+2018-75,851,goal,left,,1-0
+2018-75,2172,goal,left,,2-0
+2018-75,5018,goal,left,,3-0
+2018-75,5342,goal,left,,4-0
+2018-75,5594,type_change,right,7,2 to 17
+2018-75,5594,type_change,left,8,7 to 17
+2018-75,5594,type_change,right,8,7 to 16
+2018-75,5846,goal,left,,5-0
+2018-75,5846,type_change,left,7,2 to 16
+2018-75,5846,type_change,left,11,4 to 1
+2018-75,5846,type_change,right,6,14 to 1
+2018-76,1922,goal,left,,1-0
+2018-76,5575,type_change,left,6,7 to 14
+2018-76,5575,type_change,left,7,12 to 15
+2018-76,5759,type_change,right,6,12 to 3
+2018-76,5814,type_change,right,8,17 to 14
+2018-76,5837,type_change,right,7,11 to 7
+2018-77,2673,goal,right,,0-1
+2018-77,3132,goal,right,,0-2
+2018-77,4793,goal,right,,0-3
+2018-77,4975,goal,right,,0-4
+2018-77,5215,goal,right,,0-5
+2018-77,5517,type_change,right,9,15 to 5
+2018-77,5617,type_change,left,7,16 to 5
+2018-77,5672,type_change,right,7,16 to 12
+2018-77,5902,type_change,left,6,9 to 12
+2018-77,5902,type_change,right,6,9 to 2
+2018-77,5905,type_change,left,9,15 to 2
+2018-78,860,goal,right,,0-1
+2018-78,1244,goal,right,,0-2
+2018-78,1408,goal,left,,1-2
+2018-78,2725,goal,right,,1-3
+2018-78,2814,goal,right,,1-4
+2018-78,4007,goal,right,,1-5
+2018-78,4369,goal,right,,1-6
+2018-78,5542,goal,right,,1-7
+2018-78,5542,type_change,right,9,8 to 3
+2018-78,5762,type_change,right,10,13 to 15
+2018-78,5762,type_change,left,6,12 to 3
+2018-78,5762,type_change,right,6,7 to 2
+2018-78,5762,type_change,left,7,9 to 15
+2018-78,5762,type_change,left,8,16 to 2
+2018-79,1612,type_change,left,5,3 to 9
+2018-79,1612,type_change,left,7,13 to 16
+2018-79,1842,goal,right,,0-1
+2018-79,4690,type_change,left,5,9 to 2
+2018-79,5483,goal,left,,1-1
+2018-79,5485,type_change,right,7,7 to 5
+2018-79,5485,type_change,right,8,1 to 3
+2018-80,963,goal,right,,0-1
+2018-80,1840,goal,left,,1-1
+2018-80,3999,goal,right,,1-2
+2018-80,5679,goal,right,,1-3
+2018-80,5679,type_change,left,9,17 to 6
+2018-80,5784,goal,left,,2-3
+2018-80,5925,type_change,left,7,13 to 1
+2018-80,5939,type_change,left,10,14 to 10
+2018-81,163,goal,left,,1-0
+2018-81,467,goal,right,,1-1
+2018-81,2644,goal,left,,2-1
+2018-81,3535,goal,right,,2-2
+2018-81,5055,goal,left,,3-2
+2018-81,5501,type_change,right,9,2 to 3
+2018-81,5811,goal,left,,4-2
+2018-81,5811,type_change,right,7,8 to 12
+2018-81,5811,type_change,right,8,11 to 6
+2018-82,370,goal,right,,0-1
+2018-82,978,goal,left,,1-1
+2018-82,1843,goal,right,,1-2
+2018-82,2391,goal,left,,2-2
+2018-82,2853,goal,right,,2-3
+2018-82,5030,goal,right,,2-4
+2018-82,5396,goal,left,,3-4
+2018-82,5516,type_change,left,9,15 to 11
+2018-82,5747,type_change,left,8,8 to 1
+2018-83,2880,goal,left,,1-0
+2018-83,4376,goal,right,,1-1
+2018-83,4554,goal,left,,2-1
+2018-83,4694,goal,right,,2-2
+2018-83,5051,goal,right,,2-3
+2018-84,1514,goal,right,,0-1
+2018-84,2848,goal,left,,1-1
+2018-84,3883,goal,right,,1-2
+2018-84,4075,goal,right,,1-3
+2018-84,4229,goal,left,,2-3
+2018-84,5556,type_change,right,9,4 to 13
+2018-84,5695,type_change,left,8,14 to 13
+2018-84,5844,type_change,left,7,8 to 5
+2018-84,5844,type_change,right,7,8 to 5
+2018-85,662,goal,right,,0-1
+2018-85,2080,goal,right,,0-2
+2018-85,3112,goal,right,,0-3
+2018-85,3218,goal,right,,0-4
+2018-85,3378,goal,right,,0-5
+2018-85,4439,goal,right,,0-6
+2018-85,4790,goal,right,,0-7
+2018-85,5084,goal,right,,0-8
+2018-85,5360,goal,right,,0-9
+2018-85,5604,goal,right,,0-10
+2018-85,5604,type_change,left,9,8 to 6
+2018-85,5604,type_change,right,9,8 to 6
+2018-85,5604,type_change,right,6,17 to 4
+2018-85,5643,type_change,right,11,7 to 15
+2018-85,5649,type_change,left,6,2 to 4
+2018-86,1234,goal,left,,1-0
+2018-86,1546,goal,left,,2-0
+2018-86,3445,goal,left,,3-0
+2018-86,4864,goal,left,,4-0
+2018-86,5849,type_change,right,8,4 to 15
+2018-87,2286,goal,left,,1-0
+2018-87,3747,goal,left,,2-0
+2018-87,5693,type_change,right,9,13 to 7
+2018-87,5916,type_change,left,9,13 to 7
+2018-87,5918,type_change,right,11,2 to 8
+2018-87,5928,type_change,right,10,5 to 17
+2018-88,464,goal,left,,1-0
+2018-88,1137,goal,left,,2-0
+2018-88,1445,goal,left,,3-0
+2018-88,2178,goal,left,,4-0
+2018-88,2977,goal,left,,5-0
+2018-88,5606,goal,left,,6-0
+2018-88,5704,type_change,right,6,9 to 13
+2018-88,5889,type_change,right,9,7 to 2
+2018-89,2700,goal,left,,1-0
+2018-89,3244,goal,left,,2-0
+2018-89,3865,goal,right,,2-1
+2018-89,5364,goal,right,,2-2
+2018-89,5525,goal,left,,3-2
+2018-89,5525,type_change,right,7,1 to 12
+2018-89,5807,type_change,left,11,15 to 12
+2018-89,5807,type_change,left,6,3 to 2
+2018-89,5807,type_change,right,6,7 to 2
+2018-89,5807,type_change,left,7,1 to 14
+2018-89,5807,type_change,right,8,11 to 14
+2018-90,126,goal,left,,1-0
+2018-90,2834,goal,right,,1-1
+2018-90,3236,goal,left,,2-1
+2018-90,3847,goal,right,,2-2
+2018-90,5501,type_change,left,9,13 to 9
+2018-90,5501,type_change,right,9,4 to 9
+2018-90,5722,goal,left,,3-2
+2018-90,5837,type_change,left,7,14 to 12
+2018-90,5858,type_change,left,6,7 to 10
+2018-91,5902,type_change,right,11,15 to 10
+2018-91,5902,type_change,left,7,16 to 5
+2018-92,390,goal,right,,0-1
+2018-92,1603,goal,left,,1-1
+2018-92,1816,goal,left,,2-1
+2018-92,2198,goal,left,,3-1
+2018-92,2855,goal,left,,4-1
+2018-92,5655,goal,left,,5-1
+2018-92,5655,type_change,left,9,2 to 12
+2018-92,5655,type_change,right,9,2 to 12
+2018-92,5655,type_change,right,8,11 to 10
+2018-92,5744,type_change,left,6,4 to 10
+2018-92,5744,type_change,left,8,11 to 17
+2018-93,831,goal,left,,1-0
+2018-93,2213,goal,left,,2-0
+2018-93,2623,goal,left,,3-0
+2018-93,3330,goal,right,,3-1
+2018-93,4254,goal,right,,3-2
+2018-93,4456,goal,left,,4-2
+2018-93,4834,goal,left,,5-2
+2018-93,5893,type_change,left,8,13 to 16
+2018-93,5903,type_change,left,7,10 to 9
+2018-94,957,goal,left,,1-0
+2018-94,1774,goal,left,,2-0
+2018-94,3000,crash,right,9,last command
+2018-94,3459,goal,right,,2-1
+2018-94,5637,goal,left,,3-1
+2018-94,5637,type_change,left,9,1 to 10
+2018-94,5846,type_change,right,6,6 to 10
+2018-94,5846,type_change,left,7,12 to 8
+2018-94,5846,type_change,left,8,4 to 2
+2018-94,5846,type_change,right,8,4 to 8
+2018-94,5846,type_change,right,7,12 to 2
+2018-95,2818,goal,left,,1-0
+2018-95,5617,type_change,right,7,13 to 15
+2018-95,5947,goal,right,,1-1
+2018-95,5947,type_change,right,6,7 to 1
+2018-95,5947,type_change,right,8,8 to 5
+2018-96,556,goal,right,,0-1
+2018-96,2556,goal,right,,0-2
+2018-96,5561,type_change,left,7,9 to 7
+2018-96,5561,type_change,left,9,16 to 11
+2018-96,5784,type_change,left,6,13 to 8
+2018-96,5784,type_change,right,7,9 to 7
+2018-96,5968,type_change,right,6,13 to 11
+2018-96,5971,type_change,right,9,16 to 8
+2018-97,5932,goal,right,,0-1
+2018-98,271,goal,right,,0-1
+2018-98,1323,goal,left,,1-1
+2018-98,1927,goal,left,,2-1
+2018-98,4374,goal,left,,3-1
+2018-98,4721,goal,right,,3-2
+2018-98,5111,goal,right,,3-3
+2018-98,5501,type_change,right,9,13 to 8
+2018-98,5673,type_change,right,8,17 to 7
+2018-98,5744,goal,left,,4-3
+2018-98,5859,type_change,left,8,17 to 8
+2018-99,698,goal,right,,0-1
+2018-99,1098,goal,right,,0-2
+2018-99,2706,goal,right,,0-3
+2018-99,3151,goal,right,,0-4
+2018-99,3446,goal,right,,0-5
+2018-99,3691,goal,left,,1-5
+2018-99,4259,goal,right,,1-6
+2018-99,5973,goal,right,,1-7
+2018-99,5973,type_change,left,7,17 to 7
+2018-99,5973,type_change,left,8,4 to 1
+2018-99,5973,type_change,left,10,9 to 13
+2018-100,485,goal,left,,1-0
+2018-100,3137,goal,left,,2-0
+2018-100,3522,goal,left,,3-0
+2018-100,5894,type_change,right,9,11 to 5
+2018-100,5907,type_change,right,11,2 to 17
+2018-100,5997,type_change,right,7,15 to 16
+2018-12,1200,goal,left,,1-0
+2018-12,1743,type_change,left,5,11 to 1
+2018-12,1743,type_change,left,7,2 to 9
+2018-12,2968,goal,right,,1-1
+2018-12,3457,goal,left,,2-1
+2018-12,4543,type_change,left,5,1 to 6
+2018-12,4846,goal,left,,3-1
+2018-12,5836,goal,right,,3-2
+2018-13,3237,goal,right,,0-1
+2018-13,4310,goal,left,,1-1
+2018-13,5368,type_change,right,7,16 to 8
+2018-13,5509,type_change,right,6,15 to 5
+2018-13,5509,type_change,right,8,12 to 17
+2018-13,5795,type_change,left,9,3 to 6
+2018-13,5924,type_change,left,6,9 to 13
+2018-14,2701,goal,left,,1-0
+2018-14,3882,goal,left,,2-0
+2018-14,5518,type_change,left,7,10 to 3
+2018-14,5551,type_change,left,3,14 to 6
+2018-14,5990,type_change,right,6,11 to 7
+2018-14,5995,type_change,right,11,14 to 10
+2018-15,4337,goal,right,,0-1
+2018-15,5628,type_change,left,7,11 to 16
+2018-16,5914,goal,left,,1-0
+2018-16,5914,type_change,left,8,7 to 12
+2018-17,2352,goal,left,,1-0
+2018-17,5292,goal,left,,2-0
+2018-17,5607,type_change,right,8,2 to 10
+2018-18,5612,type_change,left,9,5 to 6
+2018-18,5793,type_change,left,7,4 to 12
+2018-18,5793,type_change,right,7,4 to 6
+2018-18,5842,type_change,right,11,13 to 12
+2018-19,862,goal,right,,0-1
+2018-19,1211,goal,right,,0-2
+2018-19,1540,goal,right,,0-3
+2018-19,1540,type_change,right,5,13 to 10
+2018-19,1540,type_change,right,7,12 to 8
+2018-19,4814,type_change,right,5,10 to 15
+2018-20,1461,goal,right,,0-1
+2018-20,1502,type_change,left,5,16 to 1
+2018-20,1502,type_change,left,7,17 to 10
+2018-20,1995,goal,left,,1-1
+2018-20,2793,goal,left,,2-1
+2018-20,4113,goal,left,,3-1
+2018-20,4705,type_change,left,5,1 to 9
+2018-20,5464,type_change,right,4,4 to 17
+2018-20,5464,type_change,right,6,6 to 16
+2018-20,5464,type_change,right,7,3 to 5
+2018-20,5826,goal,left,,4-1
+2018-20,5943,goal,left,,5-1
+2018-21,967,goal,left,,1-0
+2018-21,4896,goal,left,,2-0
+2018-21,5540,type_change,left,7,7 to 9
+2018-21,5540,type_change,left,9,16 to 17
+2018-21,5540,type_change,right,9,16 to 9
+2018-21,5673,type_change,left,8,1 to 3
+2018-21,5673,type_change,right,8,1 to 17
+2018-21,5873,type_change,right,6,13 to 3
+2018-22,2883,goal,right,,0-1
+2018-22,3780,goal,right,,0-2
+2018-22,4814,goal,right,,0-3
+2018-22,5331,type_change,left,8,7 to 17
+2018-22,5391,type_change,left,7,3 to 16
+2018-22,5479,goal,right,,0-4
+2018-22,5903,type_change,left,2,2 to 11
+2018-22,5903,type_change,right,7,9 to 1
+2018-23,3459,goal,left,,1-0
+2018-23,4158,goal,right,,1-1
+2018-23,5231,goal,right,,1-2
+2018-23,5731,type_change,left,8,15 to 4
+2018-23,5929,type_change,left,11,9 to 6
+2018-24,2197,goal,left,,1-0
+2018-24,3432,goal,left,,2-0
+2018-24,3884,goal,left,,3-0
+2018-24,5541,type_change,right,8,15 to 12
+2018-24,5794,type_change,left,8,4 to 15
+2018-24,5803,type_change,right,6,7 to 13
+2018-24,5804,type_change,left,7,1 to 13
+2018-24,5805,type_change,right,7,4 to 9
+2018-25,1397,goal,left,,1-0
+2018-25,1700,goal,left,,2-0
+2018-25,2792,goal,left,,3-0
+2018-26,336,goal,left,,1-0
+2018-26,1099,goal,right,,1-1
+2018-26,1374,goal,right,,1-2
+2018-26,1525,type_change,right,5,2 to 14
+2018-26,1525,type_change,right,7,8 to 12
+2018-26,3515,goal,right,,1-3
+2018-26,4161,goal,left,,2-3
+2018-26,4397,goal,right,,2-4
+2018-26,4502,type_change,right,5,14 to 1
+2018-26,4871,goal,right,,2-5
+2018-26,5157,goal,right,,2-6
+2018-26,5789,type_change,left,9,16 to 14
+2018-26,5791,type_change,left,5,4 to 12
+2018-26,5792,type_change,left,6,15 to 1
+2018-27,1819,goal,right,,0-1
+2018-27,2183,goal,right,,0-2
+2018-27,3855,goal,right,,0-3
+2018-27,5973,type_change,right,9,17 to 16
+2018-27,5973,type_change,right,11,13 to 3
+2018-27,5979,type_change,right,6,15 to 6
+2018-27,5980,type_change,left,7,9 to 16
+2018-28,1621,type_change,left,5,9 to 10
+2018-28,1621,type_change,left,7,5 to 4
+2018-28,3811,goal,left,,1-0
+2018-28,4603,goal,left,,2-0
+2018-28,4603,type_change,left,5,10 to 17
+2018-28,5604,type_change,right,9,15 to 10
+2018-28,5640,type_change,right,8,9 to 4
+2018-28,5950,type_change,right,10,14 to 17
+2018-29,309,goal,right,,0-1
+2018-29,1122,goal,right,,0-2
+2018-29,1631,goal,right,,0-3
+2018-29,2003,goal,right,,0-4
+2018-29,2567,goal,right,,0-5
+2018-29,3969,goal,right,,0-6
+2018-29,4977,goal,right,,0-7
+2018-29,5575,goal,right,,0-8
+2018-29,5885,goal,right,,0-9
+2018-29,5885,type_change,left,7,8 to 6
+2018-30,594,goal,right,,0-1
+2018-30,2303,goal,right,,0-2
+2018-30,2596,goal,right,,0-3
+2018-30,3527,goal,right,,0-4
+2018-30,5433,type_change,left,6,7 to 15
+2018-30,5433,type_change,left,7,5 to 11
+2018-30,5433,type_change,left,8,17 to 3
+2018-31,982,goal,right,,0-1
+2018-31,5990,type_change,right,6,6 to 3
+2018-31,5992,type_change,left,8,14 to 3
+2018-31,5992,type_change,right,8,14 to 5
+2018-31,5994,type_change,left,10,8 to 5
+2018-32,968,goal,left,,1-0
+2018-32,1204,goal,left,,2-0
+2018-32,2133,goal,left,,3-0
+2018-32,5760,type_change,left,8,16 to 12
+2018-33,800,goal,left,,1-0
+2018-33,1401,goal,right,,1-1
+2018-33,1502,type_change,right,5,15 to 4
+2018-33,1502,type_change,right,7,9 to 14
+2018-33,4502,type_change,right,5,4 to 10
+2018-33,4698,goal,right,,1-2
+2018-33,5009,goal,left,,2-2
+2018-34,2759,goal,right,,0-1
+2018-34,5685,type_change,right,7,17 to 9
+2018-34,5685,type_change,left,6,2 to 9
+2018-34,5685,type_change,right,6,2 to 1
+2018-34,5793,goal,left,,1-1
+2018-34,5793,type_change,right,11,8 to 11
+2018-35,1735,goal,left,,1-0
+2018-35,3000,crash,left,1,last command
+2018-35,3383,goal,right,,1-1
+2018-35,5113,goal,right,,1-2
+2018-35,5781,type_change,right,6,3 to 1
+2018-35,5781,type_change,right,7,10 to 6
+2018-35,5781,type_change,right,8,4 to 12
+2018-35,5917,type_change,left,7,11 to 10
+2018-36,1425,goal,left,,1-0
+2018-36,1668,type_change,left,5,2 to 6
+2018-36,1668,type_change,left,7,13 to 11
+2018-36,4641,type_change,left,5,6 to 7
+2018-37,5838,type_change,left,8,1 to 11
+2018-37,5840,type_change,left,10,9 to 3
+2018-37,5847,type_change,left,6,10 to 6
+2018-38,491,goal,right,,0-1
+2018-38,1288,goal,left,,1-1
+2018-38,2007,goal,left,,2-1
+2018-38,4374,goal,right,,2-2
+2018-38,5591,type_change,left,3,17 to 8
+2018-38,5591,type_change,left,5,16 to 6
+2018-38,5591,type_change,left,7,2 to 10
+2018-38,5591,type_change,right,9,7 to 2
+2018-38,5715,type_change,right,6,15 to 11
+2018-38,5804,type_change,right,7,10 to 8
+2018-39,167,goal,left,,1-0
+2018-39,1567,goal,left,,2-0
+2018-39,2108,goal,left,,3-0
+2018-39,4574,goal,left,,4-0
+2018-39,5928,type_change,left,10,6 to 9
+2018-39,5957,type_change,left,6,11 to 17
+2018-40,2237,goal,left,,1-0
+2018-40,2921,goal,left,,2-0
+2018-40,5300,goal,left,,3-0
+2018-40,5435,goal,right,,3-1
+2018-40,5715,type_change,left,6,9 to 11
+2018-40,5717,type_change,right,8,9 to 11
+2018-41,5619,type_change,right,9,16 to 8
+2018-41,5628,type_change,left,7,11 to 8
+2018-41,5629,type_change,left,8,2 to 4
+2018-41,5661,type_change,right,7,11 to 4
+2018-41,5662,type_change,right,8,2 to 13
+2018-41,5970,type_change,left,6,17 to 13
+2018-42,943,goal,left,,1-0
+2018-42,1498,goal,right,,1-1
+2018-42,1776,goal,right,,1-2
+2018-42,3079,goal,left,,2-2
+2018-42,4243,goal,right,,2-3
+2018-42,5256,goal,right,,2-4
+2018-42,5660,type_change,left,7,12 to 15
+2018-42,5660,type_change,left,9,3 to 4
+2018-42,5660,type_change,right,7,12 to 15
+2018-42,5662,type_change,left,8,6 to 17
+2018-42,5922,goal,left,,3-4
+2018-42,5922,type_change,right,6,10 to 4
+2018-42,5922,type_change,right,8,6 to 17
+2018-43,2055,goal,right,,0-1
+2018-43,2472,goal,left,,1-1
+2018-43,5535,goal,right,,1-2
+2018-44,327,goal,right,,0-1
+2018-44,3200,goal,right,,0-2
+2018-44,5662,type_change,left,8,9 to 5
+2018-44,5891,type_change,left,6,8 to 15
+2018-44,5892,type_change,left,7,3 to 4
+2018-44,5892,type_change,right,7,17 to 5
+2018-44,5893,type_change,right,8,3 to 15
+2018-45,933,goal,left,,1-0
+2018-45,4195,goal,right,,1-1
+2018-45,4750,goal,right,,1-2
+2018-45,5009,goal,left,,2-2
+2018-45,5558,type_change,right,9,3 to 15
+2018-45,5563,type_change,right,8,9 to 12
+2018-45,5730,type_change,left,6,9 to 15
+2018-45,5730,type_change,right,7,17 to 13
+2018-45,5730,type_change,left,8,17 to 12
+2018-45,5881,type_change,left,7,1 to 13
+2018-46,1867,goal,right,,0-1
+2018-46,2904,goal,left,,1-1
+2018-46,3116,goal,right,,1-2
+2018-46,4236,goal,right,,1-3
+2018-46,5547,goal,right,,1-4
+2018-46,5547,type_change,right,9,2 to 16
+2018-46,5627,type_change,left,6,8 to 16
+2018-46,5627,type_change,right,6,6 to 3
+2018-46,5677,type_change,right,7,9 to 10
+2018-46,5823,type_change,left,7,9 to 3
+2018-46,5845,type_change,left,8,17 to 10
+2018-47,5507,type_change,left,9,7 to 17
+2018-47,5519,type_change,left,8,5 to 16
+2018-47,5647,type_change,right,6,2 to 17
+2018-47,5647,type_change,right,8,5 to 16
+2018-47,5647,type_change,right,10,12 to 10
+2018-47,5750,goal,left,,1-0
+2018-47,5950,type_change,left,10,12 to 10
+2018-48,1428,goal,left,,1-0
+2018-48,4906,goal,left,,2-0
+2018-49,3273,goal,left,,1-0
+2018-49,5529,type_change,right,9,2 to 16
+2018-49,5531,type_change,left,9,2 to 16
+2018-49,5782,type_change,left,10,10 to 17
+2018-49,5782,type_change,left,6,8 to 14
+2018-49,5782,type_change,right,6,8 to 17
+2018-49,5782,type_change,right,10,10 to 14
+2018-6,141,goal,left,,1-0
+2018-6,1016,goal,right,,1-1
+2018-6,1903,goal,left,,2-1
+2018-6,2247,goal,left,,3-1
+2018-6,3449,goal,left,,4-1
+2018-6,5444,goal,left,,5-1
+2018-6,5587,goal,left,,6-1
+2018-6,5587,type_change,right,6,9 to 2
+2018-6,5587,type_change,left,8,16 to 2
+2018-6,5702,type_change,right,8,16 to 13
+2018-6,5705,type_change,left,7,17 to 13
+2018-6,5705,type_change,right,7,17 to 11
+2018-6,5810,goal,right,,6-2
+2018-5,264,goal,right,,0-1
+2018-5,3588,goal,left,,1-1
+2018-5,5938,type_change,left,9,9 to 8
+2018-5,5951,type_change,left,11,3 to 17
+2018-5,6001,type_change,right,7,6 to 8
+2018-5,6001,type_change,right,8,15 to 17
+2018-5,7296,goal,right,,1-2
+2018-4,1796,goal,left,,1-0
+2018-4,2398,goal,left,,2-0
+2018-4,4797,goal,left,,3-0
+2018-4,5718,type_change,left,6,13 to 15
+2018-4,5718,type_change,left,8,1 to 8
+2018-3,3202,goal,right,,0-1
+2018-3,3302,goal,left,,1-1
+2018-3,5709,type_change,right,6,15 to 3
+2018-3,5709,type_change,right,7,8 to 14
+2018-3,5709,type_change,right,8,12 to 10
+2018-3,6001,type_change,left,8,8 to 12
+2018-3,7550,goal,left,,2-1
+2018-2,2141,goal,right,,0-1
+2018-2,3361,goal,right,,0-2
+2018-1,408,goal,right,,0-1
+2018-1,1232,goal,left,,1-1
+2018-1,1324,goal,right,,1-2
+2018-1,1503,goal,left,,2-2
+2018-1,1742,goal,left,,3-2
+2018-1,4256,goal,left,,4-2
+2018-1,4384,goal,right,,4-3
+2018-1,4612,goal,right,,4-4
+2018-1,5935,type_change,right,6,13 to 6
+2018-1,5937,type_change,right,8,5 to 3
+2018-1,5938,type_change,right,9,15 to 12
+2018-1,5947,type_change,left,7,14 to 5
+2018-1,5948,type_change,left,8,17 to 12
+2018-1,6283,goal,right,,4-5
+2018-1,6533,goal,left,,5-5
+2018-1,6888,goal,left,,6-5
+2018-1,7869,goal,left,,7-5
+2018-8,1502,type_change,left,5,17 to 13
+2018-8,1502,type_change,left,7,15 to 9
+2018-8,2542,goal,right,,0-1
+2018-8,4502,type_change,left,5,13 to 12
+2018-7,1803,goal,right,,0-1
+2018-7,4708,goal,left,,1-1
+2018-7,7001,type_change,left,11,12 to 15
+2018-9,441,goal,right,,0-1
+2018-9,1090,goal,left,,1-1
+2018-9,2579,goal,right,,1-2
+2018-9,4071,goal,left,,2-2
+2018-9,4582,goal,left,,3-2
+2018-9,5057,goal,right,,3-3
+2018-9,5515,type_change,right,9,5 to 12
+2018-9,5716,type_change,left,8,16 to 12
+2018-9,5716,type_change,left,10,11 to 3
+2018-9,5716,type_change,left,6,15 to 10
+2018-9,5716,type_change,right,8,16 to 3
+2018-9,5716,type_change,right,7,4 to 10
+2018-10,135,goal,left,,1-0
+2018-10,291,goal,right,,1-1
+2018-10,2596,goal,left,,2-1
+2018-10,5536,type_change,left,9,11 to 14
+2018-11,272,goal,right,,0-1
+2018-11,1908,crash,right,4,last command

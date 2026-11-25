@@ -1,0 +1,1695 @@
+match_id,cycle,kind,side,unum,detail
+2023-244,3529,goal,right,,0-1
+2023-244,4753,goal,left,,1-1
+2023-244,5512,type_change,left,8,9 to 13
+2023-244,5512,type_change,right,9,3 to 13
+2023-244,5708,type_change,left,10,14 to 8
+2023-244,5708,type_change,right,10,14 to 8
+2023-244,5716,type_change,left,7,6 to 7
+2023-244,5716,type_change,right,7,6 to 7
+2023-250,2320,goal,left,,1-0
+2023-250,3185,goal,left,,2-0
+2023-250,3485,goal,left,,3-0
+2023-250,4245,goal,left,,4-0
+2023-250,5557,type_change,right,8,9 to 13
+2023-250,5557,type_change,right,10,14 to 8
+2023-238,117,goal,left,,1-0
+2023-238,736,goal,left,,2-0
+2023-238,2120,goal,left,,3-0
+2023-238,3292,goal,left,,4-0
+2023-238,4121,goal,right,,4-1
+2023-238,5661,type_change,left,7,6 to 8
+2023-238,5661,type_change,left,8,9 to 13
+2023-238,5661,type_change,left,9,3 to 7
+2023-238,5661,type_change,right,7,6 to 13
+2023-238,5706,type_change,right,8,9 to 8
+2023-245,885,goal,left,,1-0
+2023-245,3977,goal,left,,2-0
+2023-245,5694,type_change,right,7,16 to 4
+2023-245,5695,type_change,right,8,1 to 6
+2023-251,843,goal,left,,1-0
+2023-251,1848,goal,right,,1-1
+2023-251,3673,goal,right,,1-2
+2023-251,4293,goal,right,,1-3
+2023-251,4812,goal,right,,1-4
+2023-251,5048,goal,right,,1-5
+2023-251,5501,type_change,left,4,12 to 6
+2023-251,5501,type_change,left,8,13 to 1
+2023-251,5501,type_change,right,8,13 to 6
+2023-251,5693,type_change,left,6,3 to 9
+2023-251,5693,type_change,right,6,11 to 1
+2023-251,5694,type_change,right,7,5 to 9
+2023-239,821,goal,right,,0-1
+2023-239,5501,type_change,left,8,12 to 8
+2023-239,5501,type_change,right,6,1 to 8
+2023-239,5501,type_change,right,9,14 to 2
+2023-239,5501,type_change,right,10,16 to 17
+2023-239,5666,type_change,left,9,1 to 2
+2023-239,5792,type_change,left,6,5 to 17
+2023-246,828,goal,right,,0-1
+2023-246,1173,goal,left,,1-1
+2023-246,1560,goal,left,,2-1
+2023-246,2025,goal,left,,3-1
+2023-246,2962,goal,right,,3-2
+2023-246,3347,goal,right,,3-3
+2023-246,3573,goal,right,,3-4
+2023-246,4636,goal,left,,4-4
+2023-246,5501,type_change,left,9,2 to 16
+2023-246,5640,type_change,left,8,8 to 9
+2023-246,5880,type_change,left,6,3 to 7
+2023-252,692,goal,left,,1-0
+2023-252,2202,goal,right,,1-1
+2023-252,3228,goal,left,,2-1
+2023-252,4949,goal,right,,2-2
+2023-252,5969,type_change,left,7,5 to 1
+2023-252,5969,type_change,right,7,5 to 1
+2023-252,5970,type_change,right,8,13 to 15
+2023-252,5979,type_change,right,6,11 to 16
+2023-240,2837,goal,left,,1-0
+2023-240,3704,goal,left,,2-0
+2023-240,5663,type_change,right,8,3 to 9
+2023-253,2255,goal,right,,0-1
+2023-253,2960,goal,right,,0-2
+2023-253,5966,goal,right,,0-3
+2023-247,666,goal,right,,0-1
+2023-247,1716,goal,left,,1-1
+2023-247,2896,goal,left,,2-1
+2023-247,3566,goal,right,,2-2
+2023-247,3674,goal,left,,3-2
+2023-247,5450,goal,left,,4-2
+2023-247,5793,type_change,right,7,8 to 1
+2023-247,5794,type_change,right,8,14 to 3
+2023-241,3801,goal,left,,1-0
+2023-241,4895,goal,left,,2-0
+2023-241,5501,type_change,left,6,9 to 6
+2023-241,5501,type_change,left,9,3 to 17
+2023-241,5501,type_change,right,8,9 to 6
+2023-241,5969,type_change,left,7,2 to 12
+2023-241,5969,type_change,right,7,11 to 17
+2023-241,5979,type_change,right,6,3 to 12
+2023-254,2373,goal,right,,0-1
+2023-248,4521,goal,right,,0-1
+2023-248,5518,type_change,left,9,16 to 1
+2023-248,5518,type_change,right,8,13 to 1
+2023-248,5696,type_change,right,7,12 to 6
+2023-248,5696,type_change,left,8,13 to 6
+2023-248,5811,type_change,left,7,12 to 10
+2023-242,563,goal,left,,1-0
+2023-242,5839,type_change,left,8,10 to 6
+2023-242,5839,type_change,left,7,4 to 17
+2023-242,5839,type_change,right,6,13 to 6
+2023-242,5839,type_change,right,7,10 to 17
+2023-242,5839,type_change,right,8,11 to 12
+2023-242,5839,type_change,left,10,7 to 12
+2023-255,1415,goal,right,,0-1
+2023-255,1994,goal,right,,0-2
+2023-255,2145,goal,right,,0-3
+2023-255,2465,goal,right,,0-4
+2023-255,2625,goal,right,,0-5
+2023-255,3113,goal,right,,0-6
+2023-255,3354,goal,right,,0-7
+2023-255,3455,goal,right,,0-8
+2023-255,5123,goal,right,,0-9
+2023-255,5284,goal,right,,0-10
+2023-255,5636,type_change,right,9,11 to 16
+2023-255,5958,type_change,left,7,10 to 16
+2023-255,5959,type_change,right,8,10 to 4
+2023-255,5961,type_change,right,10,1 to 9
+2023-249,5554,type_change,left,8,13 to 7
+2023-249,5554,type_change,left,9,16 to 9
+2023-249,5554,type_change,right,8,13 to 9
+2023-249,5554,type_change,right,9,16 to 7
+2023-249,5554,type_change,left,11,1 to 4
+2023-249,5628,type_change,right,7,3 to 4
+2023-243,431,goal,left,,1-0
+2023-243,2801,goal,left,,2-0
+2023-243,3570,goal,left,,3-0
+2023-243,3770,goal,left,,4-0
+2023-243,4256,goal,left,,5-0
+2023-243,4600,goal,left,,6-0
+2023-243,4980,goal,left,,7-0
+2023-243,5433,goal,left,,8-0
+2023-243,5526,type_change,left,10,13 to 6
+2023-243,5526,type_change,right,8,10 to 6
+2023-243,5526,type_change,left,6,10 to 3
+2023-243,5738,type_change,right,7,12 to 3
+2023-243,5741,type_change,left,5,8 to 16
+2023-243,5748,type_change,right,6,7 to 16
+2023-133,2141,goal,left,,1-0
+2023-133,2860,goal,left,,2-0
+2023-133,5339,goal,left,,3-0
+2023-133,5640,type_change,right,5,13 to 10
+2023-133,5640,type_change,right,10,1 to 2
+2023-133,5794,type_change,left,8,8 to 10
+2023-112,174,goal,left,,1-0
+2023-112,1186,goal,left,,2-0
+2023-112,2024,goal,left,,3-0
+2023-112,5035,goal,left,,4-0
+2023-112,5405,goal,left,,5-0
+2023-112,5574,type_change,left,9,8 to 10
+2023-112,5694,type_change,left,7,11 to 12
+2023-112,5694,type_change,right,7,11 to 13
+2023-112,5789,type_change,right,6,17 to 10
+2023-112,5952,type_change,right,8,16 to 12
+2023-112,5952,type_change,left,10,3 to 13
+2023-134,680,goal,right,,0-1
+2023-134,1279,goal,right,,0-2
+2023-134,1661,goal,right,,0-3
+2023-134,3949,goal,left,,1-3
+2023-134,4394,goal,right,,1-4
+2023-134,5033,goal,right,,1-5
+2023-134,5551,goal,right,,1-6
+2023-134,5551,type_change,left,9,12 to 3
+2023-134,5945,type_change,left,8,13 to 1
+2023-134,5945,type_change,left,5,6 to 11
+2023-113,700,goal,right,,0-1
+2023-113,899,goal,right,,0-2
+2023-113,2143,goal,left,,1-2
+2023-113,2224,goal,right,,1-3
+2023-113,3186,goal,left,,2-3
+2023-113,3504,goal,right,,2-4
+2023-113,3854,goal,right,,2-5
+2023-113,4012,goal,right,,2-6
+2023-113,4094,goal,right,,2-7
+2023-113,4875,goal,right,,2-8
+2023-113,5578,type_change,right,9,11 to 3
+2023-114,1137,goal,left,,1-0
+2023-114,3560,goal,right,,1-1
+2023-114,3973,goal,right,,1-2
+2023-114,5508,goal,right,,1-3
+2023-114,5596,type_change,right,8,4 to 6
+2023-114,5671,goal,left,,2-3
+2023-136,5858,type_change,left,6,15 to 5
+2023-115,5507,type_change,left,9,17 to 5
+2023-115,5661,type_change,right,7,2 to 5
+2023-115,5947,type_change,left,10,7 to 1
+2023-115,5947,type_change,right,8,8 to 1
+2023-137,873,goal,right,,0-1
+2023-137,1122,goal,right,,0-2
+2023-137,1900,goal,right,,0-3
+2023-137,2190,goal,right,,0-4
+2023-137,3129,goal,right,,0-5
+2023-137,5509,type_change,left,9,17 to 7
+2023-137,5519,type_change,left,8,15 to 11
+2023-137,5667,type_change,left,7,3 to 8
+2023-137,5667,type_change,right,8,15 to 7
+2023-116,5644,type_change,right,7,5 to 2
+2023-116,5644,type_change,right,9,12 to 15
+2023-116,5650,type_change,left,7,12 to 15
+2023-116,5651,type_change,left,8,11 to 2
+2023-116,5654,type_change,left,11,5 to 10
+2023-116,5902,type_change,right,6,4 to 10
+2023-138,1269,goal,right,,0-1
+2023-138,3188,goal,right,,0-2
+2023-138,3357,goal,left,,1-2
+2023-138,5501,type_change,right,9,1 to 10
+2023-138,5667,type_change,right,7,12 to 6
+2023-138,5913,type_change,right,6,3 to 2
+2023-117,366,goal,left,,1-0
+2023-117,5827,type_change,right,8,4 to 11
+2023-139,1321,goal,right,,0-1
+2023-139,5394,goal,left,,1-1
+2023-139,5568,type_change,left,5,3 to 9
+2023-139,5568,type_change,right,9,6 to 9
+2023-139,5568,type_change,right,10,1 to 13
+2023-118,574,goal,right,,0-1
+2023-118,847,goal,right,,0-2
+2023-118,1026,goal,right,,0-3
+2023-118,2797,goal,left,,1-3
+2023-118,3741,goal,right,,1-4
+2023-118,3962,goal,right,,1-5
+2023-118,4193,goal,right,,1-6
+2023-118,4830,goal,right,,1-7
+2023-118,5350,goal,right,,1-8
+2023-118,5501,type_change,right,8,9 to 7
+2023-118,5622,goal,right,,1-9
+2023-118,5622,type_change,left,7,12 to 7
+2023-118,5622,type_change,left,8,9 to 15
+2023-118,5727,type_change,right,7,12 to 15
+2023-118,5730,type_change,right,10,8 to 2
+2023-118,5820,type_change,left,6,10 to 2
+2023-119,228,goal,right,,0-1
+2023-119,834,goal,right,,0-2
+2023-119,1338,goal,right,,0-3
+2023-119,1531,goal,right,,0-4
+2023-119,1709,goal,right,,0-5
+2023-119,1880,goal,right,,0-6
+2023-119,2214,goal,right,,0-7
+2023-119,2505,goal,right,,0-8
+2023-119,3141,goal,right,,0-9
+2023-119,3253,goal,right,,0-10
+2023-119,3426,goal,right,,0-11
+2023-119,3573,goal,right,,0-12
+2023-119,3734,goal,right,,0-13
+2023-119,3929,goal,right,,0-14
+2023-119,4509,goal,right,,0-15
+2023-119,4863,goal,right,,0-16
+2023-119,4998,goal,right,,0-17
+2023-119,5372,goal,right,,0-18
+2023-119,5598,type_change,left,7,3 to 9
+2023-119,5598,type_change,left,8,15 to 8
+2023-119,5605,type_change,left,6,14 to 5
+2023-119,5606,type_change,right,7,15 to 9
+2023-119,5607,type_change,right,8,3 to 8
+2023-119,5609,type_change,right,10,1 to 10
+2023-141,803,goal,left,,1-0
+2023-141,1609,goal,left,,2-0
+2023-141,3586,goal,left,,3-0
+2023-141,4558,goal,left,,4-0
+2023-141,5182,goal,left,,5-0
+2023-141,5477,goal,left,,6-0
+2023-141,5553,type_change,right,6,4 to 16
+2023-141,5553,type_change,right,7,12 to 10
+2023-141,5553,type_change,right,10,6 to 14
+2023-141,5710,type_change,left,8,9 to 14
+2023-141,5710,type_change,left,6,7 to 16
+2023-141,5870,type_change,left,7,12 to 10
+2023-120,2756,goal,left,,1-0
+2023-120,3427,goal,left,,2-0
+2023-120,4731,goal,left,,3-0
+2023-120,5155,goal,left,,4-0
+2023-120,5300,goal,left,,5-0
+2023-120,5619,type_change,left,9,4 to 1
+2023-120,5629,type_change,right,8,3 to 1
+2023-120,5632,type_change,left,11,8 to 13
+2023-120,5871,type_change,left,8,3 to 15
+2023-120,5881,type_change,right,7,12 to 13
+2023-142,2768,goal,right,,0-1
+2023-121,430,goal,left,,1-0
+2023-121,5534,type_change,left,9,2 to 17
+2023-121,5599,type_change,left,11,6 to 1
+2023-121,5663,type_change,right,8,13 to 17
+2023-121,5782,type_change,right,7,6 to 1
+2023-121,5891,type_change,left,6,13 to 4
+2023-143,487,goal,left,,1-0
+2023-143,5571,goal,left,,2-0
+2023-143,5571,type_change,right,9,4 to 15
+2023-143,5753,goal,right,,2-1
+2023-143,5753,type_change,right,6,2 to 5
+2023-143,5753,type_change,right,7,1 to 8
+2023-122,830,goal,left,,1-0
+2023-122,3889,goal,left,,2-0
+2023-122,5501,type_change,left,8,4 to 11
+2023-144,343,goal,left,,1-0
+2023-123,1100,goal,right,,0-1
+2023-123,1383,goal,right,,0-2
+2023-123,1820,goal,right,,0-3
+2023-123,2631,goal,right,,0-4
+2023-123,3405,goal,right,,0-5
+2023-123,5745,type_change,left,7,14 to 2
+2023-123,5745,type_change,right,7,14 to 2
+2023-123,5745,type_change,left,8,6 to 12
+2023-123,5745,type_change,right,8,6 to 12
+2023-123,5791,type_change,right,6,7 to 10
+2023-123,5975,type_change,left,6,7 to 10
+2023-145,631,goal,right,,0-1
+2023-145,1131,goal,left,,1-1
+2023-145,2243,goal,left,,2-1
+2023-145,3348,goal,left,,3-1
+2023-145,4449,goal,left,,4-1
+2023-145,5814,type_change,left,6,10 to 6
+2023-145,5814,type_change,right,6,1 to 6
+2023-145,5815,type_change,left,7,5 to 15
+2023-145,5816,type_change,left,8,8 to 7
+2023-145,5816,type_change,right,8,8 to 15
+2023-124,704,goal,right,,0-1
+2023-124,2236,goal,right,,0-2
+2023-124,3291,goal,right,,0-3
+2023-124,3666,goal,right,,0-4
+2023-124,5501,type_change,left,6,3 to 7
+2023-124,5802,goal,right,,0-5
+2023-124,5802,type_change,left,8,15 to 1
+2023-146,1554,goal,left,,1-0
+2023-146,2731,goal,left,,2-0
+2023-146,5501,type_change,left,9,2 to 13
+2023-146,5501,type_change,right,9,2 to 13
+2023-146,5713,type_change,right,8,17 to 1
+2023-146,5713,type_change,right,10,10 to 6
+2023-146,5815,type_change,left,7,8 to 1
+2023-146,5816,type_change,left,8,17 to 6
+2023-125,2850,goal,right,,0-1
+2023-125,4361,goal,right,,0-2
+2023-125,5209,goal,left,,1-2
+2023-125,5501,type_change,left,6,12 to 16
+2023-125,5501,type_change,left,7,13 to 2
+2023-125,5501,type_change,right,8,12 to 16
+2023-125,5573,type_change,right,7,3 to 2
+2023-125,5816,type_change,left,8,15 to 5
+2023-147,673,goal,left,,1-0
+2023-147,2784,goal,right,,1-1
+2023-147,5569,type_change,right,2,9 to 6
+2023-126,2057,goal,left,,1-0
+2023-126,2387,goal,left,,2-0
+2023-126,5695,type_change,right,8,10 to 7
+2023-126,5912,goal,left,,3-0
+2023-126,5912,type_change,left,10,12 to 7
+2023-126,5912,type_change,right,7,17 to 4
+2023-126,5912,type_change,left,8,17 to 4
+2023-126,5937,type_change,left,6,10 to 5
+2023-148,2932,goal,left,,1-0
+2023-148,4338,goal,left,,2-0
+2023-148,5606,type_change,right,7,6 to 17
+2023-148,5606,type_change,right,9,1 to 7
+2023-148,5607,type_change,left,8,12 to 17
+2023-148,5968,type_change,right,6,16 to 9
+2023-148,5969,type_change,left,7,6 to 7
+2023-148,5972,type_change,left,10,11 to 9
+2023-127,1955,crash,left,3,last command
+2023-127,2070,goal,right,,0-1
+2023-127,3623,goal,left,,1-1
+2023-127,3898,crash,left,6,last command
+2023-127,4033,goal,right,,1-2
+2023-127,4250,goal,left,,2-2
+2023-127,4281,crash,left,8,last command
+2023-127,4459,goal,right,,2-3
+2023-127,4728,crash,left,7,last command
+2023-127,4908,goal,right,,2-4
+2023-127,5080,goal,right,,2-5
+2023-127,5094,crash,left,5,last command
+2023-127,5104,crash,left,10,last command
+2023-127,5110,crash,left,9,last command
+2023-127,5230,crash,left,11,last command
+2023-127,5247,crash,left,2,last command
+2023-127,5337,crash,left,4,last command
+2023-127,5386,goal,right,,2-6
+2023-127,5565,goal,right,,2-7
+2023-127,5565,type_change,right,7,9 to 6
+2023-127,5766,goal,right,,2-8
+2023-127,5766,type_change,right,8,8 to 5
+2023-127,5766,type_change,right,9,4 to 13
+2023-127,5940,goal,right,,2-9
+2023-149,332,goal,right,,0-1
+2023-149,5579,type_change,left,9,7 to 16
+2023-149,5873,type_change,right,6,6 to 16
+2023-149,5873,type_change,right,7,1 to 12
+2023-149,5873,type_change,left,10,2 to 12
+2023-149,5873,type_change,right,10,2 to 4
+2023-149,5979,type_change,left,6,6 to 4
+2023-128,1622,goal,right,,0-1
+2023-128,3335,goal,right,,0-2
+2023-128,3680,goal,right,,0-3
+2023-128,4594,goal,right,,0-4
+2023-128,5343,goal,right,,0-5
+2023-150,1664,goal,right,,0-1
+2023-150,4818,goal,right,,0-2
+2023-150,5507,type_change,right,6,2 to 12
+2023-150,5507,type_change,right,8,5 to 13
+2023-150,5507,type_change,right,9,16 to 11
+2023-129,586,goal,left,,1-0
+2023-129,2856,goal,left,,2-0
+2023-129,3942,goal,left,,3-0
+2023-129,4133,goal,left,,4-0
+2023-129,4416,goal,left,,5-0
+2023-129,4917,goal,left,,6-0
+2023-129,5499,goal,left,,7-0
+2023-129,5668,type_change,left,10,3 to 7
+2023-129,5668,type_change,left,11,10 to 2
+2023-151,638,goal,left,,1-0
+2023-151,1023,goal,left,,2-0
+2023-151,1614,goal,left,,3-0
+2023-151,3448,goal,left,,4-0
+2023-151,5501,type_change,left,7,3 to 9
+2023-151,5501,type_change,left,9,5 to 17
+2023-151,5501,type_change,left,10,4 to 8
+2023-151,5501,type_change,right,7,3 to 8
+2023-151,5501,type_change,right,9,5 to 9
+2023-151,5568,type_change,right,8,2 to 17
+2023-151,5960,goal,left,,5-0
+2023-130,3535,goal,right,,0-1
+2023-130,5474,goal,left,,1-1
+2023-130,5501,type_change,left,9,4 to 17
+2023-130,5501,type_change,right,7,11 to 17
+2023-130,5619,type_change,right,8,6 to 15
+2023-130,5620,type_change,right,8,15 to 2
+2023-130,5627,type_change,left,6,6 to 15
+2023-130,5863,type_change,left,8,16 to 2
+2023-152,829,goal,left,,1-0
+2023-152,4625,goal,right,,1-1
+2023-152,5294,goal,left,,2-1
+2023-152,5693,type_change,right,9,5 to 4
+2023-152,5693,type_change,right,10,16 to 14
+2023-131,408,goal,right,,0-1
+2023-153,628,goal,left,,1-0
+2023-153,1240,goal,left,,2-0
+2023-153,2370,goal,left,,3-0
+2023-153,2616,goal,left,,4-0
+2023-153,5056,goal,left,,5-0
+2023-153,5417,goal,left,,6-0
+2023-153,5686,type_change,right,9,5 to 9
+2023-153,5686,type_change,right,7,8 to 17
+2023-153,5686,type_change,right,8,6 to 13
+2023-132,319,goal,left,,1-0
+2023-132,399,goal,right,,1-1
+2023-132,735,goal,left,,2-1
+2023-132,961,goal,left,,3-1
+2023-132,3441,goal,left,,4-1
+2023-132,5781,goal,left,,5-1
+2023-132,5781,type_change,right,8,16 to 3
+2023-132,5781,type_change,left,6,16 to 3
+2023-132,5807,type_change,left,8,15 to 11
+2023-154,457,goal,right,,0-1
+2023-154,569,goal,right,,0-2
+2023-154,863,goal,right,,0-3
+2023-154,999,goal,right,,0-4
+2023-154,2254,goal,right,,0-5
+2023-154,2517,goal,right,,0-6
+2023-154,3326,goal,right,,0-7
+2023-154,3936,goal,right,,0-8
+2023-154,4319,goal,right,,0-9
+2023-154,4898,goal,right,,0-10
+2023-154,5161,goal,right,,0-11
+2023-154,5567,type_change,right,9,3 to 6
+2023-154,5567,type_change,left,7,7 to 16
+2023-154,5783,type_change,right,11,8 to 4
+2023-154,5783,type_change,right,7,7 to 15
+2023-154,5783,type_change,left,8,6 to 4
+2023-175,1610,goal,right,,0-1
+2023-175,5547,type_change,left,7,7 to 16
+2023-175,5547,type_change,left,9,9 to 4
+2023-175,5547,type_change,right,9,9 to 16
+2023-175,5563,type_change,left,8,6 to 5
+2023-175,5563,type_change,right,8,6 to 4
+2023-175,5804,type_change,right,7,7 to 5
+2023-155,186,goal,left,,1-0
+2023-155,1727,goal,left,,2-0
+2023-155,2180,goal,left,,3-0
+2023-155,3353,goal,left,,4-0
+2023-155,3533,goal,left,,5-0
+2023-155,4050,goal,left,,6-0
+2023-155,4398,goal,left,,7-0
+2023-155,5534,goal,left,,8-0
+2023-155,5534,type_change,left,9,11 to 12
+2023-155,5534,type_change,right,9,11 to 12
+2023-155,5541,type_change,right,8,9 to 5
+2023-155,5721,type_change,right,6,7 to 4
+2023-155,5721,type_change,left,7,15 to 5
+2023-155,5721,type_change,left,8,9 to 4
+2023-176,1297,goal,left,,1-0
+2023-177,1217,goal,left,,1-0
+2023-177,2212,goal,left,,2-0
+2023-177,3950,goal,left,,3-0
+2023-177,4418,goal,left,,4-0
+2023-177,5734,type_change,left,8,14 to 9
+2023-177,5734,type_change,right,7,14 to 9
+2023-177,5734,type_change,left,5,2 to 5
+2023-177,5734,type_change,left,7,11 to 1
+2023-177,5805,type_change,right,8,12 to 5
+2023-156,568,goal,left,,1-0
+2023-156,2527,goal,left,,2-0
+2023-156,3823,goal,left,,3-0
+2023-156,4915,goal,left,,4-0
+2023-156,5705,type_change,left,6,12 to 17
+2023-156,5894,goal,left,,5-0
+2023-178,425,goal,right,,0-1
+2023-178,1557,goal,left,,1-1
+2023-178,5515,type_change,right,9,6 to 14
+2023-178,5731,goal,right,,1-2
+2023-178,5882,type_change,left,8,7 to 14
+2023-178,5884,type_change,right,10,5 to 2
+2023-178,5891,type_change,left,6,12 to 2
+2023-178,5892,type_change,left,7,11 to 9
+2023-178,5892,type_change,right,7,11 to 9
+2023-157,369,goal,right,,0-1
+2023-157,2173,goal,right,,0-2
+2023-157,3869,goal,right,,0-3
+2023-157,5969,type_change,left,7,3 to 12
+2023-158,1818,goal,left,,1-0
+2023-158,5501,type_change,left,5,3 to 12
+2023-158,5730,type_change,right,6,3 to 7
+2023-158,5730,type_change,right,7,14 to 12
+2023-158,5990,type_change,left,6,1 to 10
+2023-179,655,goal,left,,1-0
+2023-179,2998,goal,right,,1-1
+2023-179,3829,goal,right,,1-2
+2023-179,5282,goal,right,,1-3
+2023-179,5569,goal,left,,2-3
+2023-179,5569,type_change,left,3,2 to 1
+2023-179,5569,type_change,left,9,13 to 10
+2023-179,5584,type_change,left,7,17 to 4
+2023-179,5925,type_change,right,6,7 to 1
+2023-179,5925,type_change,right,7,17 to 10
+2023-179,5925,type_change,right,8,14 to 4
+2023-180,128,goal,right,,0-1
+2023-180,2549,goal,right,,0-2
+2023-180,5659,type_change,right,9,13 to 1
+2023-180,5660,type_change,right,6,7 to 10
+2023-180,5661,type_change,left,7,17 to 1
+2023-180,5661,type_change,right,7,17 to 4
+2023-180,5662,type_change,left,8,14 to 10
+2023-180,5871,type_change,left,5,15 to 4
+2023-159,1537,goal,left,,1-0
+2023-159,1905,goal,right,,1-1
+2023-159,2387,goal,right,,1-2
+2023-159,5750,type_change,right,8,11 to 4
+2023-159,5750,type_change,right,9,8 to 10
+2023-159,5760,type_change,left,7,7 to 10
+2023-159,5760,type_change,right,7,7 to 9
+2023-159,5795,type_change,left,8,11 to 4
+2023-181,2609,goal,left,,1-0
+2023-181,3528,goal,left,,2-0
+2023-181,5812,type_change,right,4,6 to 3
+2023-181,5814,type_change,right,6,14 to 12
+2023-181,5816,type_change,right,8,2 to 4
+2023-181,5818,type_change,left,10,9 to 3
+2023-181,5838,type_change,left,8,2 to 12
+2023-160,5459,goal,right,,0-1
+2023-160,5933,type_change,right,8,9 to 6
+2023-160,5933,type_change,right,11,14 to 16
+2023-161,249,goal,right,,0-1
+2023-161,513,goal,left,,1-1
+2023-161,1001,goal,left,,2-1
+2023-161,1177,goal,left,,3-1
+2023-161,1476,goal,right,,3-2
+2023-161,2612,goal,left,,4-2
+2023-161,4302,goal,left,,5-2
+2023-161,5059,goal,left,,6-2
+2023-161,5228,goal,left,,7-2
+2023-161,5826,goal,left,,8-2
+2023-161,5826,type_change,right,7,4 to 17
+2023-161,5826,type_change,right,9,8 to 6
+2023-161,5826,type_change,right,10,13 to 14
+2023-182,1850,goal,right,,0-1
+2023-182,5539,type_change,left,8,3 to 16
+2023-182,5539,type_change,left,9,14 to 5
+2023-182,5541,type_change,right,8,3 to 5
+2023-182,5862,type_change,left,10,1 to 17
+2023-182,5869,type_change,right,6,13 to 16
+2023-182,5870,type_change,right,7,10 to 17
+2023-162,1149,goal,right,,0-1
+2023-162,1611,goal,left,,1-1
+2023-162,4567,goal,left,,2-1
+2023-162,5501,type_change,right,4,6 to 4
+2023-162,5501,type_change,right,6,1 to 3
+2023-162,5501,type_change,right,7,8 to 14
+2023-162,5983,goal,left,,3-1
+2023-183,1238,goal,right,,0-1
+2023-183,2235,goal,left,,1-1
+2023-183,2588,goal,right,,1-2
+2023-183,5501,type_change,left,4,3 to 15
+2023-183,5501,type_change,left,8,8 to 6
+2023-183,5501,type_change,left,9,9 to 5
+2023-183,5501,type_change,right,8,8 to 15
+2023-183,5674,type_change,right,6,16 to 6
+2023-183,5783,goal,left,,2-2
+2023-183,5969,type_change,right,7,1 to 5
+2023-184,1116,goal,left,,1-0
+2023-184,5501,type_change,left,9,1 to 17
+2023-184,5501,type_change,right,2,1 to 17
+2023-184,5501,type_change,right,6,4 to 3
+2023-184,5969,goal,left,,2-0
+2023-184,5969,type_change,right,9,15 to 5
+2023-184,5969,type_change,left,11,13 to 3
+2023-163,298,goal,right,,0-1
+2023-163,3158,goal,right,,0-2
+2023-163,3289,goal,right,,0-3
+2023-163,3627,goal,right,,0-4
+2023-163,5599,goal,right,,0-5
+2023-164,2934,goal,right,,0-1
+2023-164,5737,type_change,right,8,7 to 4
+2023-185,708,goal,left,,1-0
+2023-185,1745,goal,right,,1-1
+2023-185,5696,type_change,right,9,17 to 13
+2023-185,5696,type_change,left,6,5 to 13
+2023-185,5696,type_change,left,8,16 to 7
+2023-185,5696,type_change,right,8,16 to 7
+2023-185,5846,type_change,right,6,5 to 14
+2023-185,5846,type_change,left,7,15 to 14
+2023-165,2640,goal,right,,0-1
+2023-165,5501,type_change,left,7,16 to 2
+2023-165,5501,type_change,left,9,14 to 13
+2023-165,5772,type_change,left,8,12 to 9
+2023-165,5772,type_change,right,8,12 to 2
+2023-165,5854,type_change,right,7,16 to 13
+2023-186,1564,goal,left,,1-0
+2023-186,1875,goal,left,,2-0
+2023-186,3162,goal,right,,2-1
+2023-186,4021,goal,left,,3-1
+2023-186,5143,goal,left,,4-1
+2023-186,5624,type_change,right,7,5 to 4
+2023-186,5624,type_change,left,7,5 to 4
+2023-186,5968,type_change,left,6,6 to 13
+2023-186,5968,type_change,right,6,10 to 13
+2023-186,5970,type_change,left,8,17 to 12
+2023-186,5970,type_change,right,8,17 to 12
+2023-187,1196,goal,left,,1-0
+2023-166,2838,goal,right,,0-1
+2023-167,410,goal,right,,0-1
+2023-167,885,goal,right,,0-2
+2023-167,3232,goal,right,,0-3
+2023-167,3782,goal,right,,0-4
+2023-167,4134,goal,right,,0-5
+2023-167,5079,goal,left,,1-5
+2023-167,5356,goal,right,,1-6
+2023-167,5800,goal,right,,1-7
+2023-167,5800,type_change,right,9,4 to 13
+2023-167,5800,type_change,right,8,10 to 12
+2023-167,5800,type_change,right,11,9 to 2
+2023-188,4130,goal,right,,0-1
+2023-188,5544,goal,right,,0-2
+2023-188,5544,type_change,left,8,8 to 3
+2023-188,5544,type_change,right,8,8 to 3
+2023-188,5544,type_change,left,11,17 to 12
+2023-188,5813,type_change,left,7,14 to 1
+2023-188,5813,type_change,right,7,14 to 12
+2023-188,5813,type_change,right,6,5 to 1
+2023-168,245,goal,left,,1-0
+2023-168,836,goal,right,,1-1
+2023-168,5706,type_change,left,8,7 to 13
+2023-168,5859,type_change,right,6,7 to 13
+2023-168,5969,type_change,right,7,14 to 17
+2023-168,5970,type_change,right,8,15 to 1
+2023-168,5971,type_change,left,9,14 to 17
+2023-189,1835,goal,right,,0-1
+2023-189,4277,goal,right,,0-2
+2023-189,5628,type_change,left,7,8 to 2
+2023-189,5628,type_change,right,7,8 to 2
+2023-189,5629,type_change,left,8,9 to 11
+2023-189,5629,type_change,right,8,9 to 11
+2023-189,5642,type_change,left,10,4 to 5
+2023-189,5938,type_change,right,9,15 to 5
+2023-190,162,goal,left,,1-0
+2023-190,286,goal,left,,2-0
+2023-190,951,goal,left,,3-0
+2023-190,2302,goal,left,,4-0
+2023-190,2413,goal,left,,5-0
+2023-190,2788,goal,left,,6-0
+2023-190,3168,goal,left,,7-0
+2023-190,3900,goal,left,,8-0
+2023-190,4634,goal,left,,9-0
+2023-190,5596,type_change,left,6,7 to 14
+2023-190,5596,type_change,left,9,8 to 4
+2023-190,5596,type_change,right,8,10 to 14
+2023-190,5607,type_change,left,8,10 to 5
+2023-190,5929,type_change,right,7,1 to 4
+2023-169,1436,goal,right,,0-1
+2023-169,2857,goal,right,,0-2
+2023-169,3220,goal,right,,0-3
+2023-169,3647,goal,right,,0-4
+2023-169,5267,goal,right,,0-5
+2023-169,5518,type_change,left,9,15 to 12
+2023-169,5748,type_change,left,6,11 to 4
+2023-169,5749,type_change,left,7,9 to 16
+2023-170,605,goal,left,,1-0
+2023-170,716,goal,left,,2-0
+2023-170,1263,goal,left,,3-0
+2023-170,2114,goal,left,,4-0
+2023-170,2571,goal,left,,5-0
+2023-170,2669,goal,left,,6-0
+2023-170,3143,goal,left,,7-0
+2023-170,3643,goal,left,,8-0
+2023-170,5105,goal,left,,9-0
+2023-170,5329,goal,left,,10-0
+2023-170,5419,goal,left,,11-0
+2023-170,5501,type_change,left,8,12 to 4
+2023-170,5501,type_change,left,9,17 to 3
+2023-170,5501,type_change,right,9,17 to 4
+2023-170,5555,type_change,right,8,12 to 3
+2023-170,5555,type_change,left,7,2 to 7
+2023-170,5619,type_change,right,7,2 to 7
+2023-191,3678,goal,left,,1-0
+2023-191,4139,goal,left,,2-0
+2023-191,5290,goal,left,,3-0
+2023-191,5772,goal,left,,4-0
+2023-191,5825,type_change,right,6,10 to 16
+2023-191,5849,type_change,right,8,12 to 9
+2023-171,439,goal,right,,0-1
+2023-171,1089,goal,right,,0-2
+2023-171,1687,goal,right,,0-3
+2023-171,2698,goal,right,,0-4
+2023-171,2976,goal,right,,0-5
+2023-171,3101,goal,right,,0-6
+2023-171,3332,goal,right,,0-7
+2023-171,5109,goal,right,,0-8
+2023-171,5525,goal,right,,0-9
+2023-171,5525,type_change,left,4,10 to 4
+2023-171,5525,type_change,left,6,12 to 8
+2023-171,5525,type_change,left,11,1 to 2
+2023-171,5888,goal,right,,0-10
+2023-171,5888,type_change,right,7,3 to 8
+2023-171,5888,type_change,right,8,15 to 2
+2023-192,997,goal,left,,1-0
+2023-192,1216,goal,left,,2-0
+2023-192,5242,goal,left,,3-0
+2023-192,5512,type_change,right,2,7 to 11
+2023-192,5512,type_change,right,4,6 to 3
+2023-192,5512,type_change,right,5,9 to 12
+2023-192,5739,goal,left,,4-0
+2023-192,5865,type_change,left,10,8 to 11
+2023-193,2680,goal,left,,1-0
+2023-193,3125,goal,right,,1-1
+2023-193,3882,goal,left,,2-1
+2023-193,5532,type_change,left,9,2 to 1
+2023-193,5532,type_change,right,9,14 to 1
+2023-193,5541,type_change,left,8,4 to 9
+2023-193,5747,type_change,left,7,13 to 10
+2023-193,5972,type_change,right,10,8 to 9
+2023-193,5973,type_change,right,11,7 to 10
+2023-172,3555,goal,left,,1-0
+2023-172,5501,type_change,left,7,2 to 9
+2023-172,5533,goal,left,,2-0
+2023-172,5657,type_change,right,7,2 to 9
+2023-172,5959,type_change,left,11,1 to 11
+2023-172,5959,type_change,left,6,3 to 15
+2023-172,5959,type_change,right,8,4 to 11
+2023-173,548,goal,right,,0-1
+2023-173,3565,goal,right,,0-2
+2023-173,4529,goal,right,,0-3
+2023-173,4762,goal,right,,0-4
+2023-173,5651,type_change,left,8,12 to 3
+2023-173,5844,type_change,right,7,12 to 3
+2023-173,5993,type_change,right,9,4 to 6
+2023-194,932,goal,right,,0-1
+2023-194,2715,goal,right,,0-2
+2023-194,4434,goal,left,,1-2
+2023-194,5654,type_change,right,8,12 to 17
+2023-194,5877,type_change,right,6,13 to 7
+2023-174,121,goal,left,,1-0
+2023-174,981,goal,left,,2-0
+2023-174,4695,goal,right,,2-1
+2023-195,354,goal,right,,0-1
+2023-195,1625,goal,right,,0-2
+2023-195,4480,goal,right,,0-3
+2023-195,4819,goal,right,,0-4
+2023-195,5695,type_change,left,8,16 to 14
+2023-196,767,goal,right,,0-1
+2023-196,2037,goal,left,,1-1
+2023-196,2887,goal,left,,2-1
+2023-196,3426,goal,left,,3-1
+2023-196,3648,goal,left,,4-1
+2023-196,4924,goal,left,,5-1
+2023-196,5501,type_change,left,9,12 to 17
+2023-197,4133,goal,right,,0-1
+2023-217,5563,type_change,right,9,8 to 17
+2023-218,1620,goal,right,,0-1
+2023-218,2112,goal,right,,0-2
+2023-218,4197,goal,right,,0-3
+2023-218,5564,goal,left,,1-3
+2023-218,5564,type_change,left,7,5 to 10
+2023-218,5564,type_change,left,9,17 to 15
+2023-218,5739,type_change,left,8,16 to 6
+2023-219,3294,goal,right,,0-1
+2023-219,4285,goal,right,,0-2
+2023-219,5529,type_change,left,9,7 to 3
+2023-219,5529,type_change,right,9,7 to 3
+2023-219,5639,type_change,left,7,12 to 14
+2023-219,5639,type_change,left,10,2 to 10
+2023-219,5752,type_change,right,10,2 to 14
+2023-219,5921,type_change,right,7,12 to 10
+2023-198,844,goal,left,,1-0
+2023-198,1062,goal,left,,2-0
+2023-198,1270,goal,left,,3-0
+2023-198,1608,goal,left,,4-0
+2023-198,2221,goal,left,,5-0
+2023-198,2448,goal,left,,6-0
+2023-198,2999,goal,left,,7-0
+2023-198,3100,goal,left,,8-0
+2023-198,3210,goal,left,,9-0
+2023-198,3611,goal,left,,10-0
+2023-198,3781,goal,left,,11-0
+2023-198,3976,goal,left,,12-0
+2023-198,4741,goal,left,,13-0
+2023-198,5244,goal,left,,14-0
+2023-198,5563,type_change,left,9,2 to 8
+2023-198,5565,type_change,left,10,13 to 16
+2023-198,5566,type_change,left,11,6 to 14
+2023-198,5639,type_change,right,7,4 to 8
+2023-198,5748,type_change,right,6,1 to 14
+2023-198,5750,type_change,right,8,9 to 15
+2023-220,2558,goal,left,,1-0
+2023-220,3456,goal,left,,2-0
+2023-220,5501,goal,right,,2-1
+2023-220,5501,type_change,right,9,1 to 4
+2023-220,5785,type_change,right,6,10 to 13
+2023-220,5785,type_change,right,8,15 to 7
+2023-199,419,goal,left,,1-0
+2023-200,201,goal,right,,0-1
+2023-200,596,goal,right,,0-2
+2023-200,744,goal,right,,0-3
+2023-200,1073,goal,right,,0-4
+2023-200,1730,goal,right,,0-5
+2023-200,2241,goal,right,,0-6
+2023-200,3368,goal,right,,0-7
+2023-200,3580,goal,right,,0-8
+2023-200,4802,goal,right,,0-9
+2023-200,4923,goal,right,,0-10
+2023-200,5422,goal,right,,0-11
+2023-200,5507,type_change,right,9,3 to 12
+2023-221,3268,goal,left,,1-0
+2023-221,3732,goal,left,,2-0
+2023-221,3922,goal,left,,3-0
+2023-221,4880,goal,left,,4-0
+2023-221,5236,goal,left,,5-0
+2023-221,5600,goal,left,,6-0
+2023-221,5600,type_change,left,6,12 to 8
+2023-221,5600,type_change,right,6,13 to 8
+2023-221,5600,type_change,right,7,7 to 16
+2023-221,5600,type_change,right,9,10 to 2
+2023-221,5600,type_change,left,7,9 to 16
+2023-221,5600,type_change,left,8,7 to 2
+2023-221,5993,goal,left,,7-0
+2023-222,945,goal,left,,1-0
+2023-222,3486,goal,left,,2-0
+2023-222,5046,goal,left,,3-0
+2023-222,5509,type_change,left,8,8 to 6
+2023-222,5509,type_change,right,7,16 to 6
+2023-222,5509,type_change,right,9,7 to 1
+2023-222,5530,type_change,right,8,8 to 3
+2023-222,5925,type_change,left,10,9 to 1
+2023-222,5925,type_change,left,7,16 to 3
+2023-201,456,goal,left,,1-0
+2023-201,636,goal,left,,2-0
+2023-201,2113,goal,left,,3-0
+2023-201,3524,goal,left,,4-0
+2023-201,5530,type_change,left,6,14 to 7
+2023-201,5959,type_change,right,8,7 to 2
+2023-202,2646,goal,left,,1-0
+2023-202,2935,goal,right,,1-1
+2023-202,4105,goal,left,,2-1
+2023-203,2668,goal,right,,0-1
+2023-223,2973,goal,right,,0-1
+2023-223,5502,type_change,left,8,4 to 10
+2023-223,5502,type_change,left,9,3 to 11
+2023-223,5506,type_change,left,6,7 to 16
+2023-223,5715,type_change,right,8,4 to 10
+2023-223,5715,type_change,right,10,17 to 11
+2023-223,5715,type_change,right,6,7 to 16
+2023-204,538,goal,left,,1-0
+2023-204,2620,goal,left,,2-0
+2023-204,5501,type_change,left,7,12 to 3
+2023-204,5501,type_change,left,9,11 to 7
+2023-224,698,goal,right,,0-1
+2023-224,1043,goal,right,,0-2
+2023-224,3498,goal,right,,0-3
+2023-224,5796,type_change,left,6,10 to 16
+2023-224,5849,type_change,left,8,15 to 5
+2023-225,748,goal,left,,1-0
+2023-225,5556,type_change,left,7,12 to 11
+2023-225,5556,type_change,left,9,1 to 2
+2023-225,5787,type_change,right,9,1 to 2
+2023-225,5825,type_change,left,6,7 to 10
+2023-205,1263,goal,left,,1-0
+2023-205,2620,goal,left,,2-0
+2023-205,2860,goal,left,,3-0
+2023-205,4568,goal,left,,4-0
+2023-205,5831,type_change,right,8,10 to 13
+2023-206,1767,goal,right,,0-1
+2023-206,5534,type_change,right,9,5 to 14
+2023-206,5893,type_change,right,8,12 to 11
+2023-226,865,goal,right,,0-1
+2023-226,1297,goal,right,,0-2
+2023-226,3698,goal,right,,0-3
+2023-226,4095,goal,left,,1-3
+2023-226,5019,goal,right,,1-4
+2023-207,594,goal,right,,0-1
+2023-207,1124,goal,left,,1-1
+2023-207,1772,goal,right,,1-2
+2023-207,2705,goal,left,,2-2
+2023-207,3319,goal,left,,3-2
+2023-207,4238,goal,left,,4-2
+2023-207,5525,type_change,left,9,6 to 17
+2023-207,5525,type_change,right,9,6 to 17
+2023-207,5525,type_change,right,8,8 to 5
+2023-207,5829,goal,left,,5-2
+2023-207,5829,type_change,left,6,1 to 5
+2023-207,5829,type_change,right,6,1 to 3
+2023-207,5829,type_change,left,7,2 to 3
+2023-227,439,goal,right,,0-1
+2023-227,4601,goal,right,,0-2
+2023-227,5564,type_change,left,7,10 to 8
+2023-227,5564,type_change,left,9,7 to 5
+2023-227,5564,type_change,right,7,10 to 8
+2023-227,5564,type_change,right,9,7 to 5
+2023-227,5627,type_change,right,6,1 to 12
+2023-227,5629,type_change,left,8,3 to 12
+2023-228,466,goal,left,,1-0
+2023-228,2112,goal,left,,2-0
+2023-228,5709,type_change,left,9,2 to 17
+2023-228,5709,type_change,right,9,2 to 17
+2023-228,5709,type_change,right,11,10 to 5
+2023-228,5715,type_change,left,6,8 to 5
+2023-228,5715,type_change,right,6,8 to 7
+2023-228,5717,type_change,left,8,14 to 7
+2023-208,2176,goal,right,,0-1
+2023-208,2596,goal,right,,0-2
+2023-208,3642,goal,right,,0-3
+2023-209,5470,goal,left,,1-0
+2023-209,5924,type_change,left,6,16 to 13
+2023-209,5925,type_change,right,7,15 to 13
+2023-209,5926,type_change,left,8,14 to 3
+2023-209,5926,type_change,right,8,16 to 3
+2023-229,1031,goal,right,,0-1
+2023-229,5501,type_change,left,8,11 to 13
+2023-229,5501,type_change,left,9,3 to 15
+2023-229,5501,type_change,right,3,1 to 15
+2023-229,5501,type_change,right,9,3 to 13
+2023-229,5612,goal,left,,1-1
+2023-229,5612,type_change,left,7,9 to 10
+2023-229,5807,type_change,right,10,6 to 10
+2023-230,253,goal,right,,0-1
+2023-230,817,goal,left,,1-1
+2023-230,2624,goal,right,,1-2
+2023-230,4950,goal,left,,2-2
+2023-230,5501,type_change,right,9,14 to 11
+2023-230,5867,type_change,right,7,2 to 17
+2023-230,5867,type_change,right,8,10 to 12
+2023-231,513,goal,left,,1-0
+2023-231,819,goal,left,,2-0
+2023-231,1935,goal,left,,3-0
+2023-231,2169,goal,left,,4-0
+2023-231,3215,goal,left,,5-0
+2023-231,3369,goal,left,,6-0
+2023-231,5521,type_change,right,8,5 to 11
+2023-211,2187,goal,right,,0-1
+2023-211,5478,goal,left,,1-1
+2023-211,5480,type_change,right,3,4 to 8
+2023-211,5573,type_change,right,8,6 to 15
+2023-211,5882,type_change,left,8,2 to 1
+2023-212,1178,goal,left,,1-0
+2023-212,3269,goal,left,,2-0
+2023-212,5402,goal,left,,3-0
+2023-212,5695,goal,left,,4-0
+2023-212,5695,type_change,left,8,2 to 14
+2023-212,5695,type_change,right,8,2 to 14
+2023-232,3564,goal,right,,0-1
+2023-232,5207,goal,left,,1-1
+2023-232,5408,goal,right,,1-2
+2023-232,5592,type_change,right,8,8 to 16
+2023-213,914,goal,right,,0-1
+2023-213,5501,type_change,right,9,10 to 15
+2023-233,1866,goal,right,,0-1
+2023-233,2477,goal,left,,1-1
+2023-233,2651,goal,left,,2-1
+2023-233,5307,goal,right,,2-2
+2023-233,5531,type_change,left,9,10 to 13
+2023-234,5357,goal,right,,0-1
+2023-234,5926,type_change,right,8,16 to 3
+2023-234,5928,type_change,right,10,4 to 2
+2023-234,5929,type_change,right,11,10 to 14
+2023-214,3915,goal,left,,1-0
+2023-214,4176,goal,left,,2-0
+2023-214,5153,goal,left,,3-0
+2023-214,5594,type_change,left,8,1 to 8
+2023-215,1115,goal,left,,1-0
+2023-215,1693,goal,left,,2-0
+2023-215,2255,goal,left,,3-0
+2023-215,3264,goal,left,,4-0
+2023-215,3527,goal,right,,4-1
+2023-215,4361,goal,left,,5-1
+2023-215,5515,type_change,left,8,14 to 11
+2023-215,5515,type_change,right,8,14 to 11
+2023-215,5864,goal,left,,6-1
+2023-215,5864,type_change,left,6,6 to 15
+2023-215,5864,type_change,right,6,12 to 15
+2023-215,5864,type_change,left,7,3 to 1
+2023-215,5864,type_change,right,7,3 to 1
+2023-235,2184,goal,left,,1-0
+2023-235,4239,goal,left,,2-0
+2023-235,4522,goal,left,,3-0
+2023-235,5501,type_change,left,7,1 to 8
+2023-235,5501,type_change,right,7,1 to 8
+2023-235,5685,type_change,right,5,14 to 17
+2023-235,5685,type_change,left,8,5 to 17
+2023-235,5685,type_change,right,8,5 to 2
+2023-235,5762,type_change,left,9,4 to 2
+2023-216,2453,goal,right,,0-1
+2023-216,4101,goal,right,,0-2
+2023-216,5771,type_change,left,7,11 to 16
+2023-216,5786,type_change,right,11,12 to 16
+2023-236,1337,goal,left,,1-0
+2023-236,2463,goal,left,,2-0
+2023-236,3103,goal,right,,2-1
+2023-237,1333,goal,right,,0-1
+2023-237,2210,goal,right,,0-2
+2023-237,5550,type_change,left,6,2 to 16
+2023-237,5550,type_change,left,9,7 to 8
+2023-237,5550,type_change,right,9,7 to 16
+2023-237,5665,type_change,right,11,1 to 8
+2023-237,5845,type_change,right,6,2 to 13
+2023-237,5845,type_change,left,7,12 to 13
+2023-97,4513,goal,right,,0-1
+2023-97,4928,goal,left,,1-1
+2023-97,5183,goal,left,,2-1
+2023-97,5660,type_change,left,6,10 to 3
+2023-97,5660,type_change,right,6,10 to 3
+2023-97,5661,type_change,left,7,8 to 12
+2023-97,5661,type_change,right,7,8 to 12
+2023-97,5911,type_change,left,8,14 to 17
+2023-97,5911,type_change,right,8,14 to 17
+2023-54,4089,goal,left,,1-0
+2023-54,5501,type_change,right,9,4 to 7
+2023-54,5997,type_change,left,10,4 to 7
+2023-54,5997,type_change,left,8,8 to 16
+2023-55,251,goal,left,,1-0
+2023-55,4447,goal,left,,2-0
+2023-56,1938,goal,right,,0-1
+2023-56,3480,goal,right,,0-2
+2023-56,3709,goal,right,,0-3
+2023-56,4591,goal,right,,0-4
+2023-56,4692,goal,left,,1-4
+2023-56,5087,goal,right,,1-5
+2023-56,5501,type_change,right,11,2 to 13
+2023-56,5519,type_change,right,8,3 to 14
+2023-57,612,goal,left,,1-0
+2023-57,2093,goal,left,,2-0
+2023-57,5208,goal,left,,3-0
+2023-57,5757,goal,left,,4-0
+2023-57,5757,type_change,right,8,6 to 14
+2023-57,5897,type_change,left,7,15 to 14
+2023-57,5897,type_change,right,7,15 to 7
+2023-57,5897,type_change,left,8,6 to 1
+2023-98,293,goal,right,,0-1
+2023-98,648,goal,left,,1-1
+2023-98,911,goal,left,,2-1
+2023-98,1237,goal,left,,3-1
+2023-98,2464,goal,left,,4-1
+2023-98,4254,goal,right,,4-2
+2023-98,4849,goal,left,,5-2
+2023-98,5233,goal,left,,6-2
+2023-98,5501,type_change,left,9,5 to 2
+2023-98,5501,type_change,right,7,6 to 2
+2023-98,5501,type_change,right,9,5 to 11
+2023-98,5540,type_change,left,7,6 to 11
+2023-98,5554,type_change,left,10,12 to 13
+2023-98,5772,type_change,right,8,1 to 13
+2023-58,5630,type_change,right,6,14 to 3
+2023-58,5931,type_change,left,8,14 to 2
+2023-59,1887,goal,right,,0-1
+2023-59,5157,goal,right,,0-2
+2023-59,5827,type_change,right,8,7 to 10
+2023-99,5965,goal,left,,1-0
+2023-99,5965,type_change,left,7,3 to 9
+2023-99,5965,type_change,right,5,3 to 9
+2023-99,5965,type_change,right,6,10 to 2
+2023-99,5965,type_change,left,10,16 to 2
+2023-99,5965,type_change,right,8,13 to 17
+2023-99,5965,type_change,left,6,13 to 17
+2023-60,2933,goal,right,,0-1
+2023-60,4676,goal,left,,1-1
+2023-60,4884,goal,right,,1-2
+2023-60,5930,type_change,right,6,9 to 4
+2023-60,5930,type_change,right,8,11 to 10
+2023-60,5930,type_change,left,6,9 to 4
+2023-61,622,goal,right,,0-1
+2023-61,1551,goal,left,,1-1
+2023-61,2947,goal,left,,2-1
+2023-61,3877,goal,left,,3-1
+2023-61,4153,goal,left,,4-1
+2023-61,5358,goal,right,,4-2
+2023-61,5545,goal,left,,5-2
+2023-61,5903,type_change,right,7,12 to 16
+2023-61,5904,type_change,right,8,10 to 1
+2023-61,5913,type_change,left,6,10 to 16
+2023-61,5916,type_change,right,9,7 to 2
+2023-100,1466,goal,right,,0-1
+2023-100,2341,goal,right,,0-2
+2023-100,5543,type_change,left,3,8 to 11
+2023-100,5543,type_change,left,10,14 to 16
+2023-100,5543,type_change,left,5,17 to 10
+2023-100,5893,goal,left,,1-2
+2023-62,2693,goal,left,,1-0
+2023-62,3396,goal,left,,2-0
+2023-62,4083,goal,left,,3-0
+2023-62,5129,goal,left,,4-0
+2023-62,5998,goal,left,,5-0
+2023-62,5998,type_change,left,8,8 to 9
+2023-62,5998,type_change,left,6,12 to 7
+2023-62,5998,type_change,right,6,6 to 9
+2023-62,5998,type_change,left,7,5 to 1
+2023-62,5998,type_change,right,7,8 to 7
+2023-62,5998,type_change,right,8,12 to 1
+2023-63,443,goal,right,,0-1
+2023-63,1364,goal,left,,1-1
+2023-63,1940,goal,right,,1-2
+2023-63,2765,goal,right,,1-3
+2023-63,4530,goal,right,,1-4
+2023-101,2742,goal,left,,1-0
+2023-101,4194,goal,right,,1-1
+2023-101,5788,type_change,left,7,8 to 13
+2023-101,5788,type_change,left,9,6 to 16
+2023-101,5788,type_change,right,4,6 to 13
+2023-101,5788,type_change,right,9,5 to 16
+2023-101,5791,type_change,right,5,11 to 17
+2023-101,5794,type_change,left,8,4 to 17
+2023-64,479,goal,right,,0-1
+2023-64,3601,goal,left,,1-1
+2023-64,4757,goal,left,,2-1
+2023-64,5751,type_change,right,6,12 to 16
+2023-64,5751,type_change,right,9,6 to 2
+2023-64,5751,type_change,right,7,13 to 7
+2023-65,1073,goal,right,,0-1
+2023-65,1291,goal,left,,1-1
+2023-65,1698,goal,right,,1-2
+2023-65,2305,goal,left,,2-2
+2023-65,3365,goal,left,,3-2
+2023-65,3449,goal,left,,4-2
+2023-65,3764,goal,left,,5-2
+2023-65,4801,goal,right,,5-3
+2023-65,5549,type_change,left,8,3 to 6
+2023-65,5549,type_change,left,9,13 to 10
+2023-65,5584,type_change,left,7,17 to 16
+2023-102,347,goal,right,,0-1
+2023-102,2131,goal,right,,0-2
+2023-102,3089,goal,right,,0-3
+2023-102,3496,goal,right,,0-4
+2023-102,3647,goal,left,,1-4
+2023-102,4820,goal,left,,2-4
+2023-102,5633,type_change,left,9,14 to 11
+2023-102,5636,type_change,left,4,5 to 12
+2023-102,5637,type_change,left,5,9 to 15
+2023-102,5908,type_change,right,7,10 to 11
+2023-102,5908,type_change,right,8,6 to 12
+2023-102,5908,type_change,right,10,16 to 15
+2023-66,2158,goal,right,,0-1
+2023-66,2449,goal,right,,0-2
+2023-66,2531,goal,left,,1-2
+2023-66,2659,goal,right,,1-3
+2023-66,4595,goal,right,,1-4
+2023-66,5162,goal,right,,1-5
+2023-66,5539,type_change,right,9,9 to 4
+2023-66,5913,type_change,left,6,14 to 4
+2023-66,5914,type_change,right,7,12 to 15
+2023-66,5915,type_change,left,7,12 to 15
+2023-66,5915,type_change,right,8,10 to 5
+2023-66,5926,type_change,left,8,10 to 5
+2023-67,220,goal,left,,1-0
+2023-67,514,goal,left,,2-0
+2023-67,3252,goal,left,,3-0
+2023-67,5882,type_change,left,11,11 to 13
+2023-67,5882,type_change,right,7,13 to 6
+2023-67,5882,type_change,right,8,12 to 15
+2023-67,5882,type_change,right,11,3 to 9
+2023-103,1965,goal,left,,1-0
+2023-103,2502,goal,left,,2-0
+2023-103,4197,goal,left,,3-0
+2023-103,5036,goal,left,,4-0
+2023-103,5986,type_change,left,6,5 to 14
+2023-103,5986,type_change,left,8,8 to 13
+2023-103,5986,type_change,left,11,9 to 1
+2023-103,5990,type_change,right,6,16 to 1
+2023-103,5991,type_change,right,7,8 to 14
+2023-103,5992,type_change,right,8,5 to 13
+2023-68,5548,goal,right,,0-1
+2023-68,5987,goal,left,,1-1
+2023-69,3264,goal,right,,0-1
+2023-69,4767,goal,right,,0-2
+2023-69,5105,goal,left,,1-2
+2023-69,5501,type_change,left,7,17 to 7
+2023-69,5501,type_change,left,8,10 to 4
+2023-69,5501,type_change,left,9,12 to 2
+2023-69,5957,type_change,right,6,5 to 4
+2023-104,5501,type_change,left,8,7 to 17
+2023-104,5501,type_change,right,7,10 to 17
+2023-104,5501,type_change,right,9,2 to 8
+2023-104,5739,type_change,right,8,7 to 9
+2023-104,5740,type_change,left,9,2 to 8
+2023-104,5741,type_change,left,10,1 to 9
+2023-70,5501,type_change,right,9,3 to 1
+2023-70,5854,goal,left,,1-0
+2023-70,5947,type_change,right,7,10 to 8
+2023-71,811,goal,left,,1-0
+2023-71,1121,goal,right,,1-1
+2023-71,3262,goal,right,,1-2
+2023-105,4589,goal,right,,0-1
+2023-105,5951,type_change,right,6,5 to 3
+2023-105,5951,type_change,left,6,5 to 3
+2023-105,5951,type_change,left,8,13 to 4
+2023-72,832,goal,left,,1-0
+2023-72,2108,goal,left,,2-0
+2023-72,5746,type_change,right,9,9 to 12
+2023-72,5748,type_change,left,6,4 to 12
+2023-72,5749,type_change,left,7,2 to 13
+2023-72,5750,type_change,left,8,5 to 16
+2023-72,5752,type_change,right,10,7 to 13
+2023-72,5836,type_change,right,8,5 to 16
+2023-73,3203,goal,right,,0-1
+2023-73,4831,goal,left,,1-1
+2023-73,5815,type_change,left,7,6 to 9
+2023-73,5816,type_change,left,8,17 to 2
+2023-73,5822,type_change,right,6,17 to 9
+2023-73,5824,type_change,right,8,6 to 2
+2023-106,966,goal,left,,1-0
+2023-106,1130,goal,left,,2-0
+2023-106,5672,goal,right,,2-1
+2023-106,5672,type_change,left,6,7 to 10
+2023-106,5672,type_change,left,7,14 to 11
+2023-106,5672,type_change,right,8,7 to 10
+2023-106,5912,type_change,left,8,8 to 12
+2023-106,5913,type_change,right,6,4 to 11
+2023-74,3476,goal,right,,0-1
+2023-74,4538,goal,right,,0-2
+2023-74,5656,goal,right,,0-3
+2023-75,2606,goal,left,,1-0
+2023-75,5330,goal,left,,2-0
+2023-75,5332,type_change,right,8,14 to 9
+2023-107,1302,goal,left,,1-0
+2023-107,2639,goal,right,,1-1
+2023-107,4375,goal,right,,1-2
+2023-107,5586,type_change,left,5,12 to 16
+2023-107,5586,type_change,left,7,8 to 6
+2023-107,5586,type_change,left,9,14 to 17
+2023-107,5902,type_change,right,6,1 to 17
+2023-76,3596,goal,left,,1-0
+2023-76,3803,goal,right,,1-1
+2023-76,4462,goal,left,,2-1
+2023-76,4708,goal,right,,2-2
+2023-76,4881,goal,left,,3-2
+2023-76,5549,type_change,right,9,3 to 17
+2023-76,5552,type_change,left,8,8 to 17
+2023-76,5552,type_change,right,8,8 to 13
+2023-76,5826,type_change,left,7,1 to 13
+2023-76,5826,type_change,right,7,1 to 4
+2023-77,1073,goal,left,,1-0
+2023-77,1532,goal,right,,1-1
+2023-77,4511,goal,right,,1-2
+2023-108,1138,goal,right,,0-1
+2023-108,5501,type_change,left,9,5 to 13
+2023-108,5501,type_change,right,5,11 to 12
+2023-108,5501,type_change,right,9,2 to 13
+2023-108,5772,type_change,left,8,7 to 12
+2023-108,5772,type_change,right,8,7 to 10
+2023-108,5782,type_change,left,7,8 to 10
+2023-78,658,goal,left,,1-0
+2023-78,902,goal,left,,2-0
+2023-78,4262,goal,left,,3-0
+2023-78,4646,goal,left,,4-0
+2023-78,4894,goal,left,,5-0
+2023-78,5708,type_change,right,5,3 to 6
+2023-78,5708,type_change,right,6,17 to 14
+2023-78,5708,type_change,right,8,5 to 7
+2023-79,2238,goal,right,,0-1
+2023-79,2488,goal,left,,1-1
+2023-79,3220,goal,right,,1-2
+2023-79,4903,goal,left,,2-2
+2023-79,5501,type_change,left,9,4 to 14
+2023-109,528,goal,left,,1-0
+2023-109,5013,goal,right,,1-1
+2023-109,5501,type_change,left,7,11 to 16
+2023-109,5501,type_change,left,9,5 to 8
+2023-109,5643,type_change,right,7,11 to 16
+2023-109,5643,type_change,left,8,1 to 13
+2023-109,5643,type_change,right,8,1 to 8
+2023-109,5726,type_change,right,6,17 to 13
+2023-80,534,goal,left,,1-0
+2023-80,3721,goal,left,,2-0
+2023-81,5627,type_change,left,5,1 to 2
+2023-110,1568,goal,left,,1-0
+2023-110,3543,goal,right,,1-1
+2023-110,4911,goal,left,,2-1
+2023-110,5448,goal,left,,3-1
+2023-110,5567,type_change,left,8,12 to 2
+2023-110,5567,type_change,right,8,12 to 2
+2023-110,5726,type_change,left,6,3 to 10
+2023-110,5839,type_change,left,7,5 to 14
+2023-111,2134,goal,left,,1-0
+2023-111,3306,goal,right,,1-1
+2023-111,4083,goal,left,,2-1
+2023-111,5439,goal,left,,3-1
+2023-111,5568,type_change,left,9,12 to 11
+2023-111,5568,type_change,right,9,8 to 11
+2023-111,5716,type_change,left,7,2 to 13
+2023-26,3265,goal,left,,1-0
+2023-26,3635,goal,left,,2-0
+2023-26,5429,type_change,left,8,1 to 12
+2023-26,5506,type_change,left,3,17 to 4
+2023-27,4818,goal,left,,1-0
+2023-27,5622,type_change,left,7,5 to 6
+2023-27,5622,type_change,left,8,1 to 12
+2023-27,5622,type_change,left,6,11 to 4
+2023-27,5771,type_change,right,7,1 to 6
+2023-27,5772,type_change,right,8,11 to 12
+2023-82,1154,goal,left,,1-0
+2023-82,2012,goal,right,,1-1
+2023-82,2633,goal,left,,2-1
+2023-82,3896,goal,right,,2-2
+2023-82,5341,goal,right,,2-3
+2023-82,5501,type_change,left,7,1 to 6
+2023-82,5501,type_change,left,8,11 to 12
+2023-82,5501,type_change,right,7,1 to 6
+2023-82,5501,type_change,right,8,11 to 12
+2023-82,5792,type_change,right,6,15 to 4
+2023-82,5796,type_change,left,10,10 to 4
+2023-28,439,goal,left,,1-0
+2023-28,5751,type_change,right,5,14 to 6
+2023-28,5751,type_change,right,6,2 to 1
+2023-28,5751,type_change,right,8,9 to 12
+2023-28,5751,type_change,left,11,8 to 1
+2023-28,5751,type_change,left,8,11 to 12
+2023-29,2197,goal,left,,1-0
+2023-29,2299,goal,right,,1-1
+2023-29,5901,goal,right,,1-2
+2023-29,5901,type_change,right,8,7 to 10
+2023-83,589,goal,left,,1-0
+2023-83,1184,goal,right,,1-1
+2023-83,1805,goal,right,,1-2
+2023-83,2860,goal,right,,1-3
+2023-83,3240,goal,left,,2-3
+2023-83,3488,goal,right,,2-4
+2023-83,4496,goal,right,,2-5
+2023-83,4698,goal,right,,2-6
+2023-83,4900,goal,right,,2-7
+2023-83,5519,type_change,left,9,2 to 8
+2023-83,5519,type_change,left,4,16 to 4
+2023-83,5519,type_change,left,7,14 to 13
+2023-83,5613,type_change,right,8,3 to 8
+2023-83,5679,type_change,right,7,14 to 4
+2023-83,5770,type_change,right,6,5 to 13
+2023-83,5945,goal,right,,2-8
+2023-30,201,goal,right,,0-1
+2023-30,1726,goal,right,,0-2
+2023-30,2618,goal,right,,0-3
+2023-30,3554,goal,right,,0-4
+2023-31,1729,goal,right,,0-1
+2023-31,4654,goal,left,,1-1
+2023-31,5860,type_change,right,8,4 to 11
+2023-84,1172,goal,left,,1-0
+2023-84,2136,goal,left,,2-0
+2023-84,5649,goal,left,,3-0
+2023-84,5649,type_change,right,11,16 to 17
+2023-84,5918,type_change,left,10,5 to 17
+2023-84,5922,type_change,left,11,14 to 12
+2023-84,5927,type_change,right,9,5 to 12
+2023-84,5928,type_change,right,10,4 to 3
+2023-32,836,goal,right,,0-1
+2023-32,1533,goal,right,,0-2
+2023-32,2955,goal,right,,0-3
+2023-32,4921,goal,left,,1-3
+2023-33,3175,goal,right,,0-1
+2023-33,3445,goal,right,,0-2
+2023-33,3714,goal,left,,1-2
+2023-33,5901,type_change,right,8,5 to 15
+2023-85,2472,goal,right,,0-1
+2023-85,5501,type_change,left,5,14 to 7
+2023-85,5501,type_change,left,8,4 to 9
+2023-85,5501,type_change,left,10,16 to 15
+2023-85,5685,type_change,right,8,11 to 15
+2023-34,3559,goal,right,,0-1
+2023-35,2049,goal,left,,1-0
+2023-35,2926,goal,left,,2-0
+2023-35,4949,goal,left,,3-0
+2023-35,5712,type_change,right,8,9 to 10
+2023-35,5949,type_change,left,8,8 to 10
+2023-35,5958,type_change,left,6,9 to 4
+2023-35,5963,type_change,left,10,5 to 2
+2023-86,5595,type_change,right,4,16 to 8
+2023-86,5595,type_change,right,7,10 to 9
+2023-86,5595,type_change,right,11,17 to 3
+2023-86,5605,type_change,left,6,12 to 3
+2023-86,5809,type_change,left,8,1 to 9
+2023-86,5818,type_change,left,7,10 to 8
+2023-36,2932,goal,right,,0-1
+2023-36,3462,goal,left,,1-1
+2023-36,5981,goal,right,,1-2
+2023-36,5981,type_change,left,9,6 to 5
+2023-36,5981,type_change,left,10,8 to 4
+2023-36,5981,type_change,left,11,12 to 14
+2023-37,1023,goal,left,,1-0
+2023-37,3794,goal,left,,2-0
+2023-37,4054,goal,left,,3-0
+2023-37,5110,goal,right,,3-1
+2023-37,5569,type_change,right,9,10 to 1
+2023-37,5879,type_change,right,7,16 to 5
+2023-37,5879,type_change,right,8,12 to 3
+2023-87,1150,goal,right,,0-1
+2023-87,1843,goal,left,,1-1
+2023-87,3267,goal,right,,1-2
+2023-87,3928,goal,left,,2-2
+2023-87,4274,goal,right,,2-3
+2023-87,5742,type_change,left,9,14 to 8
+2023-87,5747,type_change,left,5,16 to 13
+2023-87,5749,type_change,left,7,6 to 2
+2023-87,5750,type_change,right,8,17 to 8
+2023-38,171,goal,left,,1-0
+2023-38,484,goal,left,,2-0
+2023-38,4357,goal,left,,3-0
+2023-38,5628,type_change,right,7,15 to 2
+2023-38,5783,type_change,left,8,6 to 2
+2023-38,5784,type_change,right,8,6 to 14
+2023-38,5880,type_change,right,6,16 to 1
+2023-38,5881,type_change,left,7,15 to 14
+2023-39,537,goal,right,,0-1
+2023-39,1151,goal,right,,0-2
+2023-39,1749,goal,right,,0-3
+2023-39,1908,goal,right,,0-4
+2023-39,2776,goal,right,,0-5
+2023-39,3129,goal,right,,0-6
+2023-39,3551,goal,right,,0-7
+2023-39,3685,goal,right,,0-8
+2023-39,4707,goal,right,,0-9
+2023-39,4864,goal,right,,0-10
+2023-39,5518,type_change,left,7,6 to 9
+2023-39,5710,type_change,right,8,5 to 8
+2023-39,5710,type_change,left,8,5 to 3
+2023-39,5793,type_change,right,7,6 to 9
+2023-39,5797,type_change,right,11,14 to 3
+2023-88,564,goal,left,,1-0
+2023-88,749,goal,left,,2-0
+2023-88,5631,type_change,left,6,7 to 8
+2023-88,5951,type_change,left,7,17 to 3
+2023-88,5951,type_change,right,8,7 to 8
+2023-88,5951,type_change,left,8,2 to 14
+2023-40,1133,goal,right,,0-1
+2023-40,4770,goal,right,,0-2
+2023-40,5501,type_change,left,8,7 to 14
+2023-40,5501,type_change,left,9,17 to 8
+2023-40,5501,type_change,right,7,9 to 14
+2023-40,5501,type_change,right,8,7 to 8
+2023-40,5501,type_change,right,9,17 to 16
+2023-40,5653,type_change,left,7,9 to 16
+2023-41,716,goal,left,,1-0
+2023-41,2639,goal,left,,2-0
+2023-41,3323,goal,left,,3-0
+2023-89,3135,goal,left,,1-0
+2023-89,5501,type_change,left,7,15 to 8
+2023-89,5501,type_change,left,8,10 to 13
+2023-89,5501,type_change,left,9,6 to 7
+2023-89,5501,type_change,right,9,6 to 13
+2023-89,5847,type_change,right,10,2 to 7
+2023-89,5958,type_change,right,7,15 to 8
+2023-42,664,goal,left,,1-0
+2023-42,1509,goal,left,,2-0
+2023-42,1889,goal,right,,2-1
+2023-42,2407,goal,right,,2-2
+2023-42,3390,goal,right,,2-3
+2023-42,4228,goal,right,,2-4
+2023-42,5593,type_change,right,6,7 to 17
+2023-43,1543,goal,right,,0-1
+2023-43,1648,goal,left,,1-1
+2023-43,2312,goal,left,,2-1
+2023-43,2551,goal,left,,3-1
+2023-43,2851,goal,left,,4-1
+2023-43,3489,goal,right,,4-2
+2023-43,5921,type_change,right,9,5 to 3
+2023-43,5921,type_change,right,6,1 to 6
+2023-43,5921,type_change,right,7,11 to 2
+2023-90,388,goal,right,,0-1
+2023-90,1863,goal,right,,0-2
+2023-90,5997,type_change,right,8,17 to 10
+2023-90,5997,type_change,right,6,16 to 3
+2023-90,5997,type_change,left,6,16 to 10
+2023-44,506,goal,right,,0-1
+2023-44,796,goal,right,,0-2
+2023-44,1483,goal,right,,0-3
+2023-44,4549,goal,right,,0-4
+2023-44,5618,type_change,left,8,11 to 6
+2023-44,5854,type_change,right,6,11 to 6
+2023-44,5859,type_change,left,7,4 to 14
+2023-44,5993,type_change,right,8,4 to 14
+2023-45,581,goal,left,,1-0
+2023-45,3330,goal,left,,2-0
+2023-91,2436,goal,left,,1-0
+2023-91,4986,goal,left,,2-0
+2023-91,5787,type_change,left,11,17 to 12
+2023-91,5787,type_change,left,7,15 to 2
+2023-91,5787,type_change,right,8,5 to 12
+2023-91,5787,type_change,left,6,5 to 13
+2023-46,3702,goal,left,,1-0
+2023-46,3967,goal,left,,2-0
+2023-46,5431,goal,left,,3-0
+2023-46,5433,type_change,right,8,1 to 11
+2023-46,5545,type_change,right,7,8 to 13
+2023-46,5546,type_change,right,6,7 to 12
+2023-46,5911,goal,left,,4-0
+2023-47,756,goal,right,,0-1
+2023-47,1157,goal,right,,0-2
+2023-47,1617,goal,left,,1-2
+2023-47,4343,goal,right,,1-3
+2023-92,1631,goal,left,,1-0
+2023-92,1887,goal,left,,2-0
+2023-92,5563,type_change,left,4,4 to 11
+2023-92,5563,type_change,left,7,13 to 9
+2023-92,5563,type_change,left,9,17 to 14
+2023-92,5871,type_change,right,8,2 to 11
+2023-48,601,goal,right,,0-1
+2023-48,1320,goal,right,,0-2
+2023-48,3615,goal,right,,0-3
+2023-48,5066,goal,right,,0-4
+2023-49,419,goal,left,,1-0
+2023-49,5503,type_change,right,7,11 to 7
+2023-49,5661,type_change,left,7,11 to 7
+2023-49,5693,type_change,right,6,5 to 17
+2023-49,5739,type_change,left,8,8 to 17
+2023-49,5880,type_change,left,6,5 to 2
+2023-49,5882,type_change,right,8,8 to 2
+2023-93,639,goal,right,,0-1
+2023-93,3189,goal,left,,1-1
+2023-93,5103,goal,left,,2-1
+2023-93,5501,type_change,right,9,14 to 3
+2023-93,5640,type_change,left,8,13 to 3
+2023-93,5640,type_change,right,8,13 to 11
+2023-93,5796,type_change,right,10,5 to 9
+2023-93,5803,type_change,left,6,7 to 11
+2023-93,5969,type_change,left,7,16 to 9
+2023-50,4352,goal,left,,1-0
+2023-51,662,goal,left,,1-0
+2023-51,4546,goal,left,,2-0
+2023-51,5115,goal,left,,3-0
+2023-51,5765,goal,left,,4-0
+2023-51,5765,type_change,right,7,4 to 11
+2023-51,5765,type_change,right,8,6 to 5
+2023-51,5890,type_change,left,6,5 to 11
+2023-94,723,goal,left,,1-0
+2023-94,2436,goal,left,,2-0
+2023-94,3835,goal,right,,2-1
+2023-94,4847,goal,left,,3-1
+2023-94,5131,goal,left,,4-1
+2023-94,5571,type_change,left,3,6 to 8
+2023-94,5571,type_change,left,9,2 to 10
+2023-94,5847,type_change,left,6,17 to 9
+2023-94,5847,type_change,right,6,17 to 10
+2023-94,5849,type_change,right,8,7 to 8
+2023-52,1389,goal,right,,0-1
+2023-52,2195,goal,left,,1-1
+2023-52,2981,goal,left,,2-1
+2023-52,5948,type_change,right,8,1 to 10
+2023-53,5891,type_change,right,6,8 to 16
+2023-53,5893,type_change,right,8,2 to 4
+2023-53,5914,type_change,right,7,17 to 12
+2023-53,5946,type_change,left,6,17 to 16
+2023-95,5551,type_change,left,7,5 to 8
+2023-95,5551,type_change,right,7,5 to 8
+2023-95,5720,type_change,left,8,3 to 4
+2023-96,521,goal,right,,0-1
+2023-96,3759,goal,left,,1-1
+2023-96,4756,goal,left,,2-1
+2023-96,5557,type_change,left,9,14 to 5
+2023-1,371,goal,left,,1-0
+2023-1,969,goal,right,,1-1
+2023-1,1180,goal,right,,1-2
+2023-1,1749,goal,left,,2-2
+2023-1,2916,goal,left,,3-2
+2023-1,4017,goal,right,,3-3
+2023-1,5569,type_change,right,4,4 to 5
+2023-1,5569,type_change,right,9,2 to 14
+2023-1,5574,type_change,left,8,13 to 5
+2023-1,5684,type_change,right,8,13 to 16
+2023-1,5737,type_change,left,6,8 to 14
+2023-2,338,goal,right,,0-1
+2023-2,598,goal,right,,0-2
+2023-2,823,goal,right,,0-3
+2023-2,1129,goal,left,,1-3
+2023-2,1555,goal,right,,1-4
+2023-2,2611,goal,right,,1-5
+2023-2,4690,goal,right,,1-6
+2023-2,4976,goal,left,,2-6
+2023-2,5592,type_change,right,9,12 to 5
+2023-2,5595,type_change,right,7,11 to 15
+2023-2,5596,type_change,left,8,4 to 5
+2023-2,5596,type_change,right,8,4 to 1
+2023-2,5717,type_change,left,7,11 to 15
+2023-3,578,goal,left,,1-0
+2023-3,956,goal,right,,1-1
+2023-3,1132,goal,right,,1-2
+2023-3,4264,goal,left,,2-2
+2023-3,5501,type_change,left,9,16 to 6
+2023-3,5501,type_change,right,2,1 to 8
+2023-3,5501,type_change,right,6,15 to 6
+2023-3,5501,type_change,right,9,16 to 4
+2023-3,5728,type_change,left,8,2 to 8
+2023-3,5837,type_change,left,7,7 to 4
+2023-4,658,goal,left,,1-0
+2023-4,1481,goal,right,,1-1
+2023-4,3587,goal,right,,1-2
+2023-4,3915,goal,right,,1-3
+2023-4,4407,goal,left,,2-3
+2023-4,5552,type_change,right,9,6 to 5
+2023-4,5552,type_change,right,5,15 to 4
+2023-4,5552,type_change,right,7,3 to 2
+2023-4,5705,type_change,left,8,14 to 5
+2023-5,1357,goal,left,,1-0
+2023-5,1667,goal,left,,2-0
+2023-5,5501,type_change,left,2,12 to 1
+2023-5,5501,type_change,left,4,14 to 10
+2023-5,5501,type_change,left,6,13 to 11
+2023-5,5947,type_change,right,7,6 to 11
+2023-5,5961,type_change,right,10,9 to 1
+2023-6,224,goal,left,,1-0
+2023-6,854,goal,right,,1-1
+2023-6,1349,goal,left,,2-1
+2023-6,4667,goal,left,,3-1
+2023-6,5501,type_change,left,6,9 to 6
+2023-6,5501,type_change,left,9,16 to 13
+2023-6,5501,type_change,right,9,16 to 6
+2023-7,1568,goal,left,,1-0
+2023-7,3381,goal,left,,2-0
+2023-7,5820,type_change,right,8,3 to 9
+2023-7,5820,type_change,right,9,1 to 6
+2023-7,5823,type_change,left,4,1 to 9
+2023-7,5825,type_change,left,6,10 to 6
+2023-7,5825,type_change,right,6,15 to 7
+2023-7,5827,type_change,left,8,3 to 7
+2023-8,5524,type_change,left,9,7 to 9
+2023-8,5524,type_change,right,9,17 to 9
+2023-8,5524,type_change,right,8,12 to 2
+2023-8,5630,type_change,left,8,12 to 2
+2023-8,5710,type_change,right,7,15 to 3
+2023-8,5842,type_change,left,6,10 to 3
+2023-9,5772,type_change,right,8,15 to 7
+2023-9,5776,type_change,left,11,16 to 7
+2023-10,991,goal,left,,1-0
+2023-10,1387,goal,left,,2-0
+2023-10,5918,type_change,left,7,17 to 11
+2023-10,5918,type_change,left,8,14 to 8
+2023-10,5918,type_change,right,6,17 to 11
+2023-10,5918,type_change,right,7,14 to 8
+2023-10,5918,type_change,right,11,9 to 3
+2023-11,523,goal,right,,0-1
+2023-11,5671,type_change,left,8,12 to 16
+2023-11,5671,type_change,right,6,12 to 16
+2023-11,5671,type_change,right,8,1 to 8
+2023-11,5671,type_change,left,7,1 to 8
+2023-11,5793,type_change,left,6,10 to 5
+2023-13,793,goal,right,,0-1
+2023-14,2064,goal,right,,0-1
+2023-14,2982,goal,right,,0-2
+2023-14,5786,goal,right,,0-3
+2023-14,5786,type_change,left,9,4 to 9
+2023-14,5786,type_change,left,5,3 to 7
+2023-14,5786,type_change,left,6,15 to 10
+2023-14,5786,type_change,right,7,3 to 9
+2023-15,5699,goal,left,,1-0
+2023-16,433,goal,left,,1-0
+2023-16,2623,goal,left,,2-0
+2023-16,4300,goal,left,,3-0
+2023-17,764,goal,right,,0-1
+2023-17,2719,goal,right,,0-2
+2023-17,3987,goal,right,,0-3
+2023-18,2315,goal,right,,0-1
+2023-18,5405,goal,right,,0-2
+2023-19,429,goal,left,,1-0
+2023-20,177,goal,left,,1-0
+2023-20,1304,goal,left,,2-0
+2023-21,437,goal,right,,0-1
+2023-21,797,goal,right,,0-2
+2023-21,1075,goal,left,,1-2
+2023-21,3536,goal,right,,1-3
+2023-22,1957,goal,right,,0-1
+2023-22,3466,goal,right,,0-2
+2023-22,3645,goal,left,,1-2
+2023-22,5168,goal,left,,2-2
+2023-23,1605,goal,left,,1-0
+2023-23,3636,goal,left,,2-0
+2023-23,4811,goal,left,,3-0
+2023-24,1610,goal,left,,1-0
+2023-24,2745,goal,left,,2-0
+2023-24,4379,goal,left,,3-0
+2023-25,3514,goal,left,,1-0

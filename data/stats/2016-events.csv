@@ -1,0 +1,1000 @@
+match_id,cycle,kind,side,unum,detail
+2016-158,5819,goal,left,,1-0
+2016-158,5861,type_change,left,8,12 to 3
+2016-159,185,goal,left,,1-0
+2016-159,5322,type_change,right,6,3 to 12
+2016-159,5519,type_change,right,7,17 to 1
+2016-159,5724,type_change,right,8,8 to 9
+2016-160,4498,goal,right,,0-1
+2016-160,5454,goal,right,,0-2
+2016-160,5562,type_change,left,7,5 to 13
+2016-160,5562,type_change,left,8,16 to 9
+2016-161,172,goal,right,,0-1
+2016-161,2121,goal,right,,0-2
+2016-161,3172,goal,right,,0-3
+2016-161,3955,goal,right,,0-4
+2016-161,4305,goal,left,,1-4
+2016-161,5607,type_change,right,9,0 to 4
+2016-161,5904,type_change,left,8,3 to 4
+2016-162,549,goal,left,,1-0
+2016-162,1994,goal,left,,2-0
+2016-162,3720,goal,left,,3-0
+2016-162,5340,goal,left,,4-0
+2016-162,5342,type_change,right,7,17 to 8
+2016-162,5342,type_change,right,8,11 to 13
+2016-162,5541,type_change,right,6,3 to 1
+2016-162,5727,type_change,left,7,4 to 11
+2016-162,5979,type_change,left,6,17 to 14
+2016-162,5981,type_change,left,8,16 to 15
+2016-163,223,goal,right,,0-1
+2016-163,3427,goal,right,,0-2
+2016-163,4336,goal,right,,0-3
+2016-163,5804,goal,left,,1-3
+2016-163,5804,type_change,right,8,12 to 14
+2016-164,5647,type_change,right,6,5 to 6
+2016-165,3251,goal,right,,0-1
+2016-165,5500,goal,right,,0-2
+2016-165,5819,type_change,left,5,10 to 3
+2016-165,5819,type_change,right,6,15 to 3
+2016-165,5819,type_change,left,8,4 to 7
+2016-165,5819,type_change,right,8,4 to 7
+2016-165,5819,type_change,right,11,12 to 5
+2016-166,5772,type_change,left,9,14 to 1
+2016-167,2479,goal,right,,0-1
+2016-167,2951,goal,right,,0-2
+2016-167,3684,goal,right,,0-3
+2016-167,5274,goal,right,,0-4
+2016-168,204,goal,left,,1-0
+2016-168,431,goal,left,,2-0
+2016-168,2799,goal,left,,3-0
+2016-168,3586,goal,left,,4-0
+2016-168,5447,goal,left,,5-0
+2016-168,5656,type_change,right,8,8 to 11
+2016-168,5656,type_change,right,9,13 to 7
+2016-168,5912,type_change,right,5,6 to 1
+2016-170,772,goal,right,,0-1
+2016-170,5088,goal,right,,0-2
+2016-170,5466,goal,right,,0-3
+2016-171,857,goal,right,,0-1
+2016-171,2164,goal,right,,0-2
+2016-171,3081,goal,right,,0-3
+2016-171,3317,goal,right,,0-4
+2016-172,812,goal,right,,0-1
+2016-172,1244,goal,right,,0-2
+2016-172,3102,goal,right,,0-3
+2016-172,4040,goal,right,,0-4
+2016-172,5367,goal,right,,0-5
+2016-172,5628,type_change,left,9,8 to 7
+2016-172,5628,type_change,right,7,2 to 7
+2016-172,5870,goal,right,,0-6
+2016-172,5870,type_change,left,6,15 to 10
+2016-172,5870,type_change,right,6,15 to 10
+2016-172,5870,type_change,left,7,2 to 16
+2016-173,3548,goal,left,,1-0
+2016-173,5372,type_change,right,6,8 to 9
+2016-173,5372,type_change,right,7,10 to 14
+2016-173,5372,type_change,right,8,16 to 12
+2016-174,1318,type_change,right,6,1 to 5
+2016-174,4056,type_change,right,6,5 to 6
+2016-174,5004,type_change,right,6,6 to 10
+2016-174,5201,type_change,left,6,1 to 12
+2016-174,5201,type_change,left,7,11 to 14
+2016-174,5201,type_change,left,8,7 to 13
+2016-175,1032,type_change,left,6,5 to 2
+2016-175,4596,goal,left,,1-0
+2016-175,4596,type_change,left,6,2 to 6
+2016-175,5111,type_change,left,6,6 to 9
+2016-177,1055,type_change,right,6,8 to 4
+2016-177,2122,goal,left,,1-0
+2016-177,4690,goal,left,,2-0
+2016-177,5111,type_change,right,6,4 to 10
+2016-177,5568,goal,left,,3-0
+2016-178,4646,goal,left,,1-0
+2016-178,5220,goal,left,,2-0
+2016-178,5220,type_change,left,6,16 to 15
+2016-178,5220,type_change,left,7,4 to 6
+2016-178,5220,type_change,left,8,11 to 7
+2016-179,243,goal,left,,1-0
+2016-179,1083,goal,left,,2-0
+2016-179,3570,goal,left,,3-0
+2016-179,3964,goal,left,,4-0
+2016-179,5501,type_change,left,9,13 to 15
+2016-180,5647,type_change,right,9,10 to 6
+2016-180,5793,type_change,right,7,4 to 8
+2016-180,5961,type_change,right,10,7 to 15
+2016-181,5591,type_change,right,7,1 to 6
+2016-181,5738,type_change,left,7,1 to 6
+2016-181,5770,type_change,right,6,7 to 9
+2016-181,5829,type_change,left,8,3 to 9
+2016-181,5829,type_change,right,8,3 to 14
+2016-182,3428,goal,right,,0-1
+2016-182,5826,type_change,left,7,5 to 8
+2016-183,5016,goal,right,,0-1
+2016-184,5501,type_change,left,9,11 to 6
+2016-184,5835,type_change,right,7,3 to 6
+2016-185,1311,goal,right,,0-1
+2016-185,1524,goal,right,,0-2
+2016-185,5152,goal,right,,0-3
+2016-185,5501,type_change,right,6,17 to 2
+2016-185,5501,type_change,right,7,15 to 16
+2016-185,5501,type_change,right,8,10 to 11
+2016-185,5946,type_change,left,6,17 to 2
+2016-185,5947,type_change,left,7,15 to 16
+2016-185,5948,type_change,left,8,10 to 5
+2016-186,5871,type_change,left,8,11 to 7
+2016-187,722,goal,right,,0-1
+2016-187,1252,goal,right,,0-2
+2016-187,5501,type_change,left,9,9 to 14
+2016-187,5752,type_change,left,7,2 to 10
+2016-187,5752,type_change,right,6,15 to 10
+2016-188,4396,goal,left,,1-0
+2016-188,5694,type_change,right,7,12 to 13
+2016-188,5965,type_change,right,8,2 to 7
+2016-188,5974,type_change,right,6,5 to 8
+2016-69,181,goal,left,,1-0
+2016-69,2398,goal,left,,2-0
+2016-69,4243,goal,left,,3-0
+2016-69,5858,type_change,left,6,14 to 1
+2016-75,304,goal,right,,0-1
+2016-75,3150,goal,left,,1-1
+2016-75,3607,goal,right,,1-2
+2016-75,4145,goal,right,,1-3
+2016-75,4787,goal,right,,1-4
+2016-75,5154,goal,right,,1-5
+2016-75,5284,goal,left,,2-5
+2016-75,5827,type_change,right,8,12 to 10
+2016-75,5830,type_change,left,11,1 to 10
+2016-75,5836,type_change,left,6,16 to 2
+2016-75,5837,type_change,left,7,8 to 13
+2016-75,5837,type_change,right,7,8 to 2
+2016-70,1135,type_change,right,6,8 to 2
+2016-70,2687,goal,left,,1-0
+2016-70,3816,goal,left,,2-0
+2016-70,4002,type_change,right,6,2 to 5
+2016-70,5251,type_change,right,6,5 to 6
+2016-70,5987,type_change,left,11,10 to 6
+2016-70,5991,type_change,left,7,17 to 3
+2016-71,1009,type_change,left,6,2 to 6
+2016-71,2450,goal,right,,0-1
+2016-71,4002,type_change,left,6,6 to 7
+2016-71,4277,goal,left,,1-1
+2016-71,5002,type_change,left,6,7 to 8
+2016-71,5946,goal,left,,2-1
+2016-77,3458,goal,left,,1-0
+2016-77,4700,goal,left,,2-0
+2016-77,5806,type_change,right,1,0 to 6
+2016-77,5815,type_change,right,7,10 to 5
+2016-77,5981,type_change,right,8,14 to 9
+2016-77,5991,type_change,left,7,10 to 6
+2016-72,782,goal,right,,0-1
+2016-72,1815,goal,right,,0-2
+2016-72,2753,goal,right,,0-3
+2016-72,3208,goal,right,,0-4
+2016-72,3879,goal,right,,0-5
+2016-72,5513,type_change,right,9,0 to 9
+2016-72,5914,type_change,right,7,15 to 7
+2016-72,5924,type_change,right,6,13 to 4
+2016-78,508,goal,left,,1-0
+2016-78,2488,goal,left,,2-0
+2016-78,3096,goal,right,,2-1
+2016-78,3967,goal,left,,3-1
+2016-78,4508,goal,left,,4-1
+2016-78,5710,type_change,left,6,10 to 6
+2016-78,5710,type_change,left,7,8 to 13
+2016-78,5710,type_change,right,7,8 to 6
+2016-78,5827,type_change,left,8,11 to 16
+2016-78,5827,type_change,right,8,11 to 13
+2016-78,5834,type_change,right,4,5 to 16
+2016-78,5973,goal,left,,5-1
+2016-73,312,goal,left,,1-0
+2016-73,1215,goal,right,,1-1
+2016-73,1215,type_change,right,6,3 to 6
+2016-73,1501,goal,left,,2-1
+2016-73,1768,goal,left,,3-1
+2016-73,2472,goal,left,,4-1
+2016-73,2592,goal,left,,5-1
+2016-73,4002,type_change,right,6,6 to 7
+2016-73,5382,type_change,right,6,7 to 8
+2016-73,5519,type_change,left,9,0 to 17
+2016-73,5594,type_change,left,6,14 to 15
+2016-79,123,goal,right,,0-1
+2016-79,3213,goal,right,,0-2
+2016-79,5236,goal,right,,0-3
+2016-79,5599,goal,right,,0-4
+2016-74,439,goal,left,,1-0
+2016-80,723,goal,left,,1-0
+2016-80,915,goal,right,,1-1
+2016-80,2949,goal,right,,1-2
+2016-80,3882,goal,right,,1-3
+2016-80,4996,goal,right,,1-4
+2016-80,5616,type_change,left,6,15 to 10
+2016-80,5617,type_change,left,7,14 to 12
+2016-80,5838,goal,right,,1-5
+2016-80,5838,type_change,right,7,14 to 10
+2016-80,5838,type_change,left,8,4 to 16
+2016-80,5838,type_change,right,8,4 to 12
+2016-80,5872,type_change,right,9,8 to 16
+2016-81,1946,goal,left,,1-0
+2016-81,2250,goal,left,,2-0
+2016-81,5665,type_change,right,9,8 to 7
+2016-92,5654,type_change,left,6,8 to 15
+2016-92,5654,type_change,left,8,1 to 7
+2016-82,715,goal,left,,1-0
+2016-82,2233,goal,left,,2-0
+2016-82,2774,goal,left,,3-0
+2016-82,3606,goal,left,,4-0
+2016-82,3838,goal,left,,5-0
+2016-82,4880,goal,right,,5-1
+2016-82,5671,type_change,left,6,17 to 15
+2016-82,5832,type_change,right,7,8 to 15
+2016-82,5832,type_change,right,8,10 to 4
+2016-82,5931,type_change,left,7,8 to 4
+2016-82,5931,type_change,left,8,10 to 5
+2016-93,165,goal,left,,1-0
+2016-93,352,goal,right,,1-1
+2016-93,5201,type_change,right,6,6 to 1
+2016-93,5201,type_change,right,7,5 to 17
+2016-93,5201,type_change,right,8,4 to 14
+2016-93,5548,type_change,left,9,13 to 1
+2016-93,5548,type_change,left,6,6 to 17
+2016-93,5548,type_change,left,7,5 to 14
+2016-83,1453,goal,right,,0-1
+2016-83,1640,goal,left,,1-1
+2016-83,1999,goal,left,,2-1
+2016-83,3195,goal,left,,3-1
+2016-83,5501,type_change,left,9,8 to 14
+2016-83,5959,type_change,left,8,12 to 4
+2016-83,5959,type_change,right,8,12 to 14
+2016-83,5962,type_change,left,11,10 to 17
+2016-83,5968,type_change,right,6,5 to 4
+2016-83,5969,type_change,right,7,3 to 17
+2016-94,581,goal,right,,0-1
+2016-94,1282,goal,right,,0-2
+2016-94,5231,type_change,left,6,3 to 1
+2016-94,5231,type_change,left,7,14 to 15
+2016-94,5231,type_change,left,8,6 to 7
+2016-84,157,goal,right,,0-1
+2016-84,1860,goal,right,,0-2
+2016-84,3684,goal,right,,0-3
+2016-84,4274,goal,right,,0-4
+2016-84,5612,type_change,right,8,9 to 7
+2016-84,5628,type_change,right,7,5 to 13
+2016-84,5787,goal,right,,0-5
+2016-84,5804,type_change,left,7,5 to 7
+2016-95,1440,goal,left,,1-0
+2016-95,3213,goal,left,,2-0
+2016-95,3520,goal,left,,3-0
+2016-95,5704,type_change,right,6,1 to 7
+2016-95,5705,type_change,left,7,4 to 7
+2016-95,5706,type_change,left,8,8 to 13
+2016-95,5706,type_change,right,7,8 to 13
+2016-96,5487,type_change,right,7,15 to 3
+2016-96,5487,type_change,right,8,11 to 4
+2016-96,5769,type_change,right,6,8 to 10
+2016-85,357,goal,left,,1-0
+2016-85,3292,goal,right,,1-1
+2016-85,5685,type_change,left,6,16 to 12
+2016-85,5685,type_change,right,9,8 to 12
+2016-85,5685,type_change,left,8,15 to 10
+2016-85,6001,type_change,left,7,13 to 4
+2016-85,6001,type_change,right,7,13 to 10
+2016-85,6001,type_change,right,8,15 to 4
+2016-85,6686,goal,right,,1-2
+2016-85,7633,goal,left,,2-2
+2016-97,5201,type_change,right,6,2 to 12
+2016-97,5201,type_change,right,7,15 to 8
+2016-97,5201,type_change,right,8,11 to 5
+2016-97,5484,type_change,left,8,15 to 14
+2016-86,3833,goal,right,,0-1
+2016-86,5660,goal,right,,0-2
+2016-86,5660,type_change,left,7,15 to 3
+2016-86,5761,type_change,left,8,4 to 14
+2016-98,5833,type_change,right,9,11 to 15
+2016-98,5833,type_change,right,7,4 to 8
+2016-98,5855,type_change,right,10,14 to 5
+2016-87,4387,goal,left,,1-0
+2016-87,5663,goal,left,,2-0
+2016-99,1535,goal,right,,0-1
+2016-99,3826,crash,right,11,last command
+2016-99,5201,type_change,left,6,17 to 7
+2016-99,5201,type_change,left,7,11 to 3
+2016-99,5201,type_change,left,8,1 to 16
+2016-99,5594,type_change,right,6,17 to 7
+2016-88,1447,goal,right,,0-1
+2016-100,1419,goal,right,,0-1
+2016-100,2538,goal,right,,0-2
+2016-89,1439,goal,left,,1-0
+2016-89,3626,goal,right,,1-1
+2016-89,5921,goal,right,,1-2
+2016-89,5921,type_change,left,5,7 to 4
+2016-89,5921,type_change,left,7,8 to 5
+2016-89,5921,type_change,right,7,8 to 4
+2016-89,5921,type_change,left,8,9 to 14
+2016-101,4051,goal,right,,0-1
+2016-101,5501,type_change,left,9,7 to 1
+2016-101,5506,type_change,left,6,5 to 2
+2016-101,5517,type_change,right,6,5 to 1
+2016-90,521,goal,right,,0-1
+2016-90,1345,goal,right,,0-2
+2016-90,2980,goal,right,,0-3
+2016-90,3270,goal,right,,0-4
+2016-90,5790,type_change,left,8,17 to 8
+2016-91,1052,goal,right,,0-1
+2016-91,5501,type_change,right,8,7 to 16
+2016-91,5501,type_change,right,9,9 to 14
+2016-91,5518,type_change,right,7,17 to 2
+2016-102,5728,type_change,right,8,13 to 2
+2016-102,5750,type_change,left,8,1 to 13
+2016-102,5770,type_change,left,6,14 to 12
+2016-102,5837,type_change,left,7,17 to 4
+2016-102,5848,type_change,right,7,14 to 12
+2016-130,4580,goal,right,,0-1
+2016-130,4754,goal,right,,0-2
+2016-130,5294,goal,right,,0-3
+2016-130,5633,type_change,left,5,12 to 16
+2016-130,5640,type_change,left,8,8 to 1
+2016-130,5650,type_change,left,7,9 to 5
+2016-130,5759,type_change,right,6,8 to 16
+2016-130,5881,type_change,right,8,9 to 1
+2016-130,5881,type_change,right,9,10 to 15
+2016-131,280,goal,left,,1-0
+2016-131,1912,goal,left,,2-0
+2016-131,2626,goal,left,,3-0
+2016-131,2811,goal,left,,4-0
+2016-131,4484,goal,left,,5-0
+2016-131,5532,type_change,left,9,12 to 10
+2016-131,5533,type_change,right,2,7 to 10
+2016-131,5533,type_change,right,3,1 to 13
+2016-103,799,goal,right,,0-1
+2016-103,5115,goal,left,,1-1
+2016-132,1475,goal,left,,1-0
+2016-132,1981,goal,right,,1-1
+2016-132,3200,goal,left,,2-1
+2016-132,5154,goal,right,,2-2
+2016-132,5583,type_change,left,4,10 to 12
+2016-132,5937,type_change,left,8,16 to 1
+2016-132,5969,type_change,left,7,6 to 11
+2016-104,613,goal,right,,0-1
+2016-104,2558,goal,left,,1-1
+2016-104,5745,type_change,right,5,8 to 7
+2016-104,5745,type_change,right,6,16 to 6
+2016-104,5745,type_change,right,7,15 to 5
+2016-133,509,goal,left,,1-0
+2016-133,1096,goal,left,,2-0
+2016-133,2995,goal,left,,3-0
+2016-133,3232,goal,left,,4-0
+2016-133,3452,goal,left,,5-0
+2016-133,3664,goal,right,,5-1
+2016-133,5174,goal,left,,6-1
+2016-133,5402,goal,left,,7-1
+2016-133,5576,type_change,right,9,11 to 16
+2016-133,5576,type_change,right,10,17 to 10
+2016-133,5584,type_change,right,7,12 to 14
+2016-133,5943,goal,left,,8-1
+2016-105,113,goal,right,,0-1
+2016-105,604,goal,left,,1-1
+2016-105,1002,type_change,right,6,10 to 1
+2016-105,4163,type_change,right,6,1 to 6
+2016-105,5052,type_change,right,6,6 to 9
+2016-105,5347,type_change,left,7,14 to 5
+2016-105,5576,type_change,left,6,8 to 4
+2016-105,5576,type_change,left,8,3 to 16
+2016-105,5793,goal,right,,1-2
+2016-134,713,goal,right,,0-1
+2016-134,1400,goal,left,,1-1
+2016-134,5757,type_change,left,7,9 to 11
+2016-134,5761,type_change,left,8,12 to 2
+2016-134,5793,type_change,right,7,9 to 11
+2016-134,5975,goal,left,,2-1
+2016-134,5993,type_change,right,9,6 to 2
+2016-106,1012,type_change,left,6,4 to 1
+2016-106,3501,goal,left,,1-0
+2016-106,5060,type_change,left,6,1 to 6
+2016-107,3963,goal,left,,1-0
+2016-107,4868,goal,left,,2-0
+2016-107,5345,goal,left,,3-0
+2016-135,2011,goal,left,,1-0
+2016-135,5991,type_change,left,7,5 to 1
+2016-108,5058,goal,left,,1-0
+2016-108,5566,goal,left,,2-0
+2016-108,5566,type_change,right,9,8 to 16
+2016-108,5635,type_change,left,6,9 to 16
+2016-108,5661,type_change,left,7,4 to 5
+2016-108,5662,type_change,left,8,1 to 14
+2016-108,5849,type_change,right,10,12 to 5
+2016-108,5849,type_change,right,6,9 to 14
+2016-136,1059,goal,left,,1-0
+2016-136,1347,goal,left,,2-0
+2016-109,813,goal,right,,0-1
+2016-109,1440,goal,right,,0-2
+2016-109,1783,goal,right,,0-3
+2016-109,2336,goal,left,,1-3
+2016-109,5585,goal,right,,1-4
+2016-109,5585,type_change,right,7,8 to 15
+2016-109,5649,type_change,right,6,9 to 3
+2016-109,5776,goal,right,,1-5
+2016-109,5776,type_change,left,6,5 to 15
+2016-109,5776,type_change,left,7,9 to 3
+2016-109,5934,type_change,right,5,5 to 4
+2016-137,376,goal,right,,0-1
+2016-137,1984,goal,right,,0-2
+2016-137,4865,goal,right,,0-3
+2016-110,1386,goal,left,,1-0
+2016-110,1731,goal,left,,2-0
+2016-110,2727,goal,left,,3-0
+2016-110,5857,type_change,left,7,5 to 6
+2016-110,5857,type_change,left,9,0 to 3
+2016-110,5857,type_change,left,6,1 to 11
+2016-110,5955,type_change,right,6,5 to 6
+2016-138,4448,goal,left,,1-0
+2016-138,5506,goal,left,,2-0
+2016-138,5506,type_change,left,6,3 to 12
+2016-138,5848,goal,right,,2-1
+2016-138,5848,type_change,left,8,14 to 1
+2016-138,5848,type_change,right,8,14 to 12
+2016-139,1774,goal,left,,1-0
+2016-139,4046,goal,left,,2-0
+2016-139,5815,type_change,left,7,7 to 11
+2016-111,5347,type_change,right,7,9 to 15
+2016-111,5821,type_change,right,6,3 to 16
+2016-111,5821,type_change,right,8,8 to 10
+2016-112,630,goal,right,,0-1
+2016-112,1004,type_change,right,6,5 to 3
+2016-112,5035,type_change,right,6,3 to 6
+2016-140,1379,goal,right,,0-1
+2016-140,5081,goal,right,,0-2
+2016-140,5493,goal,right,,0-3
+2016-140,5501,type_change,left,2,6 to 3
+2016-140,5501,type_change,left,4,14 to 10
+2016-140,5859,type_change,right,7,9 to 3
+2016-141,1841,goal,left,,1-0
+2016-141,2911,goal,left,,2-0
+2016-141,4965,goal,left,,3-0
+2016-141,5366,goal,left,,4-0
+2016-141,5501,goal,left,,5-0
+2016-141,5501,type_change,right,9,12 to 1
+2016-141,5979,type_change,right,6,14 to 7
+2016-141,5980,type_change,right,7,15 to 6
+2016-114,456,goal,right,,0-1
+2016-114,1091,type_change,left,6,7 to 2
+2016-114,2075,goal,right,,0-2
+2016-114,2366,goal,right,,0-3
+2016-114,4190,type_change,left,6,2 to 6
+2016-114,5927,type_change,right,8,14 to 8
+2016-114,5927,type_change,right,7,9 to 13
+2016-114,5961,goal,right,,0-4
+2016-142,3981,goal,left,,1-0
+2016-142,5738,type_change,left,7,14 to 9
+2016-142,5739,type_change,left,8,1 to 13
+2016-143,1214,goal,right,,0-1
+2016-143,5501,type_change,right,9,6 to 4
+2016-143,5645,type_change,left,7,16 to 4
+2016-143,5645,type_change,left,9,6 to 5
+2016-143,5871,type_change,right,8,11 to 5
+2016-143,5891,type_change,left,6,12 to 15
+2016-115,622,goal,left,,1-0
+2016-115,1005,goal,left,,2-0
+2016-115,1297,goal,left,,3-0
+2016-115,1957,goal,left,,4-0
+2016-115,4624,goal,right,,4-1
+2016-115,5980,type_change,right,7,5 to 13
+2016-116,1996,goal,right,,0-1
+2016-116,3191,goal,right,,0-2
+2016-116,3461,goal,right,,0-3
+2016-116,4630,goal,right,,0-4
+2016-116,4974,goal,right,,0-5
+2016-116,5546,type_change,right,9,16 to 13
+2016-116,5898,goal,right,,0-6
+2016-116,5898,type_change,left,6,1 to 13
+2016-116,5898,type_change,right,6,4 to 3
+2016-116,5898,type_change,right,7,15 to 8
+2016-116,5898,type_change,left,8,6 to 3
+2016-144,998,goal,right,,0-1
+2016-144,2515,goal,right,,0-2
+2016-145,1340,goal,right,,0-1
+2016-145,3261,goal,right,,0-2
+2016-145,5777,type_change,right,9,11 to 4
+2016-117,401,goal,right,,0-1
+2016-117,2620,goal,right,,0-2
+2016-117,5633,type_change,right,9,3 to 6
+2016-117,5640,type_change,right,8,2 to 13
+2016-117,5959,type_change,left,8,2 to 6
+2016-117,5991,type_change,right,7,15 to 17
+2016-118,5547,type_change,right,6,1 to 16
+2016-118,5547,type_change,right,7,9 to 10
+2016-118,5547,type_change,right,8,2 to 8
+2016-118,5957,goal,left,,1-0
+2016-146,338,goal,left,,1-0
+2016-146,1583,goal,left,,2-0
+2016-146,2885,goal,left,,3-0
+2016-146,5617,type_change,left,6,13 to 7
+2016-146,5815,type_change,left,7,10 to 5
+2016-146,5816,type_change,left,8,1 to 15
+2016-146,5976,goal,left,,4-0
+2016-119,216,goal,left,,1-0
+2016-119,1002,type_change,right,6,17 to 1
+2016-119,1070,goal,right,,1-1
+2016-119,1223,goal,left,,2-1
+2016-119,4034,type_change,right,6,1 to 5
+2016-119,4456,goal,left,,3-1
+2016-119,5119,type_change,right,6,5 to 8
+2016-119,5754,type_change,left,9,3 to 1
+2016-119,5761,type_change,left,8,10 to 15
+2016-147,3389,goal,left,,1-0
+2016-147,3838,goal,left,,2-0
+2016-147,5505,type_change,right,8,14 to 9
+2016-148,706,goal,left,,1-0
+2016-148,4146,goal,right,,1-1
+2016-148,5707,goal,left,,2-1
+2016-148,5726,type_change,right,6,9 to 14
+2016-148,5827,type_change,right,7,7 to 4
+2016-148,5827,type_change,left,8,1 to 14
+2016-148,5827,type_change,right,8,1 to 11
+2016-120,2971,goal,left,,1-0
+2016-121,154,goal,left,,1-0
+2016-121,1309,goal,left,,2-0
+2016-121,2391,goal,left,,3-0
+2016-121,4391,goal,left,,4-0
+2016-121,5536,type_change,left,6,14 to 2
+2016-121,5536,type_change,left,7,5 to 4
+2016-121,5536,type_change,left,8,6 to 13
+2016-149,99,goal,left,,1-0
+2016-149,2395,goal,left,,2-0
+2016-149,4103,goal,left,,3-0
+2016-149,4750,goal,left,,4-0
+2016-122,816,goal,right,,0-1
+2016-122,956,goal,left,,1-1
+2016-122,1002,type_change,left,6,8 to 1
+2016-122,2035,goal,right,,1-2
+2016-122,2290,goal,left,,2-2
+2016-122,2637,goal,left,,3-2
+2016-122,5252,type_change,left,6,1 to 10
+2016-122,5501,type_change,right,9,7 to 12
+2016-122,5926,type_change,right,6,8 to 3
+2016-122,5926,type_change,right,7,9 to 1
+2016-150,1165,goal,left,,1-0
+2016-150,2495,goal,left,,2-0
+2016-150,2841,goal,left,,3-0
+2016-150,5583,type_change,left,6,10 to 12
+2016-150,5970,type_change,left,8,7 to 11
+2016-150,5983,type_change,left,10,15 to 3
+2016-123,2850,goal,left,,1-0
+2016-123,4297,goal,left,,2-0
+2016-123,5121,goal,right,,2-1
+2016-123,5721,goal,left,,3-1
+2016-151,2987,goal,right,,0-1
+2016-151,4518,goal,right,,0-2
+2016-151,5609,goal,right,,0-3
+2016-151,5609,type_change,left,6,16 to 3
+2016-151,5609,type_change,left,7,10 to 7
+2016-151,5609,type_change,right,7,10 to 3
+2016-151,5609,type_change,left,8,11 to 9
+2016-151,5609,type_change,right,8,11 to 7
+2016-151,5847,type_change,right,6,16 to 9
+2016-152,934,goal,right,,0-1
+2016-152,1386,goal,right,,0-2
+2016-152,5561,type_change,right,9,13 to 17
+2016-124,163,goal,right,,0-1
+2016-124,3465,goal,right,,0-2
+2016-124,4230,goal,right,,0-3
+2016-124,5501,type_change,right,9,3 to 14
+2016-124,5968,type_change,left,6,16 to 14
+2016-124,5968,type_change,right,6,16 to 13
+2016-124,5969,type_change,left,7,7 to 13
+2016-124,5969,type_change,right,7,7 to 11
+2016-124,5970,type_change,left,8,2 to 11
+2016-153,631,goal,right,,0-1
+2016-153,1106,goal,right,,0-2
+2016-153,2562,crash,right,1,last command
+2016-153,3861,goal,left,,1-2
+2016-153,4205,goal,right,,1-3
+2016-153,5303,goal,left,,2-3
+2016-153,5637,type_change,right,4,13 to 1
+2016-153,5637,type_change,right,5,10 to 7
+2016-153,5637,type_change,right,8,14 to 5
+2016-153,5713,type_change,left,8,14 to 1
+2016-153,5993,goal,right,,2-4
+2016-153,5993,type_change,left,5,10 to 7
+2016-125,1337,goal,right,,0-1
+2016-125,2437,goal,left,,1-1
+2016-125,5400,goal,right,,1-2
+2016-125,5765,type_change,left,9,15 to 4
+2016-125,5765,type_change,right,9,12 to 4
+2016-125,5765,type_change,left,6,6 to 17
+2016-125,5765,type_change,left,7,9 to 8
+2016-125,5765,type_change,right,7,9 to 17
+2016-154,2097,goal,left,,1-0
+2016-154,2668,goal,left,,2-0
+2016-154,4478,goal,left,,3-0
+2016-154,5796,type_change,left,6,9 to 13
+2016-154,5796,type_change,right,9,17 to 13
+2016-154,5797,type_change,right,11,5 to 15
+2016-154,5804,type_change,left,7,4 to 15
+2016-154,5804,type_change,right,7,4 to 1
+2016-154,5805,type_change,left,8,6 to 1
+2016-154,5873,goal,right,,3-1
+2016-126,220,goal,left,,1-0
+2016-126,441,goal,left,,2-0
+2016-126,1015,goal,left,,3-0
+2016-126,1015,type_change,right,6,13 to 3
+2016-126,2051,goal,left,,4-0
+2016-126,2560,goal,left,,5-0
+2016-126,3633,goal,left,,6-0
+2016-126,4289,type_change,right,6,3 to 8
+2016-126,5085,type_change,right,6,8 to 10
+2016-126,5529,type_change,left,9,6 to 10
+2016-155,1044,goal,left,,1-0
+2016-155,5783,type_change,left,9,17 to 7
+2016-155,5784,type_change,right,9,1 to 7
+2016-155,5978,goal,left,,2-0
+2016-155,5978,type_change,left,11,11 to 5
+2016-127,1077,goal,left,,1-0
+2016-127,1474,goal,left,,2-0
+2016-127,3138,goal,right,,2-1
+2016-127,3530,goal,right,,2-2
+2016-156,1830,goal,right,,0-1
+2016-128,2368,goal,left,,1-0
+2016-128,3373,goal,left,,2-0
+2016-128,3713,goal,left,,3-0
+2016-128,3961,goal,left,,4-0
+2016-128,4928,goal,left,,5-0
+2016-128,5543,type_change,left,10,6 to 17
+2016-128,5573,type_change,right,7,5 to 17
+2016-128,5693,type_change,right,6,16 to 12
+2016-128,5720,type_change,right,11,6 to 14
+2016-128,5989,type_change,left,7,5 to 12
+2016-128,5989,type_change,left,8,11 to 14
+2016-157,1212,goal,left,,1-0
+2016-157,3463,goal,left,,2-0
+2016-157,4433,goal,left,,3-0
+2016-157,5816,type_change,right,8,3 to 6
+2016-157,5826,type_change,right,7,1 to 15
+2016-129,354,goal,left,,1-0
+2016-129,4154,goal,left,,2-0
+2016-129,5434,type_change,left,6,17 to 13
+2016-129,5434,type_change,left,7,5 to 15
+2016-129,5434,type_change,left,8,7 to 3
+2016-129,5882,type_change,right,8,5 to 13
+2016-41,665,goal,left,,1-0
+2016-41,2734,goal,left,,2-0
+2016-41,5869,type_change,left,6,17 to 9
+2016-42,1040,type_change,right,6,11 to 1
+2016-42,1788,goal,right,,0-1
+2016-42,2862,goal,left,,1-1
+2016-42,3910,goal,left,,2-1
+2016-42,4116,type_change,right,6,1 to 3
+2016-42,4133,goal,left,,3-1
+2016-42,5103,type_change,right,6,3 to 6
+2016-42,5529,type_change,left,9,4 to 2
+2016-42,5660,goal,left,,4-1
+2016-42,5848,type_change,left,7,8 to 6
+2016-42,5849,type_change,left,8,17 to 15
+2016-43,1379,type_change,left,6,6 to 1
+2016-43,1604,goal,right,,0-1
+2016-43,2726,goal,left,,1-1
+2016-43,5067,type_change,left,6,1 to 10
+2016-43,5277,goal,left,,2-1
+2016-43,5658,type_change,right,9,16 to 12
+2016-43,5848,type_change,right,7,4 to 13
+2016-2,1408,goal,left,,1-0
+2016-2,5331,type_change,left,7,11 to 10
+2016-2,5665,goal,right,,1-1
+2016-2,5667,type_change,left,6,15 to 8
+2016-2,5667,type_change,left,8,3 to 5
+2016-2,5881,type_change,right,7,6 to 15
+2016-2,5927,type_change,right,9,4 to 2
+2016-2,5928,type_change,right,10,14 to 16
+2016-3,2811,goal,left,,1-0
+2016-3,5215,goal,right,,1-1
+2016-3,5571,goal,right,,1-2
+2016-3,5803,type_change,right,7,11 to 10
+2016-3,5803,type_change,left,7,11 to 10
+2016-3,5916,goal,right,,1-3
+2016-3,5918,type_change,left,11,2 to 7
+2016-45,4316,goal,left,,1-0
+2016-45,5612,goal,left,,2-0
+2016-45,5612,type_change,right,6,7 to 9
+2016-45,5612,type_change,right,8,3 to 11
+2016-45,5668,type_change,right,7,2 to 16
+2016-4,1648,goal,right,,0-1
+2016-4,4063,goal,left,,1-1
+2016-4,4412,goal,left,,2-1
+2016-4,4613,goal,right,,2-2
+2016-4,5034,goal,right,,2-3
+2016-4,5608,goal,left,,3-3
+2016-4,5608,type_change,right,6,12 to 11
+2016-4,5608,type_change,right,5,14 to 10
+2016-4,5828,goal,right,,3-4
+2016-4,5828,type_change,left,6,12 to 11
+2016-4,5828,type_change,right,7,16 to 3
+2016-4,5828,type_change,left,8,1 to 10
+2016-4,5931,type_change,left,7,16 to 3
+2016-46,1843,goal,right,,0-1
+2016-46,4041,goal,left,,1-1
+2016-46,5913,type_change,left,6,4 to 9
+2016-46,5936,type_change,left,7,8 to 13
+2016-5,432,goal,left,,1-0
+2016-5,1702,goal,right,,1-1
+2016-5,5616,type_change,left,5,13 to 14
+2016-47,1248,goal,left,,1-0
+2016-47,4026,goal,left,,2-0
+2016-47,5527,type_change,right,1,0 to 4
+2016-6,2301,goal,left,,1-0
+2016-48,5556,type_change,left,9,2 to 1
+2016-7,120,goal,left,,1-0
+2016-7,1682,goal,right,,1-1
+2016-7,2329,goal,left,,2-1
+2016-7,4929,goal,left,,3-1
+2016-7,5848,type_change,left,7,3 to 7
+2016-7,5848,type_change,right,7,3 to 7
+2016-49,1002,type_change,right,6,16 to 1
+2016-49,4228,type_change,right,6,1 to 6
+2016-49,4636,goal,left,,1-0
+2016-49,5291,type_change,right,6,6 to 7
+2016-8,1101,goal,right,,0-1
+2016-8,1613,goal,right,,0-2
+2016-8,2004,goal,right,,0-3
+2016-8,3618,goal,right,,0-4
+2016-8,3949,goal,right,,0-5
+2016-8,5425,goal,right,,0-6
+2016-50,1195,goal,left,,1-0
+2016-50,1783,goal,left,,2-0
+2016-50,2725,goal,left,,3-0
+2016-50,2933,goal,right,,3-1
+2016-50,5173,goal,left,,4-1
+2016-50,5850,type_change,right,9,4 to 11
+2016-50,5850,type_change,left,7,6 to 11
+2016-50,5954,type_change,right,6,15 to 14
+2016-50,5954,type_change,left,8,2 to 14
+2016-50,5954,type_change,left,10,13 to 10
+2016-9,239,goal,left,,1-0
+2016-9,953,goal,left,,2-0
+2016-9,1149,goal,right,,2-1
+2016-9,2865,goal,left,,3-1
+2016-9,3723,goal,left,,4-1
+2016-9,4563,goal,left,,5-1
+2016-9,5086,goal,left,,6-1
+2016-9,5929,goal,left,,7-1
+2016-51,869,goal,right,,0-1
+2016-51,1010,type_change,left,6,15 to 5
+2016-51,1266,goal,right,,0-2
+2016-51,2753,goal,right,,0-3
+2016-51,4059,type_change,left,6,5 to 8
+2016-51,5237,goal,right,,0-4
+2016-51,5237,type_change,left,6,8 to 9
+2016-51,5827,type_change,right,9,1 to 13
+2016-10,1173,goal,left,,1-0
+2016-10,5635,type_change,left,6,2 to 16
+2016-10,5635,type_change,left,7,3 to 5
+2016-10,5635,type_change,left,8,6 to 7
+2016-52,2233,goal,left,,1-0
+2016-52,5505,type_change,right,7,15 to 12
+2016-52,5860,type_change,left,8,9 to 12
+2016-52,5860,type_change,right,8,9 to 13
+2016-11,458,goal,right,,0-1
+2016-11,613,goal,left,,1-1
+2016-11,1584,goal,left,,2-1
+2016-11,1812,goal,right,,2-2
+2016-11,2489,goal,right,,2-3
+2016-11,3216,goal,right,,2-4
+2016-11,5997,goal,right,,2-5
+2016-11,5997,type_change,left,6,15 to 5
+2016-11,5997,type_change,right,6,15 to 5
+2016-11,5997,type_change,left,8,12 to 16
+2016-11,5997,type_change,right,8,12 to 16
+2016-11,5997,type_change,left,11,6 to 11
+2016-53,548,goal,right,,0-1
+2016-53,1620,goal,left,,1-1
+2016-53,2030,goal,left,,2-1
+2016-53,2657,goal,left,,3-1
+2016-12,1294,goal,right,,0-1
+2016-12,2871,goal,right,,0-2
+2016-12,5937,type_change,left,8,16 to 15
+2016-54,5661,type_change,left,7,4 to 17
+2016-54,5662,type_change,left,8,15 to 16
+2016-13,3132,goal,right,,0-1
+2016-13,3278,goal,left,,1-1
+2016-13,5581,type_change,left,4,17 to 4
+2016-13,5584,type_change,left,7,2 to 12
+2016-55,2707,goal,right,,0-1
+2016-55,5598,type_change,right,9,12 to 13
+2016-55,5849,type_change,right,8,8 to 4
+2016-14,259,goal,left,,1-0
+2016-14,2729,goal,right,,1-1
+2016-14,3822,goal,right,,1-2
+2016-14,5501,type_change,right,9,9 to 3
+2016-14,5881,type_change,right,7,4 to 14
+2016-56,1142,goal,right,,0-1
+2016-56,5636,type_change,right,7,9 to 11
+2016-15,388,goal,right,,0-1
+2016-15,4008,goal,right,,0-2
+2016-57,202,goal,left,,1-0
+2016-57,463,goal,left,,2-0
+2016-57,1319,goal,left,,3-0
+2016-57,2094,goal,left,,4-0
+2016-57,2245,goal,right,,4-1
+2016-57,5232,goal,left,,5-1
+2016-57,5549,goal,left,,6-1
+2016-57,5988,type_change,left,6,11 to 6
+2016-57,5988,type_change,right,6,12 to 6
+2016-57,5988,type_change,left,7,12 to 4
+2016-57,5988,type_change,right,7,11 to 4
+2016-57,5988,type_change,left,8,2 to 7
+2016-57,5988,type_change,right,8,8 to 7
+2016-16,4163,goal,right,,0-1
+2016-16,5444,type_change,right,8,2 to 13
+2016-16,5459,type_change,right,7,5 to 3
+2016-58,709,goal,right,,0-1
+2016-58,3286,goal,right,,0-2
+2016-58,5545,goal,right,,0-3
+2016-58,5906,type_change,left,7,15 to 10
+2016-58,5906,type_change,left,8,5 to 16
+2016-17,4628,goal,left,,1-0
+2016-17,4836,goal,left,,2-0
+2016-17,5026,crash,right,10,last command
+2016-59,1005,type_change,left,6,1 to 3
+2016-59,1551,goal,right,,0-1
+2016-59,2110,goal,left,,1-1
+2016-59,2551,goal,left,,2-1
+2016-59,4271,type_change,left,6,3 to 4
+2016-59,5002,type_change,left,6,4 to 6
+2016-59,5568,type_change,right,9,2 to 7
+2016-59,5993,goal,right,,2-2
+2016-18,5408,type_change,left,6,11 to 12
+2016-18,5651,goal,left,,1-0
+2016-18,5653,type_change,left,7,16 to 4
+2016-18,5653,type_change,left,8,7 to 3
+2016-60,1317,goal,right,,0-1
+2016-60,3368,goal,left,,1-1
+2016-60,4427,goal,right,,1-2
+2016-60,5072,goal,left,,2-2
+2016-60,5387,goal,left,,3-2
+2016-60,5604,type_change,left,9,3 to 12
+2016-19,850,goal,right,,0-1
+2016-19,1332,goal,left,,1-1
+2016-19,2366,goal,right,,1-2
+2016-19,5071,goal,right,,1-3
+2016-19,5501,type_change,left,9,13 to 7
+2016-61,5694,type_change,right,1,0 to 5
+2016-20,2689,goal,right,,0-1
+2016-20,2932,goal,right,,0-2
+2016-20,3131,goal,right,,0-3
+2016-20,4297,goal,right,,0-4
+2016-20,5518,type_change,left,7,7 to 16
+2016-20,5518,type_change,right,7,7 to 16
+2016-20,5737,type_change,left,6,12 to 6
+2016-20,5739,type_change,left,8,2 to 3
+2016-20,5739,type_change,right,8,2 to 6
+2016-62,251,goal,right,,0-1
+2016-62,2298,goal,right,,0-2
+2016-62,5501,type_change,left,6,12 to 14
+2016-62,5501,type_change,right,9,6 to 14
+2016-21,876,goal,left,,1-0
+2016-21,3732,goal,left,,2-0
+2016-21,5013,goal,right,,2-1
+2016-21,5923,type_change,right,5,11 to 6
+2016-21,5924,type_change,left,6,14 to 6
+2016-21,5924,type_change,right,6,14 to 12
+2016-21,5925,type_change,left,7,15 to 12
+2016-21,5925,type_change,right,7,15 to 5
+2016-21,5926,type_change,left,8,1 to 5
+2016-63,5666,type_change,right,9,11 to 3
+2016-63,5706,type_change,right,8,12 to 10
+2016-63,5936,type_change,right,7,9 to 6
+2016-22,4552,goal,right,,0-1
+2016-22,5028,goal,left,,1-1
+2016-64,1185,type_change,right,6,2 to 4
+2016-64,4159,type_change,right,6,4 to 5
+2016-64,5004,type_change,right,6,5 to 6
+2016-64,5646,type_change,left,8,10 to 8
+2016-64,5654,type_change,left,11,7 to 4
+2016-23,1670,goal,left,,1-0
+2016-23,5555,type_change,right,6,13 to 10
+2016-23,5865,type_change,right,8,6 to 2
+2016-65,507,goal,right,,0-1
+2016-65,1780,goal,right,,0-2
+2016-65,2159,goal,right,,0-3
+2016-65,5649,type_change,left,9,2 to 14
+2016-65,5869,type_change,left,6,9 to 12
+2016-65,5870,type_change,left,7,5 to 10
+2016-24,545,goal,left,,1-0
+2016-24,4376,goal,right,,1-1
+2016-24,4565,goal,right,,1-2
+2016-24,4726,goal,left,,2-2
+2016-24,5274,goal,right,,2-3
+2016-24,5517,type_change,right,8,13 to 17
+2016-24,5860,type_change,left,8,13 to 17
+2016-24,5914,type_change,right,7,11 to 14
+2016-24,5918,type_change,right,11,16 to 12
+2016-66,1594,goal,left,,1-0
+2016-66,3795,goal,right,,1-1
+2016-66,5813,type_change,left,5,2 to 3
+2016-66,5959,type_change,left,8,11 to 9
+2016-66,5959,type_change,right,8,11 to 3
+2016-66,5962,type_change,left,11,12 to 7
+2016-25,896,goal,right,,0-1
+2016-25,1375,goal,left,,1-1
+2016-25,5944,goal,left,,2-1
+2016-25,5944,type_change,right,9,2 to 13
+2016-25,5944,type_change,right,7,9 to 14
+2016-25,5944,type_change,right,3,5 to 4
+2016-67,971,goal,right,,0-1
+2016-67,1083,type_change,left,6,5 to 2
+2016-67,1820,goal,right,,0-2
+2016-67,2176,goal,right,,0-3
+2016-67,4264,goal,right,,0-4
+2016-67,5080,type_change,left,6,2 to 6
+2016-26,5465,type_change,left,6,6 to 12
+2016-68,2206,goal,left,,1-0
+2016-27,893,goal,left,,1-0
+2016-27,1703,goal,left,,2-0
+2016-27,5501,type_change,left,9,4 to 2
+2016-27,5575,type_change,right,7,3 to 2
+2016-27,5651,type_change,left,8,16 to 6
+2016-27,5749,type_change,left,7,3 to 5
+2016-28,5501,type_change,left,9,9 to 12
+2016-28,5501,type_change,right,9,9 to 12
+2016-28,5607,type_change,left,8,10 to 17
+2016-37,2198,goal,left,,1-0
+2016-37,2968,goal,left,,2-0
+2016-37,5616,goal,left,,3-0
+2016-37,5925,type_change,left,7,8 to 6
+2016-37,5926,type_change,right,8,13 to 7
+2016-31,825,goal,left,,1-0
+2016-31,2538,goal,right,,1-1
+2016-31,3977,goal,right,,1-2
+2016-31,5567,type_change,left,9,14 to 11
+2016-31,5749,type_change,left,7,10 to 9
+2016-31,5983,type_change,right,7,10 to 11
+2016-38,784,goal,right,,0-1
+2016-38,2838,goal,right,,0-2
+2016-38,3319,goal,right,,0-3
+2016-38,3535,goal,right,,0-4
+2016-38,5965,type_change,left,3,4 to 5
+2016-38,5968,type_change,left,6,1 to 7
+2016-38,5970,type_change,right,8,1 to 7
+2016-38,5971,type_change,left,9,11 to 6
+2016-30,130,goal,left,,1-0
+2016-30,928,goal,right,,1-1
+2016-30,3180,goal,right,,1-2
+2016-30,4587,goal,left,,2-2
+2016-30,6001,type_change,left,7,8 to 10
+2016-30,6001,type_change,left,8,14 to 12
+2016-30,6001,type_change,right,7,8 to 10
+2016-30,6001,type_change,right,8,14 to 12
+2016-30,6001,type_change,right,9,13 to 6
+2016-30,6719,goal,left,,3-2
+2016-39,917,goal,left,,1-0
+2016-39,2154,goal,right,,1-1
+2016-39,3110,goal,left,,2-1
+2016-29,3157,goal,left,,1-0
+2016-40,3921,goal,right,,0-1
+2016-40,5790,goal,left,,1-1
+2016-40,5980,goal,right,,1-2
+2016-40,5980,type_change,right,6,4 to 9
+2016-40,5980,type_change,left,7,4 to 9
+2016-40,5980,type_change,right,7,3 to 5
+2016-35,999,goal,right,,0-1
+2016-34,6001,type_change,left,1,0 to 15
+2016-34,6001,type_change,left,9,13 to 14
+2016-34,6001,type_change,left,10,5 to 2
+2016-34,6001,type_change,right,7,4 to 14
+2016-34,6001,type_change,right,8,10 to 2
+2016-33,438,goal,left,,1-0
+2016-33,1002,type_change,right,6,10 to 2
+2016-33,3344,goal,left,,2-0
+2016-33,3869,goal,left,,3-0
+2016-33,4122,type_change,right,6,2 to 5
+2016-33,4321,goal,left,,4-0
+2016-32,863,goal,left,,1-0
+2016-32,3250,goal,left,,2-0
+2016-32,4963,goal,left,,3-0
+2016-32,5579,type_change,right,7,1 to 8
+2016-32,5579,type_change,right,8,3 to 14
+2016-32,5891,type_change,left,8,3 to 8
+2016-32,5891,type_change,left,10,15 to 14
+2016-32,5891,type_change,right,11,15 to 16
+2016-32,5891,type_change,left,6,2 to 16
+2016-36,3425,goal,right,,0-1
+2016-36,4546,goal,left,,1-1
+2016-36,7796,goal,right,,1-2

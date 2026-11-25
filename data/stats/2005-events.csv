@@ -1,0 +1,411 @@
+match_id,cycle,kind,side,unum,detail
+2005-83,2281,goal,right,,0-1
+2005-84,116,goal,right,,0-1
+2005-84,675,goal,right,,0-2
+2005-84,3698,goal,right,,0-3
+2005-84,5959,goal,right,,0-4
+2005-85,3351,type_change,right,4,5 to 4
+2005-85,3351,type_change,right,9,4 to 5
+2005-85,3631,goal,right,,0-1
+2005-85,3910,goal,right,,0-2
+2005-86,66,goal,left,,1-0
+2005-86,149,goal,left,,2-0
+2005-86,636,goal,left,,3-0
+2005-86,1921,goal,left,,4-0
+2005-86,2201,goal,left,,5-0
+2005-86,3117,goal,left,,6-0
+2005-86,3594,goal,left,,7-0
+2005-87,2193,goal,left,,1-0
+2005-87,2374,type_change,left,4,3 to 4
+2005-87,2374,type_change,left,9,4 to 3
+2005-88,2877,goal,left,,1-0
+2005-89,1447,goal,right,,0-1
+2005-89,3095,goal,right,,0-2
+2005-89,4265,goal,right,,0-3
+2005-89,4506,goal,right,,0-4
+2005-89,5513,goal,right,,0-5
+2005-90,354,goal,left,,1-0
+2005-90,427,goal,left,,2-0
+2005-90,498,goal,left,,3-0
+2005-90,575,type_change,right,4,4 to 5
+2005-90,575,type_change,right,9,5 to 4
+2005-90,953,goal,right,,3-1
+2005-90,3280,goal,left,,4-1
+2005-90,3376,goal,left,,5-1
+2005-90,3715,goal,left,,6-1
+2005-91,106,goal,left,,1-0
+2005-91,264,type_change,left,4,2 to 4
+2005-91,264,type_change,left,9,4 to 2
+2005-91,612,goal,left,,2-0
+2005-91,2677,goal,left,,3-0
+2005-91,5842,goal,left,,4-0
+2005-92,2621,goal,left,,1-0
+2005-93,3556,goal,right,,0-1
+2005-93,5144,goal,left,,1-1
+2005-93,5145,type_change,left,9,2 to 0
+2005-94,1160,goal,left,,1-0
+2005-94,3001,type_change,right,3,3 to 6
+2005-94,3001,type_change,right,7,6 to 3
+2005-95,1127,goal,left,,1-0
+2005-95,2913,goal,left,,2-0
+2005-95,3162,goal,left,,3-0
+2005-95,5016,goal,right,,3-1
+2005-95,5140,goal,left,,4-1
+2005-95,5673,goal,left,,5-1
+2005-96,1381,goal,left,,1-0
+2005-96,2593,goal,left,,2-0
+2005-96,3001,type_change,left,3,6 to 2
+2005-96,3001,type_change,left,7,2 to 6
+2005-96,4587,goal,left,,3-0
+2005-97,800,goal,left,,1-0
+2005-97,3001,type_change,left,3,3 to 1
+2005-97,3001,type_change,left,7,1 to 3
+2005-98,426,goal,right,,0-1
+2005-98,573,goal,right,,0-2
+2005-98,1748,goal,right,,0-3
+2005-98,5171,type_change,left,2,6 to 0
+2005-99,2772,goal,left,,1-0
+2005-100,109,goal,left,,1-0
+2005-100,262,goal,left,,2-0
+2005-100,639,goal,left,,3-0
+2005-100,2503,goal,left,,4-0
+2005-100,2786,goal,left,,5-0
+2005-100,3732,goal,left,,6-0
+2005-101,550,goal,right,,0-1
+2005-101,2963,goal,left,,1-1
+2005-101,5245,goal,left,,2-1
+2005-102,2397,goal,left,,1-0
+2005-103,408,goal,left,,1-0
+2005-103,4428,goal,left,,2-0
+2005-104,96,goal,left,,1-0
+2005-104,4265,goal,left,,2-0
+2005-105,1891,goal,right,,0-1
+2005-105,2014,goal,right,,0-2
+2005-105,2151,goal,right,,0-3
+2005-106,88,goal,left,,1-0
+2005-106,1062,goal,left,,2-0
+2005-106,1243,goal,right,,2-1
+2005-106,5106,goal,left,,3-1
+2005-106,5863,goal,left,,4-1
+2005-107,781,goal,right,,0-1
+2005-107,2652,goal,right,,0-2
+2005-108,114,goal,left,,1-0
+2005-108,498,goal,right,,1-1
+2005-108,1487,goal,right,,1-2
+2005-108,2201,goal,left,,2-2
+2005-108,2316,goal,right,,2-3
+2005-108,2491,goal,left,,3-3
+2005-108,3098,goal,right,,3-4
+2005-108,3721,goal,left,,4-4
+2005-109,4670,goal,right,,0-1
+2005-109,5846,goal,left,,1-1
+2005-110,2909,goal,right,,0-1
+2005-27,519,goal,left,,1-0
+2005-27,1885,goal,left,,2-0
+2005-29,366,goal,right,,0-1
+2005-29,885,type_change,left,2,2 to 0
+2005-29,1705,type_change,left,7,6 to 0
+2005-29,2114,goal,right,,0-2
+2005-29,5752,goal,right,,0-3
+2005-30,1741,goal,left,,1-0
+2005-30,2581,goal,right,,1-1
+2005-31,132,goal,left,,1-0
+2005-31,4130,goal,left,,2-0
+2005-31,4739,goal,left,,3-0
+2005-32,1370,goal,right,,0-1
+2005-32,1519,goal,right,,0-2
+2005-32,1737,goal,right,,0-3
+2005-32,2564,goal,right,,0-4
+2005-32,4497,goal,right,,0-5
+2005-32,5417,goal,right,,0-6
+2005-33,1186,goal,right,,0-1
+2005-33,3098,goal,right,,0-2
+2005-33,4625,goal,right,,0-3
+2005-33,5223,goal,right,,0-4
+2005-33,5345,goal,right,,0-5
+2005-33,5585,goal,right,,0-6
+2005-33,5900,goal,right,,0-7
+2005-33,5974,goal,right,,0-8
+2005-34,456,goal,right,,0-1
+2005-34,3995,goal,left,,1-1
+2005-34,4484,goal,left,,2-1
+2005-34,4994,goal,right,,2-2
+2005-34,5929,goal,left,,3-2
+2005-35,1233,goal,left,,1-0
+2005-36,2279,goal,left,,1-0
+2005-36,3002,type_change,right,10,6 to 0
+2005-36,4884,type_change,right,2,3 to 0
+2005-36,5577,goal,right,,1-1
+2005-37,2858,goal,right,,0-1
+2005-37,4733,goal,right,,0-2
+2005-38,593,goal,right,,0-1
+2005-38,709,goal,right,,0-2
+2005-38,1208,goal,right,,0-3
+2005-38,1452,goal,right,,0-4
+2005-38,2486,goal,right,,0-5
+2005-38,3456,goal,right,,0-6
+2005-39,2663,goal,left,,1-0
+2005-39,3965,goal,right,,1-1
+2005-40,80,goal,left,,1-0
+2005-40,304,goal,left,,2-0
+2005-40,1025,goal,left,,3-0
+2005-40,1423,goal,left,,4-0
+2005-40,1753,goal,left,,5-0
+2005-40,2003,goal,left,,6-0
+2005-40,2190,goal,left,,7-0
+2005-40,2486,goal,left,,8-0
+2005-40,2857,goal,left,,9-0
+2005-40,3315,goal,left,,10-0
+2005-40,3522,goal,left,,11-0
+2005-40,3878,goal,left,,12-0
+2005-40,3956,goal,left,,13-0
+2005-40,4834,goal,left,,14-0
+2005-40,4915,goal,left,,15-0
+2005-40,4985,goal,left,,16-0
+2005-40,5820,goal,left,,17-0
+2005-40,5961,goal,left,,18-0
+2005-41,542,goal,right,,0-1
+2005-41,1360,goal,left,,1-1
+2005-41,2365,type_change,left,2,6 to 0
+2005-41,4323,goal,left,,2-1
+2005-41,5102,type_change,left,7,3 to 0
+2005-41,5102,type_change,left,8,3 to 0
+2005-41,5629,goal,left,,3-1
+2005-42,605,goal,left,,1-0
+2005-42,955,crash,left,11,last command
+2005-42,980,goal,left,,2-0
+2005-43,2594,goal,right,,0-1
+2005-43,5038,type_change,left,5,5 to 0
+2005-45,5615,goal,left,,1-0
+2005-46,1541,goal,right,,0-1
+2005-46,2543,goal,right,,0-2
+2005-46,3456,goal,right,,0-3
+2005-47,434,goal,right,,0-1
+2005-47,824,goal,left,,1-1
+2005-47,1047,goal,left,,2-1
+2005-47,1588,goal,right,,2-2
+2005-47,3605,goal,left,,3-2
+2005-47,5464,goal,left,,4-2
+2005-47,5583,goal,right,,4-3
+2005-48,1153,goal,left,,1-0
+2005-48,1667,goal,left,,2-0
+2005-48,2460,goal,left,,3-0
+2005-48,2618,goal,left,,4-0
+2005-48,2902,goal,left,,5-0
+2005-48,3956,goal,left,,6-0
+2005-49,2067,type_change,left,7,1 to 0
+2005-49,2067,type_change,left,8,1 to 0
+2005-49,2270,goal,left,,1-0
+2005-49,3259,goal,left,,2-0
+2005-49,3743,goal,left,,3-0
+2005-50,3612,goal,right,,0-1
+2005-50,5178,type_change,left,8,1 to 0
+2005-50,5178,type_change,left,11,6 to 0
+2005-51,1403,goal,right,,0-1
+2005-52,5383,crash,left,2,last command
+2005-52,5606,goal,left,,1-0
+2005-52,5907,goal,left,,2-0
+2005-53,1445,goal,left,,1-0
+2005-53,2488,goal,left,,2-0
+2005-54,313,goal,right,,0-1
+2005-54,711,goal,left,,1-1
+2005-54,1378,goal,right,,1-2
+2005-54,1652,goal,left,,2-2
+2005-54,2602,goal,right,,2-3
+2005-55,3001,type_change,left,3,2 to 6
+2005-55,3001,type_change,left,7,6 to 2
+2005-55,4081,goal,left,,1-0
+2005-56,3066,type_change,left,4,6 to 1
+2005-56,3066,type_change,left,9,1 to 6
+2005-56,3829,goal,left,,1-0
+2005-57,120,goal,right,,0-1
+2005-57,1823,goal,right,,0-2
+2005-57,4206,goal,right,,0-3
+2005-58,1787,goal,left,,1-0
+2005-58,2625,goal,left,,2-0
+2005-58,4220,goal,left,,3-0
+2005-58,5388,goal,left,,4-0
+2005-59,3371,type_change,right,4,4 to 2
+2005-59,3371,type_change,right,9,2 to 4
+2005-59,3680,goal,left,,1-0
+2005-60,1047,goal,left,,1-0
+2005-60,1299,goal,left,,2-0
+2005-60,1758,goal,left,,3-0
+2005-60,3768,goal,left,,4-0
+2005-60,5345,goal,left,,5-0
+2005-61,2260,goal,right,,0-1
+2005-61,2403,goal,right,,0-2
+2005-62,98,goal,right,,0-1
+2005-62,489,goal,left,,1-1
+2005-62,2711,goal,right,,1-2
+2005-62,3419,goal,right,,1-3
+2005-62,4350,goal,left,,2-3
+2005-62,5504,goal,right,,2-4
+2005-63,1678,goal,left,,1-0
+2005-63,3001,type_change,left,3,1 to 4
+2005-63,3001,type_change,left,7,4 to 1
+2005-63,3372,goal,left,,2-0
+2005-64,3136,type_change,right,4,4 to 6
+2005-64,3136,type_change,right,9,6 to 4
+2005-64,4504,goal,right,,0-1
+2005-64,5500,goal,right,,0-2
+2005-65,863,goal,left,,1-0
+2005-65,2321,goal,left,,2-0
+2005-65,3689,goal,left,,3-0
+2005-65,4157,goal,right,,3-1
+2005-66,2643,goal,left,,1-0
+2005-66,3001,type_change,right,3,2 to 6
+2005-66,3001,type_change,right,7,6 to 2
+2005-66,3657,goal,right,,1-1
+2005-67,137,goal,right,,0-1
+2005-68,1662,goal,left,,1-0
+2005-68,5099,goal,left,,2-0
+2005-68,5908,goal,left,,3-0
+2005-69,1740,goal,right,,0-1
+2005-69,2901,goal,left,,1-1
+2005-69,3600,goal,left,,2-1
+2005-69,4103,goal,left,,3-1
+2005-69,5226,goal,left,,4-1
+2005-69,5581,goal,left,,5-1
+2005-70,1318,goal,left,,1-0
+2005-70,1625,goal,left,,2-0
+2005-70,2343,goal,left,,3-0
+2005-70,3466,goal,left,,4-0
+2005-70,4057,goal,left,,5-0
+2005-70,4694,goal,left,,6-0
+2005-71,3001,type_change,left,3,1 to 4
+2005-71,3001,type_change,left,7,4 to 1
+2005-71,5854,goal,right,,0-1
+2005-72,172,goal,left,,1-0
+2005-72,389,type_change,left,4,6 to 1
+2005-72,389,type_change,left,9,1 to 6
+2005-72,2239,goal,left,,2-0
+2005-72,2504,goal,left,,3-0
+2005-72,3680,goal,right,,3-1
+2005-72,3941,goal,left,,4-1
+2005-72,5669,goal,right,,4-2
+2005-73,3001,type_change,left,3,4 to 2
+2005-73,3001,type_change,left,7,2 to 4
+2005-73,3700,goal,right,,0-1
+2005-73,4078,goal,right,,0-2
+2005-74,3262,type_change,right,4,4 to 5
+2005-74,3262,type_change,right,9,5 to 4
+2005-75,712,goal,left,,1-0
+2005-75,2190,goal,left,,2-0
+2005-75,2401,goal,right,,2-1
+2005-75,4287,goal,right,,2-2
+2005-76,1091,goal,left,,1-0
+2005-76,1219,goal,left,,2-0
+2005-76,1611,goal,left,,3-0
+2005-76,2960,goal,right,,3-1
+2005-76,4040,goal,left,,4-1
+2005-76,4438,goal,left,,5-1
+2005-76,5249,goal,left,,6-1
+2005-78,274,goal,right,,0-1
+2005-79,1764,goal,right,,0-1
+2005-79,3001,type_change,left,3,6 to 4
+2005-79,3001,type_change,left,7,4 to 6
+2005-79,4328,goal,left,,1-1
+2005-80,3001,type_change,right,3,5 to 4
+2005-80,3001,type_change,right,7,4 to 5
+2005-80,3222,type_change,left,4,5 to 2
+2005-80,3222,type_change,left,9,2 to 5
+2005-80,5737,goal,left,,1-0
+2005-81,1765,goal,left,,1-0
+2005-81,1895,type_change,right,4,4 to 1
+2005-81,1895,type_change,right,9,1 to 4
+2005-81,2415,goal,left,,2-0
+2005-81,3608,goal,right,,2-1
+2005-81,5009,goal,left,,3-1
+2005-81,5488,goal,left,,4-1
+2005-81,5783,goal,right,,4-2
+2005-82,1652,goal,right,,0-1
+2005-10,628,goal,left,,1-0
+2005-10,1279,goal,right,,1-1
+2005-10,3484,goal,right,,1-2
+2005-11,572,goal,left,,1-0
+2005-11,1136,goal,right,,1-1
+2005-11,1301,goal,left,,2-1
+2005-11,3687,goal,left,,3-1
+2005-12,2049,goal,left,,1-0
+2005-12,2262,type_change,right,4,4 to 5
+2005-12,2262,type_change,right,9,5 to 4
+2005-12,4640,goal,right,,1-1
+2005-12,4749,goal,left,,2-1
+2005-12,5792,goal,right,,2-2
+2005-14,1231,goal,right,,0-1
+2005-14,3232,goal,left,,1-1
+2005-14,4211,goal,left,,2-1
+2005-14,5202,goal,left,,3-1
+2005-20,489,goal,right,,0-1
+2005-20,990,goal,right,,0-2
+2005-20,3364,goal,right,,0-3
+2005-20,3926,goal,right,,0-4
+2005-20,4161,goal,right,,0-5
+2005-20,4290,goal,right,,0-6
+2005-21,1182,goal,left,,1-0
+2005-21,1582,type_change,left,4,4 to 6
+2005-21,1582,type_change,left,9,6 to 4
+2005-21,2712,goal,right,,1-1
+2005-21,4246,goal,right,,1-2
+2005-21,5861,goal,right,,1-3
+2005-25,353,goal,right,,0-1
+2005-25,1113,goal,right,,0-2
+2005-25,2193,goal,left,,1-2
+2005-25,4537,goal,right,,1-3
+2005-25,5760,goal,right,,1-4
+2005-26,1074,goal,left,,1-0
+2005-26,2095,goal,left,,2-0
+2005-26,5720,goal,left,,3-0
+2005-22,382,goal,right,,0-1
+2005-22,3432,goal,right,,0-2
+2005-22,4329,goal,right,,0-3
+2005-22,5649,goal,right,,0-4
+2005-23,3207,goal,right,,0-1
+2005-18,3949,goal,left,,1-0
+2005-18,4753,goal,right,,1-1
+2005-24,592,goal,left,,1-0
+2005-24,2739,goal,left,,2-0
+2005-16,404,goal,left,,1-0
+2005-16,588,goal,right,,1-1
+2005-16,777,goal,right,,1-2
+2005-16,2733,goal,left,,2-2
+2005-16,2816,goal,left,,3-2
+2005-16,2960,goal,right,,3-3
+2005-16,3145,goal,right,,3-4
+2005-16,5695,goal,left,,4-4
+2005-7,250,goal,right,,0-1
+2005-7,703,type_change,left,4,1 to 5
+2005-7,703,type_change,left,9,5 to 1
+2005-7,1453,goal,right,,0-2
+2005-7,2659,goal,left,,1-2
+2005-7,2812,goal,left,,2-2
+2005-15,2733,goal,left,,1-0
+2005-15,2927,goal,left,,2-0
+2005-15,5179,goal,left,,3-0
+2005-4,706,goal,left,,1-0
+2005-4,1562,goal,left,,2-0
+2005-4,2145,goal,left,,3-0
+2005-4,5544,goal,right,,3-1
+2005-3,2435,goal,right,,0-1
+2005-3,3985,goal,left,,1-1
+2005-3,4848,goal,left,,2-1
+2005-1,3001,type_change,left,3,1 to 6
+2005-1,3001,type_change,left,7,6 to 1
+2005-1,3002,type_change,right,11,4 to 0
+2005-1,5015,type_change,right,7,1 to 0
+2005-2,672,type_change,right,7,4 to 0
+2005-2,3001,type_change,left,3,3 to 1
+2005-2,3001,type_change,left,7,1 to 3
+2005-2,3002,type_change,right,5,4 to 0
+2005-9,586,goal,left,,1-0
+2005-9,1410,goal,left,,2-0
+2005-9,1815,goal,left,,3-0
+2005-9,2506,goal,right,,3-1
+2005-9,2737,goal,right,,3-2
+2005-9,3174,goal,right,,3-3
+2005-9,3638,goal,right,,3-4
+2005-9,3903,goal,left,,4-4
+2005-9,4524,goal,left,,5-4
+2005-9,4951,goal,right,,5-5
+2005-9,5362,goal,right,,5-6

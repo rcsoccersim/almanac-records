@@ -1,0 +1,1380 @@
+match_id,cycle,kind,side,unum,detail
+2012-130,428,goal,left,,1-0
+2012-130,983,goal,left,,2-0
+2012-130,1298,goal,left,,3-0
+2012-130,2066,goal,left,,4-0
+2012-130,2184,goal,left,,5-0
+2012-130,2434,goal,left,,6-0
+2012-130,3169,goal,left,,7-0
+2012-130,3376,goal,left,,8-0
+2012-130,4077,goal,left,,9-0
+2012-130,4592,goal,left,,10-0
+2012-130,5402,type_change,left,3,9 to 14
+2012-130,5402,type_change,left,6,11 to 10
+2012-130,5402,type_change,left,10,1 to 17
+2012-130,5685,type_change,right,7,10 to 14
+2012-130,5685,type_change,right,8,12 to 6
+2012-130,5758,type_change,right,4,1 to 13
+2012-131,836,goal,left,,1-0
+2012-131,5543,type_change,left,9,17 to 6
+2012-131,5870,type_change,left,8,8 to 16
+2012-131,5947,type_change,right,7,7 to 6
+2012-131,5948,type_change,right,8,8 to 16
+2012-132,3292,goal,right,,0-1
+2012-132,3480,goal,right,,0-2
+2012-132,4455,goal,left,,1-2
+2012-132,5501,type_change,left,7,6 to 10
+2012-132,5501,type_change,left,8,8 to 1
+2012-132,5705,type_change,right,7,6 to 10
+2012-132,5705,type_change,right,8,8 to 1
+2012-132,5997,type_change,left,6,14 to 2
+2012-132,5997,type_change,right,6,14 to 2
+2012-133,201,goal,right,,0-1
+2012-133,700,goal,right,,0-2
+2012-133,1072,goal,right,,0-3
+2012-133,1208,goal,right,,0-4
+2012-133,1807,goal,right,,0-5
+2012-133,2253,goal,right,,0-6
+2012-133,2445,goal,left,,1-6
+2012-133,2598,goal,right,,1-7
+2012-133,3157,goal,right,,1-8
+2012-133,3964,goal,right,,1-9
+2012-133,4054,goal,right,,1-10
+2012-133,4601,goal,right,,1-11
+2012-133,4717,goal,right,,1-12
+2012-133,4950,goal,right,,1-13
+2012-133,5547,type_change,right,7,6 to 11
+2012-133,5547,type_change,right,10,2 to 3
+2012-133,5547,type_change,right,11,10 to 16
+2012-133,5859,type_change,left,11,6 to 2
+2012-133,5859,type_change,left,7,16 to 13
+2012-133,5859,type_change,left,8,3 to 7
+2012-134,183,goal,left,,1-0
+2012-134,676,goal,left,,2-0
+2012-134,953,goal,left,,3-0
+2012-134,1401,goal,left,,4-0
+2012-134,2355,goal,left,,5-0
+2012-134,2450,goal,left,,6-0
+2012-134,3288,goal,left,,7-0
+2012-134,3852,goal,left,,8-0
+2012-134,4102,goal,left,,9-0
+2012-134,4227,goal,left,,10-0
+2012-134,4476,goal,right,,10-1
+2012-134,4658,goal,left,,11-1
+2012-134,4883,goal,left,,12-1
+2012-134,5019,goal,left,,13-1
+2012-134,5515,type_change,left,4,11 to 1
+2012-134,5515,type_change,left,7,0 to 9
+2012-134,5515,type_change,left,11,15 to 16
+2012-134,5515,type_change,right,8,17 to 14
+2012-134,5571,goal,left,,14-1
+2012-134,5571,type_change,right,6,12 to 9
+2012-134,5761,type_change,right,7,1 to 13
+2012-135,301,goal,right,,0-1
+2012-135,5584,type_change,left,9,10 to 11
+2012-135,5585,type_change,right,8,7 to 11
+2012-135,5673,type_change,left,8,7 to 3
+2012-135,5925,type_change,left,7,12 to 1
+2012-146,3950,goal,left,,1-0
+2012-146,5501,type_change,left,9,9 to 1
+2012-146,5501,type_change,right,9,9 to 1
+2012-146,5621,type_change,left,7,3 to 8
+2012-146,5621,type_change,right,7,3 to 8
+2012-146,5637,goal,right,,1-1
+2012-146,5803,type_change,right,6,14 to 12
+2012-146,5827,type_change,left,8,11 to 12
+2012-147,1268,goal,right,,0-1
+2012-147,3428,goal,left,,1-1
+2012-147,5182,type_change,right,9,1 to 6
+2012-147,5381,goal,left,,2-1
+2012-147,5520,type_change,left,9,1 to 6
+2012-147,5837,type_change,left,7,17 to 7
+2012-147,5838,type_change,left,8,14 to 3
+2012-147,5992,type_change,right,8,14 to 7
+2012-148,3217,goal,right,,0-1
+2012-148,4906,type_change,left,9,8 to 5
+2012-149,5504,type_change,right,9,13 to 2
+2012-149,5507,type_change,right,7,14 to 5
+2012-149,5508,type_change,right,8,3 to 12
+2012-149,5662,type_change,left,8,3 to 2
+2012-150,2508,goal,right,,0-1
+2012-150,5503,type_change,left,9,1 to 16
+2012-150,5619,type_change,left,7,4 to 2
+2012-151,4058,crash,left,6,last command
+2012-151,5651,type_change,left,8,7 to 16
+2012-151,5980,type_change,left,7,3 to 15
+2012-151,5981,type_change,right,8,7 to 16
+2012-151,5984,type_change,right,11,6 to 15
+2012-151,5990,type_change,right,6,14 to 1
+2012-152,1112,goal,left,,1-0
+2012-152,5597,type_change,left,7,3 to 16
+2012-152,5691,type_change,right,7,3 to 16
+2012-152,5706,type_change,left,8,10 to 13
+2012-153,1646,goal,left,,1-0
+2012-153,5631,type_change,right,9,11 to 2
+2012-153,5631,type_change,right,7,15 to 12
+2012-153,5631,type_change,right,8,3 to 17
+2012-153,5713,type_change,left,8,3 to 2
+2012-153,5922,type_change,left,7,15 to 12
+2012-153,5922,type_change,left,9,11 to 17
+2012-154,1480,goal,right,,0-1
+2012-154,1758,goal,left,,1-1
+2012-154,5501,type_change,left,8,1 to 4
+2012-154,5501,type_change,left,9,6 to 7
+2012-154,5501,type_change,right,8,1 to 4
+2012-154,5698,goal,right,,1-2
+2012-154,5698,type_change,right,7,15 to 7
+2012-154,5929,type_change,left,11,16 to 3
+2012-154,5935,type_change,right,6,14 to 3
+2012-155,348,goal,right,,0-1
+2012-155,1233,goal,right,,0-2
+2012-155,1485,goal,right,,0-3
+2012-155,4853,goal,right,,0-4
+2012-155,5594,goal,right,,0-5
+2012-155,5594,type_change,left,8,11 to 10
+2012-155,5594,type_change,right,8,11 to 10
+2012-155,5594,type_change,left,7,16 to 7
+2012-155,5594,type_change,right,7,16 to 7
+2012-136,3543,goal,right,,0-1
+2012-136,5501,type_change,right,9,10 to 12
+2012-136,5914,type_change,right,7,6 to 16
+2012-136,5918,type_change,right,11,8 to 14
+2012-137,1331,goal,left,,1-0
+2012-137,2186,goal,right,,1-1
+2012-137,2678,crash,right,5,last command
+2012-137,2713,goal,left,,2-1
+2012-137,5501,type_change,left,9,2 to 3
+2012-137,5597,type_change,right,7,4 to 5
+2012-137,5602,goal,left,,3-1
+2012-137,5602,type_change,right,8,9 to 14
+2012-137,5862,type_change,right,10,15 to 2
+2012-138,423,goal,right,,0-1
+2012-138,5555,goal,right,,0-2
+2012-138,5986,type_change,right,7,12 to 3
+2012-138,5986,type_change,left,8,3 to 17
+2012-138,5986,type_change,left,10,5 to 14
+2012-139,1349,goal,left,,1-0
+2012-139,1557,goal,right,,1-1
+2012-139,2743,goal,right,,1-2
+2012-139,3355,goal,right,,1-3
+2012-139,5326,goal,left,,2-3
+2012-139,5326,type_change,left,9,15 to 4
+2012-139,5501,type_change,right,9,17 to 2
+2012-140,4305,goal,left,,1-0
+2012-140,5586,type_change,left,9,14 to 11
+2012-140,5596,type_change,left,8,9 to 6
+2012-140,5880,type_change,left,6,1 to 10
+2012-141,718,goal,right,,0-1
+2012-141,2738,goal,right,,0-2
+2012-141,3374,goal,left,,1-2
+2012-141,4077,goal,left,,2-2
+2012-141,4485,goal,left,,3-2
+2012-141,4762,goal,left,,4-2
+2012-141,5835,type_change,right,6,14 to 12
+2012-141,5835,type_change,right,7,10 to 5
+2012-141,5835,type_change,right,10,4 to 13
+2012-142,655,goal,right,,0-1
+2012-142,861,goal,left,,1-1
+2012-142,1243,goal,right,,1-2
+2012-142,4462,goal,right,,1-3
+2012-142,5541,goal,right,,1-4
+2012-142,5541,type_change,left,9,8 to 6
+2012-142,5788,type_change,right,8,11 to 2
+2012-142,5788,type_change,right,6,17 to 5
+2012-142,5788,type_change,left,11,14 to 7
+2012-142,5788,type_change,left,7,1 to 5
+2012-142,5788,type_change,right,10,14 to 16
+2012-143,1254,goal,right,,0-1
+2012-143,3634,goal,left,,1-1
+2012-143,5524,type_change,right,9,11 to 10
+2012-143,5937,type_change,left,8,8 to 10
+2012-143,5968,type_change,left,6,2 to 1
+2012-144,622,goal,left,,1-0
+2012-144,1006,goal,left,,2-0
+2012-144,1323,goal,left,,3-0
+2012-144,3236,goal,left,,4-0
+2012-144,3916,goal,left,,5-0
+2012-144,4676,goal,left,,6-0
+2012-144,5785,goal,left,,7-0
+2012-144,5793,type_change,left,7,6 to 11
+2012-144,5924,type_change,left,6,1 to 2
+2012-144,5959,type_change,left,8,15 to 17
+2012-145,2568,goal,left,,1-0
+2012-145,5665,type_change,left,9,2 to 8
+2012-145,5665,type_change,right,9,4 to 5
+2012-145,5693,type_change,right,6,10 to 14
+2012-156,58,goal,left,,1-0
+2012-156,228,goal,left,,2-0
+2012-156,406,goal,left,,3-0
+2012-156,535,crash,right,11,last command
+2012-156,582,goal,left,,4-0
+2012-156,750,goal,left,,5-0
+2012-156,927,goal,left,,6-0
+2012-156,1100,goal,left,,7-0
+2012-156,1266,goal,left,,8-0
+2012-156,1438,goal,left,,9-0
+2012-156,1608,goal,left,,10-0
+2012-156,1780,goal,left,,11-0
+2012-156,1947,goal,left,,12-0
+2012-156,2125,goal,left,,13-0
+2012-156,2294,goal,left,,14-0
+2012-156,2458,goal,left,,15-0
+2012-156,2632,crash,right,1,last command
+2012-156,2657,goal,left,,16-0
+2012-156,2821,goal,left,,17-0
+2012-156,2990,goal,left,,18-0
+2012-156,3175,goal,left,,19-0
+2012-156,3341,goal,left,,20-0
+2012-156,3499,crash,right,8,last command
+2012-156,3525,crash,right,9,last command
+2012-156,3530,goal,left,,21-0
+2012-156,3705,goal,left,,22-0
+2012-156,3874,goal,left,,23-0
+2012-156,4045,goal,left,,24-0
+2012-156,4216,goal,left,,25-0
+2012-156,4400,goal,left,,26-0
+2012-156,4695,crash,right,6,last command
+2012-156,4707,goal,left,,27-0
+2012-156,4872,goal,left,,28-0
+2012-156,5044,goal,left,,29-0
+2012-156,5213,goal,left,,30-0
+2012-156,5411,crash,right,7,last command
+2012-156,5413,crash,right,3,last command
+2012-156,5414,crash,right,10,last command
+2012-156,5426,goal,left,,31-0
+2012-156,5591,goal,left,,32-0
+2012-156,5765,goal,left,,33-0
+2012-156,5932,goal,left,,34-0
+2012-157,519,goal,left,,1-0
+2012-157,1052,goal,right,,1-1
+2012-157,1285,goal,right,,1-2
+2012-157,1595,goal,right,,1-3
+2012-157,2821,goal,left,,2-3
+2012-157,2988,goal,right,,2-4
+2012-157,3715,goal,right,,2-5
+2012-157,4558,goal,left,,3-5
+2012-157,5555,type_change,left,8,8 to 3
+2012-157,5555,type_change,right,8,8 to 3
+2012-157,5562,type_change,left,7,15 to 16
+2012-157,5562,type_change,right,7,15 to 16
+2012-157,5715,type_change,right,6,4 to 7
+2012-157,5795,type_change,left,6,4 to 7
+2012-158,252,goal,right,,0-1
+2012-158,1578,goal,right,,0-2
+2012-158,2265,goal,right,,0-3
+2012-158,5254,goal,right,,0-4
+2012-158,5537,goal,right,,0-5
+2012-158,5848,type_change,right,7,14 to 10
+2012-158,5849,type_change,left,7,15 to 4
+2012-158,5849,type_change,left,8,10 to 2
+2012-158,5850,type_change,right,9,11 to 2
+2012-158,5950,type_change,right,8,15 to 6
+2012-159,45,crash,left,1,last command
+2012-159,174,goal,right,,0-1
+2012-159,353,goal,right,,0-2
+2012-159,531,goal,right,,0-3
+2012-159,710,goal,right,,0-4
+2012-159,884,goal,right,,0-5
+2012-159,1061,goal,right,,0-6
+2012-159,1231,goal,right,,0-7
+2012-159,1410,goal,right,,0-8
+2012-159,1588,goal,right,,0-9
+2012-159,1757,goal,right,,0-10
+2012-159,1920,goal,right,,0-11
+2012-159,2092,goal,right,,0-12
+2012-159,2265,goal,right,,0-13
+2012-159,2448,goal,right,,0-14
+2012-159,2619,goal,right,,0-15
+2012-159,2824,goal,right,,0-16
+2012-159,3099,goal,right,,0-17
+2012-159,3277,goal,right,,0-18
+2012-159,3448,goal,right,,0-19
+2012-159,3613,goal,right,,0-20
+2012-159,3785,goal,right,,0-21
+2012-159,3969,goal,right,,0-22
+2012-159,4135,goal,right,,0-23
+2012-159,4299,goal,right,,0-24
+2012-159,4476,goal,right,,0-25
+2012-159,4651,goal,right,,0-26
+2012-159,4842,goal,right,,0-27
+2012-159,5010,goal,right,,0-28
+2012-159,5191,goal,right,,0-29
+2012-159,5396,goal,right,,0-30
+2012-159,5579,goal,right,,0-31
+2012-159,5763,goal,right,,0-32
+2012-159,5933,goal,right,,0-33
+2012-160,324,goal,right,,0-1
+2012-160,545,goal,right,,0-2
+2012-160,811,goal,right,,0-3
+2012-160,1506,goal,right,,0-4
+2012-160,1613,crash,right,11,last command
+2012-160,2253,goal,left,,1-4
+2012-160,3565,goal,right,,1-5
+2012-160,4447,goal,right,,1-6
+2012-160,5636,goal,right,,1-7
+2012-160,5793,type_change,left,7,1 to 11
+2012-161,27,crash,right,1,last command
+2012-161,53,crash,right,11,last command
+2012-161,112,goal,left,,1-0
+2012-161,250,crash,right,10,last command
+2012-161,287,goal,left,,2-0
+2012-161,470,goal,left,,3-0
+2012-161,648,goal,left,,4-0
+2012-161,822,goal,left,,5-0
+2012-161,993,crash,right,9,last command
+2012-161,1007,goal,left,,6-0
+2012-161,1153,crash,right,8,last command
+2012-161,1180,goal,left,,7-0
+2012-161,1379,goal,left,,8-0
+2012-161,1565,goal,left,,9-0
+2012-161,1734,goal,left,,10-0
+2012-161,1938,goal,left,,11-0
+2012-161,2110,goal,left,,12-0
+2012-161,2298,goal,left,,13-0
+2012-161,2484,goal,left,,14-0
+2012-161,2660,goal,left,,15-0
+2012-161,2835,goal,left,,16-0
+2012-161,3127,goal,left,,17-0
+2012-161,3299,goal,left,,18-0
+2012-161,3488,goal,left,,19-0
+2012-161,3680,crash,right,7,last command
+2012-161,3689,goal,left,,20-0
+2012-161,3857,goal,left,,21-0
+2012-161,4039,goal,left,,22-0
+2012-161,4206,goal,left,,23-0
+2012-161,4393,goal,left,,24-0
+2012-161,4567,goal,left,,25-0
+2012-161,4776,goal,left,,26-0
+2012-161,4960,goal,left,,27-0
+2012-161,5148,goal,left,,28-0
+2012-161,5340,goal,left,,29-0
+2012-161,5510,goal,left,,30-0
+2012-161,5682,goal,left,,31-0
+2012-161,5860,goal,left,,32-0
+2012-28,1858,goal,right,,0-1
+2012-28,2227,goal,left,,1-1
+2012-28,2980,goal,left,,2-1
+2012-28,3364,goal,left,,3-1
+2012-28,3470,goal,right,,3-2
+2012-28,3619,goal,left,,4-2
+2012-28,3800,goal,right,,4-3
+2012-28,4853,goal,left,,5-3
+2012-28,5402,type_change,left,3,9 to 14
+2012-28,5402,type_change,left,6,8 to 4
+2012-28,5402,type_change,left,10,1 to 10
+2012-28,5460,goal,right,,5-4
+2012-28,5512,type_change,right,7,7 to 14
+2012-28,5531,type_change,right,8,9 to 5
+2012-28,5837,type_change,right,6,1 to 4
+2012-29,1171,goal,right,,0-1
+2012-29,3732,goal,left,,1-1
+2012-29,4083,goal,right,,1-2
+2012-29,5737,type_change,left,7,5 to 10
+2012-29,5737,type_change,right,6,10 to 8
+2012-29,5783,type_change,right,8,11 to 12
+2012-29,5796,type_change,right,10,13 to 7
+2012-29,5951,type_change,left,11,17 to 8
+2012-29,5959,type_change,left,8,11 to 7
+2012-30,1201,goal,left,,1-0
+2012-30,1628,goal,left,,2-0
+2012-30,1702,goal,right,,2-1
+2012-30,2124,goal,right,,2-2
+2012-30,3673,goal,left,,3-2
+2012-30,5760,type_change,left,7,15 to 3
+2012-30,5946,type_change,left,6,8 to 10
+2012-30,5948,type_change,left,8,9 to 17
+2012-31,2007,goal,right,,0-1
+2012-31,3291,goal,right,,0-2
+2012-31,4844,goal,right,,0-3
+2012-31,5501,type_change,right,9,16 to 17
+2012-31,5629,type_change,right,8,13 to 8
+2012-31,5632,type_change,right,11,11 to 7
+2012-32,1088,goal,left,,1-0
+2012-32,3533,goal,left,,2-0
+2012-32,5593,goal,right,,2-1
+2012-32,5593,type_change,left,7,10 to 5
+2012-32,5593,type_change,left,9,1 to 9
+2012-32,5593,type_change,right,9,1 to 5
+2012-32,5593,type_change,left,8,12 to 16
+2012-32,5728,type_change,right,8,12 to 9
+2012-32,5770,type_change,right,6,17 to 16
+2012-33,5501,type_change,right,9,6 to 17
+2012-33,5848,type_change,left,7,12 to 17
+2012-33,5848,type_change,right,7,12 to 15
+2012-33,5851,type_change,right,10,1 to 9
+2012-34,1797,goal,left,,1-0
+2012-34,3424,goal,left,,2-0
+2012-34,3733,goal,left,,3-0
+2012-34,5630,type_change,left,8,1 to 14
+2012-34,5807,type_change,left,10,16 to 17
+2012-34,5826,type_change,left,7,3 to 4
+2012-35,1792,goal,left,,1-0
+2012-35,5094,goal,right,,1-1
+2012-35,5935,type_change,right,6,6 to 9
+2012-35,5936,type_change,right,7,13 to 14
+2012-35,5937,type_change,right,8,11 to 5
+2012-36,1407,goal,right,,0-1
+2012-36,1962,goal,right,,0-2
+2012-36,3974,goal,right,,0-3
+2012-36,5490,goal,right,,0-4
+2012-36,5490,type_change,right,3,2 to 11
+2012-36,5490,type_change,right,6,14 to 6
+2012-36,5490,type_change,right,10,8 to 1
+2012-36,5794,type_change,left,7,9 to 14
+2012-36,5795,type_change,left,8,3 to 13
+2012-36,5804,type_change,left,6,17 to 1
+2012-37,279,goal,left,,1-0
+2012-37,700,goal,left,,2-0
+2012-37,3123,goal,left,,3-0
+2012-37,3489,goal,left,,4-0
+2012-37,5388,goal,left,,5-0
+2012-37,5491,goal,left,,6-0
+2012-37,5491,type_change,left,3,14 to 1
+2012-37,5491,type_change,left,6,12 to 3
+2012-37,5491,type_change,left,10,4 to 6
+2012-37,5617,type_change,right,6,12 to 3
+2012-37,5630,type_change,right,8,9 to 6
+2012-37,5732,type_change,right,7,8 to 14
+2012-38,1892,goal,left,,1-0
+2012-38,4231,goal,right,,1-1
+2012-38,4771,goal,left,,2-1
+2012-38,4983,goal,left,,3-1
+2012-38,5540,type_change,left,7,7 to 11
+2012-38,5935,type_change,left,6,5 to 13
+2012-38,5937,type_change,left,8,4 to 8
+2012-39,2157,goal,right,,0-1
+2012-39,3992,goal,left,,1-1
+2012-39,5501,type_change,right,7,2 to 11
+2012-39,5501,type_change,right,9,1 to 12
+2012-39,5640,type_change,right,8,17 to 4
+2012-39,5649,type_change,left,6,2 to 11
+2012-39,5650,type_change,left,7,15 to 4
+2012-39,5813,type_change,left,8,14 to 12
+2012-40,4213,goal,right,,0-1
+2012-40,5701,type_change,right,9,6 to 5
+2012-41,521,goal,right,,0-1
+2012-41,1249,goal,right,,0-2
+2012-41,1713,goal,left,,1-2
+2012-41,2506,goal,left,,2-2
+2012-41,5441,goal,left,,3-2
+2012-41,5574,type_change,left,9,11 to 15
+2012-41,5792,type_change,left,6,12 to 9
+2012-41,5793,type_change,left,7,14 to 10
+2012-41,5915,type_change,right,11,7 to 15
+2012-41,5915,type_change,right,7,14 to 9
+2012-41,5915,type_change,right,8,5 to 10
+2012-42,4152,goal,left,,1-0
+2012-43,921,goal,left,,1-0
+2012-43,5586,type_change,left,9,5 to 11
+2012-43,5586,type_change,right,7,1 to 11
+2012-43,5586,type_change,right,9,5 to 8
+2012-43,5967,type_change,right,5,7 to 15
+2012-43,5969,type_change,left,7,1 to 8
+2012-43,5970,type_change,left,8,16 to 15
+2012-44,259,goal,right,,0-1
+2012-44,393,goal,right,,0-2
+2012-44,954,goal,right,,0-3
+2012-44,1578,goal,right,,0-4
+2012-44,2131,goal,right,,0-5
+2012-44,2249,goal,right,,0-6
+2012-44,2915,goal,right,,0-7
+2012-44,3559,goal,right,,0-8
+2012-44,4270,goal,right,,0-9
+2012-44,5402,type_change,right,6,15 to 17
+2012-44,5402,type_change,right,10,4 to 16
+2012-44,5938,goal,right,,0-10
+2012-64,5361,goal,right,,0-1
+2012-64,5501,type_change,left,9,16 to 3
+2012-64,5933,goal,right,,0-2
+2012-64,5933,type_change,left,10,17 to 4
+2012-45,1274,goal,left,,1-0
+2012-45,5653,type_change,left,9,17 to 9
+2012-45,5802,type_change,left,7,3 to 13
+2012-45,5802,type_change,left,8,6 to 14
+2012-65,87,goal,left,,1-0
+2012-65,2339,goal,left,,2-0
+2012-65,2592,goal,left,,3-0
+2012-65,4280,goal,left,,4-0
+2012-65,5574,type_change,left,7,3 to 11
+2012-65,5574,type_change,right,9,2 to 11
+2012-65,5574,type_change,right,7,3 to 15
+2012-65,5738,goal,right,,4-1
+2012-65,5738,type_change,right,10,7 to 4
+2012-65,5738,type_change,left,4,16 to 15
+2012-65,5738,type_change,left,6,8 to 4
+2012-46,557,goal,left,,1-0
+2012-46,686,goal,left,,2-0
+2012-46,838,goal,left,,3-0
+2012-46,1268,goal,left,,4-0
+2012-46,1669,goal,left,,5-0
+2012-46,3181,goal,left,,6-0
+2012-46,3431,goal,left,,7-0
+2012-46,3702,goal,left,,8-0
+2012-46,3804,goal,left,,9-0
+2012-46,4129,goal,left,,10-0
+2012-46,5486,type_change,left,4,12 to 8
+2012-46,5486,type_change,left,7,11 to 17
+2012-46,5486,type_change,left,11,15 to 1
+2012-46,5800,goal,left,,11-0
+2012-66,2068,goal,right,,0-1
+2012-66,3221,goal,right,,0-2
+2012-66,3875,goal,right,,0-3
+2012-66,5678,type_change,left,9,1 to 7
+2012-66,5682,type_change,right,6,14 to 2
+2012-66,5683,type_change,right,7,11 to 12
+2012-66,5913,type_change,left,6,9 to 11
+2012-66,5914,type_change,left,7,16 to 3
+2012-66,5915,type_change,right,8,16 to 7
+2012-47,2639,goal,right,,0-1
+2012-47,3685,goal,right,,0-2
+2012-47,3878,goal,left,,1-2
+2012-47,3975,goal,right,,1-3
+2012-47,4076,goal,left,,2-3
+2012-47,4715,goal,left,,3-3
+2012-47,4811,goal,right,,3-4
+2012-47,5206,goal,left,,4-4
+2012-47,5779,type_change,left,9,16 to 2
+2012-47,5779,type_change,right,4,11 to 2
+2012-47,5779,type_change,right,6,4 to 9
+2012-47,5779,type_change,right,8,15 to 13
+2012-47,5781,type_change,left,6,4 to 9
+2012-47,5782,type_change,left,7,7 to 13
+2012-47,5987,goal,left,,5-4
+2012-67,1327,goal,right,,0-1
+2012-67,2046,goal,right,,0-2
+2012-67,4468,goal,right,,0-3
+2012-67,4743,goal,right,,0-4
+2012-67,4937,goal,right,,0-5
+2012-67,5511,type_change,left,7,15 to 14
+2012-67,5511,type_change,right,9,13 to 16
+2012-67,5632,type_change,left,11,3 to 16
+2012-67,5859,type_change,right,7,2 to 4
+2012-67,5860,type_change,right,8,14 to 8
+2012-48,693,goal,left,,1-0
+2012-48,3113,goal,left,,2-0
+2012-48,5015,type_change,left,9,15 to 16
+2012-48,5501,type_change,right,9,11 to 3
+2012-48,5657,type_change,left,7,1 to 9
+2012-48,5657,type_change,left,6,10 to 14
+2012-48,5657,type_change,right,6,15 to 9
+2012-48,5805,type_change,right,8,10 to 16
+2012-68,5777,type_change,left,7,1 to 6
+2012-68,5777,type_change,left,8,9 to 15
+2012-68,5777,type_change,right,7,1 to 6
+2012-68,5937,type_change,right,8,9 to 15
+2012-49,1694,goal,left,,1-0
+2012-49,2321,goal,left,,2-0
+2012-49,2476,goal,right,,2-1
+2012-49,3421,goal,left,,3-1
+2012-49,4030,goal,left,,4-1
+2012-49,5312,goal,left,,5-1
+2012-49,5606,type_change,right,8,17 to 10
+2012-49,5606,type_change,right,7,15 to 1
+2012-49,5715,type_change,right,6,11 to 6
+2012-69,629,goal,right,,0-1
+2012-69,1568,goal,right,,0-2
+2012-69,2445,goal,right,,0-3
+2012-69,3320,goal,right,,0-4
+2012-69,4728,goal,right,,0-5
+2012-69,5102,goal,right,,0-6
+2012-69,5720,goal,right,,0-7
+2012-50,812,goal,right,,0-1
+2012-50,4194,goal,left,,1-1
+2012-50,5619,type_change,left,9,1 to 3
+2012-50,5858,type_change,left,6,11 to 14
+2012-50,5859,type_change,left,7,16 to 15
+2012-70,1280,goal,left,,1-0
+2012-70,1750,goal,left,,2-0
+2012-70,3120,goal,left,,3-0
+2012-70,3494,goal,left,,4-0
+2012-70,4227,goal,left,,5-0
+2012-70,4470,crash,left,2,last command
+2012-70,4781,goal,left,,6-0
+2012-70,5294,goal,right,,6-1
+2012-70,5389,goal,left,,7-1
+2012-70,5804,type_change,right,7,17 to 3
+2012-51,2207,goal,left,,1-0
+2012-51,2832,goal,right,,1-1
+2012-51,5660,type_change,right,9,8 to 9
+2012-51,5660,type_change,right,6,3 to 11
+2012-51,5660,type_change,right,8,6 to 7
+2012-51,5816,type_change,left,8,6 to 9
+2012-51,5818,type_change,left,10,4 to 11
+2012-51,5913,type_change,left,6,3 to 7
+2012-71,2466,goal,right,,0-1
+2012-71,5303,goal,right,,0-2
+2012-71,5644,goal,left,,1-2
+2012-71,5644,type_change,left,7,10 to 15
+2012-71,5644,type_change,right,7,10 to 15
+2012-71,5848,type_change,left,5,2 to 8
+2012-71,5848,type_change,right,6,13 to 8
+2012-71,5913,type_change,left,6,13 to 4
+2012-71,5916,type_change,right,9,12 to 4
+2012-52,504,goal,right,,0-1
+2012-52,1407,goal,left,,1-1
+2012-52,1803,goal,right,,1-2
+2012-52,2644,goal,right,,1-3
+2012-52,3173,goal,right,,1-4
+2012-52,4144,goal,right,,1-5
+2012-52,4618,goal,right,,1-6
+2012-52,5306,goal,right,,1-7
+2012-52,5492,goal,right,,1-8
+2012-52,5492,type_change,right,3,15 to 9
+2012-52,5492,type_change,right,6,8 to 13
+2012-52,5492,type_change,right,10,10 to 11
+2012-52,5662,type_change,left,7,13 to 1
+2012-52,5674,type_change,left,8,7 to 11
+2012-52,5985,type_change,left,11,6 to 9
+2012-72,1082,goal,right,,0-1
+2012-72,1676,goal,right,,0-2
+2012-72,2533,goal,left,,1-2
+2012-72,5514,type_change,right,9,2 to 8
+2012-72,5914,type_change,left,7,6 to 8
+2012-53,548,goal,right,,0-1
+2012-53,768,goal,left,,1-1
+2012-53,4922,goal,right,,1-2
+2012-53,5785,type_change,right,10,7 to 4
+2012-73,1799,goal,right,,0-1
+2012-73,5512,type_change,right,7,4 to 12
+2012-73,5512,type_change,right,9,14 to 3
+2012-73,5512,type_change,right,11,6 to 17
+2012-73,5868,type_change,left,5,6 to 7
+2012-73,5871,type_change,left,8,17 to 13
+2012-54,3154,goal,left,,1-0
+2012-54,3957,goal,right,,1-1
+2012-54,5627,type_change,left,6,4 to 10
+2012-54,5629,type_change,left,8,12 to 9
+2012-74,827,goal,right,,0-1
+2012-74,1224,goal,right,,0-2
+2012-74,2572,goal,right,,0-3
+2012-74,5501,type_change,left,9,9 to 5
+2012-74,5501,type_change,right,8,1 to 5
+2012-74,5705,type_change,right,7,7 to 3
+2012-74,5706,type_change,left,8,1 to 3
+2012-55,878,goal,left,,1-0
+2012-55,1347,goal,right,,1-1
+2012-55,1533,goal,left,,2-1
+2012-55,2658,goal,left,,3-1
+2012-55,3705,goal,left,,4-1
+2012-55,4574,goal,right,,4-2
+2012-55,4833,goal,left,,5-2
+2012-55,5496,type_change,left,3,12 to 17
+2012-55,5496,type_change,left,6,4 to 1
+2012-55,5496,type_change,left,10,13 to 6
+2012-55,5514,type_change,right,9,13 to 1
+2012-55,5795,type_change,right,8,6 to 12
+2012-55,5948,type_change,right,11,3 to 17
+2012-75,1961,goal,left,,1-0
+2012-75,2170,goal,left,,2-0
+2012-75,3481,goal,left,,3-0
+2012-75,3757,goal,right,,3-1
+2012-75,4286,goal,left,,4-1
+2012-75,5833,type_change,right,3,9 to 12
+2012-75,5839,type_change,left,9,15 to 6
+2012-75,5863,type_change,left,11,3 to 12
+2012-75,5870,type_change,left,7,5 to 16
+2012-56,3125,goal,right,,0-1
+2012-56,5911,goal,left,,1-1
+2012-56,5911,type_change,right,6,7 to 8
+2012-56,5911,type_change,left,7,10 to 8
+2012-56,5911,type_change,right,7,10 to 4
+2012-56,5911,type_change,right,8,11 to 2
+2012-56,5937,type_change,left,8,11 to 4
+2012-56,5960,type_change,left,9,15 to 2
+2012-76,1843,goal,right,,0-1
+2012-57,410,goal,right,,0-1
+2012-57,5940,type_change,left,7,17 to 1
+2012-57,5940,type_change,right,7,13 to 1
+2012-57,5940,type_change,left,6,13 to 15
+2012-57,5945,goal,left,,1-1
+2012-77,1859,goal,left,,1-0
+2012-77,3937,goal,left,,2-0
+2012-58,1212,goal,right,,0-1
+2012-58,1578,goal,left,,1-1
+2012-58,5894,goal,left,,2-1
+2012-78,139,goal,left,,1-0
+2012-78,348,goal,left,,2-0
+2012-78,765,goal,left,,3-0
+2012-78,922,goal,left,,4-0
+2012-78,1455,goal,left,,5-0
+2012-78,1614,goal,left,,6-0
+2012-78,1947,goal,left,,7-0
+2012-78,2914,goal,left,,8-0
+2012-78,3231,goal,left,,9-0
+2012-78,4612,goal,left,,10-0
+2012-78,5121,goal,left,,11-0
+2012-78,5454,goal,left,,12-0
+2012-78,5501,type_change,left,9,9 to 13
+2012-78,5690,goal,left,,13-0
+2012-78,5704,type_change,right,6,5 to 13
+2012-78,5804,type_change,left,7,17 to 4
+2012-78,5805,type_change,left,8,6 to 10
+2012-78,5805,type_change,right,7,6 to 4
+2012-78,5816,type_change,right,8,14 to 10
+2012-59,2728,goal,left,,1-0
+2012-59,3262,goal,right,,1-1
+2012-59,4565,goal,left,,2-1
+2012-59,5432,goal,right,,2-2
+2012-59,5690,type_change,left,9,5 to 16
+2012-59,5690,type_change,right,9,5 to 16
+2012-59,5693,type_change,left,6,4 to 11
+2012-59,5693,type_change,right,6,4 to 11
+2012-59,5694,type_change,left,7,2 to 17
+2012-59,5694,type_change,right,7,2 to 17
+2012-79,1041,goal,left,,1-0
+2012-79,1316,goal,right,,1-1
+2012-79,4283,goal,right,,1-2
+2012-79,5501,type_change,left,9,11 to 15
+2012-79,5501,type_change,right,7,13 to 15
+2012-79,5536,type_change,left,8,17 to 10
+2012-79,5823,type_change,right,4,3 to 10
+2012-79,5827,type_change,right,8,17 to 14
+2012-60,210,goal,right,,0-1
+2012-60,4045,goal,right,,0-2
+2012-60,5486,goal,right,,0-3
+2012-60,5486,type_change,right,3,8 to 1
+2012-60,5486,type_change,right,6,11 to 15
+2012-60,5486,type_change,right,10,16 to 17
+2012-60,5564,type_change,left,6,5 to 15
+2012-60,5564,type_change,left,7,2 to 11
+2012-60,5873,goal,right,,0-4
+2012-60,5873,type_change,left,4,16 to 6
+2012-80,2524,goal,right,,0-1
+2012-80,4734,goal,left,,1-1
+2012-80,5683,type_change,left,7,8 to 17
+2012-80,5684,type_change,right,8,3 to 14
+2012-80,5839,type_change,right,11,1 to 11
+2012-80,5839,type_change,left,6,16 to 13
+2012-80,5839,type_change,right,7,5 to 17
+2012-61,1390,goal,right,,0-1
+2012-61,3242,goal,left,,1-1
+2012-61,4256,goal,left,,2-1
+2012-61,4663,goal,right,,2-2
+2012-61,4792,goal,left,,3-2
+2012-61,5491,goal,left,,4-2
+2012-61,5594,type_change,left,8,17 to 15
+2012-61,5596,type_change,right,8,17 to 15
+2012-61,5628,type_change,right,7,1 to 6
+2012-61,5793,type_change,left,7,1 to 6
+2012-61,5795,type_change,right,9,5 to 7
+2012-61,5935,type_change,left,6,14 to 7
+2012-81,628,goal,right,,0-1
+2012-81,1503,crash,right,11,last command
+2012-81,2433,goal,right,,0-2
+2012-81,5591,type_change,right,9,2 to 8
+2012-81,5856,type_change,right,6,14 to 17
+2012-81,5856,type_change,left,7,7 to 8
+2012-81,5856,type_change,right,7,7 to 10
+2012-81,5856,type_change,left,8,13 to 17
+2012-62,3905,goal,right,,0-1
+2012-62,4049,goal,right,,0-2
+2012-62,4212,goal,right,,0-3
+2012-62,4932,goal,right,,0-4
+2012-62,5519,type_change,right,8,1 to 8
+2012-62,5591,goal,right,,0-5
+2012-62,5737,type_change,right,6,7 to 2
+2012-62,5749,type_change,right,7,17 to 4
+2012-82,345,goal,left,,1-0
+2012-82,2476,goal,left,,2-0
+2012-82,3640,goal,right,,2-1
+2012-82,5525,type_change,left,7,17 to 6
+2012-82,5525,type_change,right,7,17 to 6
+2012-82,5869,type_change,right,6,16 to 11
+2012-82,5871,type_change,left,8,9 to 11
+2012-82,5871,type_change,right,8,9 to 3
+2012-63,1076,goal,left,,1-0
+2012-63,1604,goal,left,,2-0
+2012-63,4674,goal,left,,3-0
+2012-63,5523,goal,left,,4-0
+2012-63,5780,type_change,left,7,12 to 14
+2012-63,5780,type_change,left,8,7 to 15
+2012-63,5780,type_change,left,9,1 to 9
+2012-83,133,goal,right,,0-1
+2012-83,1076,goal,right,,0-2
+2012-83,2215,goal,right,,0-3
+2012-83,4260,crash,right,2,last command
+2012-83,5645,goal,right,,0-4
+2012-83,5827,type_change,left,8,9 to 14
+2012-84,2329,goal,left,,1-0
+2012-84,4559,goal,left,,2-0
+2012-84,5957,type_change,left,6,9 to 10
+2012-84,5958,type_change,left,7,8 to 14
+2012-84,5959,type_change,left,8,12 to 5
+2012-84,5959,type_change,right,8,12 to 10
+2012-85,330,goal,left,,1-0
+2012-85,877,goal,left,,2-0
+2012-85,2456,goal,left,,3-0
+2012-85,3404,goal,left,,4-0
+2012-85,5910,type_change,right,9,5 to 17
+2012-85,5911,type_change,left,4,7 to 17
+2012-85,5913,type_change,left,6,12 to 4
+2012-85,5913,type_change,right,6,12 to 4
+2012-85,5914,type_change,left,7,14 to 1
+2012-85,5914,type_change,right,7,14 to 1
+2012-86,1034,goal,left,,1-0
+2012-86,1844,goal,left,,2-0
+2012-86,2219,goal,left,,3-0
+2012-86,3163,goal,left,,4-0
+2012-86,5110,goal,left,,5-0
+2012-87,1814,goal,left,,1-0
+2012-87,2269,goal,right,,1-1
+2012-87,4754,goal,right,,1-2
+2012-87,5595,type_change,left,9,5 to 6
+2012-87,5595,type_change,right,9,5 to 6
+2012-87,5595,type_change,right,7,10 to 14
+2012-87,5595,type_change,right,8,1 to 4
+2012-87,5739,type_change,left,8,1 to 14
+2012-87,5749,type_change,left,7,10 to 4
+2012-88,1190,goal,right,,0-1
+2012-88,3112,goal,right,,0-2
+2012-88,3407,goal,right,,0-3
+2012-88,5501,type_change,left,9,6 to 17
+2012-88,5501,type_change,right,6,13 to 17
+2012-88,5501,type_change,right,7,1 to 4
+2012-88,5501,type_change,right,8,8 to 16
+2012-88,5610,type_change,left,7,1 to 4
+2012-88,5610,type_change,left,8,8 to 16
+2012-89,1798,goal,left,,1-0
+2012-89,2040,goal,right,,1-1
+2012-89,4075,goal,left,,2-1
+2012-89,4822,type_change,right,9,13 to 2
+2012-89,5501,type_change,left,8,7 to 2
+2012-89,5981,type_change,left,6,3 to 12
+2012-90,1235,goal,right,,0-1
+2012-90,2856,goal,right,,0-2
+2012-90,3134,goal,right,,0-3
+2012-91,2267,goal,right,,0-1
+2012-91,5918,type_change,right,8,4 to 10
+2012-92,2330,goal,right,,0-1
+2012-92,3845,goal,left,,1-1
+2012-92,5375,goal,left,,2-1
+2012-92,5526,type_change,left,8,12 to 10
+2012-92,5552,type_change,right,8,12 to 10
+2012-92,5808,type_change,right,11,13 to 7
+2012-92,5814,type_change,left,6,11 to 7
+2012-92,5814,type_change,right,6,11 to 14
+2012-92,5815,type_change,left,7,4 to 14
+2012-93,2976,goal,right,,0-1
+2012-93,4690,goal,right,,0-2
+2012-93,5110,goal,right,,0-3
+2012-93,5523,type_change,right,9,7 to 3
+2012-93,5530,type_change,left,8,4 to 3
+2012-93,5530,type_change,right,8,4 to 16
+2012-93,5729,goal,right,,0-4
+2012-93,5729,type_change,left,6,10 to 16
+2012-93,5729,type_change,right,6,10 to 2
+2012-93,5729,type_change,left,7,6 to 2
+2012-94,2795,goal,right,,0-1
+2012-94,4666,goal,left,,1-1
+2012-94,5915,goal,right,,1-2
+2012-94,5915,type_change,left,7,8 to 4
+2012-94,5915,type_change,right,7,8 to 4
+2012-94,5915,type_change,left,8,9 to 10
+2012-94,5915,type_change,right,8,9 to 10
+2012-95,2633,goal,right,,0-1
+2012-95,5616,goal,right,,0-2
+2012-95,5616,type_change,right,9,16 to 3
+2012-95,5640,type_change,left,8,15 to 3
+2012-95,5735,goal,left,,1-2
+2012-95,5735,type_change,left,10,11 to 7
+2012-95,5960,goal,right,,1-3
+2012-95,5960,type_change,left,7,6 to 10
+2012-95,5960,type_change,right,8,15 to 7
+2012-96,436,goal,right,,0-1
+2012-96,842,goal,left,,1-1
+2012-96,1683,goal,left,,2-1
+2012-96,1863,goal,left,,3-1
+2012-96,3233,goal,left,,4-1
+2012-96,4238,goal,left,,5-1
+2012-96,4807,goal,right,,5-2
+2012-96,5542,type_change,left,8,14 to 1
+2012-96,5543,type_change,left,10,10 to 15
+2012-96,5551,type_change,left,7,17 to 9
+2012-96,5552,type_change,right,8,14 to 11
+2012-96,5694,type_change,right,7,17 to 7
+2012-96,5990,type_change,right,6,8 to 15
+2012-97,453,goal,left,,1-0
+2012-97,2901,goal,right,,1-1
+2012-97,3695,goal,left,,2-1
+2012-97,4067,goal,left,,3-1
+2012-97,5501,type_change,left,9,1 to 2
+2012-97,5558,goal,left,,4-1
+2012-97,5737,type_change,left,6,12 to 8
+2012-97,5738,type_change,left,7,4 to 10
+2012-97,5913,type_change,right,6,12 to 2
+2012-97,5980,type_change,right,7,4 to 8
+2012-97,5981,type_change,right,8,16 to 10
+2012-98,2868,goal,right,,0-1
+2012-98,3781,goal,right,,0-2
+2012-98,4637,goal,right,,0-3
+2012-98,5683,goal,left,,1-3
+2012-98,5683,type_change,right,7,4 to 9
+2012-98,5771,type_change,left,7,4 to 9
+2012-98,5781,type_change,left,6,1 to 8
+2012-98,5957,type_change,right,6,1 to 8
+2012-98,5959,type_change,left,8,2 to 15
+2012-98,5959,type_change,right,8,2 to 15
+2012-99,503,goal,right,,0-1
+2012-99,2256,goal,right,,0-2
+2012-99,3673,goal,right,,0-3
+2012-99,4233,goal,right,,0-4
+2012-99,5708,goal,right,,0-5
+2012-99,5708,type_change,left,8,10 to 12
+2012-115,1029,goal,left,,1-0
+2012-115,1869,goal,left,,2-0
+2012-115,3259,goal,left,,3-0
+2012-116,770,goal,right,,0-1
+2012-116,1047,goal,left,,1-1
+2012-116,2586,goal,right,,1-2
+2012-116,3496,goal,left,,2-2
+2012-116,5540,goal,left,,3-2
+2012-116,5842,type_change,left,8,17 to 10
+2012-117,725,goal,right,,0-1
+2012-117,2011,goal,right,,0-2
+2012-117,4389,goal,left,,1-2
+2012-117,5020,goal,right,,1-3
+2012-117,5501,type_change,right,9,1 to 16
+2012-117,5568,type_change,right,7,15 to 5
+2012-117,5617,type_change,left,6,9 to 16
+2012-117,5617,type_change,left,8,11 to 5
+2012-117,5767,type_change,left,5,4 to 7
+2012-117,5767,type_change,right,8,11 to 7
+2012-118,368,goal,right,,0-1
+2012-118,819,goal,left,,1-1
+2012-118,934,goal,right,,1-2
+2012-118,1617,goal,right,,1-3
+2012-118,3683,goal,right,,1-4
+2012-118,4198,goal,right,,1-5
+2012-118,5556,type_change,left,9,16 to 8
+2012-118,5880,type_change,left,6,7 to 15
+2012-118,5880,type_change,right,6,7 to 8
+2012-118,5882,type_change,left,8,13 to 2
+2012-118,5882,type_change,right,8,13 to 15
+2012-118,5883,type_change,right,9,16 to 2
+2012-120,1424,goal,right,,0-1
+2012-120,1747,goal,right,,0-2
+2012-120,3921,goal,right,,0-3
+2012-120,4158,goal,right,,0-4
+2012-120,4646,goal,right,,0-5
+2012-121,1302,goal,left,,1-0
+2012-121,4143,goal,left,,2-0
+2012-121,4545,goal,left,,3-0
+2012-122,549,goal,left,,1-0
+2012-122,2353,goal,left,,2-0
+2012-122,5181,type_change,left,9,17 to 15
+2012-122,5591,type_change,right,7,14 to 15
+2012-122,5591,type_change,left,8,14 to 6
+2012-122,5705,type_change,left,7,8 to 7
+2012-123,678,goal,right,,0-1
+2012-123,969,goal,right,,0-2
+2012-123,4584,goal,left,,1-2
+2012-123,5463,type_change,right,7,6 to 3
+2012-123,5537,type_change,left,9,13 to 3
+2012-123,5537,type_change,left,6,16 to 7
+2012-123,5537,type_change,left,7,6 to 14
+2012-123,5707,type_change,right,9,13 to 7
+2012-124,1166,goal,left,,1-0
+2012-124,2233,goal,right,,1-1
+2012-124,2790,goal,right,,1-2
+2012-124,3159,goal,right,,1-3
+2012-124,3877,goal,right,,1-4
+2012-124,5637,type_change,right,8,13 to 3
+2012-124,5637,type_change,left,8,13 to 3
+2012-124,5925,type_change,left,7,2 to 6
+2012-124,5929,type_change,left,11,1 to 10
+2012-124,5947,type_change,right,7,2 to 6
+2012-125,644,goal,right,,0-1
+2012-125,3882,goal,right,,0-2
+2012-126,272,goal,left,,1-0
+2012-126,461,goal,left,,2-0
+2012-126,545,goal,right,,2-1
+2012-126,2417,goal,right,,2-2
+2012-126,3279,goal,left,,3-2
+2012-126,3613,goal,right,,3-3
+2012-126,4735,goal,left,,4-3
+2012-126,4908,goal,left,,5-3
+2012-126,5028,goal,left,,6-3
+2012-126,5507,type_change,left,7,10 to 3
+2012-126,5530,type_change,left,8,13 to 9
+2012-126,5748,type_change,left,6,17 to 8
+2012-126,5748,type_change,right,6,13 to 3
+2012-126,5832,type_change,right,4,7 to 9
+2012-126,5832,type_change,right,7,6 to 8
+2012-127,1899,goal,left,,1-0
+2012-127,5902,type_change,right,6,7 to 9
+2012-127,5903,type_change,left,7,16 to 13
+2012-127,5904,type_change,right,7,16 to 1
+2012-127,5904,type_change,right,8,13 to 12
+2012-127,5906,type_change,left,10,3 to 9
+2012-127,5916,type_change,left,9,7 to 12
+2012-128,1816,goal,right,,0-1
+2012-128,3514,goal,left,,1-1
+2012-128,4892,type_change,right,9,8 to 14
+2012-128,5339,goal,left,,2-1
+2012-128,5574,type_change,right,8,1 to 4
+2012-128,5780,goal,right,,2-2
+2012-128,5780,type_change,left,7,6 to 5
+2012-128,5780,type_change,right,6,6 to 2
+2012-128,5995,type_change,left,6,9 to 1
+2012-128,5995,type_change,left,8,12 to 14
+2012-129,308,goal,right,,0-1
+2012-129,3897,goal,right,,0-2
+2012-129,5530,type_change,left,8,4 to 12
+2012-129,5530,type_change,right,8,4 to 12
+2012-100,883,goal,left,,1-0
+2012-100,1436,goal,left,,2-0
+2012-100,2708,goal,right,,2-1
+2012-100,5107,goal,left,,3-1
+2012-100,5370,goal,left,,4-1
+2012-100,5529,goal,left,,5-1
+2012-100,5529,type_change,left,3,14 to 6
+2012-100,5529,type_change,left,6,17 to 15
+2012-100,5529,type_change,left,10,11 to 8
+2012-100,5529,type_change,right,9,11 to 5
+2012-100,5836,type_change,right,7,6 to 3
+2012-100,5991,type_change,right,6,16 to 17
+2012-101,3238,goal,left,,1-0
+2012-101,3879,goal,left,,2-0
+2012-101,5328,goal,right,,2-1
+2012-101,5501,type_change,right,8,5 to 17
+2012-101,5607,type_change,left,8,5 to 17
+2012-101,5914,type_change,left,7,7 to 9
+2012-102,1527,goal,left,,1-0
+2012-102,3550,goal,right,,1-1
+2012-102,3989,goal,left,,2-1
+2012-102,4759,goal,left,,3-1
+2012-102,4902,goal,right,,3-2
+2012-102,5593,type_change,left,7,13 to 1
+2012-102,5593,type_change,right,7,13 to 1
+2012-102,5594,type_change,left,6,3 to 16
+2012-102,5594,type_change,right,6,3 to 16
+2012-102,5596,type_change,left,8,2 to 7
+2012-102,5629,type_change,right,8,2 to 7
+2012-103,1123,goal,left,,1-0
+2012-103,2151,goal,left,,2-0
+2012-103,2542,goal,left,,3-0
+2012-103,2937,goal,left,,4-0
+2012-103,4441,goal,left,,5-0
+2012-103,4595,goal,right,,5-1
+2012-104,541,goal,right,,0-1
+2012-104,905,goal,right,,0-2
+2012-104,1552,goal,right,,0-3
+2012-104,1944,goal,left,,1-3
+2012-104,3239,goal,left,,2-3
+2012-104,3703,goal,right,,2-4
+2012-104,4058,goal,left,,3-4
+2012-104,4762,goal,right,,3-5
+2012-104,5676,type_change,left,9,16 to 12
+2012-104,5676,type_change,right,9,14 to 3
+2012-104,5680,type_change,left,4,13 to 11
+2012-104,5681,type_change,left,5,6 to 7
+2012-104,5900,type_change,right,6,6 to 12
+2012-104,5900,type_change,right,8,8 to 11
+2012-105,1885,goal,right,,0-1
+2012-105,4023,goal,right,,0-2
+2012-105,5423,type_change,right,3,10 to 13
+2012-105,5423,type_change,right,6,11 to 14
+2012-105,5426,type_change,right,10,9 to 4
+2012-105,5607,type_change,left,9,10 to 12
+2012-105,5608,type_change,left,8,7 to 16
+2012-106,1360,goal,left,,1-0
+2012-106,4085,goal,left,,2-0
+2012-106,4720,goal,left,,3-0
+2012-106,5026,goal,left,,4-0
+2012-106,5405,type_change,left,4,17 to 15
+2012-106,5405,type_change,left,7,2 to 9
+2012-106,5405,type_change,left,11,10 to 6
+2012-106,5539,type_change,right,9,9 to 8
+2012-106,5552,type_change,right,7,4 to 3
+2012-106,5721,type_change,right,8,5 to 6
+2012-106,5977,goal,left,,5-0
+2012-107,2039,goal,left,,1-0
+2012-107,4415,goal,left,,2-0
+2012-107,5564,type_change,left,9,8 to 7
+2012-107,5564,type_change,right,9,8 to 7
+2012-107,5673,type_change,left,8,9 to 11
+2012-107,5683,type_change,left,7,10 to 2
+2012-107,5837,type_change,right,7,10 to 11
+2012-107,5838,type_change,right,8,9 to 2
+2012-108,4230,goal,right,,0-1
+2012-108,4982,goal,left,,1-1
+2012-108,5666,goal,left,,2-1
+2012-108,5666,type_change,left,8,15 to 1
+2012-108,5666,type_change,right,7,13 to 1
+2012-108,5666,type_change,right,8,15 to 8
+2012-108,5666,type_change,right,4,6 to 4
+2012-108,5666,type_change,left,6,10 to 8
+2012-108,5666,type_change,left,7,13 to 4
+2012-108,5990,goal,left,,3-1
+2012-109,2472,goal,right,,0-1
+2012-109,3163,goal,right,,0-2
+2012-109,5560,type_change,left,9,15 to 6
+2012-110,2852,goal,right,,0-1
+2012-110,3900,goal,left,,1-1
+2012-110,4050,goal,right,,1-2
+2012-110,5439,goal,left,,2-2
+2012-110,5439,type_change,right,3,13 to 10
+2012-110,5439,type_change,right,6,7 to 9
+2012-110,5439,type_change,right,10,6 to 17
+2012-110,5531,type_change,left,8,13 to 4
+2012-110,5691,goal,right,,2-3
+2012-110,5691,type_change,left,6,5 to 7
+2012-110,5691,type_change,left,7,9 to 10
+2012-110,5895,goal,right,,2-4
+2012-111,2043,goal,left,,1-0
+2012-111,5678,type_change,left,9,2 to 14
+2012-111,5678,type_change,right,9,7 to 13
+2012-111,5678,type_change,right,7,9 to 10
+2012-111,5678,type_change,right,8,12 to 5
+2012-111,5749,type_change,left,7,1 to 3
+2012-112,306,goal,left,,1-0
+2012-112,4148,goal,left,,2-0
+2012-112,4391,goal,left,,3-0
+2012-112,5419,type_change,left,3,3 to 12
+2012-112,5419,type_change,left,6,2 to 10
+2012-112,5419,type_change,left,10,16 to 13
+2012-112,5502,type_change,right,9,6 to 16
+2012-112,5806,type_change,right,8,10 to 3
+2012-113,1225,goal,left,,1-0
+2012-113,3766,goal,left,,2-0
+2012-113,5501,type_change,left,8,17 to 3
+2012-113,5501,type_change,right,8,17 to 3
+2012-113,5501,type_change,right,9,13 to 9
+2012-113,5536,type_change,right,7,7 to 5
+2012-113,5581,goal,right,,2-1
+2012-113,5581,type_change,left,7,7 to 9
+2012-114,1183,goal,left,,1-0
+2012-114,3312,goal,right,,1-1
+2012-114,5637,type_change,left,9,12 to 7
+2012-114,5640,type_change,right,8,13 to 11
+2012-114,5643,type_change,right,11,3 to 17
+2012-114,5729,type_change,right,9,1 to 12
+2012-114,5972,goal,left,,2-1
+2012-114,5972,type_change,left,6,5 to 3
+2012-114,5972,type_change,left,7,8 to 1
+2012-22,306,goal,right,,0-1
+2012-22,1116,goal,left,,1-1
+2012-22,1629,goal,left,,2-1
+2012-22,2477,goal,left,,3-1
+2012-22,3288,goal,left,,4-1
+2012-22,3604,goal,left,,5-1
+2012-22,5403,type_change,left,6,15 to 2
+2012-22,5403,type_change,left,10,9 to 13
+2012-22,5812,type_change,right,7,15 to 13
+2012-22,5812,type_change,right,8,2 to 11
+2012-23,2652,goal,right,,0-1
+2012-23,5547,type_change,left,9,16 to 10
+2012-23,5550,type_change,right,6,12 to 10
+2012-24,5102,goal,right,,0-1
+2012-24,5228,goal,left,,1-1
+2012-24,5695,type_change,left,8,8 to 14
+2012-25,746,goal,right,,0-1
+2012-25,2421,goal,right,,0-2
+2012-25,3210,goal,right,,0-3
+2012-25,3569,goal,right,,0-4
+2012-25,4867,goal,right,,0-5
+2012-25,4995,goal,right,,0-6
+2012-25,5469,type_change,right,4,8 to 1
+2012-25,5469,type_change,right,6,10 to 3
+2012-25,5469,type_change,right,10,5 to 13
+2012-25,5686,goal,left,,1-6
+2012-25,5686,type_change,left,8,17 to 1
+2012-25,5783,type_change,left,7,10 to 14
+2012-25,5979,type_change,left,4,4 to 12
+2012-26,1596,goal,left,,1-0
+2012-26,2576,goal,right,,1-1
+2012-26,4446,goal,left,,2-1
+2012-26,5470,type_change,left,7,6 to 13
+2012-26,5470,type_change,left,10,14 to 16
+2012-26,5470,type_change,left,11,7 to 3
+2012-26,5502,type_change,right,6,14 to 3
+2012-26,5502,type_change,right,7,12 to 5
+2012-26,5905,type_change,right,4,15 to 9
+2012-27,1075,goal,right,,0-1
+2012-27,2141,goal,right,,0-2
+2012-27,2748,goal,left,,1-2
+2012-27,3645,goal,left,,2-2
+2012-27,4531,goal,left,,3-2
+2012-27,5686,type_change,left,7,8 to 7
+2012-27,5686,type_change,right,8,8 to 11
+2012-27,5990,type_change,left,4,4 to 12
+2012-27,5990,type_change,right,6,5 to 12
+2012-27,5990,type_change,left,6,9 to 1
+2012-9,518,goal,right,,0-1
+2012-9,1166,goal,right,,0-2
+2012-9,5860,type_change,right,8,17 to 10
+2012-9,5863,type_change,right,11,2 to 4
+2012-10,99,goal,left,,1-0
+2012-10,318,crash,right,1,last command
+2012-10,336,goal,left,,2-0
+2012-10,435,goal,left,,3-0
+2012-10,669,goal,left,,4-0
+2012-10,856,goal,left,,5-0
+2012-10,1041,goal,left,,6-0
+2012-10,1202,goal,left,,7-0
+2012-10,1314,goal,left,,8-0
+2012-10,1494,goal,left,,9-0
+2012-10,1689,goal,left,,10-0
+2012-10,1875,goal,left,,11-0
+2012-10,1986,goal,left,,12-0
+2012-10,2186,goal,left,,13-0
+2012-10,2377,goal,left,,14-0
+2012-10,2476,goal,left,,15-0
+2012-10,2607,goal,left,,16-0
+2012-10,2789,goal,left,,17-0
+2012-10,2976,goal,left,,18-0
+2012-10,3170,goal,left,,19-0
+2012-10,3340,goal,left,,20-0
+2012-10,3521,goal,left,,21-0
+2012-10,3670,goal,left,,22-0
+2012-10,3845,goal,left,,23-0
+2012-10,4037,goal,left,,24-0
+2012-10,4232,goal,left,,25-0
+2012-10,4409,goal,left,,26-0
+2012-10,4585,goal,left,,27-0
+2012-10,4823,goal,left,,28-0
+2012-10,5016,goal,left,,29-0
+2012-10,5203,goal,left,,30-0
+2012-10,5372,goal,left,,31-0
+2012-10,5468,goal,left,,32-0
+2012-10,5568,goal,left,,33-0
+2012-10,5661,goal,left,,34-0
+2012-10,5858,goal,left,,35-0
+2012-11,169,goal,right,,0-1
+2012-11,338,goal,right,,0-2
+2012-11,484,goal,right,,0-3
+2012-11,554,goal,right,,0-4
+2012-11,631,goal,right,,0-5
+2012-11,794,goal,right,,0-6
+2012-11,901,goal,right,,0-7
+2012-11,1026,goal,right,,0-8
+2012-11,1208,goal,right,,0-9
+2012-11,1298,goal,right,,0-10
+2012-11,1475,goal,right,,0-11
+2012-11,1602,goal,right,,0-12
+2012-11,1785,goal,right,,0-13
+2012-11,1999,goal,right,,0-14
+2012-11,2254,goal,right,,0-15
+2012-11,2505,goal,right,,0-16
+2012-11,2707,goal,right,,0-17
+2012-11,2899,goal,right,,0-18
+2012-11,3114,goal,right,,0-19
+2012-11,3316,goal,right,,0-20
+2012-11,3559,goal,right,,0-21
+2012-11,3743,goal,right,,0-22
+2012-11,3841,goal,right,,0-23
+2012-11,3951,goal,right,,0-24
+2012-11,4182,goal,right,,0-25
+2012-11,4521,goal,right,,0-26
+2012-11,4832,goal,right,,0-27
+2012-11,5098,goal,right,,0-28
+2012-11,5247,goal,right,,0-29
+2012-11,5569,goal,right,,0-30
+2012-11,5731,goal,right,,0-31
+2012-11,5953,goal,right,,0-32
+2012-16,2935,goal,left,,1-0
+2012-16,4733,goal,left,,2-0
+2012-17,4765,goal,right,,0-1
+2012-17,5561,type_change,left,7,4 to 10
+2012-17,5561,type_change,left,9,9 to 11
+2012-17,5561,type_change,left,8,16 to 15
+2012-17,5741,type_change,right,8,7 to 11
+2012-18,2699,goal,right,,0-1
+2012-18,3650,goal,right,,0-2
+2012-18,5501,type_change,right,9,11 to 4
+2012-18,5760,type_change,right,7,2 to 7
+2012-18,5761,type_change,right,8,8 to 16
+2012-18,5936,type_change,left,7,2 to 4
+2012-18,5937,type_change,left,8,8 to 7
+2012-18,5944,type_change,left,4,17 to 16
+2012-19,3363,goal,right,,0-1
+2012-19,5951,type_change,left,11,10 to 16
+2012-20,2704,goal,left,,1-0
+2012-21,1141,goal,right,,0-1
+2012-21,3664,goal,right,,0-2
+2012-21,4995,goal,right,,0-3
+2012-21,5532,type_change,left,9,15 to 11
+2012-21,5532,type_change,right,9,16 to 7
+2012-21,5532,type_change,left,7,17 to 5
+2012-21,5532,type_change,left,8,8 to 3
+2012-21,5672,type_change,right,7,5 to 15
+2012-21,5693,type_change,right,6,11 to 4
+2012-7,151,goal,left,,1-0
+2012-7,346,goal,left,,2-0
+2012-7,1200,goal,right,,2-1
+2012-7,2093,goal,right,,2-2
+2012-7,4212,goal,left,,3-2
+2012-7,4822,goal,left,,4-2
+2012-7,5496,goal,right,,4-3
+2012-7,5501,type_change,left,9,3 to 6
+2012-7,5501,type_change,right,9,3 to 6
+2012-7,5823,type_change,left,6,2 to 9
+2012-7,5823,type_change,right,11,12 to 9
+2012-1,488,goal,left,,1-0
+2012-1,2154,goal,right,,1-1
+2012-1,3875,goal,left,,2-1
+2012-1,4367,goal,right,,2-2
+2012-1,5501,type_change,left,7,9 to 7
+2012-1,5501,type_change,left,9,16 to 8
+2012-1,5501,type_change,right,9,16 to 7
+2012-1,5506,type_change,left,6,15 to 12
+2012-1,5507,type_change,right,7,9 to 8
+2012-1,5784,type_change,right,6,15 to 12
+2012-1,7675,goal,right,,2-3
+2012-2,1713,goal,left,,1-0
+2012-2,4505,goal,right,,1-1
+2012-2,5521,type_change,right,9,14 to 8
+2012-2,5521,type_change,right,10,3 to 6
+2012-2,5521,type_change,right,11,9 to 11
+2012-2,5889,type_change,left,8,15 to 8
+2012-2,5898,goal,left,,2-1
+2012-3,264,goal,right,,0-1
+2012-3,582,goal,right,,0-2
+2012-3,1472,goal,right,,0-3
+2012-3,4745,goal,left,,1-3
+2012-3,5374,goal,right,,1-4
+2012-3,5501,type_change,right,9,9 to 2
+2012-3,5694,type_change,right,7,17 to 6
+2012-12,1787,goal,left,,1-0
+2012-12,2564,goal,left,,2-0
+2012-12,5344,goal,left,,3-0
+2012-12,5830,goal,left,,4-0
+2012-12,5830,type_change,right,8,6 to 3
+2012-13,5940,goal,right,,0-1
+2012-13,5940,type_change,left,7,9 to 4
+2012-13,5940,type_change,left,8,6 to 5
+2012-14,265,goal,left,,1-0
+2012-14,1603,goal,left,,2-0
+2012-14,5402,type_change,left,3,3 to 4
+2012-14,5402,type_change,left,6,12 to 6
+2012-14,5896,type_change,right,6,16 to 2
+2012-14,5896,type_change,right,11,6 to 14
+2012-14,5971,type_change,right,8,7 to 15
+2012-15,1321,goal,right,,0-1
+2012-15,5183,goal,right,,0-2
+2012-15,5413,type_change,right,3,14 to 3
+2012-15,5413,type_change,right,6,13 to 1
+2012-15,5413,type_change,right,10,4 to 16
+2012-15,5914,type_change,left,6,6 to 4
+2012-15,5916,type_change,left,8,7 to 3
+2012-15,5919,type_change,left,11,1 to 13
+2012-8,1134,goal,left,,1-0
+2012-8,1828,goal,left,,2-0
+2012-8,3738,goal,left,,3-0
+2012-8,4933,goal,left,,4-0
+2012-8,5068,goal,right,,4-1
+2012-8,5410,type_change,right,3,16 to 3
+2012-8,5410,type_change,right,6,7 to 15
+2012-8,5410,type_change,right,10,17 to 10
+2012-4,5280,goal,right,,0-1
+2012-4,5945,type_change,left,8,5 to 15
+2012-5,2331,goal,right,,0-1
+2012-5,5563,type_change,right,9,8 to 6
+2012-5,5772,type_change,left,8,7 to 6
+2012-6,2118,goal,right,,0-1
+2012-6,2793,goal,right,,0-2
+2012-6,4115,goal,left,,1-2
+2012-6,4988,goal,right,,1-3
+2012-6,5501,type_change,left,9,3 to 12
+2012-6,5968,type_change,right,6,14 to 15
+2012-6,5970,type_change,left,8,4 to 9

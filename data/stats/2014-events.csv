@@ -1,0 +1,808 @@
+match_id,cycle,kind,side,unum,detail
+2014-59,431,goal,left,,1-0
+2014-59,3596,goal,left,,2-0
+2014-59,4097,goal,left,,3-0
+2014-59,4842,goal,left,,4-0
+2014-59,4842,type_change,right,4,7 to 17
+2014-59,5069,goal,left,,5-0
+2014-59,5406,type_change,right,5,1 to 16
+2014-60,1992,goal,left,,1-0
+2014-60,5190,goal,left,,2-0
+2014-60,5533,type_change,right,9,15 to 8
+2014-60,5533,type_change,right,6,6 to 12
+2014-60,5819,type_change,left,5,17 to 8
+2014-60,5819,type_change,left,6,6 to 12
+2014-60,5819,type_change,right,10,1 to 5
+2014-61,1133,goal,right,,0-1
+2014-61,2565,goal,right,,0-2
+2014-61,3938,goal,right,,0-3
+2014-61,5150,goal,right,,0-4
+2014-61,5767,goal,right,,0-5
+2014-61,5767,type_change,right,9,6 to 17
+2014-62,4344,goal,left,,1-0
+2014-62,5909,type_change,left,7,8 to 3
+2014-63,2221,goal,left,,1-0
+2014-63,4646,goal,left,,2-0
+2014-64,2782,goal,left,,1-0
+2014-64,3253,goal,left,,2-0
+2014-64,5599,type_change,left,7,4 to 2
+2014-64,5599,type_change,left,8,9 to 11
+2014-64,5640,type_change,right,8,9 to 2
+2014-64,5650,type_change,right,7,4 to 11
+2014-64,5912,type_change,left,11,17 to 1
+2014-64,5912,type_change,right,6,14 to 1
+2014-65,1721,goal,right,,0-1
+2014-65,2199,goal,right,,0-2
+2014-65,3697,goal,left,,1-2
+2014-65,3890,goal,right,,1-3
+2014-65,4299,goal,right,,1-4
+2014-65,5277,goal,right,,1-5
+2014-65,5865,type_change,left,8,11 to 15
+2014-65,5935,type_change,left,6,14 to 12
+2014-66,5607,type_change,left,9,0 to 3
+2014-66,5607,type_change,left,10,14 to 7
+2014-66,5607,type_change,right,7,10 to 15
+2014-66,5607,type_change,right,8,3 to 7
+2014-66,5879,type_change,right,5,9 to 11
+2014-66,5880,type_change,left,6,1 to 11
+2014-67,4034,goal,left,,1-0
+2014-67,5226,goal,left,,2-0
+2014-67,5686,type_change,left,9,7 to 16
+2014-67,5968,type_change,left,6,8 to 15
+2014-67,5969,type_change,left,7,17 to 6
+2014-68,4440,goal,left,,1-0
+2014-68,4936,goal,left,,2-0
+2014-68,5903,type_change,left,7,16 to 13
+2014-69,570,goal,right,,0-1
+2014-69,3573,goal,left,,1-1
+2014-69,5782,type_change,right,7,2 to 9
+2014-69,5882,type_change,right,8,12 to 1
+2014-70,1196,goal,left,,1-0
+2014-70,2459,goal,left,,2-0
+2014-70,3618,goal,left,,3-0
+2014-70,4571,goal,right,,3-1
+2014-70,5592,goal,left,,4-1
+2014-70,5592,type_change,left,7,17 to 13
+2014-70,5655,type_change,right,7,17 to 13
+2014-70,5847,type_change,right,6,2 to 8
+2014-70,5849,type_change,right,8,6 to 1
+2014-70,5937,type_change,left,8,6 to 8
+2014-71,710,goal,left,,1-0
+2014-71,1441,goal,left,,2-0
+2014-71,2508,goal,right,,2-1
+2014-71,4007,goal,right,,2-2
+2014-71,4147,goal,left,,3-2
+2014-71,4817,goal,left,,4-2
+2014-71,5518,type_change,left,7,13 to 2
+2014-71,5530,type_change,left,8,4 to 6
+2014-71,5661,type_change,right,7,13 to 2
+2014-71,5772,type_change,left,10,3 to 7
+2014-71,5772,type_change,right,6,15 to 6
+2014-71,5772,type_change,right,8,4 to 7
+2014-72,568,goal,right,,0-1
+2014-72,901,goal,left,,1-1
+2014-72,2604,goal,right,,1-2
+2014-72,5542,type_change,right,9,2 to 3
+2014-72,5694,type_change,right,7,1 to 16
+2014-72,5695,type_change,left,8,12 to 4
+2014-72,5695,type_change,right,8,12 to 4
+2014-72,5969,type_change,left,7,1 to 3
+2014-73,381,goal,left,,1-0
+2014-73,2746,goal,right,,1-1
+2014-74,430,goal,left,,1-0
+2014-74,2365,goal,left,,2-0
+2014-74,3109,goal,left,,3-0
+2014-74,3988,goal,left,,4-0
+2014-74,4504,goal,left,,5-0
+2014-74,4693,goal,left,,6-0
+2014-74,4945,goal,left,,7-0
+2014-74,5434,type_change,left,7,9 to 1
+2014-74,5434,type_change,left,10,5 to 13
+2014-74,5434,type_change,left,11,0 to 16
+2014-74,5564,type_change,right,8,14 to 12
+2014-74,5716,type_change,right,6,11 to 16
+2014-74,5717,type_change,right,7,1 to 17
+2014-75,2,crash,left,5,last command
+2014-75,437,goal,left,,1-0
+2014-75,570,goal,right,,1-1
+2014-75,1804,goal,right,,1-2
+2014-75,2466,goal,right,,1-3
+2014-75,2886,goal,right,,1-4
+2014-75,3441,goal,right,,1-5
+2014-75,3750,goal,right,,1-6
+2014-75,4438,goal,right,,1-7
+2014-75,4595,goal,right,,1-8
+2014-75,5160,goal,right,,1-9
+2014-75,5893,goal,right,,1-10
+2014-75,5893,type_change,left,6,1 to 16
+2014-75,5893,type_change,left,8,12 to 11
+2014-75,5952,type_change,left,7,10 to 6
+2014-76,5180,goal,left,,1-0
+2014-76,5836,type_change,right,6,1 to 5
+2014-76,5837,type_change,right,7,13 to 7
+2014-77,3485,goal,right,,0-1
+2014-77,5402,type_change,right,6,8 to 7
+2014-77,5402,type_change,right,7,4 to 5
+2014-77,5402,type_change,right,10,10 to 1
+2014-77,5628,type_change,left,6,16 to 8
+2014-77,5897,type_change,left,11,3 to 6
+2014-78,578,goal,right,,0-1
+2014-78,951,goal,left,,1-1
+2014-78,5415,type_change,left,3,15 to 4
+2014-78,5415,type_change,left,6,16 to 7
+2014-78,5415,type_change,left,10,3 to 5
+2014-79,573,goal,right,,0-1
+2014-79,1952,goal,right,,0-2
+2014-79,2972,goal,right,,0-3
+2014-79,4917,goal,right,,0-4
+2014-79,5069,goal,right,,0-5
+2014-79,5477,goal,right,,0-6
+2014-80,5398,goal,left,,1-0
+2014-80,5762,type_change,left,9,17 to 10
+2014-80,5762,type_change,right,6,7 to 10
+2014-80,5762,type_change,right,8,8 to 16
+2014-108,592,goal,right,,0-1
+2014-108,4112,goal,right,,0-2
+2014-108,5494,goal,left,,1-2
+2014-108,5805,goal,right,,1-3
+2014-81,514,goal,right,,0-1
+2014-81,5623,type_change,right,9,17 to 7
+2014-81,5995,type_change,right,6,5 to 11
+2014-81,5995,type_change,right,7,2 to 13
+2014-109,793,goal,left,,1-0
+2014-109,2041,goal,left,,2-0
+2014-109,2622,goal,left,,3-0
+2014-109,3313,goal,left,,4-0
+2014-109,4257,goal,left,,5-0
+2014-109,5501,type_change,left,9,0 to 8
+2014-82,1198,goal,left,,1-0
+2014-82,3702,goal,left,,2-0
+2014-82,4404,goal,left,,3-0
+2014-82,5585,type_change,left,9,14 to 6
+2014-82,5825,type_change,left,6,2 to 5
+2014-110,116,goal,left,,1-0
+2014-110,2182,goal,left,,2-0
+2014-110,5564,type_change,left,8,10 to 7
+2014-110,5871,type_change,right,8,10 to 7
+2014-83,908,goal,left,,1-0
+2014-83,2351,goal,right,,1-1
+2014-83,5501,type_change,left,9,2 to 3
+2014-83,5501,type_change,right,9,8 to 13
+2014-83,5960,goal,right,,1-2
+2014-83,5960,type_change,left,5,7 to 13
+2014-83,5960,type_change,left,6,5 to 9
+2014-83,5960,type_change,right,6,5 to 3
+2014-83,5960,type_change,right,7,4 to 9
+2014-111,2900,goal,left,,1-0
+2014-111,4042,goal,right,,1-1
+2014-84,775,goal,left,,1-0
+2014-84,1257,goal,right,,1-1
+2014-84,1535,goal,right,,1-2
+2014-84,2297,goal,right,,1-3
+2014-84,3152,goal,left,,2-3
+2014-84,4261,goal,right,,2-4
+2014-84,5641,type_change,left,9,13 to 7
+2014-84,5782,goal,right,,2-5
+2014-84,5782,type_change,left,10,14 to 1
+2014-84,5782,type_change,left,7,10 to 8
+2014-84,5859,type_change,right,7,10 to 7
+2014-112,4398,goal,right,,0-1
+2014-112,5619,goal,right,,0-2
+2014-85,2818,goal,left,,1-0
+2014-85,3638,goal,left,,2-0
+2014-85,5402,type_change,right,4,9 to 16
+2014-85,5402,type_change,right,6,7 to 12
+2014-85,5402,type_change,right,10,15 to 3
+2014-85,5502,type_change,left,9,5 to 14
+2014-85,5870,type_change,left,6,15 to 11
+2014-85,5872,type_change,left,8,9 to 12
+2014-113,1532,goal,left,,1-0
+2014-113,4293,goal,right,,1-1
+2014-113,5891,type_change,right,6,6 to 13
+2014-113,5892,type_change,right,7,1 to 7
+2014-113,5893,type_change,right,8,5 to 2
+2014-86,135,goal,left,,1-0
+2014-86,306,goal,left,,2-0
+2014-86,976,goal,left,,3-0
+2014-86,1735,goal,left,,4-0
+2014-86,1980,goal,left,,5-0
+2014-86,3206,goal,left,,6-0
+2014-86,5537,type_change,left,6,6 to 15
+2014-86,5537,type_change,left,7,1 to 11
+2014-86,5537,type_change,left,11,3 to 17
+2014-86,5641,type_change,right,8,2 to 17
+2014-86,5936,type_change,right,6,6 to 11
+2014-86,5937,type_change,right,7,12 to 15
+2014-114,2973,goal,left,,1-0
+2014-114,4801,type_change,right,3,6 to 15
+2014-114,4801,type_change,right,9,7 to 2
+2014-114,5992,type_change,right,8,8 to 12
+2014-87,1237,goal,right,,0-1
+2014-87,1550,goal,right,,0-2
+2014-87,1858,goal,right,,0-3
+2014-87,2887,goal,right,,0-4
+2014-87,3307,goal,right,,0-5
+2014-87,5651,type_change,right,9,11 to 2
+2014-87,5651,type_change,left,7,12 to 2
+2014-87,5663,goal,right,,0-6
+2014-87,5979,goal,right,,0-7
+2014-115,4801,type_change,left,9,4 to 13
+2014-115,5501,type_change,right,8,3 to 13
+2014-115,5501,type_change,right,9,4 to 8
+2014-115,5585,goal,right,,0-1
+2014-115,5585,type_change,left,8,3 to 8
+2014-115,5770,type_change,right,6,14 to 17
+2014-115,5771,type_change,left,7,12 to 17
+2014-116,382,goal,left,,1-0
+2014-116,667,goal,left,,2-0
+2014-116,1355,goal,left,,3-0
+2014-116,2504,goal,left,,4-0
+2014-89,1607,goal,right,,0-1
+2014-89,5589,type_change,left,9,6 to 14
+2014-89,5596,type_change,right,8,3 to 14
+2014-89,5828,type_change,right,7,13 to 7
+2014-89,5828,type_change,left,8,3 to 7
+2014-89,5931,goal,left,,1-1
+2014-89,5931,type_change,left,7,13 to 16
+2014-117,5990,type_change,left,6,2 to 12
+2014-117,5991,type_change,left,7,15 to 4
+2014-117,5995,type_change,left,11,1 to 8
+2014-90,2268,goal,left,,1-0
+2014-90,4577,goal,right,,1-1
+2014-90,5003,goal,left,,2-1
+2014-118,149,goal,right,,0-1
+2014-118,411,goal,right,,0-2
+2014-118,1074,goal,right,,0-3
+2014-118,1499,goal,right,,0-4
+2014-118,3150,goal,right,,0-5
+2014-118,4255,goal,right,,0-6
+2014-118,5735,goal,right,,0-7
+2014-118,5735,type_change,left,7,14 to 4
+2014-118,5735,type_change,left,8,7 to 12
+2014-118,5964,type_change,left,3,1 to 10
+2014-91,646,goal,right,,0-1
+2014-91,5041,goal,right,,0-2
+2014-91,5526,goal,right,,0-3
+2014-91,5859,type_change,left,7,13 to 9
+2014-91,5910,type_change,right,7,13 to 9
+2014-91,5910,type_change,right,8,12 to 2
+2014-119,2253,goal,right,,0-1
+2014-119,2663,goal,left,,1-1
+2014-119,4916,goal,right,,1-2
+2014-92,1522,goal,right,,0-1
+2014-92,1917,goal,right,,0-2
+2014-92,2234,goal,right,,0-3
+2014-92,3365,goal,right,,0-4
+2014-92,5402,type_change,right,4,4 to 12
+2014-92,5402,type_change,right,6,2 to 14
+2014-92,5402,type_change,right,10,10 to 7
+2014-92,5749,goal,right,,0-5
+2014-92,5749,type_change,left,6,2 to 4
+2014-120,488,goal,left,,1-0
+2014-120,1083,goal,left,,2-0
+2014-120,1618,goal,left,,3-0
+2014-120,2100,goal,right,,3-1
+2014-120,2399,goal,left,,4-1
+2014-120,3687,goal,left,,5-1
+2014-120,3977,goal,left,,6-1
+2014-120,4626,goal,left,,7-1
+2014-120,5730,type_change,right,8,15 to 16
+2014-93,297,goal,left,,1-0
+2014-93,1666,goal,left,,2-0
+2014-93,2746,goal,left,,3-0
+2014-93,5232,goal,left,,4-0
+2014-93,5615,goal,left,,5-0
+2014-93,5783,type_change,left,8,7 to 3
+2014-93,5783,type_change,right,8,7 to 3
+2014-93,5786,type_change,left,11,9 to 13
+2014-93,5869,type_change,left,6,10 to 14
+2014-93,5892,type_change,right,7,6 to 13
+2014-93,5959,type_change,right,6,10 to 14
+2014-121,1236,goal,right,,0-1
+2014-121,3334,goal,right,,0-2
+2014-121,3997,goal,right,,0-3
+2014-121,5638,goal,right,,0-4
+2014-121,5916,type_change,right,6,9 to 15
+2014-121,5994,type_change,right,8,8 to 5
+2014-121,5994,type_change,right,11,0 to 13
+2014-94,1575,goal,right,,0-1
+2014-94,2977,goal,right,,0-2
+2014-94,5338,goal,left,,1-2
+2014-94,5912,goal,right,,1-3
+2014-122,150,goal,left,,1-0
+2014-122,460,goal,right,,1-1
+2014-122,1037,goal,right,,1-2
+2014-122,1480,goal,left,,2-2
+2014-122,3176,goal,left,,3-2
+2014-122,3949,goal,left,,4-2
+2014-122,4308,goal,right,,4-3
+2014-122,5054,type_change,left,9,15 to 5
+2014-122,5258,goal,left,,5-3
+2014-122,5545,goal,right,,5-4
+2014-122,5545,type_change,left,4,7 to 10
+2014-122,5545,type_change,left,7,16 to 12
+2014-122,5545,type_change,right,7,16 to 5
+2014-122,5758,type_change,right,8,2 to 10
+2014-122,5758,type_change,right,6,4 to 12
+2014-95,1742,goal,right,,0-1
+2014-95,3396,goal,right,,0-2
+2014-95,3644,goal,right,,0-3
+2014-95,5531,type_change,left,9,6 to 7
+2014-95,5531,type_change,right,9,6 to 7
+2014-123,2033,goal,right,,0-1
+2014-123,2988,goal,left,,1-1
+2014-123,4185,goal,left,,2-1
+2014-123,4774,goal,left,,3-1
+2014-123,5042,goal,left,,4-1
+2014-123,5711,goal,left,,5-1
+2014-123,5711,type_change,left,11,9 to 15
+2014-123,5904,type_change,left,8,11 to 17
+2014-123,5905,type_change,left,9,4 to 12
+2014-96,542,goal,left,,1-0
+2014-96,1227,goal,left,,2-0
+2014-124,5516,type_change,left,9,15 to 11
+2014-97,1916,goal,right,,0-1
+2014-97,2173,goal,right,,0-2
+2014-97,4252,goal,left,,1-2
+2014-97,5871,type_change,left,8,11 to 16
+2014-97,5871,type_change,right,8,11 to 16
+2014-97,5874,type_change,right,11,14 to 10
+2014-125,740,goal,right,,0-1
+2014-125,3705,goal,right,,0-2
+2014-125,5413,goal,right,,0-3
+2014-125,5904,type_change,right,6,7 to 14
+2014-125,5904,type_change,left,7,15 to 14
+2014-125,5904,type_change,right,8,15 to 11
+2014-98,5501,type_change,left,9,16 to 6
+2014-98,5748,type_change,left,7,8 to 11
+2014-98,5748,type_change,left,6,17 to 2
+2014-98,5864,type_change,right,8,15 to 6
+2014-98,5887,goal,right,,0-1
+2014-126,4400,goal,left,,1-0
+2014-126,4801,type_change,right,3,5 to 15
+2014-126,4801,type_change,right,4,11 to 8
+2014-126,4801,type_change,right,5,4 to 12
+2014-99,143,goal,right,,0-1
+2014-99,900,goal,right,,0-2
+2014-99,1305,goal,right,,0-3
+2014-99,2523,goal,right,,0-4
+2014-99,2637,goal,right,,0-5
+2014-99,3115,goal,right,,0-6
+2014-99,3922,goal,right,,0-7
+2014-99,5039,goal,right,,0-8
+2014-99,5470,type_change,right,4,8 to 17
+2014-99,5470,type_change,right,6,10 to 14
+2014-99,5470,type_change,right,10,12 to 11
+2014-99,5502,type_change,left,7,7 to 17
+2014-99,5693,type_change,left,6,2 to 8
+2014-99,5806,type_change,left,8,11 to 3
+2014-127,522,goal,right,,0-1
+2014-127,3202,goal,right,,0-2
+2014-127,5695,type_change,right,8,13 to 2
+2014-127,5980,type_change,right,7,14 to 3
+2014-100,539,goal,left,,1-0
+2014-100,940,goal,left,,2-0
+2014-100,1927,goal,left,,3-0
+2014-100,2324,goal,right,,3-1
+2014-100,3798,goal,left,,4-1
+2014-100,4715,goal,left,,5-1
+2014-100,5501,type_change,left,8,4 to 17
+2014-100,5672,type_change,right,7,9 to 8
+2014-100,5683,type_change,left,7,9 to 8
+2014-100,5891,type_change,left,6,10 to 16
+2014-100,5893,type_change,right,8,17 to 4
+2014-128,5598,goal,left,,1-0
+2014-128,5598,type_change,right,7,15 to 17
+2014-128,5598,type_change,right,8,9 to 14
+2014-128,5895,goal,left,,2-0
+2014-128,5895,type_change,left,6,15 to 17
+2014-128,5895,type_change,left,8,4 to 14
+2014-101,2576,goal,right,,0-1
+2014-101,3354,goal,right,,0-2
+2014-101,5973,type_change,left,11,7 to 12
+2014-102,5547,goal,left,,1-0
+2014-102,5547,type_change,left,4,8 to 15
+2014-102,5547,type_change,left,6,4 to 6
+2014-102,5547,type_change,left,10,12 to 7
+2014-102,5695,type_change,right,7,8 to 7
+2014-102,5826,type_change,right,6,11 to 5
+2014-103,2451,goal,right,,0-1
+2014-103,3403,goal,right,,0-2
+2014-103,5501,type_change,right,8,3 to 16
+2014-104,397,goal,left,,1-0
+2014-104,1134,goal,left,,2-0
+2014-104,1547,goal,left,,3-0
+2014-104,2509,goal,left,,4-0
+2014-104,4050,goal,left,,5-0
+2014-104,4528,goal,left,,6-0
+2014-104,5526,type_change,right,9,15 to 17
+2014-104,5760,type_change,right,7,6 to 9
+2014-105,5724,type_change,left,9,4 to 17
+2014-105,5724,type_change,right,9,4 to 17
+2014-105,5728,type_change,left,8,13 to 2
+2014-105,5728,type_change,right,8,13 to 2
+2014-105,5782,type_change,right,7,5 to 6
+2014-105,5946,type_change,left,6,12 to 6
+2014-106,5451,type_change,right,7,6 to 14
+2014-106,5451,type_change,right,10,16 to 11
+2014-106,5451,type_change,right,11,13 to 1
+2014-106,5838,type_change,left,11,13 to 1
+2014-106,5838,type_change,left,7,17 to 14
+2014-106,5838,type_change,left,8,16 to 15
+2014-107,688,goal,left,,1-0
+2014-107,919,goal,right,,1-1
+2014-107,2816,goal,left,,2-1
+2014-107,5738,type_change,right,9,17 to 3
+2014-107,5738,type_change,left,6,15 to 3
+2014-107,5738,type_change,left,7,4 to 8
+2014-107,5738,type_change,right,7,4 to 8
+2014-107,5738,type_change,left,8,5 to 9
+2014-107,5738,type_change,right,8,5 to 9
+2014-31,954,goal,left,,1-0
+2014-31,1917,goal,left,,2-0
+2014-31,2574,goal,left,,3-0
+2014-31,5452,type_change,left,3,16 to 4
+2014-31,5452,type_change,left,4,10 to 5
+2014-1,2587,goal,right,,0-1
+2014-1,3528,goal,right,,0-2
+2014-1,4153,goal,right,,0-3
+2014-1,5315,goal,right,,0-4
+2014-1,5502,type_change,left,9,11 to 12
+2014-1,5507,type_change,left,7,13 to 7
+2014-1,5507,type_change,right,7,13 to 12
+2014-1,5508,type_change,left,8,8 to 1
+2014-1,5508,type_change,right,8,8 to 7
+2014-1,5918,type_change,right,5,9 to 1
+2014-32,5536,type_change,right,9,8 to 7
+2014-32,5851,type_change,left,7,14 to 7
+2014-32,5851,type_change,right,7,14 to 4
+2014-32,5851,type_change,right,10,13 to 11
+2014-32,5888,type_change,left,9,8 to 4
+2014-32,5888,type_change,left,8,16 to 11
+2014-2,1697,goal,right,,0-1
+2014-2,2777,goal,right,,0-2
+2014-2,5501,type_change,left,7,7 to 8
+2014-2,5501,type_change,right,9,3 to 8
+2014-2,5781,type_change,left,8,9 to 11
+2014-2,5781,type_change,right,10,15 to 11
+2014-2,5781,type_change,left,4,14 to 6
+2014-2,5781,type_change,right,7,7 to 6
+2014-33,4180,goal,right,,0-1
+2014-33,4726,goal,right,,0-2
+2014-33,5754,type_change,left,6,10 to 13
+2014-33,5754,type_change,left,7,9 to 1
+2014-33,5970,type_change,left,8,15 to 7
+2014-3,5716,type_change,left,7,11 to 3
+2014-3,5716,type_change,right,7,11 to 3
+2014-3,5717,type_change,right,8,9 to 5
+2014-3,5783,type_change,left,8,9 to 5
+2014-34,1781,goal,right,,0-1
+2014-34,1931,goal,left,,1-1
+2014-34,5979,type_change,right,6,9 to 11
+2014-34,5980,type_change,right,7,16 to 6
+2014-34,5981,type_change,right,8,13 to 17
+2014-4,1104,goal,left,,1-0
+2014-4,3874,goal,left,,2-0
+2014-4,5256,goal,left,,3-0
+2014-4,5651,type_change,left,8,17 to 4
+2014-4,5651,type_change,right,8,17 to 4
+2014-4,5990,type_change,left,6,12 to 3
+2014-4,5990,type_change,right,6,12 to 3
+2014-4,5991,type_change,left,7,15 to 14
+2014-4,5991,type_change,right,7,15 to 14
+2014-35,1381,goal,left,,1-0
+2014-35,3932,goal,left,,2-0
+2014-35,5621,type_change,right,6,6 to 10
+2014-35,5621,type_change,left,8,15 to 17
+2014-35,5621,type_change,right,8,14 to 15
+2014-35,5727,type_change,right,7,4 to 13
+2014-35,5895,type_change,left,7,6 to 10
+2014-5,1564,goal,right,,0-1
+2014-5,2043,goal,left,,1-1
+2014-5,2463,goal,right,,1-2
+2014-5,3660,goal,right,,1-3
+2014-5,4274,goal,right,,1-4
+2014-5,5444,goal,left,,2-4
+2014-5,5642,goal,right,,2-5
+2014-5,5724,type_change,right,8,1 to 2
+2014-5,5735,goal,left,,3-5
+2014-5,5939,type_change,right,10,3 to 17
+2014-5,5944,type_change,left,4,12 to 2
+2014-5,5945,type_change,left,5,11 to 7
+2014-5,5946,type_change,right,6,9 to 7
+2014-5,5948,type_change,left,8,1 to 16
+2014-36,5621,goal,right,,0-1
+2014-6,1306,goal,left,,1-0
+2014-6,2036,goal,left,,2-0
+2014-6,3930,goal,left,,3-0
+2014-6,5884,type_change,left,10,12 to 15
+2014-6,5891,type_change,left,6,7 to 3
+2014-6,5892,type_change,left,7,9 to 2
+2014-37,1249,goal,right,,0-1
+2014-37,1936,goal,right,,0-2
+2014-7,1319,goal,left,,1-0
+2014-38,958,goal,right,,0-1
+2014-38,5402,type_change,right,4,7 to 15
+2014-38,5402,type_change,right,6,12 to 14
+2014-38,5402,type_change,right,10,2 to 9
+2014-38,5823,type_change,left,7,13 to 9
+2014-38,5870,goal,right,,0-2
+2014-38,5870,type_change,left,6,14 to 7
+2014-38,5997,type_change,left,8,2 to 16
+2014-8,221,goal,right,,0-1
+2014-8,589,goal,right,,0-2
+2014-8,786,goal,right,,0-3
+2014-8,2928,goal,right,,0-4
+2014-8,4594,goal,right,,0-5
+2014-8,5577,type_change,right,9,11 to 4
+2014-8,5577,type_change,left,7,17 to 4
+2014-8,5577,type_change,right,7,17 to 9
+2014-8,5577,type_change,left,8,13 to 9
+2014-8,5762,type_change,left,6,12 to 15
+2014-8,5762,type_change,right,8,13 to 15
+2014-39,2053,goal,left,,1-0
+2014-39,3459,goal,left,,2-0
+2014-39,4388,goal,left,,3-0
+2014-39,5366,goal,left,,4-0
+2014-39,5474,type_change,left,4,8 to 10
+2014-39,5474,type_change,left,6,9 to 3
+2014-39,5474,type_change,left,7,0 to 15
+2014-39,5629,type_change,right,7,8 to 5
+2014-39,5827,type_change,right,6,16 to 10
+2014-9,380,goal,right,,0-1
+2014-9,1544,goal,left,,1-1
+2014-9,3195,goal,left,,2-1
+2014-9,4750,goal,right,,2-2
+2014-9,5138,goal,right,,2-3
+2014-9,5535,type_change,right,9,7 to 12
+2014-9,5535,type_change,left,7,6 to 12
+2014-9,5535,type_change,right,7,6 to 3
+2014-9,5695,type_change,right,8,14 to 5
+2014-9,5706,type_change,left,8,14 to 3
+2014-40,1389,goal,right,,0-1
+2014-40,3571,goal,right,,0-2
+2014-40,3926,goal,right,,0-3
+2014-40,4219,goal,right,,0-4
+2014-40,5796,type_change,left,10,10 to 11
+2014-40,5797,type_change,left,11,9 to 14
+2014-40,5799,type_change,left,2,5 to 17
+2014-40,5902,goal,right,,0-5
+2014-10,2414,goal,left,,1-0
+2014-10,2790,goal,left,,2-0
+2014-10,5861,type_change,left,6,12 to 6
+2014-10,5861,type_change,left,8,13 to 10
+2014-10,5966,type_change,right,4,5 to 6
+2014-10,5968,type_change,right,6,12 to 10
+2014-10,5969,type_change,left,7,2 to 9
+2014-10,5970,type_change,right,8,13 to 9
+2014-41,283,goal,left,,1-0
+2014-11,157,goal,right,,0-1
+2014-11,664,goal,right,,0-2
+2014-11,1053,goal,left,,1-2
+2014-11,2677,goal,right,,1-3
+2014-11,2810,goal,left,,2-3
+2014-11,3172,goal,right,,2-4
+2014-11,3551,goal,right,,2-5
+2014-11,3733,goal,right,,2-6
+2014-11,4031,goal,right,,2-7
+2014-11,4502,goal,right,,2-8
+2014-11,5869,type_change,right,9,8 to 15
+2014-11,5869,type_change,left,8,2 to 15
+2014-11,5869,type_change,right,8,2 to 14
+2014-11,5869,type_change,right,10,12 to 1
+2014-11,5869,type_change,left,6,17 to 14
+2014-11,5869,type_change,left,7,16 to 1
+2014-11,5911,goal,left,,3-8
+2014-12,4876,type_change,left,10,6 to 13
+2014-12,5441,type_change,left,9,3 to 9
+2014-43,487,goal,right,,0-1
+2014-43,5656,goal,right,,0-2
+2014-43,5656,type_change,left,7,14 to 8
+2014-43,5863,type_change,right,8,14 to 4
+2014-43,5863,type_change,left,8,4 to 11
+2014-43,5863,type_change,left,6,5 to 2
+2014-43,5971,type_change,right,9,1 to 11
+2014-43,5980,type_change,right,7,10 to 2
+2014-13,211,goal,left,,1-0
+2014-13,455,goal,left,,2-0
+2014-13,1074,goal,left,,3-0
+2014-13,3175,goal,left,,4-0
+2014-13,3618,goal,left,,5-0
+2014-13,5316,goal,left,,6-0
+2014-44,541,goal,right,,0-1
+2014-44,2020,goal,right,,0-2
+2014-44,3415,goal,right,,0-3
+2014-44,4153,goal,right,,0-4
+2014-44,4947,goal,right,,0-5
+2014-44,5832,type_change,right,6,12 to 7
+2014-44,5832,type_change,right,7,11 to 6
+2014-14,343,goal,left,,1-0
+2014-14,1824,goal,right,,1-1
+2014-14,2756,goal,right,,1-2
+2014-14,3478,goal,right,,1-3
+2014-14,4877,goal,right,,1-4
+2014-14,5507,goal,left,,2-4
+2014-45,779,goal,left,,1-0
+2014-45,2375,goal,right,,1-1
+2014-45,3529,goal,left,,2-1
+2014-45,4645,goal,right,,2-2
+2014-45,5421,type_change,right,4,17 to 15
+2014-45,5421,type_change,right,6,2 to 7
+2014-45,5421,type_change,right,10,10 to 3
+2014-45,5985,type_change,left,6,10 to 7
+2014-45,5985,type_change,left,7,17 to 12
+2014-45,5985,type_change,left,8,11 to 3
+2014-15,3370,goal,right,,0-1
+2014-15,4785,goal,left,,1-1
+2014-15,5284,goal,right,,1-2
+2014-15,5529,type_change,left,8,6 to 1
+2014-15,5529,type_change,right,8,6 to 1
+2014-15,5990,type_change,left,6,15 to 3
+2014-15,5991,type_change,left,7,4 to 5
+2014-15,5991,type_change,right,7,4 to 3
+2014-46,2101,goal,right,,0-1
+2014-46,3177,goal,left,,1-1
+2014-46,5501,type_change,left,6,8 to 15
+2014-46,5501,type_change,left,9,0 to 12
+2014-46,5501,type_change,right,7,8 to 15
+2014-46,5501,type_change,right,9,4 to 12
+2014-46,5729,type_change,left,11,13 to 5
+2014-46,5729,type_change,right,6,7 to 5
+2014-16,599,goal,right,,0-1
+2014-16,836,goal,left,,1-1
+2014-16,910,goal,right,,1-2
+2014-16,3787,goal,right,,1-3
+2014-16,4244,goal,right,,1-4
+2014-16,5067,goal,left,,2-4
+2014-16,5378,type_change,right,7,10 to 11
+2014-16,5378,type_change,right,8,9 to 3
+2014-16,5672,type_change,left,6,7 to 11
+2014-16,5672,type_change,left,7,10 to 3
+2014-16,5672,type_change,left,8,9 to 16
+2014-16,5674,type_change,right,9,12 to 16
+2014-47,2482,goal,left,,1-0
+2014-47,2879,goal,left,,2-0
+2014-47,3611,goal,left,,3-0
+2014-47,4344,goal,right,,3-1
+2014-47,4946,goal,left,,4-1
+2014-47,5176,goal,right,,4-2
+2014-47,5279,goal,left,,5-2
+2014-47,5402,type_change,left,4,5 to 8
+2014-47,5402,type_change,left,6,10 to 13
+2014-47,5402,type_change,left,10,9 to 2
+2014-47,5703,goal,left,,6-2
+2014-17,774,goal,right,,0-1
+2014-17,3133,goal,right,,0-2
+2014-17,5596,type_change,right,8,8 to 1
+2014-17,5804,type_change,right,7,16 to 3
+2014-17,5807,type_change,right,10,10 to 9
+2014-17,5815,type_change,left,7,16 to 8
+2014-48,4243,goal,right,,0-1
+2014-18,4872,goal,left,,1-0
+2014-49,2580,goal,left,,1-0
+2014-49,5987,type_change,left,8,9 to 17
+2014-19,2382,goal,left,,1-0
+2014-19,4912,type_change,left,5,13 to 6
+2014-19,4912,type_change,left,9,17 to 14
+2014-19,4912,type_change,left,11,12 to 3
+2014-19,5838,type_change,right,8,1 to 6
+2014-19,5949,type_change,right,9,17 to 14
+2014-50,2640,goal,left,,1-0
+2014-50,3145,goal,right,,1-1
+2014-50,3693,goal,right,,1-2
+2014-50,4141,goal,right,,1-3
+2014-50,5444,goal,right,,1-4
+2014-50,5501,type_change,right,9,8 to 9
+2014-20,1186,goal,left,,1-0
+2014-20,1598,goal,right,,1-1
+2014-20,2208,goal,right,,1-2
+2014-20,2486,goal,right,,1-3
+2014-20,4327,goal,left,,2-3
+2014-20,5694,type_change,left,7,17 to 4
+2014-20,5694,type_change,right,7,17 to 4
+2014-20,5698,type_change,left,11,6 to 11
+2014-20,5703,type_change,right,5,5 to 14
+2014-20,5719,type_change,left,10,13 to 14
+2014-20,5951,type_change,right,11,6 to 11
+2014-51,3595,goal,right,,0-1
+2014-51,5200,goal,left,,1-1
+2014-51,5400,goal,right,,1-2
+2014-51,5682,type_change,right,9,0 to 1
+2014-51,5684,type_change,left,8,1 to 14
+2014-51,5825,type_change,right,6,3 to 17
+2014-51,5849,type_change,right,8,9 to 15
+2014-51,5947,type_change,left,7,3 to 17
+2014-21,2519,goal,right,,0-1
+2014-52,237,goal,right,,0-1
+2014-52,2634,goal,right,,0-2
+2014-52,4460,goal,right,,0-3
+2014-52,5402,type_change,right,4,1 to 17
+2014-52,5402,type_change,right,6,11 to 8
+2014-52,5402,type_change,right,10,15 to 2
+2014-52,5751,type_change,left,8,12 to 4
+2014-53,1543,goal,left,,1-0
+2014-53,2965,goal,left,,2-0
+2014-53,5701,type_change,left,9,5 to 16
+2014-53,5701,type_change,right,5,9 to 8
+2014-53,5701,type_change,right,9,5 to 16
+2014-53,5701,type_change,right,8,1 to 4
+2014-54,2430,goal,left,,1-0
+2014-54,2884,goal,left,,2-0
+2014-54,3415,goal,left,,3-0
+2014-54,4873,goal,left,,4-0
+2014-54,5561,type_change,left,7,6 to 15
+2014-55,78,goal,left,,1-0
+2014-55,5402,type_change,left,4,1 to 17
+2014-55,5402,type_change,left,6,15 to 12
+2014-55,5402,type_change,left,10,4 to 3
+2014-56,169,goal,right,,0-1
+2014-56,310,goal,right,,0-2
+2014-56,571,goal,right,,0-3
+2014-56,1810,goal,right,,0-4
+2014-56,2271,goal,right,,0-5
+2014-56,3345,goal,right,,0-6
+2014-56,5704,type_change,right,6,4 to 16
+2014-56,5705,type_change,left,7,4 to 10
+2014-56,5706,type_change,left,8,16 to 3
+2014-56,5882,type_change,right,8,2 to 10
+2014-58,1797,goal,right,,0-1
+2014-58,5075,goal,right,,0-2
+2014-27,623,goal,left,,1-0
+2014-27,1109,goal,left,,2-0
+2014-27,2553,goal,right,,2-1
+2014-27,3567,goal,right,,2-2
+2014-27,5310,goal,left,,3-2
+2014-27,5402,type_change,left,6,17 to 12
+2014-27,5402,type_change,left,7,9 to 13
+2014-27,5402,type_change,left,11,10 to 1
+2014-27,5682,type_change,right,9,9 to 13
+2014-27,5683,type_change,right,6,8 to 1
+2014-27,5684,type_change,right,7,5 to 15
+2014-23,4554,goal,right,,0-1
+2014-23,4626,goal,left,,1-1
+2014-23,4960,goal,right,,1-2
+2014-23,5501,type_change,left,9,1 to 8
+2014-24,2090,goal,left,,1-0
+2014-24,5656,type_change,left,6,4 to 16
+2014-24,5656,type_change,left,9,9 to 14
+2014-24,5804,type_change,right,7,11 to 16
+2014-24,5816,type_change,right,8,6 to 14
+2014-25,3460,goal,left,,1-0
+2014-25,5573,type_change,right,7,5 to 13
+2014-25,5880,type_change,right,6,1 to 8
+2014-25,5882,type_change,right,8,7 to 10
+2014-26,3879,goal,left,,1-0
+2014-26,4003,goal,right,,1-1
+2014-26,5390,goal,right,,1-2
+2014-26,5530,goal,left,,2-2
+2014-26,5530,type_change,left,6,1 to 4
+2014-26,5530,type_change,right,8,5 to 4
+2014-26,5693,type_change,right,6,1 to 14
+2014-26,5694,type_change,left,7,3 to 14
+2014-26,5694,type_change,right,7,6 to 8
+2014-26,5695,type_change,left,8,5 to 8
+2014-22,512,goal,right,,0-1
+2014-22,3309,goal,left,,1-1
+2014-22,3436,goal,left,,2-1
+2014-22,5254,goal,right,,2-2
+2014-22,5705,type_change,left,6,8 to 15
+2014-22,5747,type_change,left,7,9 to 3
+2014-22,5747,type_change,right,7,9 to 15
+2014-22,5747,type_change,left,8,6 to 11
+2014-22,5837,type_change,right,6,8 to 3
+2014-22,5837,type_change,right,8,6 to 11
+2014-22,7287,goal,right,,2-3
+2014-29,1777,goal,left,,1-0
+2014-30,798,goal,right,,0-1
+2014-30,1737,goal,right,,0-2
+2014-30,1907,goal,right,,0-3
+2014-30,3069,goal,right,,0-4
+2014-30,3527,goal,right,,0-5
+2014-30,3710,goal,right,,0-6
+2014-30,4882,type_change,right,4,5 to 4
+2014-30,5922,goal,left,,1-6
+2014-30,5922,type_change,left,6,12 to 4
+2014-30,5922,type_change,left,7,9 to 17
+2014-30,5922,type_change,left,9,16 to 11
+2014-30,5922,type_change,right,6,12 to 17
+2014-30,5922,type_change,right,7,9 to 11
