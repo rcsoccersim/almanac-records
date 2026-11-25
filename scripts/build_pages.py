@@ -799,15 +799,10 @@ def render_all():
             render(year, comps[year], podium, countries, used)
     used["countries"].add("France")  # 2020 page
     fetch_flags(used["countries"])
-    lines = ["# Teams without a verified country", "",
-             "No flag is shown for these teams because none of the saved sources states their country. "
-             "Add a row to `data/teams.csv` (key, year, country, name, source, source_kind) and run "
-             "`python3 scripts/build_pages.py render` to fill one in.", "", "| Key | Appears as | Years |", "|---|---|---|"]
-    for k in sorted(used["unresolved"]):
-        seen = used["unresolved"][k]
-        years = sorted({y for y, _ in seen})
-        lines.append(f"| `{k}` | {', '.join(sorted({n for _, n in seen}))} | {', '.join(map(str, years))} |")
-    (ROOT / "unresolved-teams.md").write_text("\n".join(lines) + "\n")
+    with open(DATA / "unresolved_teams.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["key", "name", "year"])
+        w.writerows(sorted((k, n, y) for k, seen in used["unresolved"].items() for y, n in seen))
     print(f"rendered {len(comps) - 1} pages; {len(used['unresolved'])} teams unresolved; {len(used['countries'])} flags")
 
 

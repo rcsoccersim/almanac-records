@@ -60,11 +60,11 @@ manual transcripts┘                                     ├─► render ─�
 │   ├── teams.csv               generated: team, year, country, source, source kind
 │   ├── aliases.csv             alternative spellings of team names
 │   ├── institutions.csv        universities, schools and labs named in team papers, with country
-│   └── team_info.csv           per team paper: institution, website, base code, source
-├── results/
-│   ├── <year>-robocup-2d-soccer-simulation-league.md
-│   └── flags/                  country flags used by the pages
-└── unresolved-teams.md         generated: teams with no verified country
+│   ├── team_info.csv           per team paper: institution, website, base code, source
+│   └── unresolved_teams.csv    generated: teams with no verified country, one row per spelling and year
+└── results/
+    ├── <year>-robocup-2d-soccer-simulation-league.md
+    └── flags/                  country flags used by the pages
 ```
 
 The information board PDFs are not versioned because of their size. Their text extracts (`data/raw/rcss-*-board.txt`) are, and those are what the code reads.
@@ -85,7 +85,7 @@ Run the commands from the repository root. Each step reads the files written by 
 python3 scripts/crawl_listings.py         # save the archive listings (needs network)
 python3 scripts/build_pages.py parse      # sources → data/matches/<year>.csv
 python3 scripts/build_pages.py countries  # sources → data/teams.csv
-python3 scripts/build_pages.py render     # → results/*.md and unresolved-teams.md
+python3 scripts/build_pages.py render     # → results/*.md and data/unresolved_teams.csv
 python3 scripts/build_pages.py check      # verify the result
 python3 scripts/log_stats.py              # logs → data/stats/ (needs network; hours)
 ```
@@ -95,7 +95,7 @@ python3 scripts/log_stats.py              # logs → data/stats/ (needs network;
 | `crawl_listings.py` | the log archive | `data/listings/`; years already saved are skipped |
 | `parse` | `data/listings/`, `data/raw/`, `data/manual/`, `data/aliases.csv` | `data/matches/<year>.csv`, `data/match_logs.csv`, `data/team_names.csv` |
 | `countries` | `data/raw/`, `data/manual/` | `data/teams.csv`, replacing the whole file |
-| `render` | `data/matches/`, `competitions.csv`, `teams.csv`, `aliases.csv`, `institutions.csv`, `team_info.csv` | `results/*.md`, `unresolved-teams.md`, and any missing flag (needs network) |
+| `render` | `data/matches/`, `competitions.csv`, `teams.csv`, `aliases.csv`, `institutions.csv`, `team_info.csv` | `results/*.md`, `data/unresolved_teams.csv`, and any missing flag (needs network) |
 | `log_stats.py` | `data/match_logs.csv`, `data/matches/`, the log archive (about 35 GB for every year, in memory) | `data/stats/`; years already computed are skipped, so delete a year's files to redo it. `--pilot` writes nothing |
 | `check` | `data/matches/`, `data/*.csv`, `data/stats/`, `results/` | nothing |
 
@@ -135,7 +135,7 @@ Every page ends with the links to the evidence for its own results.
 
 ## Known issues
 
-- **Many teams have no flag.** About 150 teams appear without a country because no saved source states one. They are listed in [`unresolved-teams.md`](unresolved-teams.md).
+- **Many teams have no flag.** About 150 teams appear without a country because no saved source states one. They are listed in [`data/unresolved_teams.csv`](data/unresolved_teams.csv). To resolve one, add a saved source that states its country, or its team paper in `data/team_info.csv`, then run `countries` and `render`.
 - **An upset may be a technical failure.** The results do not say whether a team crashed or lost its connection. A team that changed its name counts as a new one in the ratings.
 - **Hand-added countries do not survive.** `countries` rebuilds `data/teams.csv` from the sources and replaces the file, so a row added by hand is lost the next time it runs. `render` alone keeps it.
 - **1999 has no scores.** The archived logs of that year are named after the two teams only, so the page lists who played whom.

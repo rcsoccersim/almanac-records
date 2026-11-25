@@ -9,7 +9,7 @@ Generates one Markdown page per RoboCup 2D Soccer Simulation League competition 
 Two rules from that goal shape the code:
 
 - Every page is self-contained and ends with a `## References` section linking the evidence for its results.
-- Nothing is guessed. A score, country or ranking appears only if a saved source states it. Teams with no stated country get no flag and are listed in `unresolved-teams.md`.
+- Nothing is guessed. A score, country or ranking appears only if a saved source states it. Teams with no stated country get no flag and are listed in `data/unresolved_teams.csv`.
 
 ## Commands
 
@@ -19,7 +19,7 @@ Python 3 standard library only; no dependencies, no build, no test suite.
 python3 scripts/crawl_listings.py       # network: save archive directory listings to data/listings/ (skips years already saved)
 python3 scripts/build_pages.py parse      # data/listings + data/raw + data/manual -> data/matches/<year>.csv, match_logs.csv, team_names.csv
 python3 scripts/build_pages.py countries  # data/raw + data/manual -> data/teams.csv (overwrites it)
-python3 scripts/build_pages.py render     # data/matches + data/*.csv -> results/*.md, unresolved-teams.md; downloads missing flags
+python3 scripts/build_pages.py render     # data/matches + data/*.csv -> results/*.md, data/unresolved_teams.csv; downloads missing flags
 python3 scripts/build_pages.py check      # self-check; exit code = number of mismatches
 python3 scripts/log_stats.py [--pilot] [year ...]  # network, hours: logs -> data/stats/<year>-{teams,agents,events,logs}.csv (skips years already saved)
 ```
@@ -44,7 +44,7 @@ python3 scripts/log_stats.py [--pilot] [year ...]  # network, hours: logs -> dat
 
 `parse_listing` reads `data/listings/todo-<year>.txt` before 2004 and `main-<year>.txt` from 2004 (the archive keeps 1996-2003 in an unsorted `TODO` tree). It has year-specific branches for 2000, 2001 and 2002, and `SKIP_DIR` drops non-tournament folders (coach, tests, challenges, friendlies).
 
-**Team identity** (`key`, `data/aliases.csv`). Log names spell teams inconsistently and often append the year. `key(name, True)` lowercases, strips punctuation and a trailing year (not when the name is all digits, like `051`), then applies `aliases.csv`. Countries, the podium check and `unresolved-teams.md` all match on this key, so a team that fails to resolve usually needs an alias row, not a code change.
+**Team identity** (`key`, `data/aliases.csv`). Log names spell teams inconsistently and often append the year. `key(name, True)` lowercases, strips punctuation and a trailing year (not when the name is all digits, like `051`), then applies `aliases.csv`. Countries, the podium check and `data/unresolved_teams.csv` all match on this key, so a team that fails to resolve usually needs an alias row, not a code change.
 
 **Countries** (`data/teams.csv`). `countries` regenerates the file from the saved sources, so hand-added rows are lost on the next run of that command; `render` only reads it. Run `countries` after changing `aliases.csv` too: the file stores resolved keys. `load_countries` adds the country of the team's institution from `team_info.csv` (skipped when a joint team's institutions are in two countries). `country_of` takes the statement for that year or the nearest earlier one, else the earliest later one; of several for that year, the strongest `source_kind` wins, in the order of `SOURCE_KINDS`: `team_site`, `rcss_site` (official 2D league site), `robocup_site` (official RoboCup pages, team description papers and other information PDFs, so the information boards too), `wikipedia`, `personal_communication`, `other`. `harvest_countries` sets the kind of each source it reads; a new source needs one. `load_countries` keeps each statement's source (the paper URL for a team-paper country), and `country_of(..., with_source=True)` returns `(country, source, source_kind)`; almanac-web stores them as the evidence of a team's country. A new country also needs an entry in `COUNTRIES` (ISO code for the flag file name) and, if the Commons file is not `Flag_of_<Country>.svg`, in `COMMONS`.
 
@@ -61,7 +61,7 @@ python3 scripts/log_stats.py [--pilot] [year ...]  # network, hours: logs -> dat
 - `data/manual/`: hand transcriptions (`1997-board.txt`). Lines starting with `#` are comments.
 - `data/institutions.csv`, `data/team_info.csv`: hand-curated from the team description papers (TDPs) at `archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/`. No command writes them; `load_countries` reads them for countries and `check` validates them. One `team_info` row per paper and institution; `key` is `key(name_in_source, True)` before aliases (`load_team_info` applies `aliases.csv` when reading, so a TDP spelling is linked by an alias row, not by editing the key); `source` is the paper URL; `source_kind` is `robocup_site`. An institution is listed only if a paper header names it, and has a country only if a header states that country beside it. `base_code` is filled only where the paper states what its own team is built on. Edit them by hand; keep a source on every row.
 - `data/stats/`: generated by `log_stats.py` from the archive. Changing a rule there means deleting the files and running every year again.
-- `data/matches/`, `data/match_logs.csv`, `data/team_names.csv`, `data/teams.csv`, `unresolved-teams.md`, `results/*.md` except 2020: generated. Change the source or the code and regenerate, do not edit them.
+- `data/matches/`, `data/match_logs.csv`, `data/team_names.csv`, `data/teams.csv`, `data/unresolved_teams.csv`, `results/*.md` except 2020: generated. Change the source or the code and regenerate, do not edit them.
 
 ## Documentation
 
