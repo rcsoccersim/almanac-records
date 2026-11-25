@@ -20,11 +20,12 @@ The plan has two stages. The first, now complete, is the set of Markdown pages i
 
 ## How it works
 
-- **Listings, not logs.** [`scripts/crawl_listings.py`](scripts/crawl_listings.py) walks the [RoboCup log archive](https://archive.robocup.info/Soccer/Simulation/2D/) and saves the list of file names for each year. It never downloads a log. For most years that is enough, because the archive names each log after the game: `<time>-<Left>_<goals>-vs-<Right>_<goals>.rcg.gz`, inside a folder named after the round and the group.
+- **Listings, not logs.** [`scripts/crawl_listings.py`](scripts/crawl_listings.py) walks the [RoboCup log archive](https://archive.robocup.info/Soccer/Simulation/2D/) and saves the list of file names for each year. No log is stored here. For most years that is enough, because the archive names each log after the game: `<time>-<Left>_<goals>-vs-<Right>_<goals>.rcg.gz`, inside a folder named after the round and the group.
 - **One parser per kind of source.** Where the file names are not enough, the results come from somewhere else: the organisers' results page for 1997, the archive's `TABLE` file for 1998 (one line per half), and the league's information boards for 2024–2026. `build_pages.py parse` turns all of them into the same table, one CSV per year with one row per match.
 - **Team names.** The same team is spelled several ways across games and usually carries the year (`HELIOS2019`, `Helios_2019`). Names are compared by a key that ignores case, punctuation and the trailing year. The few cases that still differ, such as abbreviations and typos, are listed in [`data/aliases.csv`](data/aliases.csv).
 - **Countries and flags.** A team gets a flag only when a saved source states its country. Those statements are collected in [`data/teams.csv`](data/teams.csv), each with its source. The country of the team's institution in its team description paper ([`data/team_info.csv`](data/team_info.csv), [`data/institutions.csv`](data/institutions.csv)) counts as a statement too, unless the team was a joint team from two countries. When several sources cover the same year, the strongest one is used: team site, official 2D league site, official RoboCup site (including team description papers and other information PDFs), Wikipedia, personal communication, other web sources. Flags are downloaded from Wikimedia Commons.
 - **Ratings and upsets.** `ratings()` in `build_pages.py` computes them for the website; the pages do not show them. The rating is adapted from FIFA's men's ranking, [SUM](https://digitalhub.fifa.com/m/f99da4f73212220/original/edbm045h0udbwkqew35a-pdf.pdf); it is not FIFA's ranking. After each match a team gets `I × (W − We)` points, with FIFA's expected result `We` (scale 600), shoot-out values (0.75 and 0.5) and rule that nobody loses points in a knockout round. What differs: every team starts at 1200, as there is no earlier ranking; `I` is 50, or 25 in the qualification rounds of 2007–2010; and where the source gives no match times (1997, 2024–2026), all games of a round-robin stage use the ratings from before it. Matches with no score (1999) and a game between two teams under one name key are skipped. An **upset** is a win whose expected result was below 0.25. It is not judged in qualification, or when a team plays its first tournament in the archive.
+- **Statistics.** [`scripts/log_stats.py`](scripts/log_stats.py) downloads each log of [`data/match_logs.csv`](data/match_logs.csv) into memory, computes the statistics of the game, and drops the log. They are for the website; the pages do not show them. `STATS` in that file states what each one is. A game gets statistics only if its log reaches full time and its teams, its final score and its goals are those of the match row; `data/stats/<year>-logs.csv` gives the format of every log and why one was not used. An *exact* value is one the server recorded (play modes, command counters, executed and failed kicks and tackles, positions of the ball); a *derived* one is worked out from positions: possession (the player nearest the ball), passes (the last kick of a run, completed if a teammate touches the ball next), shots (a kick that would reach the goal line within 3 m of the posts, if no teammate touches it), saves, open-play reaction, ball in view, and crashes (no command in the last 100 cycles or more, and the player standing still). Set-piece reaction counts the cycles from the restart to the first kick. A cycle is missed when the player sent no body command in it, unless it was tackling or sent off. A command is rejected when it was sent and the server did not execute it.
 - **Pages.** `build_pages.py render` computes the group tables from the match rows and writes the pages. Each group table is followed by its matches, and the knockout stage opens with a bracket showing the road to the final, built from the results. The text that cannot be computed, such as the host city, the dates and notes about a particular year, is in [`data/competitions.csv`](data/competitions.csv). The podium comes from the league's awards page.
 
 ---
@@ -45,13 +46,15 @@ manual transcripts┘                                     ├─► render ─�
 ├── AGENTS.md                   notes for coding agents working on the code
 ├── scripts/
 │   ├── crawl_listings.py       saves the archive's file listings
-│   └── build_pages.py          parse, countries, render, check
+│   ├── build_pages.py          parse, countries, render, check
+│   └── log_stats.py            statistics of each match, from its logs
 ├── data/
 │   ├── listings/               one text file per year: the paths of the archived logs
 │   ├── raw/                    saved copies of the sources (web pages, board texts)
 │   ├── manual/                 hand transcriptions (the 1997 results page)
 │   ├── matches/                generated: one CSV per year, one row per match
-│   ├── match_logs.csv          generated: the log files (.rcg, .rcl) of each match
+│   ├── match_logs.csv          generated: the log files (game log rcg, message log rcl) of each match
+│   ├── stats/                  generated: per year, the statistics of each team, player and log, and the events
 │   ├── team_names.csv          generated: every spelling of each team and the years it played
 │   ├── competitions.csv        host, dates and notes for each year
 │   ├── teams.csv               generated: team, year, country, source, source kind
@@ -84,6 +87,7 @@ python3 scripts/build_pages.py parse      # sources → data/matches/<year>.csv
 python3 scripts/build_pages.py countries  # sources → data/teams.csv
 python3 scripts/build_pages.py render     # → results/*.md and unresolved-teams.md
 python3 scripts/build_pages.py check      # verify the result
+python3 scripts/log_stats.py              # logs → data/stats/ (needs network; hours)
 ```
 
 | Command | Reads | Writes |
@@ -92,7 +96,8 @@ python3 scripts/build_pages.py check      # verify the result
 | `parse` | `data/listings/`, `data/raw/`, `data/manual/`, `data/aliases.csv` | `data/matches/<year>.csv`, `data/match_logs.csv`, `data/team_names.csv` |
 | `countries` | `data/raw/`, `data/manual/` | `data/teams.csv`, replacing the whole file |
 | `render` | `data/matches/`, `competitions.csv`, `teams.csv`, `aliases.csv`, `institutions.csv`, `team_info.csv` | `results/*.md`, `unresolved-teams.md`, and any missing flag (needs network) |
-| `check` | `data/matches/`, `data/*.csv`, `results/` | nothing |
+| `log_stats.py` | `data/match_logs.csv`, `data/matches/`, the log archive (about 35 GB for every year, in memory) | `data/stats/`; years already computed are skipped, so delete a year's files to redo it. `--pilot` writes nothing |
+| `check` | `data/matches/`, `data/*.csv`, `data/stats/`, `results/` | nothing |
 
 The pages are plain Markdown with relative links, so they can be read on GitLab or opened as an Obsidian vault.
 
@@ -105,6 +110,7 @@ There is no test suite. `check` does two things instead:
 - For each year, it takes the final found in the archive and compares its winner with the champion on the league's [awards page](https://ssim.robocup.org/). Its exit code is the number of years that disagree, currently none.
 - It confirms that every page has a `References` section with links, and that every flag a page uses exists in `results/flags/`.
 - It checks the data rules: every match has a unique `match_id` and evidence (a log row has its files in `match_logs.csv`, the others an `evidence_url`), no game is listed twice in a year, and every row of `institutions.csv` and `team_info.csv` has a source, a known `source_kind` and a retrieval date, with no two sources of the same rank naming different institutions for one team and year. Every row of `teams.csv` has a source and a known `source_kind`, and no two sources of the same rank state different countries for one team and year. Each problem adds one to the exit code.
+- It computes the statistics of one tiny game written in each log format, and checks `data/stats/`: every log is accounted for, only a game with a log that passed has statistics, its goals are those of the match, and each team's values are the sums of its players'.
 
 Years with no final or no scores in the data are reported but not counted as disagreements.
 
@@ -119,6 +125,7 @@ Years with no final or no scores in the data are reported but not counted as dis
 | [League information boards](https://rcsoccersim.github.io/) | Match results, 2024–2026 |
 | [League site](https://ssim.robocup.org/) | Podium of every year, qualified teams and their countries |
 | [Team description papers](https://archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/) | Institutions, websites and base code of the teams, 2002–2023 (`institutions.csv`, `team_info.csv`) |
+| [RoboCup log archive](https://archive.robocup.info/Soccer/Simulation/2D/) (the logs themselves) | Statistics of each match, 2000–2023 (`data/stats/`) |
 | English Wikipedia | Countries of the early teams, page format |
 | Wikimedia Commons | Flag images |
 
@@ -138,6 +145,9 @@ Every page ends with the links to the evidence for its own results.
 - **The 2024 bracket stops at the semi-final.** The information board gives the game for third place as YuShan2024 0–1 FRA-UNIted, yet YuShan2024 played the semi-final. The page reports the board as it is.
 - **Some team papers match no team in the results.** 22 keys of `team_info.csv` have no counterpart in `data/matches/`: coach-only teams, teams without logs (051 in 2015) and names with no clear match (Phoenix, SHU, …). `check` lists them as a notice.
 - **Restarted games appear more than once.** When a fixture has several logs, each is listed. The 1999 second-half logs are separate rows: their file names do not say which first half they continue.
+- **Not every game has statistics.** 1999 is left out: its file names carry no score to check the logs against. Games whose log stops early, is empty or disagrees with its file name have none. The oldest formats hold less: the logs of 2000 (ULG2) have no stamina, view or command counts and no message logs; sub-cycles, and so the messages sent while the clock is stopped, start in 2009; fouls start with the server of 2010.
+- **Derived statistics are estimates.** There is no ground truth for passes, shots or crashes. A blocked shot counts as on target, and a clearance counts as a pass that was not completed.
+- **`data/stats/` follows `match_id`.** After a `parse` that renumbers a year, delete that year's files and run `log_stats.py` again; `check` finds a mismatch.
 - **`match_id` can shift.** It is a match's position in a sorted year (`2023-3`), so a re-parse that adds or removes rows in a year can renumber that year.
 - The docstring of `build_pages.py` says the 1999 data is entered by hand and never overwritten. It is not: `parse` regenerates it like every other year.
 

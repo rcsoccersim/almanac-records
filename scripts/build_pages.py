@@ -72,7 +72,8 @@ def parse_listing(year, tree):
             if year in (2000, 2001):
                 stage, group = ("Group stage", stage) if stage.lower().startswith("group") else (stage, "")
         key = (when, sides) if year == 2002 else (stage, group, when, sides)  # 2002: one game, two server folders
-        log = (re.search(r"\.(rcg|rcl)", name).group(1), "full", HOST + path)
+        kind = "rcg" if year == 2000 else re.search(r"\.(rcg|rcl)", name).group(1)  # the .rcl files of 2000 are game logs (data/stats)
+        log = (kind, "full", HOST + path)
         if key in seen:  # .rcg and .rcl of the same game
             if seen[key]:
                 seen[key]["logs"].append(log)
@@ -913,6 +914,14 @@ def check_data():
     unlinked = sorted({r["key"] for r in info} - known)
     if unlinked:  # a research gap, not a pipeline error: not counted
         print(f"notice: {len(unlinked)} team_info keys match no team in the results: {', '.join(unlinked)}")
+    import log_stats
+    log_stats.selfcheck()
+    scores = {}
+    for path in sorted((DATA / "matches").glob("*.csv")):
+        for r in load_matches(int(path.stem)):
+            if r["left_score"] != "":
+                scores[r["match_id"]] = dict(left=int(r["left_score"]), right=int(r["right_score"]))
+    problems += log_stats.check_data(scores, logs)
     for p in problems:
         print(p)
     return len(problems)

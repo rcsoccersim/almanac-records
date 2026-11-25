@@ -21,7 +21,10 @@ python3 scripts/build_pages.py parse      # data/listings + data/raw + data/manu
 python3 scripts/build_pages.py countries  # data/raw + data/manual -> data/teams.csv (overwrites it)
 python3 scripts/build_pages.py render     # data/matches + data/*.csv -> results/*.md, unresolved-teams.md; downloads missing flags
 python3 scripts/build_pages.py check      # self-check; exit code = number of mismatches
+python3 scripts/log_stats.py [--pilot] [year ...]  # network, hours: logs -> data/stats/<year>-{teams,agents,events,logs}.csv (skips years already saved)
 ```
+
+`check` also runs `log_stats.selfcheck` (one tiny game in each log format) and `log_stats.check_data` (the rules of `data/stats/`).
 
 `check` is the only verification: for each year it compares the winner of the archived final with the champion on the official awards page (`data/raw/ssim-awards.html`), and asserts that every page has its flag files and a references section. `check_data` adds the data rules the website relies on (unique `match_id`, evidence on every match, no game twice in a year, sources on every `institutions`/`team_info` row, a source and known `source_kind` on every `teams.csv` row, no conflicting institutions or countries at the same `source_kind`); each problem counts. `team_info` keys missing from `team_names.csv` print a notice and do not count. Run it after any change to parsing or rendering. Years without a final or without scores print a notice and are not counted as mismatches.
 
@@ -47,14 +50,17 @@ python3 scripts/build_pages.py check      # self-check; exit code = number of mi
 
 **Ratings** (`ratings`, `expected`, `is_knockout`). FIFA's SUM adapted to this league; the README's *Ratings and upsets* states the rules and the constants sit above `expected`. `is_knockout` decides where no points are lost; `is_table` is a different question (a round robin gets a table). The order is `when`, or file order by stage in undated years. `check` asserts the worked example from FIFA's document. Only almanac-web uses `ratings`; no page does.
 
+**Statistics** (`scripts/log_stats.py`). `one` fetches a match's logs into memory, computes and drops them; no log is ever written. The format is read from the first bytes, never from the extension or the year: ULG2 and ULG3 are binary (2000; 2001-2008), ULG4-6 text, 2008 has both, and the `.rcl` files of 2000 are game logs. `gate` refuses a log whose teams, final score or length are not the match row's. `STATS` is the only definition of each statistic (numerator, denominator, unit, exact or derived, which end is better); the CSV columns (`TEAM`, `AGENT`), almanac-web's tables, API and pages follow from it, so a new statistic is a column plus a `STATS` row, and a rerun of every year. A command received in cycle `t` is executed, and shown in the game log, in `t + 1`. Actions (kick, tackle, catch) come from the player's state flags, read on every frame, because a foul's tackle is on the second frame of its cycle. Goals come from the score, not the play mode: a golden goal has no `goal_l`/`goal_r`.
+
 **Rendering** (`render`, `render_all`). Per-year prose and overrides live in `data/competitions.csv`, not in code: host, dates, `format` (replaces the generated round list), `note`, `ranking` (`;`-separated final ranking), `sources` (space-separated extra reference URLs) and `decider` (the label printed after a penalty/tie-break score). The podium comes from `ssim-awards.html`. Group tables are computed from the match rows by `standings`. Each group table is followed by its matches. The stage holding the final (`final_of`) opens with a bracket: `bracket` derives it from results alone (a side's feeder is the latest earlier tie that team won, at most `ROUNDS` columns deep), merging all games of a round between the same teams into one tie whose winner is that of the last decisive game; a third-place game outside the tree is listed under the bracket; `bracket_grid` lays it out as a pipe table. Years with no labelled final, no scores, or a final with no feeders (1999, 2002, 2014, 2015) get no bracket.
 
 ## Data folders
 
-- `data/listings/`: crawler output, one path per line. Only directory listings are fetched, never logs.
+- `data/listings/`: crawler output, one path per line. Only directory listings are saved, never logs.
 - `data/raw/`: saved copies of external sources. PDFs are git-ignored; their text extracts (`rcss-*-board.txt`) are versioned and are what the code reads.
 - `data/manual/`: hand transcriptions (`1997-board.txt`). Lines starting with `#` are comments.
 - `data/institutions.csv`, `data/team_info.csv`: hand-curated from the team description papers (TDPs) at `archive.robocup.info/Soccer/Simulation/2D/TDPs/RoboCup/`. No command writes them; `load_countries` reads them for countries and `check` validates them. One `team_info` row per paper and institution; `key` is `key(name_in_source, True)` before aliases (`load_team_info` applies `aliases.csv` when reading, so a TDP spelling is linked by an alias row, not by editing the key); `source` is the paper URL; `source_kind` is `robocup_site`. An institution is listed only if a paper header names it, and has a country only if a header states that country beside it. `base_code` is filled only where the paper states what its own team is built on. Edit them by hand; keep a source on every row.
+- `data/stats/`: generated by `log_stats.py` from the archive. Changing a rule there means deleting the files and running every year again.
 - `data/matches/`, `data/match_logs.csv`, `data/team_names.csv`, `data/teams.csv`, `unresolved-teams.md`, `results/*.md` except 2020: generated. Change the source or the code and regenerate, do not edit them.
 
 ## Documentation
@@ -64,7 +70,7 @@ python3 scripts/build_pages.py check      # self-check; exit code = number of mi
 
 ## Gotchas
 
-- The sibling repository `../almanac-web` imports `build_pages.py` and calls `key`, `load_matches`, `load_competitions`, `load_countries`, `load_team_info`, `load_podium`, `country_of`, `winner`, `standings`, `is_table`, `final_of`, `bracket`, `tie_winner` and `ratings` (and the constants `COUNTRIES`, `SOURCE_KINDS` and `UPSET`), and reads every CSV in `data/`. After changing one of them, run `ALMANAC_DIR=../../almanac-data uv run pytest -q` in `../almanac-web/backend` (without `ALMANAC_DIR` it tests the pinned release, not your change).
+- The sibling repository `../almanac-web` imports `build_pages.py` and calls `key`, `load_matches`, `load_competitions`, `load_countries`, `load_team_info`, `load_podium`, `country_of`, `winner`, `standings`, `is_table`, `final_of`, `bracket`, `tie_winner` and `ratings` (and the constants `COUNTRIES`, `SOURCE_KINDS` and `UPSET`), and reads every CSV in `data/`. It also imports `log_stats.py` (`STATS`, `TEAM`, `AGENT`, `EVENT`, `LOG`, `DERIVED_COLUMNS`, `LEADERS`). After changing one of them, run `ALMANAC_DIR=../../almanac-data uv run pytest -q` in `../almanac-web/backend` (without `ALMANAC_DIR` it tests the pinned release, not your change).
 - **Data releases.** almanac-web pins this repository as a submodule at an annotated tag (`data-v1` is the first). A release is: `check` exits 0, the change is on `master`, `git tag -a data-vN`, `git push origin master data-vN`; then move almanac-web's submodule to the new tag (see its `AGENTS.md`). Never move or delete a pushed tag: deploys are traced to it.
 - The module docstring says years in `MANUAL` are never overwritten by `parse`, but `MANUAL` is unused: `parse` rewrites `1999.csv` from the listing like every other year.
 - `render` needs network access the first time a new country appears (flag download from Wikimedia Commons).
