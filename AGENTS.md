@@ -4,7 +4,7 @@ This file provides guidance to coding agents, such as Claude Code, when working 
 
 ## Project
 
-Generates one Markdown page per RoboCup 2D Soccer Simulation League competition (1997-2026) in `results/`, modelled on the English Wikipedia article for the 1997 edition. `project-description.md` (git-ignored, so present only in the author's working copy) holds the goal: stage one is these Markdown pages, stage two (not started) converts them to Wikipedia pages.
+Generates one Markdown page per RoboCup 2D Soccer Simulation League competition (1997-2026) in `results/`, modelled on the English Wikipedia article for the 1997 edition. `project-description.md`, outside the repository in the parent folder `Almanac/` (so present only on the author's machine), holds the goal: stage one is these Markdown pages, stage two (not started) converts them to Wikipedia pages.
 
 Two rules from that goal shape the code:
 
@@ -66,12 +66,13 @@ python3 scripts/log_stats.py [--pilot] [year ...]  # network, hours: logs -> dat
 ## Documentation
 
 - `README.md` is the description for people. Its *Repository layout* tree, *Usage* table, *Sources* table and *Known issues* list restate facts from the code and data, so update them in the same change that alters a command, a top-level folder, a source or a limitation. It quotes two counts, about 5,500 matches and about 150 teams without a country; refresh them when they move noticeably.
+- `CHANGELOG.md` ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)) has one section per release tag, written for people who use the data. Add each release's section with `/changelog:update vX.Y.Z`; changes not yet released go under `[Unreleased]`.
 - `CLAUDE.md` is a local symbolic link to this file, ignored through `.git/info/exclude` and not versioned. All agent guidance goes in `AGENTS.md`; never commit `CLAUDE.md` or any other agent-specific instruction file. A fresh clone has no link: create it with `ln -s AGENTS.md CLAUDE.md` and add `CLAUDE.md` to `.git/info/exclude`.
 
 ## Gotchas
 
 - The sibling repository `../almanac-web` imports `build_pages.py` and calls `key`, `load_matches`, `load_competitions`, `load_countries`, `load_team_info`, `load_podium`, `country_of`, `winner`, `standings`, `pretty`, `when_date`, `is_table`, `final_of`, `bracket`, `tie_winner` and `ratings` (and the constants `COUNTRIES`, `SOURCE_KINDS` and `UPSET`), and reads every CSV in `data/`. It also imports `log_stats.py` (`STATS`, `TEAM`, `AGENT`, `EVENT`, `LOG`, `DERIVED_COLUMNS`, `LEADERS`). After changing one of them, run `ALMANAC_DIR=../../almanac-records uv run pytest -q` in `../almanac-web/backend` (without `ALMANAC_DIR` it tests the pinned release, not your change).
-- **Data releases.** almanac-web pins this repository as a submodule at an annotated tag (`data-v1` is the first). A release is: `check` exits 0, the change is on `master`, `git tag -a data-vN`, `git push origin master data-vN`; then move almanac-web's submodule to the new tag (see its `AGENTS.md`). Never move or delete a pushed tag: deploys are traced to it.
+- **Data releases.** almanac-web pins this repository as a submodule at an annotated semver tag (`v0.1.0` is the first; `data-v1` to `data-v6` are older names of `v0.1.0` to `v0.6.0`, kept because they were pushed). A release is: `check` exits 0, the change is on `master`, `git tag -a vX.Y.Z`, add its section to `CHANGELOG.md` with `/changelog:update vX.Y.Z` and commit it, `git push origin master vX.Y.Z`; then move almanac-web's submodule to the new tag (see its `AGENTS.md`). Never move or delete a pushed tag: deploys are traced to it.
 - The module docstring says years in `MANUAL` are never overwritten by `parse`, but `MANUAL` is unused: `parse` rewrites `1999.csv` from the listing like every other year.
 - `render` needs network access the first time a new country appears (flag download from Wikimedia Commons).
 - `.obsidian/` is git-ignored; the folder doubles as an Obsidian vault, so page links are relative Markdown links.

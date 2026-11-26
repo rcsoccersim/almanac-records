@@ -16,6 +16,10 @@ The project started in November 2026. The results of the league are scattered: t
 
 The plan has two stages. The first, now complete, is the set of Markdown pages in [`results/`](results/), modelled on the English Wikipedia article for the [1997 edition](https://en.wikipedia.org/wiki/1997_Robocup_2D_Soccer_Simulation_League). The second, not started, is to turn those pages into Wikipedia articles.
 
+Meanwhile the same data feeds the [almanac website](https://gitlab.com/robocup-simulation-league/almanac), which pins a release of this repository and adds what the pages leave out: match ratings, upsets and statistics from the game logs.
+
+Each data release is a `vX.Y.Z` tag, and [`CHANGELOG.md`](CHANGELOG.md) says what each one brought.
+
 ---
 
 ## How it works
@@ -43,6 +47,7 @@ manual transcripts┘                                     ├─► render ─�
 ```
 .
 ├── README.md
+├── CHANGELOG.md                what each data release (vX.Y.Z tag) brought
 ├── AGENTS.md                   notes for coding agents working on the code
 ├── scripts/
 │   ├── crawl_listings.py       saves the archive's file listings
