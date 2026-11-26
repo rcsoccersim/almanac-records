@@ -105,7 +105,7 @@ The pages are plain Markdown with relative links, so they can be read on GitLab 
 
 ## Checking the results
 
-There is no test suite. `check` does two things instead:
+There is no test suite. `check` does four things instead:
 
 - For each year, it takes the final found in the archive and compares its winner with the champion on the league's [awards page](https://ssim.robocup.org/). Its exit code is the number of years that disagree, currently none.
 - It confirms that every page has a `References` section with links, and that every flag a page uses exists in `results/flags/`.
