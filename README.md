@@ -1,4 +1,4 @@
-# Almanac
+# Almanac Records
 
 A year-by-year record of the **RoboCup 2D Soccer Simulation League**, from the first competition in 1997 to 2026.
 
