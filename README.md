@@ -49,6 +49,8 @@ manual transcripts┘                                     ├─► render ─�
 ├── README.md
 ├── CHANGELOG.md                what each data release (vX.Y.Z tag) brought
 ├── AGENTS.md                   notes for coding agents working on the code
+├── REUSE.toml                  which license covers which file
+├── LICENSES/                   the text of each license
 ├── scripts/
 │   ├── crawl_listings.py       saves the archive's file listings
 │   ├── build_pages.py          parse, countries, render, check
@@ -155,6 +157,16 @@ Every page ends with the links to the evidence for its own results.
 - **`data/stats/` follows `match_id`.** After a `parse` that renumbers a year, delete that year's files and run `log_stats.py` again; `check` finds a mismatch.
 - **`match_id` can shift.** It is a match's position in a sorted year (`2023-3`), so a re-parse that adds or removes rows in a year can renumber that year.
 - The docstring of `build_pages.py` says the 1999 data is entered by hand and never overwritten. It is not: `parse` regenerates it like every other year.
+
+---
+
+## License
+
+- The scripts are under the [MIT License](LICENSES/MIT.txt).
+- The data (`data/`) and the pages (`results/`) are under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt), the license of Wikipedia. Credit them as *RoboCup 2D Soccer Simulation League almanac*.
+- The exceptions are listed in [`REUSE.toml`](REUSE.toml). The saved copies of Wikipedia articles (`data/raw/wiki-*.txt`) are CC BY-SA 4.0 by their contributors. The other saved sources in `data/raw/` state no license; they are kept only as evidence, and their copyright stays with their owners. The flags come from Wikimedia Commons, where all of them are in the public domain.
+
+The repository follows the [REUSE specification](https://reuse.software/); `uvx reuse lint` checks that every file has a license.
 
 ---
 

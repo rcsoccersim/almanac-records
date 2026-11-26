@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- A license: MIT for the scripts and CC BY-SA 4.0 for the data and pages. The saved copies of third-party sources keep their own terms, listed in `REUSE.toml`.
+
 ### Changed
 
 - The list of teams with no verified country is now `data/unresolved_teams.csv`, one row per spelling and year, instead of `unresolved-teams.md`.

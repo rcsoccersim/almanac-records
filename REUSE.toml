@@ -1,0 +1,51 @@
+# Which license covers which file (https://reuse.software). Later annotations override earlier ones.
+version = 1
+
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 Carlos Alegría Galicia"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["data/**", "results/**"]
+SPDX-FileCopyrightText = "2026 Carlos Alegría Galicia"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Verbatim copies of sources, kept as evidence
+[[annotations]]
+path = ["data/raw/ssim-*", "data/raw/rcss-*", "data/raw/gh-tree.json"]
+SPDX-FileCopyrightText = "RoboCup Soccer Simulation League (ssim.robocup.org, rcsoccersim.github.io)"
+SPDX-License-Identifier = "LicenseRef-NotLicensed"
+
+# The saved rcss.dev pages also embed Google Closure Library code, tagged Apache-2.0 in the file
+[[annotations]]
+path = "data/raw/rcssdev-*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "RoboCup Soccer Simulation League (rcss.dev)"
+SPDX-License-Identifier = "LicenseRef-NotLicensed"
+
+[[annotations]]
+path = "data/raw/robocup-*"
+SPDX-FileCopyrightText = "RoboCup Federation (robocup.org)"
+SPDX-License-Identifier = "LicenseRef-NotLicensed"
+
+[[annotations]]
+path = ["data/raw/1998-TABLE.txt", "data/raw/2001-*"]
+SPDX-FileCopyrightText = "RoboCup competition organisers (archive.robocup.info)"
+SPDX-License-Identifier = "LicenseRef-NotLicensed"
+
+[[annotations]]
+path = "data/raw/etl-1997-*"
+SPDX-FileCopyrightText = "RoboCup-97 organisers (ci.etl.go.jp, via web.archive.org)"
+SPDX-License-Identifier = "LicenseRef-NotLicensed"
+
+[[annotations]]
+path = "data/raw/wiki-*.txt"
+SPDX-FileCopyrightText = "Wikipedia contributors (en.wikipedia.org)"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Flags downloaded from Wikimedia Commons (Flag_of_<Country>.svg), each public domain there
+[[annotations]]
+path = "results/flags/*.png"
+SPDX-FileCopyrightText = "Wikimedia Commons contributors"
+SPDX-License-Identifier = "LicenseRef-PublicDomain"

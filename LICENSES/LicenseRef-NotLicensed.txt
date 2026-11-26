@@ -1,0 +1,4 @@
+Verbatim copy of a third-party web page or document, kept in this repository
+only as evidence for the results derived from it. The source states no
+license; copyright remains with its owner, named in REUSE.toml. It is not
+covered by the licenses of this repository.
