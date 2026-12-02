@@ -14,7 +14,7 @@ Each edition gets one Markdown page with the host, the podium, every group table
 
 The project started in November 2026. The results of the league are scattered: the log archive holds the games of most years, the league's site holds the recent rankings, and the earliest editions survive only in a few archived web pages and Wikipedia articles.
 
-The plan has two stages. The first, now complete, is the set of Markdown pages in [`results/`](results/), modelled on the English Wikipedia article for the [1997 edition](https://en.wikipedia.org/wiki/1997_Robocup_2D_Soccer_Simulation_League). The second, not started, is to turn those pages into Wikipedia articles.
+The Markdown pages in [`results/`](results/) are modelled on the English Wikipedia article for the [1997 edition](https://en.wikipedia.org/wiki/1997_Robocup_2D_Soccer_Simulation_League). What comes next, and the decisions made along the way, are in [`ROADMAP.md`](ROADMAP.md).
 
 Meanwhile the same data feeds the [almanac website](https://gitlab.com/robocup-simulation-league/almanac), which pins a release of this repository and adds what the pages leave out: match ratings, upsets and statistics from the game logs.
 
@@ -48,6 +48,7 @@ manual transcripts┘                                     ├─► render ─�
 .
 ├── README.md
 ├── CHANGELOG.md                what each data release (vX.Y.Z tag) brought
+├── ROADMAP.md                  what is in progress and next, and the decisions made
 ├── AGENTS.md                   notes for coding agents working on the code
 ├── REUSE.toml                  which license covers which file
 ├── LICENSES/                   the text of each license

@@ -4,7 +4,7 @@ This file provides guidance to coding agents, such as Claude Code, when working 
 
 ## Project
 
-Generates one Markdown page per RoboCup 2D Soccer Simulation League competition (1997-2026) in `results/`, modelled on the English Wikipedia article for the 1997 edition. `project-description.md`, outside the repository in the parent folder `Almanac/` (so present only on the author's machine), holds the goal: stage one is these Markdown pages, stage two (not started) converts them to Wikipedia pages.
+Generates one Markdown page per RoboCup 2D Soccer Simulation League competition (1997-2026) in `results/`, modelled on the English Wikipedia article for the 1997 edition. `ROADMAP.md` holds the goal: stage one is these Markdown pages, and stage two (not started) converts them to Wikipedia pages.
 
 Two rules from that goal shape the code:
 
@@ -67,6 +67,7 @@ python3 scripts/log_stats.py [--pilot] [year ...]  # network, hours: logs -> dat
 ## Documentation
 
 - `README.md` is the description for people. Its *Repository layout* tree, *Usage* table, *Sources* table and *Known issues* list restate facts from the code and data, so update them in the same change that alters a command, a top-level folder, a source or a limitation. It quotes two counts, about 5,500 matches and about 150 teams without a country; refresh them when they move noticeably.
+- `README.md` describes the repository as it is. All planning lives in `ROADMAP.md` (Now, Next, Later, Not planned, and Decisions, where a changed decision keeps its old form under **Was**). When an item is done, remove it from the roadmap and record it in `CHANGELOG.md`; when a decision changes, add its new form under **Now** rather than deleting the old one.
 - `CHANGELOG.md` ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)) has one section per release tag, written for people who use the data. Add each release's section with `/changelog:update vX.Y.Z`; changes not yet released go under `[Unreleased]`.
 - `CLAUDE.md` is a local symbolic link to this file, ignored through `.git/info/exclude` and not versioned. All agent guidance goes in `AGENTS.md`; never commit `CLAUDE.md` or any other agent-specific instruction file. A fresh clone has no link: create it with `ln -s AGENTS.md CLAUDE.md` and add `CLAUDE.md` to `.git/info/exclude`.
 
