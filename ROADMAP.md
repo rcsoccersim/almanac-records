@@ -1,6 +1,6 @@
 # Roadmap
 
-**Goal:** a series of Wikipedia articles recording the results of every competition of the RoboCup 2D Soccer Simulation League. The work has two stages. The first is one self-contained Markdown page per competition, modelled on the English Wikipedia article for the [1997 edition](https://en.wikipedia.org/wiki/1997_Robocup_2D_Soccer_Simulation_League), with links to its evidence at the end. The second turns those pages into Wikipedia articles. The same data also feeds the [almanac website](https://gitlab.com/robocup-simulation-league/almanac), which has its own roadmap.
+**Goal:** a series of Wikipedia articles recording the results of every competition of the RoboCup 2D Soccer Simulation League. The work has two stages. The first is one self-contained Markdown page per competition, modelled on the English Wikipedia article for the [1997 edition](https://en.wikipedia.org/wiki/1997_Robocup_2D_Soccer_Simulation_League), with links to its evidence at the end. The second turns those pages into Wikipedia articles. The same data also feeds the [almanac website](https://gitlab.com/rcsoccersim/almanac), which has its own roadmap.
 
 What is already done is in [`CHANGELOG.md`](CHANGELOG.md), one section per release.
 

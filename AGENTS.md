@@ -78,4 +78,4 @@ python3 scripts/log_stats.py [--pilot] [year ...]  # network, hours: logs -> dat
 - The module docstring says years in `MANUAL` are never overwritten by `parse`, but `MANUAL` is unused: `parse` rewrites `1999.csv` from the listing like every other year.
 - `render` needs network access the first time a new country appears (flag download from Wikimedia Commons).
 - `.obsidian/` is git-ignored; the folder doubles as an Obsidian vault, so page links are relative Markdown links.
-- The repository is named *almanac-records*; `origin` is `git@gitlab.com:robocup-simulation-league/almanac-records.git` (public), default branch `master`. The local working copy is `RoboCup2DSimulationLeague/Almanac/almanac-records/`, next to `almanac-web/`; `Almanac/` itself is a plain folder, not a repository.
+- The repository is named *almanac-records*; `origin` is `git@gitlab.com:rcsoccersim/almanac-records.git` (public), default branch `master`. The local working copy is `RoboCup2DSimulationLeague/Almanac/almanac-records/`, next to `almanac-web/`; `Almanac/` itself is a plain folder, not a repository.
