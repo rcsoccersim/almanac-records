@@ -107,7 +107,7 @@ python3 scripts/log_stats.py              # logs → data/stats/ (needs network;
 | `log_stats.py` | `data/match_logs.csv`, `data/matches/`, the log archive (about 35 GB for every year, in memory) | `data/stats/`; years already computed are skipped, so delete a year's files to redo it. `--pilot` writes nothing |
 | `check` | `data/matches/`, `data/*.csv`, `data/stats/`, `results/` | nothing |
 
-The pages are plain Markdown with relative links, so they can be read on GitLab or opened as an Obsidian vault.
+The pages are plain Markdown with relative links, so they can be read on GitHub or opened as an Obsidian vault.
 
 ---
 

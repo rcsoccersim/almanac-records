@@ -54,4 +54,5 @@ Each decision has the date it was made. When one later changed, **Was** gives th
 - **Message counts** (asked for by the website). **Was:** messages per second, per agent and averaged. **Now:** messages per cycle and per agent per cycle, plus the share sent while the clock is stopped. Cycles are the time unit the logs record.
 - **Releases** (2026-11-23). **Was:** tags `data-v1` to `data-v6`. **Now:** semver tags `vX.Y.Z`. The old tags are kept because they were pushed (`data-v1`–`data-v6` = `v0.1.0`–`v0.6.0`).
 - **Repository** (2026-11). **Was:** one folder, `Almanac`, then the repository `almanac-data`. **Now:** `almanac-records`, next to the website repository `almanac`.
+- **Hosting** (2026-12-29). **Was:** GitLab, default branch `master`. **Now:** GitHub, `rcsoccersim/almanac-records`, default branch `main`, with the same commits and tags. The website repository stays on GitLab.
 - **Licence** (2026-11): MIT for the scripts and CC BY-SA 4.0 for the data and pages, the licence Wikipedia uses.
